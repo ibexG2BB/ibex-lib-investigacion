@@ -1,0 +1,6 @@
+grupo,instancia,opciones,timeout,estado,lb,ub,cpu,nodos,wall,nvar,nctr,neq,dag_obj,dag_ctrs
+precision,bola_06,-r 1e-1 -a 1e-1,60.0,resuelta,-2.63574339033,-2.3721690513,0.0699050000001,174,0.076,,,,,
+precision,cadena_12,-r 1e-1 -a 1e-1,60.0,resuelta,11.583341818,12.7416759998,0.488985000001,432,0.504,,,,,
+precision,esfera_eq_06,-r 1e-1 -a 1e-1,60.0,resuelta,-10.3448746574,-9.31038719171,0.0340430000001,78,0.039,,,,,
+precision,rosenbrock_20,-r 1e-1 -a 1e-1,60.0,resuelta,0,0.0737875565965,0.114431000001,136,0.144,,,,,
+precision,styblinski_05,-r 1e-1 -a 1e-1,60.0,resuelta,-217.102478363,-195.392230527,1.25491100001,7582,1.264,,,,,

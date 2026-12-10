@@ -1,0 +1,7 @@
+// styblinski, n=2 (generado por generar_familias.py)
+variables
+  x[2] in [-5,5];
+minimize
+  0.5*(x(1)^4 - 16*x(1)^2 + 5*x(1) + x(2)^4 - 16*x(2)^2 + 5*x(2));
+constraints
+end

@@ -1,0 +1,7 @@
+// rosenbrock, n=2 (generado por generar_familias.py)
+variables
+  x[2] in [-5,10];
+minimize
+  100*(x(2)-x(1)^2)^2 + (1-x(1))^2;
+constraints
+end

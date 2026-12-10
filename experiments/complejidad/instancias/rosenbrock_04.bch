@@ -1,0 +1,7 @@
+// rosenbrock, n=4 (generado por generar_familias.py)
+variables
+  x[4] in [-5,10];
+minimize
+  100*(x(2)-x(1)^2)^2 + (1-x(1))^2 + 100*(x(3)-x(2)^2)^2 + (1-x(2))^2 + 100*(x(4)-x(3)^2)^2 + (1-x(3))^2;
+constraints
+end

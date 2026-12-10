@@ -1,0 +1,8 @@
+// cadena, n=2 (generado por generar_familias.py)
+variables
+  x[2] in [0.1,10];
+minimize
+  x(1) + x(2);
+constraints
+  x(1)*x(2) >= 1;
+end

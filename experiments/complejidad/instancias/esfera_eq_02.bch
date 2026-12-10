@@ -1,0 +1,8 @@
+// esfera_eq, n=2 (generado por generar_familias.py)
+variables
+  x[2] in [-2,2];
+minimize
+  1*x(1) + 2*x(2);
+constraints
+  x(1)^2 + x(2)^2 = 1;
+end

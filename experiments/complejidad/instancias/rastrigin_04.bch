@@ -1,0 +1,7 @@
+// rastrigin, n=4 (generado por generar_familias.py)
+variables
+  x[4] in [-5.12,5.12];
+minimize
+  40 + x(1)^2 - 10*cos(6.283185307179586*x(1)) + x(2)^2 - 10*cos(6.283185307179586*x(2)) + x(3)^2 - 10*cos(6.283185307179586*x(3)) + x(4)^2 - 10*cos(6.283185307179586*x(4));
+constraints
+end

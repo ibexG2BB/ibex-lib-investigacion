@@ -1,0 +1,8 @@
+variables
+  x in [-2,2];
+  y in [-1,1];
+
+minimize (x^2 - 1)^2 + y^2;
+
+constraints
+end

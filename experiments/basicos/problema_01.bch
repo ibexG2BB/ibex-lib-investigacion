@@ -1,0 +1,11 @@
+
+variables
+  x in [-10,10];
+  y in [-10,10];
+
+minimize x^2 + y^2;
+
+constraints
+  x + y >= 1;
+
+end

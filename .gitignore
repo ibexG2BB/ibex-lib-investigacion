@@ -51,3 +51,6 @@ doc/_build
 !**/examples/*cpp
 !**/examples/makefile
 
+build/
+*.o
+results/raw/

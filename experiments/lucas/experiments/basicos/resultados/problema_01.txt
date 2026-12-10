@@ -1,0 +1,28 @@
+
+************************ setup ************************
+  file loaded:		problema_01.bch
+  output COV file:	problema_01.cov
+  trace:		ON
+*******************************************************
+
+running............
+
+                    [32m loup= 18.9918783804[0m
+[33m uplo= 0[0m
+                    [32m loup= 0.500000001[0m
+
+[32m optimization successful!
+[0m
+ f* in	[0.4995005005,0.500000001]
+	(best bound)
+
+ x* =	(0.5 ; 0.500000001)
+	(best feasible point)
+
+ relative precision on f*:	0.001[32m [passed] [0m
+ absolute precision on f*:	0.0004995005005
+ cpu time used:			0.000598000000001s
+ number of cells:		2
+
+ results written in problema_01.cov
+ (old file saved in problema_01.cov~)

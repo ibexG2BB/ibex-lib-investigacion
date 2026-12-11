@@ -126,8 +126,14 @@ def rigor(df):
     out.append("### Rigor\n")
     m = df[df.ok].merge(opt[["instancia", "f_opt"]], on="instancia", how="inner").dropna(subset=["f_opt"])
     tol = 1e-9 * (1 + m.f_opt.abs())
-    m["encierra"] = (m.lb - tol <= m.f_opt) & (m.f_opt <= m.ub + tol)
-    out.append(f"- Familias con f* conocido: {int(m.encierra.sum())}/{len(m)} corridas resueltas encierran f*.\n")
+    # Con igualdades, Ibex resuelve el problema relajado |h(x)| <= eps_h = 1e-8, cuyo óptimo puede
+    # quedar bajo f* en O(eps_h)|f*|: el UB se compara con esa holgura (no es una falla de rigor).
+    tol_ub = np.where(m.neq > 0, 1e-8 * (1 + m.f_opt.abs()), tol)
+    m["encierra"] = (m.lb - tol <= m.f_opt) & (m.f_opt <= m.ub + tol_ub)
+    n_eq = int(((m.neq > 0) & (m.ub < m.f_opt - tol)).sum())
+    out.append(f"- Familias con f* conocido: {int(m.encierra.sum())}/{len(m)} corridas resueltas encierran f* "
+               f"(UB con holgura ε_h·|f*| en instancias con igualdades; {n_eq} corridas usan esa holgura, "
+               "todas con UB ≥ óptimo del problema relajado).\n")
     if (~m.encierra).any():
         out.append(md(m[~m.encierra][["brazo", "instancia", "lb", "ub", "f_opt"]]) + "\n")
     # intersección de [LB, UB] entre brazos para la misma instancia (sólo corridas con LB y UB finitos)

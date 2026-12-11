@@ -14,6 +14,7 @@ el script se puede interrumpir y reanudar.
 """
 import argparse
 import csv
+import json
 import os
 import re
 import subprocess
@@ -58,6 +59,26 @@ def parsear(salida):
     return r
 
 
+ESTADOS_JSON = {"complete": "resuelta", "timeout": "timeout", "infeasible": "infactible",
+                "no_feasible_found": "sin_factible", "unbounded_obj": "no_acotada",
+                "unreached_prec": "precision_no_alcanzada"}
+
+
+def parsear_json(salida):
+    """Salida de ibexopt-ml --solve: una línea JSON al final."""
+    r = {"estado": "error", "lb": "", "ub": "", "cpu": "", "nodos": ""}
+    for linea in reversed(salida.strip().splitlines()):
+        try:
+            d = json.loads(linea)
+        except ValueError:
+            continue
+        r["estado"] = ESTADOS_JSON.get(d.get("status"), d.get("status", "error"))
+        r["lb"], r["ub"] = d.get("uplo", ""), d.get("loup", "")
+        r["cpu"], r["nodos"] = d.get("time", ""), d.get("nodes", "")
+        break
+    return r
+
+
 def features(binario, archivo):
     try:
         out = subprocess.run([binario, archivo], capture_output=True, text=True, timeout=120)
@@ -80,6 +101,10 @@ def main():
     ap.add_argument("--features", default=None, help="binario de features.cpp")
     ap.add_argument("--opciones", default="", help="opciones extra para ibexopt, ej. '-r 1e-6'")
     ap.add_argument("--corte", type=int, default=0)
+    ap.add_argument("--formato", choices=["texto", "json"], default="texto",
+                    help="texto: reporte de ibexopt; json: ibexopt-ml --solve")
+    ap.add_argument("--kkt-auto", action="store_true",
+                    help="agrega --kkt si la instancia no tiene restricciones (como hace ibexopt por defecto)")
     ap.add_argument("archivos", nargs="+")
     a = ap.parse_args()
 
@@ -112,11 +137,16 @@ def main():
             continue
         if clave in hechas:
             continue
-        cmd = [a.ibexopt, path, "-t", str(a.timeout), "-o", os.path.join(tmpdir, "out.cov")] + a.opciones.split()
+        if a.formato == "json":
+            cmd = [a.ibexopt, path, "--solve", "--timeout", str(a.timeout)] + a.opciones.split()
+        else:
+            cmd = [a.ibexopt, path, "-t", str(a.timeout), "-o", os.path.join(tmpdir, "out.cov")] + a.opciones.split()
+        if a.kkt_auto and str(fila.get("nctr", "")) == "0":
+            cmd.append("--kkt")
         t0 = time.time()
         try:
             p = subprocess.run(cmd, capture_output=True, text=True, timeout=a.timeout * 2 + 60)
-            fila.update(parsear(p.stdout + p.stderr))
+            fila.update(parsear_json(p.stdout) if a.formato == "json" else parsear(p.stdout + p.stderr))
         except subprocess.TimeoutExpired:
             fila["estado"] = "colgada"
         fila["wall"] = f"{time.time() - t0:.3f}"

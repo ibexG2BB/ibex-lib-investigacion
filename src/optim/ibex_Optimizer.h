@@ -13,6 +13,7 @@
 
 #include "ibex_OptimizerConfig.h"
 #include "ibex_CovOptimData.h"
+#include "ibex_BisectionLog.h"
 
 namespace ibex {
 
@@ -312,6 +313,22 @@ public:
 	 */
 	bool anticipated_upper_bounding; // TODO: should be set in OptimizerConfig
 
+	/**
+	 * \brief Passive recorder of the bisections (experimental).
+	 *
+	 * NULL by default: nothing is recorded. See #set_bisection_log().
+	 */
+	BisectionLog* bisection_log;
+
+	/**
+	 * \brief Enable (log!=NULL) or disable (log==NULL) the recording of bisections.
+	 *
+	 * The recorder is also connected to the bisector if it is a SmearFunction
+	 * (LSmear included), to record how the variable was chosen.
+	 * Recording only copies values: the search is unchanged.
+	 */
+	void set_bisection_log(BisectionLog* log);
+
 protected:
 	/*
 	 * \brief Initialize the optimizer from a single box.
@@ -451,6 +468,12 @@ private:
 
 	/** Result. */
 	CovOptimData* cov;
+
+	/** Outcome of the last cell processed by contract_and_bound (for #bisection_log only). */
+	BisectionLog::ChildOutcome last_child;
+
+	/** Next identifier given to a handled cell (for #bisection_log only). */
+	long next_cell_id;
 };
 
 inline Optimizer::Status Optimizer::get_status() const { return status; }

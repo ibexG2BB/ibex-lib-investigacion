@@ -62,7 +62,9 @@ namespace ibex {
     
   BisectionPoint SmearFunction::choose_var(const Cell& cell) {
     const IntervalVector& box=cell.box;
-    
+
+    if (blog) blog->begin_decision(); // passive recording (experimental)
+
     IntervalMatrix J(sys.f_ctrs.image_dim(), sys.nb_var);
 
     sys.f_ctrs.jacobian(box,J);
@@ -70,8 +72,10 @@ namespace ibex {
 
     for (int i=0; i<sys.f_ctrs.image_dim(); i++){
       for (int j=0; j<sys.nb_var; j++)
-	if (J[i][j].mag() == POS_INFINITY ||((J[i][j].mag() ==0) && box[j].diam()== POS_INFINITY ))
+	if (J[i][j].mag() == POS_INFINITY ||((J[i][j].mag() ==0) && box[j].diam()== POS_INFINITY )) {
+	  if (blog) blog->set_path(BisectionLog::PATH_LF_INF_DERIV);
 	  return lf->choose_var(cell);
+	}
       // check if the goal is to be considered
       if (i==goal_ctr()){
 	_goal_to_consider=goal_to_consider(J,i);
@@ -79,10 +83,16 @@ namespace ibex {
     }
     
     int var = var_to_bisect (J,box);
-	
+
+    // the path is set by LSmear; otherwise a plain Smear variant decided
+    if (blog && blog->get_path()==BisectionLog::PATH_UNKNOWN)
+      blog->set_path(BisectionLog::PATH_SMEAR_DIRECT);
+
     // in case of selected var with infinite domain, change to largestfirst bisection
-    if (var == -1 || !(box[var].is_bisectable()))
+    if (var == -1 || !(box[var].is_bisectable())) {
+	if (blog) blog->set_path(BisectionLog::PATH_LF_NO_VAR);
 	return lf->choose_var(cell);
+    }
     else
       return BisectionPoint(var,lf->ratio,true);
   }
@@ -140,6 +150,8 @@ namespace ibex {
 	  ctrjsum[i]+= J[i][j].mag() * box[j].diam();
 	}
     }
+    if (blog) blog->begin_scores(BisectionLog::SCORE_SSR); // passive recording (experimental)
+
     // computes the variable with the maximal sum of normalized impacts
     for (int j=0; j<nbvars; j++) {
       if ((!too_small(box,j))) { //&&  (box[j].mag() <1 ||  box[j].diam()/ box[j].mag() >= prec(j))) {
@@ -149,7 +161,8 @@ namespace ibex {
 	    sum_smear+= J[i][j].mag() * box[j].diam() / ctrjsum[i];
 	}
 
-	  
+	if (blog) blog->add_score(j, sum_smear);
+
 	if (sum_smear > max_magn) {
 	  max_magn = sum_smear;
 	  var = j;

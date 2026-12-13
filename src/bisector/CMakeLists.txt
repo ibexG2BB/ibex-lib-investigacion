@@ -3,6 +3,8 @@
 target_sources (ibex PRIVATE
   ${CMAKE_CURRENT_SOURCE_DIR}/ibex_Bisection.h
   ${CMAKE_CURRENT_SOURCE_DIR}/ibex_BisectionPoint.h
+  ${CMAKE_CURRENT_SOURCE_DIR}/ibex_BisectionLog.cpp
+  ${CMAKE_CURRENT_SOURCE_DIR}/ibex_BisectionLog.h
   ${CMAKE_CURRENT_SOURCE_DIR}/ibex_Bsc.cpp
   ${CMAKE_CURRENT_SOURCE_DIR}/ibex_Bsc.h
   ${CMAKE_CURRENT_SOURCE_DIR}/ibex_LargestFirst.cpp

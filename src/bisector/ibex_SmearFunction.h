@@ -15,6 +15,7 @@
 #include "ibex_RoundRobin.h"
 #include "ibex_LargestFirst.h"
 #include "ibex_System.h"
+#include "ibex_BisectionLog.h"
 
 namespace ibex {
 
@@ -78,8 +79,18 @@ public:
 	 */
 	virtual void add_property(const IntervalVector& init_box, BoxProperties& map);
 
-	
+	/**
+	 * \brief Connect a passive recorder of the decisions (experimental).
+	 *
+	 * NULL (default) means that nothing is recorded. The recorder never
+	 * changes the chosen variable.
+	 */
+	void set_bisection_log(BisectionLog* log);
+
 protected :
+	/** Passive recorder of the decisions (NULL = disabled). */
+	BisectionLog* blog;
+
 	LargestFirst* lf; // the bisector by default when smear function strategy does not apply: 
 	//	the corresponding bisector can be created by the constructor or can be an argument of 
 	//      the constructor (when used in optimization with an OptimLargestFirst object.
@@ -258,13 +269,13 @@ public :
 
 /*============================================ inline implementation ============================================ */
 
-inline SmearFunction::SmearFunction(System& sys, double prec, double ratio) : Bsc(prec), sys(sys) {
+inline SmearFunction::SmearFunction(System& sys, double prec, double ratio) : Bsc(prec), blog(NULL), sys(sys) {
         lf = new LargestFirst(prec,ratio);
 	lftodelete=true;
 	nbvars=sys.nb_var;
 }
 
- inline SmearFunction::SmearFunction(System& sys, double prec, LargestFirst& lf1) : Bsc(prec), sys(sys) {
+ inline SmearFunction::SmearFunction(System& sys, double prec, LargestFirst& lf1) : Bsc(prec), blog(NULL), sys(sys) {
    lf= &lf1;
    lftodelete=false;
    nbvars=sys.nb_var;
@@ -272,18 +283,22 @@ inline SmearFunction::SmearFunction(System& sys, double prec, double ratio) : Bs
 
 
 
-inline SmearFunction::SmearFunction(System& sys, const Vector& prec, double ratio) : Bsc(prec), sys(sys) {
+inline SmearFunction::SmearFunction(System& sys, const Vector& prec, double ratio) : Bsc(prec), blog(NULL), sys(sys) {
         lf = new LargestFirst(prec,ratio);
 	lftodelete=true;
         nbvars=sys.nb_var;
 }
 
- inline SmearFunction::SmearFunction(System& sys, const Vector& prec, LargestFirst& lf1) : Bsc(prec), sys(sys) {
+ inline SmearFunction::SmearFunction(System& sys, const Vector& prec, LargestFirst& lf1) : Bsc(prec), blog(NULL), sys(sys) {
    lf= &lf1;
    lftodelete=false;
    nbvars=sys.nb_var;
 }
 
+
+inline void SmearFunction::set_bisection_log(BisectionLog* log) {
+	blog = log;
+}
 
 inline SmearMax::SmearMax(System& sys,  double prec, double ratio) : SmearFunction(sys,prec,ratio) {
 

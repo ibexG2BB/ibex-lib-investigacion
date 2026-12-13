@@ -13,6 +13,7 @@
 #include "ibex_NoBisectableVariableException.h"
 #include "ibex_BxpOptimData.h"
 #include "ibex_CovOptimData.h"
+#include "ibex_SmearFunction.h"
 
 #include <float.h>
 #include <stdlib.h>
@@ -47,11 +48,11 @@ Optimizer::Optimizer(int n, Ctc& ctc, Bsc& bsc, LoupFinder& finder,
                 						n(n), goal_var(goal_var),
 										ctc(ctc), bsc(bsc), loup_finder(finder), buffer(buffer),
 										eps_x(eps_x), rel_eps_f(rel_eps_f), abs_eps_f(abs_eps_f),
-										trace(0), timeout(-1), extended_COV(true), anticipated_upper_bounding(true),
+										trace(0), timeout(-1), extended_COV(true), anticipated_upper_bounding(true), bisection_log(NULL),
 										status(SUCCESS),
 										uplo(NEG_INFINITY), uplo_of_epsboxes(POS_INFINITY), loup(POS_INFINITY),
 										loup_point(IntervalVector::empty(n)), initial_loup(POS_INFINITY), loup_changed(false),
-										time(0), nb_cells(0), cov(NULL) {
+										time(0), nb_cells(0), cov(NULL), next_cell_id(0) {
 
 	if (trace) cout.precision(12);
 }
@@ -71,15 +72,23 @@ Optimizer::Optimizer(OptimizerConfig& config) :
 		timeout     (config.get_timeout()),
 		extended_COV(config.with_extended_cov()),
 		anticipated_upper_bounding(config.with_anticipated_upper_bounding()),
+		bisection_log(NULL),
 		status(SUCCESS),
 		uplo(NEG_INFINITY), uplo_of_epsboxes(POS_INFINITY), loup(POS_INFINITY),
 		loup_point(IntervalVector::empty(n)), initial_loup(POS_INFINITY), loup_changed(false),
-		time(0), nb_cells(0), cov(NULL) {
+		time(0), nb_cells(0), cov(NULL), next_cell_id(0) {
 
 }
 
 Optimizer::~Optimizer() {
 	if (cov) delete cov;
+}
+
+void Optimizer::set_bisection_log(BisectionLog* log) {
+	bisection_log = log;
+	// also record the decisions of the bisector (LSmear and other Smear variants)
+	SmearFunction* smear = dynamic_cast<SmearFunction*>(&bsc);
+	if (smear) smear->set_bisection_log(log);
 }
 
 // compute the value ymax (decreasing the loup with the precision)
@@ -194,7 +203,13 @@ void Optimizer::update_uplo_of_epsboxes(double ymin) {
 
 void Optimizer::handle_cell(Cell& c) {
 
+	c.id = next_cell_id++; // only used by bisection_log
+
 	contract_and_bound(c);
+
+	// for bisection_log only (copies of values, no effect on the search)
+	last_child.id = c.id;
+	last_child.loup_after = loup;
 
 	if (c.box.is_empty()) {
 		delete &c;
@@ -214,10 +229,17 @@ void Optimizer::contract_and_bound(Cell& c) {
 	// TODO: useful with double heap??
 	else ymax = compute_ymax()+1.e-15;
 
+	// for bisection_log only (copies of values, no effect on the search)
+	last_child.reset();
+	last_child.status = BisectionLog::CHILD_ALIVE;
+	last_child.ymax = ymax;
+	last_child.loup_before = loup;
+
 	y &= Interval(NEG_INFINITY,ymax);
 
 	if (y.is_empty()) {
 		c.box.set_empty();
+		last_child.status = BisectionLog::CHILD_PRUNED_YMAX;
 		return;
 	} else {
 		c.prop.update(BoxEvent(c.box,BoxEvent::CONTRACT,BitSet::singleton(n+1,goal_var)));
@@ -236,7 +258,11 @@ void Optimizer::contract_and_bound(Cell& c) {
 
 	ctc.contract(c.box, context);
 	//cout << c.prop << endl;
-	if (c.box.is_empty()) return;
+	if (c.box.is_empty()) {
+		last_child.status = BisectionLog::CHILD_CTC_EMPTY;
+		return;
+	}
+	last_child.lb_ctc = y.lb();
 
 	//cout << " [contract]  x after=" << c.box << endl;
 	//cout << " [contract]  y after=" << y << endl;
@@ -263,6 +289,7 @@ void Optimizer::contract_and_bound(Cell& c) {
 
 	if (y.is_empty()) { // fix issue #44
 		c.box.set_empty();
+		last_child.status = BisectionLog::CHILD_LOUP_EMPTY;
 		return;
 	}
 
@@ -275,6 +302,8 @@ void Optimizer::contract_and_bound(Cell& c) {
 	// - the extended box has no bisectable domains (if prec=0 or <1 ulp)
 	if ((tmp_box.max_diam()<=eps_x && y.diam() <=abs_eps_f) || !c.box.is_bisectable()) {
 		update_uplo_of_epsboxes(y.lb());
+		last_child.status = BisectionLog::CHILD_EPSBOX;
+		last_child.lb = y.lb();
 		c.box.set_empty();
 		return;
 	}
@@ -284,9 +313,11 @@ void Optimizer::contract_and_bound(Cell& c) {
 
 	if (tmp_box.is_empty()) {
 		c.box.set_empty();
+		last_child.status = BisectionLog::CHILD_OTHER_EMPTY;
 	} else {
 		// the current extended box in the cell is updated
 		write_ext_box(tmp_box,c.box);
+		last_child.lb = y.lb();
 	}
 }
 
@@ -319,6 +350,7 @@ void Optimizer::start(const IntervalVector& init_box, double obj_init_bound) {
 	uplo_of_epsboxes=POS_INFINITY;
 
 	nb_cells=0;
+	next_cell_id=0; // only used by bisection_log
 
 	buffer.flush();
 
@@ -368,6 +400,7 @@ void Optimizer::start(const CovOptimData& data, double obj_init_bound) {
 	uplo_of_epsboxes=POS_INFINITY;
 
 	nb_cells=0;
+	next_cell_id=0; // only used by bisection_log
 
 	buffer.flush();
 
@@ -429,13 +462,24 @@ Optimizer::Status Optimizer::optimize() {
 			try {
 
 				pair<Cell*,Cell*> new_cells=bsc.bisect(*c);
+
+				// bisection_log: record the parent before it is deleted (copies only)
+				if (bisection_log)
+					bisection_log->set_parent(c->id, c->depth, c->box, goal_var,
+							new_cells.first->bisected_var, loup, uplo);
+
 				buffer.pop();
 				delete c; // deletes the cell.
 
 				nb_cells+=2;  // counting the cells handled ( in previous versions nb_cells was the number of cells put into the buffer after being handled)
 
 				handle_cell(*new_cells.first);
+				if (bisection_log) bisection_log->set_child(0, last_child);
 				handle_cell(*new_cells.second);
+				if (bisection_log) {
+					bisection_log->set_child(1, last_child);
+					bisection_log->write_row();
+				}
 
 				if (uplo_of_epsboxes == NEG_INFINITY) {
 					break;
@@ -470,6 +514,7 @@ Optimizer::Status Optimizer::optimize() {
 
 			}
 			catch (NoBisectableVariableException& ) {
+				if (bisection_log) bisection_log->count_no_bisectable();
 				update_uplo_of_epsboxes((c->box)[goal_var].lb());
 				buffer.pop();
 				delete c; // deletes the cell.

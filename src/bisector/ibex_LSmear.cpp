@@ -103,6 +103,7 @@ LSmear::~LSmear() {
 			if (std::abs(dual[sys.nb_var+i])>1e-10) k++;
 		}
 
+		if (blog) blog->set_lp_nb_mult(k); // passive recording (experimental)
 		if(k<2) { stat = LPSolver::Status::Unknown; }
 	}
 	delete[] nb_lctrs;
@@ -114,6 +115,7 @@ int LSmear::var_to_bisect(IntervalMatrix& J, const IntervalVector& box) const {
   int lvar = -1;
 
 	if (box.is_unbounded()) {
+		if (blog) blog->set_path(BisectionLog::PATH_SSR_UNBOUNDED); // passive recording (experimental)
 		return SmearSumRelative::var_to_bisect(J, box);
 	}
 	//Linearization
@@ -135,9 +137,13 @@ int LSmear::var_to_bisect(IntervalMatrix& J, const IntervalVector& box) const {
 	}
 
 
+	if (blog) blog->set_lp_status((int) stat); // passive recording (experimental)
+
 	if (stat == LPSolver::Status::Optimal) {
 		double max_Lmagn = 0.0;
 		int k=0;
+
+		if (blog) blog->begin_scores(BisectionLog::SCORE_LSMEAR);
 
 		for (int j=0; j<sys.nb_var; j++) {
 			Interval lsmear=Interval(0.0);
@@ -153,6 +159,7 @@ int LSmear::var_to_bisect(IntervalMatrix& J, const IntervalVector& box) const {
 
 			if (lsmear.mag() > 1e-10  && (j!=goal_var() || mylinearsolver->minimum().mid() > box[goal_var()].lb() )) {
 				k++;
+				if (blog) blog->add_score(j, lsmear.mag());
 				if (lsmear.mag() > max_Lmagn) {
 					max_Lmagn = lsmear.mag();
 					lvar = j;
@@ -163,9 +170,12 @@ int LSmear::var_to_bisect(IntervalMatrix& J, const IntervalVector& box) const {
 		if (k==1 && lvar==goal_var()) { lvar=-1; }
 	}
 	if (lvar==-1) {
+	  if (blog) blog->set_path(stat == LPSolver::Status::Optimal ?
+				BisectionLog::PATH_SSR_NO_LVAR : BisectionLog::PATH_SSR_LP_FAIL);
 	  //	  std::cout << "ssr " << std::endl;
 	  lvar=SmearSumRelative::var_to_bisect(J, box);
 	}
+	else if (blog) blog->set_path(BisectionLog::PATH_LSMEAR_LP);
 	//	std::cout << "lsmear " << lvar << std::endl;
 	return lvar;
 }

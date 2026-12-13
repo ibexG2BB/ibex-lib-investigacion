@@ -93,6 +93,12 @@ public:
 	 * Cell depth (0 if root node).
 	 */
 	unsigned int depth;
+
+	/**
+	 * Identifier of the cell (-1 if not set). Only used for recording
+	 * the search tree (experimental); never used by the search itself.
+	 */
+	long id;
 };
 
 /**

@@ -1,0 +1,99 @@
+runs: 144  instances: 144  bisections: 334487  (runs without any bisection, skipped: 3)
+
+== overall ==
+                            pooled    macro
+median_dmax_frac                 1    0.849
+median_dmin_frac              0.43    0.408
+median_prod_frac             0.286    0.381
+n_lb_below_parent                0        0
+nb_cells                       NaN 4.65e+03
+nctr                           NaN     9.74
+no_bisectable                  NaN   0.0417
+nvar                           NaN     7.56
+pct_both_alive                45.7     35.6
+pct_both_closed               31.1     37.8
+pct_chosen_is_top1             100      100
+pct_dive                      69.8     69.1
+pct_dmin_tiny                 22.8     25.7
+pct_dmin_zero                 22.8     24.2
+pct_epsbox_child            0.0012   0.0203
+pct_exact_tie                0.962      2.4
+pct_exact_tie_lp              1.83     1.88
+pct_loup_changed_children      0.5     30.4
+pct_neartie_0.01              12.8     9.87
+pct_neartie_0.05              26.8     18.4
+pct_neartie_0.1               39.6     29.7
+pct_neartie_0.2               59.6       43
+pct_neartie_lp_0.01           12.5     9.59
+pct_neartie_lp_0.05           21.3     17.9
+pct_neartie_lp_0.1            30.2     29.3
+pct_neartie_lp_0.2            45.9     41.8
+pct_neartie_x_0.01            12.7     9.82
+pct_neartie_x_0.05            26.2     18.1
+pct_neartie_x_0.1             38.4     29.1
+pct_neartie_x_0.2             57.4     42.1
+pct_no_ub_yet                 3.51     17.7
+pct_one_closed                23.2     26.6
+pct_path_lf_any               2.48     9.54
+pct_path_lsmear_lp            51.5     54.4
+pct_path_ssr_any                46       36
+pct_path_ssr_lp_fail          16.1     5.61
+pct_path_ssr_lp_k<2           29.8     30.3
+pct_path_ssr_no_lvar        0.0861    0.103
+pct_path_ssr_unbounded           0        0
+pct_pruned_ymax_child       0.0798     8.43
+pct_single_candidate          2.51     9.59
+pct_stale_parent              13.4     16.3
+pct_y_bisected                2.53     9.13
+pct_y_bisected_lp              4.8       15
+rows                      3.34e+05 2.32e+03
+time                           NaN     3.27
+
+== gain quantiles (fraction of the gap closed; closed child = 1) ==
+      dmin_frac  dmax_frac  prod_frac  L_frac  R_frac
+0.10          0        0.1      2e-07       0       0
+0.25     0.0507      0.446       0.01     0.1   0.306
+0.50       0.43          1      0.286   0.549   0.801
+0.75          1          1          1       1       1
+0.90          1          1          1       1       1
+
+== gain quantiles, median over instances of the per-instance quantile ==
+      dmin_frac  dmax_frac  prod_frac
+0.10   3.92e-06      0.323   1.17e-06
+0.25        0.1      0.613     0.0301
+0.50      0.397          1      0.308
+0.75          1          1          1
+0.90          1          1          1
+
+== per-variable signal (macro mean over instances; descriptive, confounded) ==
+signal_rows             2.19e+03
+signal_nvars                3.64
+eta2_dmin_frac             0.092
+eta2null_dmin_frac        0.0432
+predrho_dmin_frac           0.22
+predrhoglob_dmin_frac       0.14
+predrhoexc_dmin_frac      0.0897
+eta2_dmax_frac             0.104
+eta2null_dmax_frac        0.0446
+predrho_dmax_frac           0.21
+predrhoglob_dmax_frac      0.138
+predrhoexc_dmax_frac       0.072
+eta2_prod_frac             0.086
+eta2null_prod_frac        0.0447
+predrho_prod_frac          0.225
+predrhoglob_prod_frac      0.156
+predrhoexc_prod_frac      0.0827
+eta2_n_closed             0.0733
+eta2null_n_closed         0.0443
+predrho_n_closed           0.197
+predrhoglob_n_closed       0.148
+predrhoexc_n_closed       0.0623
+
+== by path ==
+                rows  neartie10  dmin_zero  one_closed
+path_name                                             
+lf_inf_deriv    8302   0.000000   3.734040   16.983859
+lsmear_lp     172271  30.157717  14.214813   19.007842
+ssr_lp_fail    53845  72.898134  64.174947   32.495125
+ssr_lp_k<2     99781  41.240316  14.024714   25.454746
+ssr_no_lvar      288  75.694444  65.277778    7.291667

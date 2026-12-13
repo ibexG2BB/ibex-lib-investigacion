@@ -1,0 +1,5 @@
+# Raw bisection logs (large, ~100 MB compressed): kept out of Git.
+# Use export_data.sh to make a portable archive of them.
+data/
+export/
+__pycache__/

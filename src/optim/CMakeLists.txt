@@ -15,6 +15,7 @@ target_sources (ibex PRIVATE
   ${CMAKE_CURRENT_SOURCE_DIR}/ibex_OptimizerConfig.h
   ${CMAKE_CURRENT_SOURCE_DIR}/ibex_Optimizer.cpp
   ${CMAKE_CURRENT_SOURCE_DIR}/ibex_Optimizer.h
+  ${CMAKE_CURRENT_SOURCE_DIR}/ibex_BisectionProbe.h
   ${CMAKE_CURRENT_SOURCE_DIR}/ibex_OptimMemory.h
   ${CMAKE_CURRENT_SOURCE_DIR}/ibex_UnconstrainedLocalSearch.cpp
   ${CMAKE_CURRENT_SOURCE_DIR}/ibex_UnconstrainedLocalSearch.h

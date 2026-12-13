@@ -128,8 +128,20 @@ public:
 	/** \brief Write the current row in the file. */
 	void write_row();
 
-	/** \brief Number of rows written. */
+	/** \brief Number of rows written (= index of the bisection being recorded). */
 	long nb_rows() const;
+
+	/** \brief LP status recorded for the current decision (-1 if none). */
+	int get_lp_status() const;
+
+	/** \brief Number of scores kept for the current decision (<= MAX_TOP). */
+	int nb_top_scores() const;
+
+	/** \brief k-th best candidate of the current decision (0 = best). */
+	int top_var_at(int k) const;
+
+	/** \brief Score of the k-th best candidate of the current decision. */
+	double top_score_at(int k) const;
 
 	/** \brief Count a bisection attempt that raised NoBisectableVariableException. */
 	void count_no_bisectable();
@@ -175,6 +187,14 @@ private:
 inline int BisectionLog::get_path() const { return path; }
 
 inline long BisectionLog::nb_rows() const { return rows; }
+
+inline int BisectionLog::get_lp_status() const { return lp_status; }
+
+inline int BisectionLog::nb_top_scores() const { return nb_top; }
+
+inline int BisectionLog::top_var_at(int k) const { return top_var[k]; }
+
+inline double BisectionLog::top_score_at(int k) const { return top_score[k]; }
 
 inline long BisectionLog::nb_no_bisectable() const { return no_bisectable; }
 

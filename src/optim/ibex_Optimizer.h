@@ -14,6 +14,7 @@
 #include "ibex_OptimizerConfig.h"
 #include "ibex_CovOptimData.h"
 #include "ibex_BisectionLog.h"
+#include "ibex_BisectionProbe.h"
 
 namespace ibex {
 
@@ -328,6 +329,15 @@ public:
 	 * Recording only copies values: the search is unchanged.
 	 */
 	void set_bisection_log(BisectionLog* log);
+
+	/**
+	 * \brief Counterfactual observer of the bisections (experimental).
+	 *
+	 * NULL by default: never called. When set, it is called at each bisection,
+	 * after the bisector and before the new cells are handled
+	 * (see BisectionProbe). It must leave the search unchanged.
+	 */
+	BisectionProbe* bisection_probe;
 
 protected:
 	/*

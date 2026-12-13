@@ -1,0 +1,4 @@
+# raw E2 data (large): kept out of Git, see export
+data/
+export/
+__pycache__/

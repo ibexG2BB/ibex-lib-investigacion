@@ -1,0 +1,6 @@
+2026-12-13T19:35:36Z  design written, before implementing and running the probe
+cf763e4da3d7180938f315abd1da1a3da1c31a482a12335ebbb28c79a1f74787  README.md
+2ab9399cd632ae6a5c85f08e06ac51b6daa022b71f51b7a5bf931fcbc19c4522  e2_plan.py
+a7ce4393d6b51515dc8611970b5ba4361a867aca9556a2843bc4200d13d32d55  instances_E2.txt
+f7787c796b8ff0757a36ab83ecfd7b6baec2e89bc55bb29c095e5de97dd37003  plan/plan.csv
+61b80d6a2bedf94659ca0e66fdf4b66662eeda11241420f38ececdd5a01e9ce3  plan/plan_funnel.csv

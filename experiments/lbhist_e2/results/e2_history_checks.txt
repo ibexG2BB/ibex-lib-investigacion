@@ -1,0 +1,15 @@
+reward         fmean    dmin    prod  nclosed
+auc_M0         0.451   0.408   0.410    0.504
+auc_M0_diam    0.770   0.801   0.829    0.821
+auc_M1         0.850   0.904   0.907    0.831
+auc_M1_lag     0.819   0.875   0.875    0.803
+auc_M1_xseed   0.870   0.930   0.930    0.860
+auc_M1_shuf    0.465   0.514   0.507    0.515
+auc_M1_both    0.914   0.945   0.946    0.890
+kept         295.000 356.000 326.000  818.000
+
+Spearman(history same run, history other seed), test pairs:
+  fmean    0.806
+  dmin     0.852
+  prod     0.839
+  nclosed  0.842

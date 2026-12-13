@@ -1,0 +1,25 @@
+# E2 pilot instances: every group-A instance of E1 (complete runs, so the identity
+# with/without probe can be checked exactly) with >= 50 eligible near-tie decisions
+# (stratum X) in each of the seeds 1, 2, 3.
+# Excluded (reason):
+#   bearing       : no finite UB during most of the search (~1 eligible decision per seed)
+#   ex14_2_7      : LSmear never decides with its LP (LP infeasible -> SSR fallback)
+#   ex7_3_5bis    : LSmear never decides with its LP (fallbacks only)
+#   schwefel5     : LSmear never decides with its LP (inactive constraints, k<2)
+#   schwefel5-abs : idem
+#   ex2_1_9fact   : reformulation of ex2_1_9 (same problem; would count it twice)
+# near-tie frequency in E1 (LSmear-LP decisions, tau=10%): high = ex2_1_7/8/9,
+# medium = himmel16, ex6_2_8/12/14, ex8_5_1bis, ex8_5_2_1, low = ex6_2_6/9/11, ex6_1_3bis
+benchs/optim/medium/ex6_2_14.bch
+benchs/optim/hard/ex8_5_1bis.bch
+benchs/optim/medium/ex8_5_2_1.bch
+benchs/optim/medium/himmel16.bch
+benchs/optim/medium/ex6_1_3bis.bch
+benchs/optim/medium/ex2_1_8.bch
+benchs/optim/medium/ex6_2_12.bch
+benchs/optim/medium/ex6_2_9.bch
+benchs/optim/medium/ex2_1_7.bch
+benchs/optim/medium/ex6_2_11.bch
+benchs/optim/medium/ex2_1_9.bch
+benchs/optim/medium/ex6_2_6.bch
+benchs/optim/medium/ex6_2_8.bch

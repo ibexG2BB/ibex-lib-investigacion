@@ -1,0 +1,153 @@
+== validation ==
+  probe_plan               4971
+  probe_boxes              4971
+  probe_contractions       71176
+  probe_failures           0
+  probe_mismatch           0
+  split_match_rate         1.0
+  exact_L_status           1.0
+  exact_L_lb               1.0
+  n_exact_checks           4971
+  R_same_status            0.9483001408167371
+  R_same_lb                0.8006437336552001
+  R_state_absdiff_q50      0.0
+  R_state_absdiff_q90      0.03993546868094211
+  R_state_absdiff_q95      0.2042047311263057
+  replays                  2296
+  replay_identical         1.0
+
+== probes == contractions: 71176, candidate-reps: 34440, failed: 0
+median CPU time of one contraction (us) per instance:
+file
+ex2_1_7       2865.0
+ex2_1_8       3529.0
+ex2_1_9       1081.0
+ex6_1_3bis    1224.0
+ex6_2_11       836.0
+ex6_2_12       900.0
+ex6_2_14       855.0
+ex6_2_6        977.0
+ex6_2_8        968.0
+ex6_2_9       1017.0
+ex8_5_1bis    1364.0
+ex8_5_2_1     1314.0
+himmel16      2879.0
+
+== noise between repetitions (same candidate, stratum X) ==
+         q50   q90   q95  pct_nonzero
+fmean      0  0.16  0.37         35.3
+dmin       0 0.133 0.391           30
+prod       0 0.159 0.473         35.3
+nclosed    0     1     1         11.2
+
+== stratum X: boxes = 3831 ==
+          thr  pct_alt_sup_pooled  pct_alt_sup_macro  macro_ci_lo  macro_ci_hi  n_inst_ge5  pct_chosen_sup_macro  median_delta_sup  q90_delta_sup  mean_delta_best  pct_best_is_alt
+reward                                                                                                                                                                             
+fmean    0.37                2.79               2.77         1.07         4.69           3                  1.69               0.5          0.648          0.00808             25.1
+dmin    0.391                2.64               2.64         1.43         3.99           3                  1.81             0.829              1          0.00967             22.7
+prod    0.473                2.48               2.48         1.36         3.79           3                  1.41             0.935              1             0.01             25.4
+nclosed     1                4.65               4.61         3.11          6.3           5                   3.1                 1              2           0.0189             14.4
+
+== per instance (%) ==
+            boxes  n_alt  sup_fmean  sup_dmin  sup_prod  sup_nclosed  chosen_sup_fmean  chosen_sup_dmin  dbest_fmean  dbest_dmin
+inst                                                                                                                            
+ex2_1_7       300    1.7        9.7       5.3       5.3         10.3               3.3              1.7          0.1         0.1
+ex2_1_8       300    1.5        9.0       5.7       5.7          9.0               6.3              3.7          0.0         0.0
+ex2_1_9       300    1.6        2.3       3.3       3.0          4.7               1.7              2.3          0.0         0.0
+ex6_1_3bis    300    1.1        1.0       2.3       1.7          5.7               1.0              1.3          0.0         0.0
+ex6_2_11      300    1.0        0.0       0.0       0.3          1.3               0.3              0.3         -0.0        -0.0
+ex6_2_12      300    1.1        0.7       1.0       1.0          2.0               0.0              0.0          0.0         0.0
+ex6_2_14      231    1.0        1.3       2.6       2.6          2.6               2.6              3.9          0.0         0.0
+ex6_2_6       300    1.0        0.3       0.3       0.7          3.3               1.0              1.3         -0.0        -0.0
+ex6_2_8       300    1.0        0.0       0.0       0.0          0.0               0.7              0.7         -0.0        -0.0
+ex6_2_9       300    1.0        1.3       1.3       1.3          3.0               1.7              1.0         -0.0        -0.0
+ex8_5_1bis    300    1.1        7.0       8.3       7.3          8.3               1.0              0.7          0.1         0.1
+ex8_5_2_1     300    1.0        1.7       3.3       2.7          4.7               0.7              5.0         -0.0        -0.0
+himmel16      300    1.3        1.7       0.7       0.7          5.0               1.7              1.7          0.0         0.0
+
+== per seed: % boxes with an alternative clearly better ==
+           fmean_sup             dmin_sup            prod_sup           
+seed               1     2     3        1    2     3        1    2     3
+inst                                                                    
+ex2_1_7         12.0   9.0   8.0      7.0  4.0   5.0      7.0  4.0   5.0
+ex2_1_8          8.0  11.0   8.0      6.0  7.0   4.0      6.0  7.0   4.0
+ex2_1_9          2.0   1.0   4.0      4.0  2.0   4.0      3.0  2.0   4.0
+ex6_1_3bis       1.0   1.0   1.0      3.0  3.0   1.0      2.0  2.0   1.0
+ex6_2_11         0.0   0.0   0.0      0.0  0.0   0.0      0.0  0.0   1.0
+ex6_2_12         0.0   1.0   1.0      1.0  1.0   1.0      1.0  1.0   1.0
+ex6_2_14         1.3   1.3   1.3      2.6  2.6   2.6      2.6  2.6   2.6
+ex6_2_6          1.0   0.0   0.0      1.0  0.0   0.0      1.0  1.0   0.0
+ex6_2_8          0.0   0.0   0.0      0.0  0.0   0.0      0.0  0.0   0.0
+ex6_2_9          2.0   1.0   1.0      2.0  1.0   1.0      2.0  1.0   1.0
+ex8_5_1bis       1.0   5.0  15.0      2.0  8.0  15.0      1.0  6.0  15.0
+ex8_5_2_1        2.0   1.0   2.0      5.0  3.0   2.0      4.0  2.0   2.0
+himmel16         3.0   1.0   1.0      2.0  0.0   0.0      2.0  0.0   0.0
+
+== agreement between rewards on 'an alternative is clearly better' (%) ==
+         fmean   dmin   prod  nclosed
+fmean    100.0   98.2   98.3     98.0
+dmin      98.2  100.0   99.7     97.5
+prod      98.3   99.7  100.0     97.6
+nclosed   98.0   97.5   97.6    100.0
+Spearman between rewards of delta_best:
+                    fmean_delta_best  dmin_delta_best  prod_delta_best  nclosed_delta_best
+fmean_delta_best                1.00             0.72             0.90                0.77
+dmin_delta_best                 0.72             1.00             0.85                0.54
+prod_delta_best                 0.90             0.85             1.00                0.67
+nclosed_delta_best              0.77             0.54             0.67                1.00
+criterion margin [fmean]: macro=2.8% (>=10), instances>=5%: 3 (>=7), median delta_sup=0.5 (> 0.74) -> False
+criterion margin [dmin]: macro=2.6% (>=10), instances>=5%: 3 (>=7), median delta_sup=0.829 (> 0.782) -> False
+criterion margin [prod]: macro=2.5% (>=10), instances>=5%: 3 (>=7), median delta_sup=0.935 (> 0.946) -> False
+MARGIN RELEVANT (>=2 of fmean, dmin, prod): False
+
+== stratum Y (LSmear chose y): boxes = 1140 ==
+                               fmean  dmin  prod  nclosed
+% an x clearly better than y     4.2  37.6   6.1      8.8
+% y clearly better than all x    3.0   3.4   2.5      8.2
+
+== extra y in stratum X: 375 boxes; mean(y - chosen) per reward ==
+fmean     -0.122
+dmin      -0.254
+prod      -0.167
+nclosed   -0.080
+
+== history: test set (second half of each run) ==
+reward                     fmean     dmin     prod  nclosed
+thr                         0.37    0.391    0.473      0.5
+pairs_all               4.56e+03 4.56e+03 4.56e+03 4.56e+03
+pairs_kept                   295      356      326      818
+train                        141      163      147      404
+test                         154      193      179      414
+test_pos_rate              0.545    0.544    0.564    0.495
+auc_M0                     0.451    0.408     0.41    0.504
+auc_M1                      0.85    0.904    0.907    0.831
+dauc                       0.399    0.496    0.497    0.327
+dauc_lo                    0.186    0.345     0.36     0.18
+dauc_hi                    0.519    0.556     0.56    0.428
+logloss_M0                 0.741    0.744    0.733    0.696
+logloss_M1                 0.478    0.406    0.396    0.542
+w1_score                  -0.425   -0.347    -0.17   -0.125
+w1_hist                     1.42     2.36     2.29    0.661
+w1_n                      -0.182   -0.231   -0.224    -0.31
+spearman_hist_diff_test    0.619    0.671    0.675    0.544
+rule_switch_rate           0.578    0.513    0.563    0.494
+rule_mean_gain            0.0174   0.0363   0.0363   0.0524
+oracle_mean_gain          0.0451   0.0566    0.058    0.113
+
+== history per instance (test) ==
+           auc_M0                       auc_M1                      
+reward       dmin  fmean nclosed   prod   dmin  fmean nclosed   prod
+file                                                                
+ex2_1_7     0.321  0.450   0.393  0.312  0.715  0.571   0.517  0.701
+ex2_1_8     0.391  0.364   0.425  0.391  0.981  0.956   0.937  0.978
+ex2_1_9     0.379  0.429   0.471  0.375  0.944  0.964   0.675  0.928
+ex6_1_3bis  0.571  0.333   0.462  0.571  0.429  0.533   0.846  0.643
+ex6_2_11      NaN    NaN   0.722  0.750    NaN    NaN   1.000  1.000
+ex6_2_12    0.000  0.000   0.286    NaN  0.333  0.333   0.000    NaN
+ex6_2_14    0.625  0.500   0.640  1.000  1.000  1.000   0.880  1.000
+ex6_2_6       NaN    NaN   0.250    NaN    NaN    NaN   1.000    NaN
+ex6_2_8     0.562  0.667   0.559  0.536  1.000  0.917   0.968  1.000
+ex6_2_9       NaN    NaN   0.792    NaN    NaN    NaN   0.125    NaN
+ex8_5_1bis  0.571  0.794   0.796  0.763  0.667  1.000   0.981  0.789
+ex8_5_2_1   0.540  1.000   0.638  0.629  1.000  1.000   0.905  1.000
+himmel16    0.312  0.360   0.632  0.312  0.750  0.520   0.649  0.625

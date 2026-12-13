@@ -1,0 +1,17 @@
+,0
+probe_plan,4971.0
+probe_boxes,4971.0
+probe_contractions,71176.0
+probe_failures,0.0
+probe_mismatch,0.0
+split_match_rate,1.0
+exact_L_status,1.0
+exact_L_lb,1.0
+n_exact_checks,4971.0
+R_same_status,0.9483001408167371
+R_same_lb,0.8006437336552001
+R_state_absdiff_q50,0.0
+R_state_absdiff_q90,0.03993546868094211
+R_state_absdiff_q95,0.2042047311263057
+replays,2296.0
+replay_identical,1.0

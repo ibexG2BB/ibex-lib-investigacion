@@ -1,0 +1,10 @@
+start 2026-12-13T23:30:04Z
+block eval start 2026-12-13T23:30:04Z pair_offset=0
+block eval end 2026-12-13T23:30:33Z next_pair=39 lines=78
+block trivial start 2026-12-13T23:30:33Z pair_offset=39
+block trivial end 2026-12-13T23:30:35Z next_pair=75 lines=72
+block A start 2026-12-13T23:30:35Z pair_offset=75
+block A end 2026-12-13T23:46:45Z next_pair=132 lines=114
+block B start 2026-12-13T23:46:45Z pair_offset=132
+block B end 2026-12-14T00:14:57Z next_pair=147 lines=30
+done 2026-12-14T00:14:57Z

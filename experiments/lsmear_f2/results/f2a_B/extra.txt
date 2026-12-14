@@ -1,0 +1,31 @@
+sampled per-variable rows: 230627 from 23054 decisions
+
+[planned, refines 9e] linear-only variables, x only (y excluded)
+   eligible x variables that are linear-only: 23608 of 207573 (11.37 %)
+   V2 == 0 (<= 1e-12 * max(1,w)): 100.00 %;  V3 == 0: 100.00 %
+   V1 == w*|r_j| (rel <= 1e-9 or both <= 1e-12): 99.98 %
+   V1 > 1e-10 (would be a candidate): 18.27 %; V0 == w*|mu|: 100.00 %
+   sampled decisions where the V1 winner is a linear-only x: 0.560 %
+
+[not planned] where SoPlex leaves the bound multiplier, by bound side and basis status
+side      lower         upper       
+mu_on    column    row column    row
+inst                                
+chem          0  31280      0  14269
+ex6_2_10      0   1324      0  25847
+ex7_2_3    9768   5156   3397   1327
+sambal      532  13583      0  10857
+col status           0     1      4       
+bound-row status     4     4      0      1
+mu on                                     
+column            4751  8946      0      0
+row                  0     0  52300  51343
+
+[not planned] per instance: sampled decisions whose V1 winner is a linear-only x (its V1 score is w*|r_j|, the column part only)
+            sampled_dec  v1_win_x  lin_x_wins  lin_x_wins_v2_differs
+inst                                                                
+chem               6507      6463           0                      0
+ex6_2_10           8830      8238           0                      0
+ex7_2_3            4677      4425         128                    128
+ex8_4_4bis            0         0           0                      0
+sambal             3040      2428           0                      0

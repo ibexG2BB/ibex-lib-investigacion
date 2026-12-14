@@ -1,0 +1,4 @@
+# SHA-256 de los prerregistros, calculados al escribirlos (antes de implementar y de correr)
+# fecha UTC: 2026-12-13T23:00:35Z   rama: exp/lsmear-f2   HEAD: 107fe04d506f5bed95201f6d68eb73d2e2019a03
+09e077925f4f604048fc30a17912c34d75578a463dba1372b6cc597e68966962  PREREG_F2a.md
+9d67bf9f82cead36aea0c82607b22b55dfa80ab94efa123bc48664a8b594e9cc  PREREG_F2b.md

@@ -1,0 +1,92 @@
+################ EVALUATION SET (pre-registered criteria apply only here)
+
+== evaluation: 13 instances
+   GM_cells (C1/base) over 13 instances with 3/3 seeds terminated in both: 0.9091
+   GM_time  (C1/base) over the same instances: 0.9935
+   win/tie/loss (5 % band): {'loss': 6, 'win': 5, 'tie': 2}; C1 wins 45.5 % of non-tied (11)
+   instances > 1.5x worse in all 3 seeds: 0
+   terminated runs: base 39, C1 39
+   -> pre-registered verdict: INCONCLUSIVE
+      [GM_cells<=0.85: False; wins>=60%: False; no 1.5x-worse: True; GM_time<=0.95: False; solved C1>=base: True; close if GM_cells>=0.95: False]
+             inst  base_cells       c1_cells  r_cells         base_time           c1_time  r_time             base_status               c1_status  cls  base_lp_share  c1_lp_share
+    easy/ex14_2_9    52;34;52       34;28;40    0.745 0.062;0.056;0.069 0.048;0.040;0.172   1.119 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  win          0.000        0.620
+     easy/ex7_3_1    60;60;56       60;60;58    1.012 0.050;0.057;0.046 0.048;0.049;0.044   0.925 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.000        0.158
+     easy/ex7_3_2    84;84;84       70;70;70    0.833 0.024;0.036;0.025 0.028;0.036;0.029   1.108 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  win          0.000        0.229
+  others/ex14_1_6    90;90;96       36;34;36    0.384 0.101;0.111;0.111 0.044;0.038;0.040   0.378 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  win          0.000        1.000
+     easy/ex7_3_3 120;120;112       44;60;44    0.416 0.078;0.081;0.074 0.030;0.045;0.035   0.469 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  win          0.000        0.895
+    easy/ex14_1_2 124;128;130    120;132;130    0.999 0.181;0.187;0.188 0.165;0.182;0.166   0.921 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.000        0.941
+    easy/ex14_2_4 166;712;712    130;602;402    0.720 0.245;0.438;0.492 0.211;0.565;0.382   0.951 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  win          0.000        0.560
+    easy/ex14_2_6 172;240;172    170;366;170    1.142 0.244;0.346;0.235 0.259;0.526;0.247   1.192 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS loss          0.000        0.504
+    easy/ex14_2_1 198;224;250    260;232;244    1.099 0.206;0.212;0.272 0.261;0.249;0.269   1.138 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS loss          0.000        0.445
+   medium/ex7_3_4 310;296;296    670;382;398    1.554 0.848;0.760;0.826 1.476;1.158;1.239   1.585 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS loss          0.000        0.713
+    easy/ex14_2_5 414;134;134    274;272;272    1.397 0.165;0.054;0.065 0.122;0.118;0.135   1.496 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS loss          0.000        0.447
+  medium/ex14_2_3 486;476;476    578;528;530    1.137 1.095;0.886;0.716 1.236;0.827;0.828   1.068 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS loss          0.000        0.387
+medium/ex7_3_4bis 830;830;830 1098;1098;1026    1.293 0.619;0.643;0.650 0.993;1.031;0.857   1.503 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS loss          0.000        0.628
+################ block trivial (descriptive, the criteria do not apply)
+   affected instances (goal row skipped in base): ['easy/exbaron', 'easy/ex14_1_5', 'easy/ex14_1_8', 'easy/ex14_1_3', 'easy/ex14_1_4', 'easy/ex14_1_9', 'easy/ex14_2_2', 'easy/ex14_1_1', 'easy/ex7_2_2', 'easy/ex8_1_8bis', 'easy/ex8_1_8', 'easy/ex14_2_8']
+   unaffected: 0 instances; identical base vs C1 in all seeds (status, cells, uplo, loup, loup point): 0/0
+
+== trivial affected (descriptive): 12 instances
+   GM_cells (C1/base) over 12 instances with 3/3 seeds terminated in both: 1.0114
+   GM_time  (C1/base) over the same instances: 0.9036
+   win/tie/loss (5 % band): {'win': 5, 'tie': 4, 'loss': 3}; C1 wins 62.5 % of non-tied (8)
+   instances > 1.5x worse in all 3 seeds: 0
+   terminated runs: base 36, C1 36
+   -> pre-registered verdict: CLOSE
+      [GM_cells<=0.85: False; wins>=60%: True; no 1.5x-worse: True; GM_time<=0.95: True; solved C1>=base: True; close if GM_cells>=0.95: True]
+           inst base_cells c1_cells  r_cells         base_time           c1_time  r_time             base_status               c1_status  cls  base_lp_share  c1_lp_share
+   easy/exbaron      2;2;0    2;2;0    1.000 0.000;0.000;0.000 0.000;0.000;0.000   0.713 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.000        1.000
+  easy/ex14_1_5   12;14;14 18;16;16    1.251 0.017;0.022;0.022 0.020;0.016;0.019   0.900 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS loss          0.000        1.000
+  easy/ex14_1_8    12;8;22 22;22;16    1.542 0.005;0.004;0.009 0.007;0.009;0.004   1.141 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS loss          0.000        0.939
+  easy/ex14_1_3   16;16;18 18;16;16    1.000 0.004;0.004;0.004 0.004;0.003;0.003   0.786 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.000        1.000
+  easy/ex14_1_4   16;16;16 18;12;12    0.859 0.007;0.008;0.007 0.006;0.005;0.005   0.752 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  win          0.000        1.000
+  easy/ex14_1_9   16;20;16 18;18;18    1.044 0.005;0.006;0.004 0.004;0.005;0.004   0.937 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.000        1.000
+  easy/ex14_2_2   16;14;18 24;20;16    1.240 0.008;0.008;0.010 0.012;0.011;0.009   1.227 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS loss          0.000        0.378
+  easy/ex14_1_1   26;26;26 24;20;24    0.869 0.011;0.011;0.011 0.009;0.008;0.009   0.825 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  win          0.000        0.944
+   easy/ex7_2_2   32;34;28 26;36;20    0.850 0.035;0.040;0.031 0.026;0.040;0.027   0.865 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  win          0.000        1.000
+easy/ex8_1_8bis   32;34;28 26;36;20    0.850 0.042;0.039;0.030 0.030;0.038;0.028   0.865 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  win          0.000        1.000
+   easy/ex8_1_8   36;38;22 40;24;20    0.861 0.037;0.035;0.026 0.045;0.033;0.020   0.948 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  win          0.000        0.850
+  easy/ex14_2_8   48;56;24 52;50;24    0.989 0.049;0.058;0.026 0.050;0.054;0.028   1.016 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.000        0.380
+################ block A (descriptive, the criteria do not apply)
+   affected instances (goal row skipped in base): ['medium/ex7_3_5bis', 'medium/ex14_2_7']
+   unaffected: 17 instances; identical base vs C1 in all seeds (status, cells, uplo, loup, loup point): 17/17
+
+== A affected (descriptive): 2 instances
+   GM_cells (C1/base) over 2 instances with 3/3 seeds terminated in both: 1.0281
+   GM_time  (C1/base) over the same instances: 1.0995
+   win/tie/loss (5 % band): {'loss': 1, 'win': 1}; C1 wins 50.0 % of non-tied (2)
+   instances > 1.5x worse in all 3 seeds: 0
+   terminated runs: base 6, C1 6
+   -> pre-registered verdict: CLOSE
+      [GM_cells<=0.85: False; wins>=60%: False; no 1.5x-worse: True; GM_time<=0.95: False; solved C1>=base: True; close if GM_cells>=0.95: True]
+                inst        base_cells          c1_cells  r_cells            base_time              c1_time  r_time             base_status               c1_status  cls  base_lp_share  c1_lp_share
+      medium/ex2_1_7    2460;2400;2530    2460;2400;2530    1.000    7.185;7.031;6.830    7.032;7.150;6.888   1.001 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          1.000        1.000
+     medium/himmel16    2782;4330;4330    2782;4330;4330    1.000  7.498;11.764;12.210  7.510;12.701;12.083   1.023 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.999        0.999
+     hard/ex8_5_1bis    3782;3906;3934    3782;3906;3934    1.000    4.048;4.562;4.103    4.071;4.410;4.038   0.985 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.988        0.988
+   medium/ex7_3_5bis    4378;4284;4286    5396;5396;5396    1.250    1.677;1.787;1.826    2.562;2.515;2.551   1.443 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS loss          0.000        0.695
+      medium/ex2_1_9    5010;5192;5068    5010;5192;5068    1.000    4.865;4.819;4.895    4.846;4.843;4.675   0.985 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          1.000        1.000
+  medium/ex2_1_9fact    5186;5084;5046    5186;5084;5046    1.000    4.709;4.650;4.595    4.822;4.785;4.684   1.024 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          1.000        1.000
+medium/schwefel5-abs    6510;5682;6794    6510;5682;6794    1.000    2.944;2.444;2.902    2.841;2.574;2.901   1.005 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.000        0.000
+    medium/schwefel5    7352;6756;7260    7352;6756;7260    1.000    3.484;3.362;3.304    3.227;3.172;3.364   0.962 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.000        0.000
+     medium/ex6_2_12    7840;7834;7834    7840;7834;7834    1.000    3.568;3.476;3.721    3.514;3.638;3.420   0.982 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.943        0.943
+    medium/ex8_5_2_1   8946;9254;10580   8946;9254;10580    1.000    7.390;7.756;8.347    8.319;7.792;8.864   1.063 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.991        0.991
+   medium/ex6_1_3bis 11214;11214;11072 11214;11214;11072    1.000    6.479;6.332;6.085    6.164;6.316;6.419   1.000 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.934        0.934
+     medium/ex14_2_7 11934;15570;12862 10980;11462;11472    0.845 21.127;30.683;25.167 19.324;21.858;22.703   0.838 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  win          0.000        0.061
+      medium/ex6_2_9 21580;21540;21540 21580;21540;21540    1.000 10.611;11.578;11.372 11.784;11.611;11.611   1.044 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.725        0.725
+     medium/ex6_2_11 25768;25834;25800 25768;25834;25800    1.000 10.857;11.452;11.419 11.368;11.300;11.449   1.012 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.903        0.903
+      medium/ex6_2_8 31760;31816;31832 31760;31816;31832    1.000 13.877;14.332;13.715 14.468;14.215;13.625   1.009 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.947        0.947
+      medium/ex6_2_6 60150;59772;60212 60150;59772;60212    1.000 28.016;25.638;25.324 27.392;26.190;25.879   1.007 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.896        0.896
+      medium/ex2_1_8    1850;1612;1630    1850;1612;1630    1.000    6.301;5.863;6.222    6.593;5.934;5.970   1.005 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          1.000        1.000
+      medium/bearing    1870;1870;1968    1870;1870;1968    1.000    5.734;6.162;6.085    5.800;6.036;5.788   0.980 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.651        0.651
+     medium/ex6_2_14    1084;1084;1084    1084;1084;1084    1.000    0.520;0.558;0.526    0.520;0.513;0.526   0.973 SUCCESS;SUCCESS;SUCCESS SUCCESS;SUCCESS;SUCCESS  tie          0.852        0.852
+################ block B (descriptive, the criteria do not apply)
+   affected instances (goal row skipped in base): []
+   unaffected: 5 instances; identical base vs C1 in all seeds (status, cells, uplo, loup, loup point): 1/5  (B: time-limited runs, identity not expected for TIME_OUT)
+             inst           base_cells             c1_cells  r_cells            base_time              c1_time  r_time                base_status                  c1_status            cls  base_lp_share  c1_lp_share
+    hard/ex6_2_10    74038;73158;73262    75584;72250;73870      NaN 59.999;60.000;60.000 59.999;60.000;60.000     NaN TIME_OUT;TIME_OUT;TIME_OUT TIME_OUT;TIME_OUT;TIME_OUT tie_unresolved          1.000        1.000
+        hard/chem    54524;51422;51198    57676;54090;50396      NaN 59.997;60.000;59.999 59.999;60.000;60.000     NaN TIME_OUT;TIME_OUT;TIME_OUT TIME_OUT;TIME_OUT;TIME_OUT tie_unresolved          1.000        1.000
+      hard/sambal    21892;23036;23182    21982;22754;22688      NaN 60.000;59.997;60.000 59.995;60.000;59.996     NaN TIME_OUT;TIME_OUT;TIME_OUT TIME_OUT;TIME_OUT;TIME_OUT tie_unresolved          0.997        0.997
+medium/ex8_4_4bis    79388;74718;78412    79388;74718;78412    1.000 35.291;32.975;34.342 36.426;32.528;34.546   1.008    SUCCESS;SUCCESS;SUCCESS    SUCCESS;SUCCESS;SUCCESS            tie          0.000        0.000
+     easy/ex7_2_3 237096;207094;185906 239282;210718;193090      NaN 60.000;60.000;60.000 60.000;59.999;59.999     NaN TIME_OUT;TIME_OUT;TIME_OUT TIME_OUT;TIME_OUT;TIME_OUT tie_unresolved          0.159        0.161
+
+[not pre-registered, descriptive] time ratio C1/base on unaffected instances with identical trees (pure timing noise + flag): n=18, GM 1.0036, min 0.962, max 1.063

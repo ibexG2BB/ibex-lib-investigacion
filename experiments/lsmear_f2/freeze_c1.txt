@@ -1,0 +1,18 @@
+# F2b freeze (PREREG_F2b §3/§5): code state used for ALL evaluation runs. Written BEFORE the timing block.
+utc=2026-12-13T23:29:45Z
+branch=exp/lsmear-f2 head=107fe04d506f5bed95201f6d68eb73d2e2019a03 (uncommitted working tree on top)
+diff_107fe04_src_lp_lib_wrapper_sha256=dec21c39c26df0d394a291846e37fd3d94682dd5909f4a2eddaa1b66c17b50c7
+# untracked new library files (not in git diff):
+fdf1fda6071d3d00aa08e4a2e41c4677f564db1aa47e5df4ffa0c2a7857f37b8  src/bisector/ibex_LSmearDualLog.cpp
+b62ff0de9451577078b74b701bb90e246adb3458225bec871e32af3ffa6d1c60  src/bisector/ibex_LSmearDualLog.h
+# harness:
+883cd85f8f4947a00d491648235ec6470afd4b4a6672a6bfd7d40542ab6afb09  experiments/lsmear_f2/f2_run.cpp
+9fcb572b1d8cf55235aef2ac4acb47c3823aff662c02372804fd315686ab84d7  experiments/lsmear_f2/Makefile
+c5869df43f5995eed01f7c2f3435b158687d123760430a09786d90e595137bc5  experiments/lsmear_f2/run_timing.sh
+15b9006f19bff3c7e2243a7a39de95aae436dd3dad959f2483ef04f08abc603a  experiments/lsmear_f2/run_f2.sh
+b7bb9de407fe689d86ba588498572b57113760e041396c8fafedd8407cc6e8be  experiments/lsmear_f2/population.tsv
+# binaries (built 2026-12-13 23:10 UTC from this tree, Release, LP_LIB=soplex):
+c15f5b2860ea271fe4b7593c1761ce17a81b4cacb93fdfcbc0f983e0c4c9618a  bin_f2/f2_run
+e5640c6d9dff3596ee7278765af92ac0df5426e08fe9768dfaf1c9d039fac3ef  bin_f2/f2_run_c1
+6e257a2528eded50ecb702dadac4b3c35d8b8fbbd8e1efdc676b50edb59ef5f5  bin_f2/f2_toy
+# diagnostic stage results (before freeze): results/f2b_diag_runs.txt, results/f2b_diag_paths.txt, results/f2b_diag_counters.tsv

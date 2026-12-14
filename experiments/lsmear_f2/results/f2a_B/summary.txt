@@ -1,0 +1,65 @@
+== F2a group B: 15 runs, 219692 LP decisions (LSmear LP optimal with k>=2)
+   runs with dual_decisions == RESULT dual_decisions: 15/15
+
+-- C-a reimplementation of the LSmear rule
+   V1 winner == variable chosen by LSmear (incl. -1): 100.0000 % (0 mismatches)
+   decisions linked to an E1 row: 219692/219692; E1 path distribution: {1: 217518, 4: 2174}
+   E1 path 1 rows: E1 var == lvar in 100.0000 %; E1 top score == V1 top score (exact, 17 digits) in 100.0000 %
+   E1 path 4 (LP optimal, no usable variable): 2174 rows, lvar == -1 in 100.00 %
+   reduced costs read: 100.000 %; basis read: 100.000 %
+
+-- C-b stationarity residual, normalized (c = A^T pi + r expected for SoPlex)
+   res_std: median 2.19e-17  q99 1.28e-16  max 2.26e-15;  <= 1e-6 in 100.000 % of decisions
+   res_opp: median 2.2e-17  q99 1  max 1;  <= 1e-6 in 83.121 % of decisions
+
+-- C-c signs (SoPlex rule, minimization) and complementarity, tolerance 1e-9
+   sgn_row: decisions with >=1 violation 0.0000 %, total violations 0
+   sgn_col: decisions with >=1 violation 0.0000 %, total violations 0
+   cs_row: decisions with >=1 violation 0.0000 %, total violations 0
+   cs_col: decisions with >=1 violation 0.0000 %, total violations 0
+
+== PRIMARY (pre-registered, pooled over all LP decisions)
+1. identity: rel_err <= 1e-6 in 100.0000 % of 219692 decisions (excluded max S1 = 0: 0); quantiles q50 1.4e-16 q99 4.37e-16 max 6.34e-15
+   -> mechanism CONFIRMED (criterion >= 99 %)
+2. winner changes vs V1: V2 2.632 %   V3 9.051 %   (aux V0 18.056 %; V2 or V3 9.052 %)
+   -> D2 line INCONCLUSIVE (3-10 %)
+
+== per instance (all seeds pooled); secondary: macro = mean over instances
+          lp_decisions  nvar_lp  id_ok_pct  res_ok_pct  chg_v2_pct  chg_v3_pct  chg_v0_pct  v0_ne_v2_pct  not_robust_pct  mu_dec_pct  mu_col_share  mu_row_share  deg_pct  v1_y_pct  v2_y_pct  v1_lin_win_pct  v2_none_pct  v3_none_pct
+inst                                                                                                                                                                                                                                   
+chem             62356       12      100.0       100.0       0.000       2.260      14.709        14.709          19.188     100.000         0.000         1.000   77.351     0.826     0.826           0.826        0.000        0.000
+ex6_2_10         85585        7      100.0       100.0       0.000       7.166       0.827         0.827           1.028      99.996         0.000         1.000   86.121     7.166     7.166           7.166        0.000        0.000
+ex7_2_3          44058        9      100.0       100.0      12.858      13.532      19.949        25.201          20.323     100.000         0.684         0.316   41.103     0.681     1.108           3.028        7.313        7.313
+sambal           27693       16      100.0       100.0       0.426      23.038      75.828        75.918          95.992     100.000         0.004         0.996  100.000    21.298    21.298          21.298        0.000        0.000
+   macro mean: chg V2 3.321 %, chg V3 11.499 %, chg V0 27.828 %, identity ok 100.000 %
+
+== SECONDARY (planned, descriptive)
+b. V1 winner not robust to the split of the bound multipliers: 22.023 % (robust 76.988 %, n/a no winner 0.990 %); winners of the two extreme splits V0 and V2 differ: 19.121 %
+c. bound multipliers != 0: 1113068 (in 100.00 % of decisions); only on the column copy 11.56 %, only on the row copy 88.44 %, split same sign 0.00 %, opposite signs 0.00 %
+   V1 == V0 (all on column) for the winner's score? decisions with V1 and V0 same top score: 40.53 %; V1 == V2: 91.20 %
+d. primal degeneracy (active distinct constraints > n): 76.35 % of decisions
+   deg=0: 51950 decisions; chg V2 8.71 %, chg V3 10.33 %, not robust to split 18.24 %
+   deg=1: 167742 decisions; chg V2 0.75 %, chg V3 8.65 %, not robust to split 23.19 %
+   decisions with both copies non-basic for some variable: 0.00 %
+e. eligible 'linear-only' variables per decision: mean 2.01 (of 9.95 eligible); V1 winner is linear-only in 6.318 % of decisions
+f. no winner (-> fallback) with V2: 1.467 %, with V3: 1.467 % (V1: 0.990 %)
+g. y chosen: V1 5.847 %, V0 3.097 %, V2 5.933 %, V3 0.000 %; |V1_y/w_y - 1| <= 1e-9 in 100.000 % (y at a bound in 0.000 %)
+   V2 == V3 on x (v23_rel <= 1e-6): 100.000 %
+   changes V1 -> V2 (rows: V1 winner kind, cols: V2 winner kind):
+col_0  none     x    y
+row_0                 
+x      1048  4547  188
+   changes V1 -> V3 (rows: V1 winner kind, cols: V3 winner kind):
+col_0  none      x
+row_0             
+x      1048   5990
+y         0  12846
+   changes V1 -> V0 (rows: V1 winner kind, cols: V0 winner kind):
+col_0      x   y
+row_0           
+none    2174   0
+x      31348  52
+y       6094   0
+
+== raw sample: independent recomputation in Python (floats, interval ends)
+   273 raw decisions; Python winners (V1,V2,V3) == C++ winners in 97.44 %; Python V1 winner == LSmear choice in 97.80 %; Python residual <= 1e-6 in 100.00 %; max |dual_agg - sum of row duals| = 0

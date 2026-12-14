@@ -1,0 +1,77 @@
+== F2a group A: 57 runs, 259776 LP decisions (LSmear LP optimal with k>=2)
+   runs with dual_decisions == RESULT dual_decisions: 57/57
+
+-- C-a reimplementation of the LSmear rule
+   V1 winner == variable chosen by LSmear (incl. -1): 100.0000 % (0 mismatches)
+   decisions linked to an E1 row: 259776/259776; E1 path distribution: {1: 259526, 4: 250}
+   E1 path 1 rows: E1 var == lvar in 100.0000 %; E1 top score == V1 top score (exact, 17 digits) in 100.0000 %
+   E1 path 4 (LP optimal, no usable variable): 250 rows, lvar == -1 in 100.00 %
+   reduced costs read: 100.000 %; basis read: 100.000 %
+
+-- C-b stationarity residual, normalized (c = A^T pi + r expected for SoPlex)
+   res_std: median 0  q99 2.7e-16  max 1.97e-14;  <= 1e-6 in 100.000 % of decisions
+   res_opp: median 0  q99 1  max 1;  <= 1e-6 in 89.069 % of decisions
+
+-- C-c signs (SoPlex rule, minimization) and complementarity, tolerance 1e-9
+   sgn_row: decisions with >=1 violation 0.0000 %, total violations 0
+   sgn_col: decisions with >=1 violation 0.0000 %, total violations 0
+   cs_row: decisions with >=1 violation 0.0000 %, total violations 0
+   cs_col: decisions with >=1 violation 0.0000 %, total violations 0
+
+== PRIMARY (pre-registered, pooled over all LP decisions)
+1. identity: rel_err <= 1e-6 in 100.0000 % of 259776 decisions (excluded max S1 = 0: 0); quantiles q50 0 q99 3.6e-14 max 7.25e-13
+   -> mechanism CONFIRMED (criterion >= 99 %)
+2. winner changes vs V1: V2 5.665 %   V3 9.413 %   (aux V0 8.527 %; V2 or V3 9.500 %)
+   -> D2 line INCONCLUSIVE (3-10 %)
+
+== per instance (all seeds pooled); secondary: macro = mean over instances
+             lp_decisions  nvar_lp  id_ok_pct  res_ok_pct  chg_v2_pct  chg_v3_pct  chg_v0_pct  v0_ne_v2_pct  not_robust_pct  mu_dec_pct  mu_col_share  mu_row_share  deg_pct  v1_y_pct  v2_y_pct  v1_lin_win_pct  v2_none_pct  v3_none_pct
+inst                                                                                                                                                                                                                                      
+bearing              2109       14      100.0       100.0      24.656      56.188      63.110        74.443          64.296     100.000         0.143         0.857  100.000    44.192    32.480          44.286       35.514       35.514
+ex2_1_7              3695       21      100.0       100.0      69.364      76.644       7.984        69.662          73.911     100.000         0.949         0.051    8.390     8.038    30.798           8.038        0.000        0.000
+ex2_1_8              2546       25      100.0       100.0      76.473      82.836      38.963        80.479          85.939     100.000         0.828         0.172  100.000     7.895    32.207           7.895        0.000        0.000
+ex2_1_9              7635       11      100.0       100.0      55.769      57.983      59.961        58.454          89.391     100.000         0.614         0.386    0.458     2.934    10.806           2.934        0.000        0.000
+ex2_1_9fact          7658       11      100.0       100.0      56.255      58.658      60.603        58.723          89.919     100.000         0.613         0.387    0.444     2.873    10.904           2.873        0.000        0.000
+ex6_1_3bis          15639        7      100.0       100.0       0.000       1.618       3.709         3.709           5.032     100.000         0.000         1.000   86.815     1.618     1.618           1.618        0.000        0.000
+ex6_2_11            34961        4      100.0       100.0       0.000       0.449       2.308         2.308           3.816     100.000         0.000         1.000    2.291     0.449     0.449           0.449        0.000        0.000
+ex6_2_12            11084        5      100.0       100.0       0.000       6.505       5.657         5.657           6.460      99.729         0.000         1.000   91.122     6.505     6.505           6.505        0.000        0.000
+ex6_2_14             1386        5      100.0       100.0       0.000      10.173      10.390        10.390          11.039      99.784         0.000         1.000   97.619    10.173    10.173          10.173        0.000        0.000
+ex6_2_6             80743        4      100.0       100.0       0.000       0.505       1.496         1.496           2.778     100.000         0.003         0.997    2.955     0.505     0.505           0.505        0.000        0.000
+ex6_2_8             45163        4      100.0       100.0       0.000       6.082       3.259         3.259           4.601     100.000         0.000         1.000    7.028     6.082     6.082           6.082        0.000        0.000
+ex6_2_9             23429        5      100.0       100.0       0.000       2.826       1.831         1.831           2.992      99.898         0.002         0.998   76.956     2.826     2.826           2.826        0.000        0.000
+ex8_5_1bis           5741        8      100.0       100.0       0.017      22.331      19.248        19.265          22.627     100.000         0.000         1.000   54.659    22.313    22.331          22.313        0.000        0.000
+ex8_5_2_1           12270        7      100.0       100.0       0.024      12.029      16.659        16.683          19.095     100.000         0.001         0.999    6.243    12.005    12.005          12.005        0.000        0.000
+himmel16             5717       16      100.0       100.0      19.521      27.322      33.199        42.295          52.353     100.000         0.573         0.427  100.000     8.676    12.769           8.676        0.000        0.000
+   macro mean: chg V2 20.139 %, chg V3 28.143 %, chg V0 21.892 %, identity ok 100.000 %
+
+== SECONDARY (planned, descriptive)
+b. V1 winner not robust to the split of the bound multipliers: 13.332 % (robust 86.572 %, n/a no winner 0.096 %); winners of the two extreme splits V0 and V2 differ: 10.005 %
+c. bound multipliers != 0: 794613 (in 99.98 % of decisions); only on the column copy 24.48 %, only on the row copy 75.52 %, split same sign 0.00 %, opposite signs 0.00 %
+   V1 == V0 (all on column) for the winner's score? decisions with V1 and V0 same top score: 22.52 %; V1 == V2: 93.91 %
+d. primal degeneracy (active distinct constraints > n): 24.67 % of decisions
+   deg=0: 195700 decisions; chg V2 5.56 %, chg V3 8.52 %, not robust to split 12.65 %
+   deg=1: 64076 decisions; chg V2 5.98 %, chg V3 12.15 %, not robust to split 15.40 %
+   decisions with both copies non-basic for some variable: 0.00 %
+e. eligible 'linear-only' variables per decision: mean 1.14 (of 5.75 eligible); V1 winner is linear-only in 3.932 % of decisions
+f. no winner (-> fallback) with V2: 0.288 %, with V3: 0.288 % (V1: 0.096 %)
+g. y chosen: V1 3.931 %, V0 2.682 %, V2 4.957 %, V3 0.000 %; |V1_y/w_y - 1| <= 1e-9 in 100.000 % (y at a bound in 0.000 %)
+   V2 == V3 on x (v23_rel <= 1e-6): 100.000 %
+   changes V1 -> V2 (rows: V1 winner kind, cols: V2 winner kind):
+col_0  none      x     y
+row_0                   
+x       235  11289  2928
+y       264      0     0
+   changes V1 -> V3 (rows: V1 winner kind, cols: V3 winner kind):
+col_0  none      x
+row_0             
+x       235  14006
+y       264   9949
+   changes V1 -> V0 (rows: V1 winner kind, cols: V0 winner kind):
+col_0      x    y
+row_0            
+none     147  103
+x      18445   53
+y       3403    0
+
+== raw sample: independent recomputation in Python (floats, interval ends)
+   459 raw decisions; Python winners (V1,V2,V3) == C++ winners in 100.00 %; Python V1 winner == LSmear choice in 100.00 %; Python residual <= 1e-6 in 100.00 %; max |dual_agg - sum of row duals| = 0

@@ -1,0 +1,4 @@
+block,n,n_full,gm_cells,gm_time,wins,ties,losses,tie_unresolved,win_share,worse_all,solved_base,solved_c1,verdict
+evaluation,13,13,0.9090810275158864,0.9934962567901934,5,2,6,0,0.45454545454545453,0,39,39,INCONCLUSIVE
+trivial affected (descriptive),12,12,1.0114446702062923,0.9035898041391865,5,4,3,0,0.625,0,36,36,CLOSE
+A affected (descriptive),2,2,1.0280783053157305,1.0994850135062315,1,0,1,0,0.5,0,6,6,CLOSE

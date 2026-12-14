@@ -1,0 +1,14 @@
+# F2b eval set, frozen from population.tsv (sha256 b7bb9de4...), order as in population.tsv
+benchs/optim/easy/ex14_2_9.bch
+benchs/optim/easy/ex7_3_1.bch
+benchs/optim/easy/ex7_3_2.bch
+benchs/optim/others/ex14_1_6.bch
+benchs/optim/easy/ex7_3_3.bch
+benchs/optim/easy/ex14_1_2.bch
+benchs/optim/easy/ex14_2_4.bch
+benchs/optim/easy/ex14_2_6.bch
+benchs/optim/easy/ex14_2_1.bch
+benchs/optim/medium/ex7_3_4.bch
+benchs/optim/easy/ex14_2_5.bch
+benchs/optim/medium/ex14_2_3.bch
+benchs/optim/medium/ex7_3_4bis.bch

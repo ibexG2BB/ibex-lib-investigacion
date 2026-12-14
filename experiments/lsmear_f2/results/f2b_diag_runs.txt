@@ -1,0 +1,6 @@
+file=experiments/lsmear_f2/toys/c1_minimax.bch c1=0 status=SUCCESS nb_cells=4 time=0.000704 uplo=1 loup=1.0000000009999999 
+file=experiments/lsmear_f2/toys/c1_minimax.bch c1=1 status=SUCCESS nb_cells=4 time=0.000686 uplo=1 loup=1.0000000009999999 
+file=benchs/optim/medium/ex7_3_5bis.bch c1=0 status=SUCCESS nb_cells=4378 time=1.621838 uplo=1.2056603334186545 loup=1.206865993752073 
+file=benchs/optim/medium/ex7_3_5bis.bch c1=1 status=SUCCESS nb_cells=5396 time=2.291061 uplo=1.2056599839896334 loup=1.2068656439736228 
+file=benchs/optim/medium/ex14_2_7.bch c1=0 status=SUCCESS nb_cells=11934 time=23.108133 uplo=0 loup=1.245265474070223e-09 
+file=benchs/optim/medium/ex14_2_7.bch c1=1 status=SUCCESS nb_cells=10980 time=20.545553 uplo=0 loup=5.2154915885870403e-09 

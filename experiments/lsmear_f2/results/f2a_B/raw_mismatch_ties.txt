@@ -1,0 +1,11 @@
+[not planned, added after seeing the B raw-sample check]
+Python recomputation (floats, interval ends) disagrees with the C++ winners in 7 of 273 raw decisions (2.56 %).
+The C++ reimplementation matches LSmear's choice in 100 % of decisions (C-a), so the question is only about the
+independent Python check. In all 7 the two (or three) best V1 scores are equal to within 1-2 ulp:
+  hard__chem__s1 dec=11000  rel gap 3.13e-16 (2 tied)    hard__chem__s2 dec=3000   rel gap 0 (2 tied)
+  hard__sambal__s1 dec=2000 rel gap 2.35e-16 (3 tied)    hard__sambal__s1 dec=6000 rel gap 1.75e-16 (3 tied)
+  hard__sambal__s2 dec=2000 rel gap 2.35e-16 (3 tied)    hard__sambal__s2 dec=6000 rel gap 1.75e-16 (3 tied)
+  hard__sambal__s3 dec=2000 rel gap 2.34e-16 (2 tied)
+Python sums the interval products in a different order and without IBEX's outward rounding, so the strict '>'
+comparison of LSmear resolves these ties differently. Not an error of the instrumentation; it does show that in
+symmetric instances (sambal, chem) LSmear's choice is sometimes decided by rounding between exactly tied scores.

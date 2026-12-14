@@ -1,0 +1,9 @@
+I1 base vs f2_run(off) compared=57 identical=57 different=0 skipped_timeout=0 unmatched=0
+I1b base vs f2_run_c1(no --c1) compared=57 identical=57 different=0 skipped_timeout=0 unmatched=0
+I2 base vs f2_run(--log + --dual-log) compared=57 identical=57 different=0 skipped_timeout=0 unmatched=0
+I2-log: E1 logs byte-identical to experiments/lbhist/data/A: 57/57
+I4 C1 screen (120 unaffected, s1, 30 s, --c1) vs base screen; unmatched = 27 affected not run compared=109 identical=109 different=0 skipped_timeout=11 unmatched=27
+I4 lsm_goal_kept_c1 = 0 in 120/120 unaffected C1 screen runs
+I5 B: E1 logs with --c1 vs E1 B logs (lbhist/data/B), row-by-row common prefix prefix-identical: 15/15
+I5 lsm_goal_kept_c1 in those runs:      15 lsm_goal_kept_c1=0
+I3 B: E1 logs of F2a runs (--log --dual-log) vs E1 B logs (lbhist/data/B), row-by-row common prefix prefix-identical: 15/15

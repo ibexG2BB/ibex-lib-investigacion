@@ -1,0 +1,11 @@
+// F2a controlled example: the bound multiplier of x1 can be split between its
+// bound row and its column bound; LSmear's score of x1 depends on that split.
+variables
+x1 in [0, 2];
+x2 in [0, 3];
+
+minimize x1^2 + x2;
+
+constraints
+1 - x1*x2 <= 0;
+end

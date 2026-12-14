@@ -1,0 +1,38 @@
+F2b diagnostic runs (seed 1, 300 s, E1 logs in data/f2b/diag). Codes: ibex_BisectionLog.h:41-49, ibex_LPSolver.h:77
+
+c1_minimax__c0__s1.csv.gz  bisections=2
+  path %: {'SSR_LP_FAIL': 100.0}
+  lp_status %: {'Unknown(k<2 forced)': 100.0}
+    k | Unknown(k<2 forced)   : n=2, min=0, median=0.0, max=0
+
+c1_minimax__c1__s1.csv.gz  bisections=2
+  path %: {'SSR_LP_FAIL': 100.0}
+  lp_status %: {'Unknown(k<2 forced)': 100.0}
+    k | Unknown(k<2 forced)   : n=2, min=1, median=1.0, max=1
+
+ex14_2_7__c0__s1.csv.gz  bisections=5967
+  path %: {'SSR_LP_FAIL': 100.0}
+  lp_status %: {'Infeasible': 94.27, 'Unknown(k<2 forced)': 5.73}
+    k | Infeasible            : n=5625, min=-1, median=-1.0, max=-1
+    k | Unknown(k<2 forced)   : n=342, min=0, median=0.0, max=0
+
+ex14_2_7__c1__s1.csv.gz  bisections=5490
+  path %: {'SSR_LP_FAIL': 95.26, 'LSMEAR_LP': 4.74}
+  lp_status %: {'Infeasible': 94.63, 'Optimal': 4.74, 'Unknown(k<2 forced)': 0.64}
+    k | Optimal               : n=260, min=3, median=5.0, max=6
+    k | Infeasible            : n=5195, min=-1, median=-1.0, max=-1
+    k | Unknown(k<2 forced)   : n=35, min=1, median=1.0, max=1
+
+ex7_3_5bis__c0__s1.csv.gz  bisections=2189
+  path %: {'SSR_LP_FAIL': 100.0}
+  lp_status %: {'Unknown(k<2 forced)': 66.42, 'Infeasible': 33.49, 'MaxIter': 0.09}
+    k | Infeasible            : n=733, min=-1, median=-1.0, max=-1
+    k | MaxIter               : n=2, min=-1, median=-1.0, max=-1
+    k | Unknown(k<2 forced)   : n=1454, min=0, median=0.0, max=0
+
+ex7_3_5bis__c1__s1.csv.gz  bisections=2698
+  path %: {'LSMEAR_LP': 69.5, 'SSR_LP_FAIL': 30.5}
+  lp_status %: {'Optimal': 69.5, 'Infeasible': 29.65, 'Unknown(k<2 forced)': 0.85}
+    k | Optimal               : n=1875, min=2, median=4.0, max=5
+    k | Infeasible            : n=800, min=-1, median=-1.0, max=-1
+    k | Unknown(k<2 forced)   : n=23, min=-1, median=1.0, max=1

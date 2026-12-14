@@ -1,0 +1,12 @@
+// F2b toy: minimax written in epigraph form, the objective is the variable u
+// audit variant: minimize u+x^2 (box-dependent: skipped only if 2|x| <= 1e-10)
+variables
+x in [-2, 2];
+u in [0, 10];
+
+minimize u+x^2;
+
+constraints
+(x-1)^2 - u <= 0;
+(x+1)^2 - u <= 0;
+end

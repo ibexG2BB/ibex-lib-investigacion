@@ -1,0 +1,39 @@
+== F2b toy: toys/c1_minimax.bch
+box: x=[-2,2] u=[0,10] y=[0,10]
+  constraint 0 (goal: u - y): J on box = [-0,0] [1,1] [-1,-1]   a = mid(J2) = 0 1 -1
+  constraint 1: J on box = [-6,2] [-1,-1] [0,0]   a = mid(J2) = -2 -1 0
+  constraint 2: J on box = [-2,6] [-1,-1] [0,0]   a = mid(J2) = 2 -1 0
+
+-- original LSmear: goal_to_consider(J2,0) = 0
+  LP: minimize +1*y 
+  row 0: (bound) -2 <= 1*x <= 2
+  row 1: (bound) 0 <= 1*u <= 10
+  row 2: (bound) -1e+10 <= 1*y <= 1e+10
+  row 3: -1e+100 <= -2*x + -1*u <= -1
+  row 4: -1e+100 <= 2*x + -1*u <= -1
+  column bound: -2 <= x <= 2
+  column bound: 0 <= u <= 10
+  column bound: -1e+10 <= y <= 1e+10
+  LP minimum = -1e+10, primal = (0, 1, -1e+10)
+  row duals = (-0, -0, -0, 0, -0)
+  constraint duals (goal, c1, c2) = (0, 0, -0): k = 0 non-zero -> getdual returns Unknown (fallback to SmearSumRelative)
+  var_to_bisect -> x (LP decisions 0, fallbacks 1)
+
+-- C1 (goal row kept): goal_to_consider(J2,0) = 0
+  LP: minimize +1*y 
+  row 0: (bound) -2 <= 1*x <= 2
+  row 1: (bound) 0 <= 1*u <= 10
+  row 2: (bound) -1e+10 <= 1*y <= 1e+10
+  row 3: -1e+100 <= 1*u + -1*y <= 0
+  row 4: -1e+100 <= -2*x + -1*u <= -1
+  row 5: -1e+100 <= 2*x + -1*u <= -1
+  column bound: -2 <= x <= 2
+  column bound: 0 <= u <= 10
+  column bound: -1e+10 <= y <= 1e+10
+  LP minimum = 1, primal = (0, 1, 1)
+  row duals = (-0, -0, -0, -1, -0.5, -0.5)
+  constraint duals (goal, c1, c2) = (-1, -0.5, -0.5): k = 3 non-zero -> getdual returns Optimal (LP used)
+  LSmear score x = |-0 + sum_i pi_i J_ix| * 4 = 16
+  LSmear score u = |-0 + sum_i pi_i J_iu| * 10 = 0
+  LSmear score y = |-0 + sum_i pi_i J_iy| * 10 = 10
+  var_to_bisect -> x (LP decisions 1, fallbacks 0)

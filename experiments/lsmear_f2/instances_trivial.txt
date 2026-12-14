@@ -1,0 +1,13 @@
+# F2b trivial set, frozen from population.tsv (sha256 b7bb9de4...), order as in population.tsv
+benchs/optim/easy/exbaron.bch
+benchs/optim/easy/ex14_1_5.bch
+benchs/optim/easy/ex14_1_8.bch
+benchs/optim/easy/ex14_1_3.bch
+benchs/optim/easy/ex14_1_4.bch
+benchs/optim/easy/ex14_1_9.bch
+benchs/optim/easy/ex14_2_2.bch
+benchs/optim/easy/ex14_1_1.bch
+benchs/optim/easy/ex7_2_2.bch
+benchs/optim/easy/ex8_1_8bis.bch
+benchs/optim/easy/ex8_1_8.bch
+benchs/optim/easy/ex14_2_8.bch

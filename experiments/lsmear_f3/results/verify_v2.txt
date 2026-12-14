@@ -1,0 +1,30 @@
+easy__ex7_2_3__s1                decisions    3439  V-a lvar==v2_win 3439/3439  LP-path 3439: score bitwise 3439/3439, E1 var 3439/3439  | V-b d*=66 (F2a first V1!=V2 winner): OK (lvar(V2)=1 = v2_win(F2a))
+easy__ex7_2_3__s2                decisions    3439  V-a lvar==v2_win 3439/3439  LP-path 3439: score bitwise 3439/3439, E1 var 3439/3439  | V-b d*=66 (F2a first V1!=V2 winner): OK (lvar(V2)=1 = v2_win(F2a))
+easy__ex7_2_3__s3                decisions    2463  V-a lvar==v2_win 2463/2463  LP-path 2463: score bitwise 2463/2463, E1 var 2463/2463  | V-b d*=69 (F2a first V1!=V2 winner): OK (lvar(V2)=8 = v2_win(F2a))
+hard__ex8_5_1bis__s1             decisions    1865  V-a lvar==v2_win 1865/1865  LP-path 1865: score bitwise 1865/1865, E1 var 1865/1865  | V-b no V1!=V2 in F2a, common prefix 1865 rows: OK
+hard__ex8_5_1bis__s2             decisions    1875  V-a lvar==v2_win 1875/1875  LP-path 1875: score bitwise 1875/1875, E1 var 1875/1875  | V-b d*=684 (F2a first V1!=V2 winner): OK (lvar(V2)=7 = v2_win(F2a))
+hard__ex8_5_1bis__s3             decisions    1942  V-a lvar==v2_win 1942/1942  LP-path 1942: score bitwise 1942/1942, E1 var 1942/1942  | V-b no V1!=V2 in F2a, common prefix 1942 rows: OK
+hard__sambal__s1                 decisions   11637  V-a lvar==v2_win 11637/11637  LP-path 11637: score bitwise 11637/11637, E1 var 11637/11637  | V-b d*=1 (F2a first V1!=V2 winner): OK (lvar(V2)=12 = v2_win(F2a))
+hard__sambal__s2                 decisions   11698  V-a lvar==v2_win 11698/11698  LP-path 11698: score bitwise 11698/11698, E1 var 11698/11698  | V-b d*=1 (F2a first V1!=V2 winner): OK (lvar(V2)=12 = v2_win(F2a))
+hard__sambal__s3                 decisions   11915  V-a lvar==v2_win 11915/11915  LP-path 11915: score bitwise 11915/11915, E1 var 11915/11915  | V-b d*=1 (F2a first V1!=V2 winner): OK (lvar(V2)=12 = v2_win(F2a))
+medium__bearing__s1              decisions    2344  V-a lvar==v2_win 2344/2344  LP-path 537: score bitwise 537/537, E1 var 537/537  | V-b d*=149 (F2a first V1!=V2 winner): OK (lvar(V2)=-1 = v2_win(F2a))
+medium__bearing__s2              decisions    2344  V-a lvar==v2_win 2344/2344  LP-path 537: score bitwise 537/537, E1 var 537/537  | V-b d*=149 (F2a first V1!=V2 winner): OK (lvar(V2)=-1 = v2_win(F2a))
+medium__bearing__s3              decisions    2270  V-a lvar==v2_win 2270/2270  LP-path 571: score bitwise 571/571, E1 var 571/571  | V-b d*=177 (F2a first V1!=V2 winner): OK (lvar(V2)=13 = v2_win(F2a))
+medium__ex2_1_7__s1              decisions     987  V-a lvar==v2_win 987/987  LP-path 987: score bitwise 987/987, E1 var 987/987  | V-b d*=10 (F2a first V1!=V2 winner): OK (lvar(V2)=16 = v2_win(F2a))
+medium__ex2_1_7__s2              decisions     885  V-a lvar==v2_win 885/885  LP-path 885: score bitwise 885/885, E1 var 885/885  | V-b d*=6 (F2a first V1!=V2 winner): OK (lvar(V2)=17 = v2_win(F2a))
+medium__ex2_1_7__s3              decisions     902  V-a lvar==v2_win 902/902  LP-path 902: score bitwise 902/902, E1 var 902/902  | V-b d*=13 (F2a first V1!=V2 winner): OK (lvar(V2)=20 = v2_win(F2a))
+medium__ex2_1_8__s1              decisions     256  V-a lvar==v2_win 256/256  LP-path 256: score bitwise 256/256, E1 var 256/256  | V-b d*=2 (F2a first V1!=V2 winner): OK (lvar(V2)=24 = v2_win(F2a))
+medium__ex2_1_8__s2              decisions     228  V-a lvar==v2_win 228/228  LP-path 228: score bitwise 228/228, E1 var 228/228  | V-b d*=2 (F2a first V1!=V2 winner): OK (lvar(V2)=24 = v2_win(F2a))
+medium__ex2_1_8__s3              decisions     253  V-a lvar==v2_win 253/253  LP-path 253: score bitwise 253/253, E1 var 253/253  | V-b d*=2 (F2a first V1!=V2 winner): OK (lvar(V2)=24 = v2_win(F2a))
+medium__ex2_1_9__s1              decisions    1683  V-a lvar==v2_win 1683/1683  LP-path 1683: score bitwise 1683/1683, E1 var 1683/1683  | V-b d*=1 (F2a first V1!=V2 winner): OK (lvar(V2)=3 = v2_win(F2a))
+medium__ex2_1_9__s2              decisions    1719  V-a lvar==v2_win 1719/1719  LP-path 1719: score bitwise 1719/1719, E1 var 1719/1719  | V-b d*=2 (F2a first V1!=V2 winner): OK (lvar(V2)=6 = v2_win(F2a))
+medium__ex2_1_9__s3              decisions    1694  V-a lvar==v2_win 1694/1694  LP-path 1694: score bitwise 1694/1694, E1 var 1694/1694  | V-b d*=3 (F2a first V1!=V2 winner): OK (lvar(V2)=10 = v2_win(F2a))
+medium__ex6_2_12__s1             decisions    3700  V-a lvar==v2_win 3700/3700  LP-path 3700: score bitwise 3700/3700, E1 var 3700/3700  | V-b no V1!=V2 in F2a, common prefix 3700 rows: OK
+medium__ex6_2_12__s2             decisions    3692  V-a lvar==v2_win 3692/3692  LP-path 3692: score bitwise 3692/3692, E1 var 3692/3692  | V-b no V1!=V2 in F2a, common prefix 3692 rows: OK
+medium__ex6_2_12__s3             decisions    3692  V-a lvar==v2_win 3692/3692  LP-path 3692: score bitwise 3692/3692, E1 var 3692/3692  | V-b no V1!=V2 in F2a, common prefix 3692 rows: OK
+medium__himmel16__s1             decisions     940  V-a lvar==v2_win 940/940  LP-path 940: score bitwise 940/940, E1 var 940/940  | V-b d*=9 (F2a first V1!=V2 winner): OK (lvar(V2)=15 = v2_win(F2a))
+medium__himmel16__s2             decisions    1440  V-a lvar==v2_win 1440/1440  LP-path 1440: score bitwise 1440/1440, E1 var 1440/1440  | V-b d*=9 (F2a first V1!=V2 winner): OK (lvar(V2)=15 = v2_win(F2a))
+medium__himmel16__s3             decisions    1440  V-a lvar==v2_win 1440/1440  LP-path 1440: score bitwise 1440/1440, E1 var 1440/1440  | V-b d*=9 (F2a first V1!=V2 winner): OK (lvar(V2)=15 = v2_win(F2a))
+
+V-a TOTAL: lvar == passive v2_win in 80742/80742 decisions; active top score == passive v2_s1 (bitwise) in 75429/75429 LP decisions; E1 var == lvar in 75429/75429
+V-b TOTAL: 27/27 runs consistent with the F2a boxes

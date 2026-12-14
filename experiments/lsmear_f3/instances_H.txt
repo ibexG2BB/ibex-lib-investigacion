@@ -1,0 +1,6 @@
+# F3 pilot, stratum H (many V2 winner changes in F2a), A protocol (300 s). Frozen in PREREG_F3.md section 5.
+benchs/optim/medium/ex2_1_7.bch
+benchs/optim/medium/ex2_1_8.bch
+benchs/optim/medium/ex2_1_9.bch
+benchs/optim/medium/bearing.bch
+benchs/optim/medium/himmel16.bch

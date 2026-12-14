@@ -1,0 +1,21 @@
+# Grupo A: terminan (SUCCESS) en la seleccion (base, semilla 1, 30 s) con >= ~1000 celdas.
+# Se usan para pruebas de identidad y analisis principal de E1.
+benchs/optim/medium/ex2_1_7.bch
+benchs/optim/medium/himmel16.bch
+benchs/optim/hard/ex8_5_1bis.bch
+benchs/optim/medium/ex7_3_5bis.bch
+benchs/optim/medium/ex2_1_9.bch
+benchs/optim/medium/ex2_1_9fact.bch
+benchs/optim/medium/schwefel5-abs.bch
+benchs/optim/medium/schwefel5.bch
+benchs/optim/medium/ex6_2_12.bch
+benchs/optim/medium/ex8_5_2_1.bch
+benchs/optim/medium/ex6_1_3bis.bch
+benchs/optim/medium/ex14_2_7.bch
+benchs/optim/medium/ex6_2_9.bch
+benchs/optim/medium/ex6_2_11.bch
+benchs/optim/medium/ex6_2_8.bch
+benchs/optim/medium/ex6_2_6.bch
+benchs/optim/medium/ex2_1_8.bch
+benchs/optim/medium/bearing.bch
+benchs/optim/medium/ex6_2_14.bch

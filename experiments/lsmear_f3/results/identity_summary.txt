@@ -1,0 +1,3 @@
+I1 base vs f3_run (V2 off) compared=57 identical=57 different=0 skipped_timeout=0 unmatched=0
+I2 base vs f3_run (V2 off, --log --dual-log) compared=57 identical=57 different=0 skipped_timeout=0 unmatched=0
+I2-log: E1 + dual logs (decompressed) identical to lsmear_f2/data/f2a/A: 228/228 (57 E1, 171 dual)

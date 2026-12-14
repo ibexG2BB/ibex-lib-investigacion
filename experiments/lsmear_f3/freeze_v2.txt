@@ -1,0 +1,16 @@
+# F3 freeze (PREREG_F3.md section 4): code state used for ALL timed pilot runs. Written BEFORE the timing block.
+utc=2026-12-14T01:01:07Z
+branch=exp/lsmear-f3 head=857f85583747da02e965564616cfc852aad7307c (uncommitted working tree on top)
+diff_857f855_src_lp_lib_wrapper_sha256=eab8e3a1c35ad873faab9e6bbee682dfd863bf9cd4b8fa488e74f16bdc8ad35a
+# harness:
+1312fe34b5e87b1ec7d7fe070ed27a8b553fb945c79241c7ab07050e2a29546d  experiments/lsmear_f3/f3_run.cpp
+27b49e3f3279fda1f2e09dece3775972ce01c3a6c7164372285c1bb032276f83  experiments/lsmear_f3/Makefile
+c1526254867e5908dbace1dccaff3384767678277e219f7146f41417e57e6363  experiments/lsmear_f3/run_timing.sh
+8b4a639039bb0d5ef24aeefcfd18a24752061fd0b5e0af3e4a47d216c96d9167  experiments/lsmear_f3/run_f3.sh
+b1cd0e125b43281add64ea6e49a58311b6e5c308d38a08aecb4f51edd2e5e5b2  experiments/lsmear_f3/instances_H.txt
+78bc97611433a33b8e4ab89ca0ffea81d29346befd1816255796e89373749761  experiments/lsmear_f3/instances_L.txt
+c4ddb06f83b840e1ce8d30ce836f910cbfee456dc2c81419117a903f391ed898  experiments/lsmear_f3/instances_D.txt
+b00f23301135a1b198576ef0157f19230091b362005de8241e874bb65a9e1757  experiments/lsmear_f3/PREREG_F3.md
+# binary (built 2026-12-14 00:54:02 UTC from this tree, Release, LP_LIB=soplex):
+9326f7440749d6ac6953583f6a2843bd0cea6ab68d52701bf4aa39979731da9d  bin_f3/f3_run
+# verification before the freeze: results/identity_summary.txt (I1, I2), results/verify_v2.txt (V-a, V-b)

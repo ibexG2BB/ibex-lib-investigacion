@@ -1,0 +1,18 @@
+[NOT pre-registered; added after seeing the pilot results] why V2 falls back so often in bearing
+
+V2 (verification runs): LP-optimal decisions 6958; no winner 5313 (76.4 %)
+   of which: only candidate is y (k==1 -> fallback rule) 4941, no candidate at all (k==0) 372
+   winner is y: 915 (13.2 %); eligible variables per decision (mean) 14.00, of which linear-only (mean) 2.34
+
+V1 (F2a runs): LP-optimal decisions 2109; no winner 250 (11.9 %)
+   of which: only candidate is y (k==1 -> fallback rule) 170, no candidate at all (k==0) 80
+   winner is y: 932 (44.2 %); eligible variables per decision (mean) 14.00, of which linear-only (mean) 2.20
+
+V1 runs (F2a): V1 chose y in 932 decisions; in 264 of them V2 would have had y as its only candidate (no winner -> SSR)
+
+[NOT pre-registered] size of the x scores in the V2 no-winner decisions of bearing (sampled .var rows of the V2 verification runs)
+sampled decisions: 967; with no V2 winner: 546
+  no-winner decisions: max V2 over x: median 2.38e-13, q90 2.1e-11, max 8.97e-11; exactly 0 in 0.0 %; max V1 over x: median 3.32e-08, q90 1.4e-07, max 7.95e-06; max width of an eligible x: median 0.000317, q90 0.00215, max 0.00513
+  decisions with a V2 winner: max V2 over x: median 3.49, q90 40.2, max 290; max width: median 414, q90 959, max 999
+  bearing: log-log slope of score vs width (eligible x, sampled): V2 1.84, V1 1.67 (n=12342)
+  ex2_1_8: log-log slope of score vs width (eligible x, sampled): V2 2.08, V1 1.26 (n=8280)

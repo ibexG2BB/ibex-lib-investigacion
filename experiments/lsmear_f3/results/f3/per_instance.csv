@@ -1,0 +1,10 @@
+block,inst,v1_solved,v2_solved,R_cells,R_time,cls,all3_both,worse_all3,v2_timeout_where_v1_solved,v1_timeout_where_v2_solved,identical_all
+H,medium/ex2_1_7,3,3,0.7500611866345342,0.8446882229181317,win,True,False,0,0,False
+H,medium/ex2_1_8,3,3,0.2896589709103211,0.3720949055065758,win,True,False,0,0,False
+H,medium/ex2_1_9,3,3,0.6675002867324346,0.7802312828708392,win,True,False,0,0,False
+H,medium/bearing,3,3,3.0111199829440722,2.135802190242198,loss,True,True,0,0,False
+H,medium/himmel16,3,3,0.6688938846101895,0.7030658865578044,win,True,False,0,0,False
+L,hard/ex8_5_1bis,3,3,0.989826880780112,1.011828996044097,tie,True,False,0,0,False
+L,medium/ex6_2_12,3,3,1.0,0.9914174277813845,tie,True,False,0,0,True
+D,easy/ex7_2_3,0,3,,,win,False,False,0,3,False
+D,hard/sambal,0,0,,,tie_unresolved,False,False,0,0,False

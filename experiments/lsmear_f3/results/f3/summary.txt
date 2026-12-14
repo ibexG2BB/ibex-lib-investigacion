@@ -1,0 +1,92 @@
+################ F3 pilot: LSmear V2 (canonical) vs V1 (original); C1 off in both
+runs: 54; status V1: {'SUCCESS': 21, 'TIME_OUT': 6}; V2: {'SUCCESS': 24, 'TIME_OUT': 3}; V2 reduced-cost read failures: 0
+
+-- block H, per seed
+           inst  seed v1_status v2_status  v1_cells  v2_cells  r_cells  v1_time  v2_time  r_time  r_time_per_cell  v1_lp_share  v2_lp_share  identical
+ medium/ex2_1_7     1   SUCCESS   SUCCESS      2460      1974   0.8024    6.654    5.855    0.88            1.097            1            1      False
+ medium/ex2_1_7     2   SUCCESS   SUCCESS      2400      1770   0.7375     6.32    5.296  0.8379            1.136            1            1      False
+ medium/ex2_1_7     3   SUCCESS   SUCCESS      2530      1804    0.713     6.63    5.419  0.8173            1.146            1            1      False
+ medium/ex2_1_8     1   SUCCESS   SUCCESS      1850       512   0.2768    6.449    2.259  0.3503            1.266            1            1      False
+ medium/ex2_1_8     2   SUCCESS   SUCCESS      1612       456   0.2829    5.787    2.207  0.3814            1.348            1            1      False
+ medium/ex2_1_8     3   SUCCESS   SUCCESS      1630       506   0.3104    5.759    2.221  0.3856            1.242            1            1      False
+ medium/ex2_1_9     1   SUCCESS   SUCCESS      5010      3366   0.6719    3.958    3.116  0.7874            1.172            1            1      False
+ medium/ex2_1_9     2   SUCCESS   SUCCESS      5192      3438   0.6622    4.336    3.298  0.7606            1.149            1            1      False
+ medium/ex2_1_9     3   SUCCESS   SUCCESS      5068      3388   0.6685     4.18    3.315  0.7931            1.186            1            1      False
+ medium/bearing     1   SUCCESS   SUCCESS      1870      5782    3.092    5.556    12.36   2.224           0.7192       0.6503       0.1857      False
+ medium/bearing     2   SUCCESS   SUCCESS      1870      5782    3.092    5.474    12.18   2.225           0.7197       0.6503       0.1857      False
+ medium/bearing     3   SUCCESS   SUCCESS      1968      5620    2.856    5.686    11.19   1.969           0.6894       0.6535       0.2032      False
+medium/himmel16     1   SUCCESS   SUCCESS      2782      1882   0.6765     6.78    5.331  0.7862            1.162            1       0.9989      False
+medium/himmel16     2   SUCCESS   SUCCESS      4330      2880   0.6651    10.66    7.092  0.6654                1       0.9991            1      False
+medium/himmel16     3   SUCCESS   SUCCESS      4330      2880   0.6651    10.55    7.009  0.6643           0.9988       0.9991            1      False
+
+-- block L, per seed
+           inst  seed v1_status v2_status  v1_cells  v2_cells  r_cells  v1_time  v2_time  r_time  r_time_per_cell  v1_lp_share  v2_lp_share  identical
+hard/ex8_5_1bis     1   SUCCESS   SUCCESS      3782      3782        1    3.359    3.444   1.025            1.025       0.9863       0.9863       True
+hard/ex8_5_1bis     2   SUCCESS   SUCCESS      3906      3788   0.9698    3.626    3.625  0.9998            1.031       0.9903         0.99      False
+hard/ex8_5_1bis     3   SUCCESS   SUCCESS      3934      3934        1    3.542    3.579    1.01             1.01       0.9873       0.9873       True
+medium/ex6_2_12     1   SUCCESS   SUCCESS      7840      7840        1    3.085    3.042  0.9859           0.9859       0.9439       0.9439       True
+medium/ex6_2_12     2   SUCCESS   SUCCESS      7834      7834        1    3.147    3.039  0.9658           0.9658       0.9426       0.9426       True
+medium/ex6_2_12     3   SUCCESS   SUCCESS      7834      7834        1      3.1    3.172   1.023            1.023       0.9426       0.9426       True
+
+-- block D, per seed
+        inst  seed v1_status v2_status  v1_cells  v2_cells  r_cells  v1_time  v2_time  r_time  r_time_per_cell  v1_lp_share  v2_lp_share  identical
+easy/ex7_2_3     1  TIME_OUT   SUCCESS    242994     31834      NaN       60    10.46     NaN            1.331       0.1284       0.2161      False
+easy/ex7_2_3     2  TIME_OUT   SUCCESS    252740     31834      NaN       60    9.875     NaN            1.307       0.1296       0.2161      False
+easy/ex7_2_3     3  TIME_OUT   SUCCESS    224416     22102      NaN       60     7.11     NaN            1.203       0.2381       0.2229      False
+ hard/sambal     1  TIME_OUT  TIME_OUT     24946     24258      NaN    59.99       60     NaN            1.028       0.9974       0.9973      False
+ hard/sambal     2  TIME_OUT  TIME_OUT     24828     24260      NaN       60       60     NaN            1.023       0.9973       0.9973      False
+ hard/sambal     3  TIME_OUT  TIME_OUT     24662     25582      NaN       60       60     NaN           0.9641       0.9973       0.9974      False
+
+-- per instance (R = geometric mean over the seeds where both terminated)
+block            inst  v1_solved  v2_solved  R_cells  R_time            cls  all3_both  worse_all3  v2_timeout_where_v1_solved  v1_timeout_where_v2_solved  identical_all
+    H  medium/ex2_1_7          3          3   0.7501  0.8447            win       True       False                           0                           0          False
+    H  medium/ex2_1_8          3          3   0.2897  0.3721            win       True       False                           0                           0          False
+    H  medium/ex2_1_9          3          3   0.6675  0.7802            win       True       False                           0                           0          False
+    H  medium/bearing          3          3   3.0111  2.1358           loss       True        True                           0                           0          False
+    H medium/himmel16          3          3   0.6689  0.7031            win       True       False                           0                           0          False
+    L hard/ex8_5_1bis          3          3   0.9898  1.0118            tie       True       False                           0                           0          False
+    L medium/ex6_2_12          3          3   1.0000  0.9914            tie       True       False                           0                           0           True
+    D    easy/ex7_2_3          0          3      NaN     NaN            win      False       False                           0                           3          False
+    D     hard/sambal          0          0      NaN     NaN tie_unresolved      False       False                           0                           0          False
+
+################ PRE-REGISTERED CRITERIA (PREREG_F3.md section 7)
+C1  GM_cells(H) = 0.7818 over 5/5 instances with 3/3 seeds terminated in both  -> True
+C2  per-seed GM of r_s over H: s1=0.7922, s2=0.7775, s3=0.7758  (all <= 1.00 and >= 2 of 3 <= 0.95) -> True
+C3  GM_cells(bearing, himmel16) = 1.4192 (n=2)  -> False
+C4  V2 wins 4/5 H instances (>= 3); >1.5x worse in all 3 seeds (H, L): ['medium/bearing']; V2 TIME_OUT where V1 solved (H, L): 0  -> False
+C5  GM_time(H) = 0.8189  -> True
+C6  GM_cells(L) = 0.9949 (n=2) <= 1.05; D instances with lower V2 LB at the time limit in all 3 seeds: []  -> True
+
+-> pre-registered verdict: INCONCLUSIVE
+   (a high frequency of variable changes is NOT used as evidence of improvement)
+
+################ planned descriptive analyses
+H: time per cell V2/V1 (GM over seeds and instances): 1.0474; sign of r_s per instance: ex2_1_7: ---; ex2_1_8: ---; ex2_1_9: ---; bearing: +++; himmel16: ---
+L: time per cell V2/V1 (GM over seeds and instances): 1.0067; sign of r_s per instance: ex8_5_1bis: =-=; ex6_2_12: ===
+L control ex6_2_12: identical trees in 3/3 seeds; time ratio (pure overhead of reading r) GM 0.9914, per seed 0.986, 0.966, 1.023
+D easy/ex7_2_3: s1 V1 TIME_OUT cells 242994 LB 4851.2616 UB 7267.8025 gap 2417 ; V2 SUCCESS cells 31834 t 10.46 LB 7046.3308 UB 7053.3771 gap 7.046 | s2 V1 TIME_OUT cells 252740 LB 4851.2616 UB 7267.8025 gap 2417 ; V2 SUCCESS cells 31834 t 9.88 LB 7046.3308 UB 7053.3771 gap 7.046 | s3 V1 TIME_OUT cells 224416 LB 6497.2122 UB 7110.3166 gap 613.1 ; V2 SUCCESS cells 22102 t 7.11 LB 7045.2499 UB 7052.2951 gap 7.045
+D hard/sambal: s1 V1 TIME_OUT cells 24946 LB 3.0144804 UB 4.0509442 gap 1.036 ; V2 TIME_OUT cells 24258 t 60.00 LB 3.0156995 UB 4.1093792 gap 1.094 | s2 V1 TIME_OUT cells 24828 LB 3.0073789 UB 4.0509442 gap 1.044 ; V2 TIME_OUT cells 24260 t 60.00 LB 3.0156995 UB 4.1093792 gap 1.094 | s3 V1 TIME_OUT cells 24662 LB 3.0502021 UB 4.1187597 gap 1.069 ; V2 TIME_OUT cells 25582 t 60.00 LB 3.0856909 UB 4.0740407 gap 0.9883
+
+V-c: terminated V2 runs, cells of the logged verification run == timed run: 24/24 (time-limited runs excluded: 3)
+
+-- mechanism (descriptive; E1 logs: V1 = F2a runs, V2 = verification runs; B runs are 60 s partial searches)
+                    bisections  lp_path_pct  no_lvar_ssr_pct  lp_fail_ssr_pct  y_chosen_pct  mean_depth
+inst       variant                                                                                     
+bearing    V1           951.33        65.13             8.80            26.07         32.63       28.32
+           V2          2864.00        19.16            61.82            19.02         10.66       47.23
+ex2_1_7    V1          1231.67       100.00             0.00             0.00          8.03       19.76
+           V2           924.67       100.00             0.00             0.00         14.52       12.07
+ex2_1_8    V1           848.67       100.00             0.00             0.00          7.90       19.65
+           V2           245.67       100.00             0.00             0.00         16.47        9.64
+ex2_1_9    V1          2545.00       100.00             0.00             0.00          2.93       29.22
+           V2          1698.67       100.00             0.00             0.00         10.34       24.78
+ex6_2_12   V1          3918.00        94.30             0.00             5.70          6.13       13.99
+           V2          3918.00        94.30             0.00             5.70          6.13       13.99
+ex7_2_3    V1         90731.33        15.69             0.83            83.48          0.11       65.40
+           V2         14295.00        21.83             0.00            78.17          1.68       22.59
+ex8_5_1bis V1          1937.00        98.79             0.00             1.21         22.03       19.93
+           V2          1917.33        98.78             0.00             1.22         22.30       19.96
+himmel16   V1          1907.00        99.94             0.00             0.06          8.80       14.47
+           V2          1273.67        99.96             0.00             0.04         10.16       13.21
+sambal     V1          9263.00        99.65             0.00             0.35         21.23       68.66
+           V2         11783.00        99.72             0.00             0.28         20.16       64.65

@@ -1,0 +1,3 @@
+# F3 pilot, stratum L (few / no V2 winner changes in F2a), A protocol (300 s).
+benchs/optim/hard/ex8_5_1bis.bch
+benchs/optim/medium/ex6_2_12.bch

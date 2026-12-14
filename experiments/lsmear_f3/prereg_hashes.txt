@@ -1,0 +1,3 @@
+# SHA-256 del prerregistro F3, calculado al escribirlo (antes de implementar V2 y de correr)
+# fecha UTC: 2026-12-14T00:49:51Z   rama: exp/lsmear-f3   HEAD: 857f85583747da02e965564616cfc852aad7307c
+b00f23301135a1b198576ef0157f19230091b362005de8241e874bb65a9e1757  PREREG_F3.md

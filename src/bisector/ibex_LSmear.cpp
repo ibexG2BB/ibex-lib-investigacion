@@ -147,6 +147,14 @@ int LSmear::var_to_bisect(IntervalMatrix& J, const IntervalVector& box) const {
 	}
 
 
+	// (Experimental, F3) variant V2: reduced costs of the LP already solved (no extra LP).
+	// If they cannot be read, the decision is treated like a non-optimal LP (SSR fallback).
+	Vector rc(canonical_v2 ? sys.nb_var : 1);
+	if (canonical_v2 && stat == LPSolver::Status::Optimal && !mylinearsolver->not_proved_reduced_costs(rc)) {
+		stat = LPSolver::Status::Unknown;
+		nb_v2_rc_fail++;
+	}
+
 	if (blog) blog->set_lp_status((int) stat); // passive recording (experimental)
 
 	if (stat == LPSolver::Status::Optimal) {
@@ -162,7 +170,10 @@ int LSmear::var_to_bisect(IntervalMatrix& J, const IntervalVector& box) const {
 			Interval lsmear=Interval(0.0);
 			if ((!too_small(box,j)) && (box[j].mag() <1 ||  box[j].diam()/ box[j].mag() >= prec(j))){
 				if (dlog) elig[j]=1;
-				lsmear=dual_solution[j];
+				if (canonical_v2) // (F3) V2: full bound multiplier pi_row_j + r_j (same operations as LSmearDualLog)
+					lsmear=Interval(dual_solution[j]) + rc[j];
+				else
+					lsmear=dual_solution[j];
 
 				for (int i=0; i<sys.f_ctrs.image_dim(); i++){
 				  lsmear += dual_solution[sys.nb_var+i] * J[i][j];

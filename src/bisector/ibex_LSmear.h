@@ -112,6 +112,18 @@ public :
 	 */
 	void set_keep_goal_row(bool keep);
 
+	/**
+	 * \brief (Experimental, F3) Variant V2 ("canonical" LSmear): the score of each variable
+	 * uses the full multiplier of its bound, mu_j = pi_row_j + r_j (dual of the bound row
+	 * plus reduced cost of the column), instead of the bound-row dual pi_row_j alone.
+	 *
+	 * The LP has every bound twice (bound row and column bound) and the split of mu_j
+	 * between both copies is arbitrary (experiments/lsmear_f2, F2a). Default: false
+	 * (original LSmear). No extra LP is solved: the reduced costs of the LP already
+	 * solved are read. Not meant to be combined with C1 (set_keep_goal_row).
+	 */
+	void set_canonical_v2(bool v2);
+
 	/*---- (Experimental, F2) passive counters: incremented only, never used to decide ----*/
 	/** Calls to var_to_bisect. */
 	mutable long nb_var_to_bisect = 0;
@@ -123,10 +135,14 @@ public :
 	mutable long nb_lp_decisions = 0;
 	/** Calls to getdual where the goal row was kept only because of C1 (0 when C1 is off). */
 	mutable long nb_goal_row_kept_c1 = 0;
+	/** (F3) Decisions where V2 could not read the reduced costs and the SSR fallback was used (0 when V2 is off). */
+	mutable long nb_v2_rc_fail = 0;
 
 protected:
 	/** (Experimental, F2b) variant C1, false by default. */
 	bool keep_goal_row = false;
+	/** (Experimental, F3) variant V2, false by default. */
+	bool canonical_v2 = false;
 	/** (Experimental, F2a) passive recorder, NULL by default. */
 	LSmearDualLog* dlog = NULL;
 	/** (Experimental, F2a) number of LP rows of each constraint in the last getdual (filled only if dlog). */
@@ -142,6 +158,10 @@ inline void LSmear::set_dual_log(LSmearDualLog* log) {
 
 inline void LSmear::set_keep_goal_row(bool keep) {
 	keep_goal_row = keep;
+}
+
+inline void LSmear::set_canonical_v2(bool v2) {
+	canonical_v2 = v2;
 }
 
 inline LSmear::LSmear(ExtendedSystem& sys,  double prec, double ratio, lsmear_mode lsmode) : SmearSumRelative(sys,prec,ratio),

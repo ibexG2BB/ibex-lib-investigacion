@@ -1,0 +1,75 @@
+instancia	ruta	grupo	familia	familia_dev	contacto_V1_previo	estado	celdas	tiempo_s	LP	uplo	loup	clase	decision	motivo	sha256_12
+ex5_2_4	benchs/optim/easy/ex5_2_4.bch	ex5_2_4	ex5_2	no	sí	SUCCESS	50	0.054883	1.000	-450.45046935885869	-450.00001888949987	E (seleccionada en el diseño)	E		a57554ffd5f9
+ex2_1_10	benchs/optim/easy/ex2_1_10.bch	ex2_1_10	ex2_1	sí	sí	SUCCESS	52	0.241356	1.000	49268.749210857103	49318.017960067955	E (seleccionada en el diseño)	E		84d761bae68b
+ex5_3_2	benchs/optim/medium/ex5_3_2.bch	ex5_3_2	ex5_3	no	sí	SUCCESS	54	0.345622	1.000	1.8641594508499942	1.8641594575944034	E (seleccionada en el diseño)	E		af032efbc6f7
+alkyl	benchs/optim/medium/alkyl.bch	alkyl	alkyl	no	sí	SUCCESS	54	0.130705	1.000	-1.7650549973490683	-1.7649670196605722	E (seleccionada en el diseño)	E		cd214acb035e
+haverly	benchs/optim/medium/haverly.bch	ex5_2_2_case1	ex5_2	no	sí	SUCCESS	74	0.132808	1.000	-400.40040086119279	-400.00000046033164	E (seleccionada en el diseño)	E		6fcf65fcd69b
+hs071	benchs/optim/easy/hs071.bch	hs071	hs071	no	sí	SUCCESS	118	0.053829	1.000	17.001947935339395	17.01894988327473	E (seleccionada en el diseño)	E		e254a9c5558c
+ex2_1_3	benchs/optim/easy/ex2_1_3.bch	ex2_1_3	ex2_1	sí	sí	SUCCESS	122	0.101097	0.836	-15.015015013013009	-14.999999997999998	E (seleccionada en el diseño)	E		c191910d1bbe
+ex6_1_4	benchs/optim/medium/ex6_1_4.bch	ex6_1_4	ex6_1	sí	sí	SUCCESS	156	0.149650	1.000	-0.29467994726313007	-0.294385267315867	E (seleccionada en el diseño)	E		3b6e9f570232
+launch	benchs/optim/medium/launch.bch	launch	launch	no	sí	SUCCESS	174	1.811525	0.954	2255.5420420482483	2257.797584090296	E (seleccionada en el diseño)	E		d6b4e6bb3e51
+ex8_5_3	benchs/optim/easy/ex8_5_3.bch	ex8_5_3	ex8_5	sí	sí	SUCCESS	200	0.174355	0.967	-0.0041395815408333284	-0.0041354419592924962	E (seleccionada en el diseño)	E		f6326abab9a6
+ex8_1_7	benchs/optim/easy/ex8_1_7.bch	ex8_1_7	ex8_1	no	sí	SUCCESS	378	0.246256	0.963	0.02928677741887267	0.029316064196291538	E (seleccionada en el diseño)	E		249bab982e97
+ex8_5_5	benchs/optim/easy/ex8_5_5.bch	ex8_5_5	ex8_5	sí	sí	SUCCESS	460	0.423717	0.986	-0.010762703040784298	-0.010751940337743515	E (seleccionada en el diseño)	E		d78ebb67c5f8
+ship-1	benchs/optim/easy/ship-1.bch	ship	ship	no	sí	SUCCESS	590	0.382985	1.000	-0	4.9209454838351813e-08	E (seleccionada en el diseño)	E		fc0778b2967e
+ex8_5_4	benchs/optim/easy/ex8_5_4.bch	ex8_5_4	ex8_5	sí	sí	SUCCESS	616	0.479453	0.997	-0.00042561705787897221	-0.00042519144082109328	E (seleccionada en el diseño)	E		c5226d232773
+ex2_1_6	benchs/optim/easy/ex2_1_6.bch	ex2_1_6	ex2_1	sí	sí	SUCCESS	640	0.664784	0.875	-39.039039039039032	-39	E (seleccionada en el diseño)	E		bc408b920ca8
+dualc1	benchs/optim/others/dualc1.bch	dualc1	dualc1	no	sí	SUCCESS	994	6.848946	1.000	6149.7726479856329	6155.9224206336176	E (seleccionada en el diseño)	E		6948e589a290
+prolog	benchs/optim/unsolved/prolog.bch	prolog	prolog	no	no	TIME_OUT	11204	59.991966	1.000	-293605.66491725388	2.2544554667547346e-06	D2	D2		03f295ca2213
+immun	benchs/optim/unsolved/immun.bch	immun	immun	no	no	SUCCESS	392	0.880335	0.383	0	0	out	fuera	SUCCESS, LP 0.38 < 0.5	0512c1670667
+ex8_1_3	benchs/optim/unsolved/ex8_1_3.bch	ex8_1_3	ex8_1	no	no	TIME_OUT	222292	59.999684	0.000	-5993642590838.1484	600	out	fuera	TIME_OUT, LP 0.00 < 0.5	059e24a66ab4
+ex6_1_1	benchs/optim/blowup/ex6_1_1.bch	ex6_1_1	ex6_1	sí	no	SUCCESS	6524	10.176715	1.000	-0.020217935097232648	-0.02019771716213542	E+	E (adición)		0956b5ec2754
+ex6_2_13	benchs/optim/blowup/ex6_2_13.bch	ex6_2_13	ex6_2	sí	no	TIME_OUT	82180	59.999324	1.000	-0.40527667457808697	-0.2162094723117548	D2	D2		0a3f8f6f3853
+chenery-1	benchs/optim/unsolved/chenery-1.bch	chenery	chenery	no	no	TIME_OUT	4692	59.998930	0.472	-1273.6124709942823	inf	out	fuera	TIME_OUT, LP 0.47 < 0.5	0b14eff1b6b2
+ex7_2_4	benchs/optim/blowup/ex7_2_4.bch	ex7_2_4	ex7_2	sí	no	SUCCESS	2320	2.736128	1.000	3.914618334227209	3.9185329525614359	E+	E (adición)		11fdc6476ec8
+abel	benchs/optim/unsolved/abel.bch	abel	abel	no	no	TIME_OUT	18496	59.998067	1.000	-2737287.2570211789	232160.73958775087	D2	D2		16112149fb71
+ex14_1_7	benchs/optim/unsolved/ex14_1_7.bch	ex14_1_7	ex14_1	no	no	SUCCESS	15934	43.503696	0.000	-7.6269370233271283e-10	6.0351524595967516e-08	out	fuera	SUCCESS, LP 0.00 < 0.5	1665d28f7621
+ex7_2_9	benchs/optim/unsolved/ex7_2_9.bch	ex7_2_9	ex7_2	sí	no	SUCCESS	7264	6.280590	0.639	1.143012991457268	1.1441560044487249	E+	E (adición)		1d813f0c4816
+ex6_2_5	benchs/optim/unsolved/ex6_2_5.bch	ex6_2_5	ex6_2	sí	no	TIME_OUT	55434	59.999634	1.000	-16583.16907062101	-70.518550518547385	D2	fuera	familia ex6_2 ya representada en D2	2a669aaf0763
+ex8_6_2	benchs/optim/unsolved/ex8_6_2.bch	ex8_6_2	ex8_6	no	no	TIME_OUT	34484	59.998811	0.000	-45	-24.66844721168831	out	fuera	TIME_OUT, LP 0.00 < 0.5	2d7d17c715de
+ex8_2_4	benchs/optim/unsolved/ex8_2_4.bch	ex8_2_4	ex8_2	no	no	SUCCESS	2926	2.274194	0.000	-1399372035.1839962	-1397972663.1488125	out	fuera	SUCCESS, LP 0.00 < 0.5	2e8f708af57f
+ex8_4_1	benchs/optim/unsolved/ex8_4_1.bch	ex8_4_1	ex8_4	sí	no	TIME_OUT	17946	59.997316	1.000	0.074006458351462968	0.66670313977723473	D2	D2		3032fbfda7b4
+ex7_2_8	benchs/optim/blowup/ex7_2_8.bch	ex7_2_8	ex7_2	sí	no	SUCCESS	1576	1.765904	1.000	-6.0875726380787744	-6.0814850654406962	E+	E (adición)		32a1a6756b0a
+linear	benchs/optim/unsolved/linear.bch	linear	linear	no	no	SUCCESS	322	2.543907	1.000	88.978778518370675	89.067757296889028	E+	E (adición)		36589761a7c6
+pollut	benchs/optim/unsolved/pollut.bch	pollut	pollut	no	no	TIME_OUT	9180	59.991557	1.000	-5777771.336559805	-5353167.0906362244	D2	D2		3c9cbc62b15f
+least	benchs/optim/unsolved/least.bch	least	least	no	no	TIME_OUT	167292	59.999189	0.000	0	14984.400915283494	out	fuera	TIME_OUT, LP 0.00 < 0.5	3e72cae46319
+water1	benchs/optim/unsolved/water1.bch	water	water	no	no	TIME_OUT	6150	59.987334	0.000	628.32872626333211	inf	out	fuera	TIME_OUT, LP 0.00 < 0.5	3ecbe4f72b24
+qp1-1	benchs/optim/unsolved/qp1-1.bch	qp1	qp	no	no	TIME_OUT	1128	59.958364	1.000	-6.6052640088684224	0.040550851007941459	D2	fuera	mismo grupo (qp1) que qp1, que lo representa	42830e5c5bf4
+abelbis	benchs/optim/unsolved/abelbis.bch	abel	abel	no	no	TIME_OUT	25032	59.997516	0.000	-20251234522927224	396587174540714.94	out	fuera	TIME_OUT, LP 0.00 < 0.5	465fc116743f
+ramsey	benchs/optim/blowup/ramsey.bch	ramsey	ramsey	no	no	SUCCESS	112	1.068287	1.000	-2.4877868686026083	-2.487222407696942	E+	E (adición)		4b414c5accd8
+harker	benchs/optim/unsolved/harker.bch	harker	harker	no	no	TIME_OUT	23368	59.999884	1.000	-2629.3590191987555	-918.09198335024962	D2	D2		4c944c6b1da6
+qp2	benchs/optim/unsolved/qp2.bch	qp2	qp	no	no	TIME_OUT	2214	59.962195	1.000	-5.3858004251658861	0.041671864409582892	D2	D2		4d3677a79454
+abelbis-1	benchs/optim/unsolved/abelbis-1.bch	abel	abel	no	no	TIME_OUT	5198	59.992500	1.000	-114865.87815706792	333.69276008954654	D2	fuera	mismo grupo (abel) que abel, que lo representa	542bb876cdb5
+water-abs	benchs/optim/unsolved/water-abs.bch	water	water	no	no	TIME_OUT	5112	59.977952	0.846	374.61834998503423	2387.6371408347273	D2	D2		5581203ffddf
+ex8_4_8	benchs/optim/unsolved/ex8_4_8.bch	ex8_4_8	ex8_4	sí	no	TIME_OUT	4426	59.988228	0.949	1.563888345608068e-24	inf	D2	fuera	familia ex8_4 ya representada en D2	6502d0e6a12e
+ex8_4_6bis	benchs/optim/blowup/ex8_4_6bis.bch	ex8_4_6	ex8_4	sí	no	TIME_OUT	82792	59.999221	0.201	-0	0.47713373220524108	out	fuera	TIME_OUT, LP 0.20 < 0.5	6a77d6b99dd0
+ex6_2_7	benchs/optim/unsolved/ex6_2_7.bch	ex6_2_7	ex6_2	sí	no	TIME_OUT	47124	59.997925	1.000	-150.90240108835675	-0.15668383648223649	D2	fuera	familia ex6_2 ya representada en D2	7957a98eefa9
+meanvar	benchs/optim/blowup/meanvar.bch	meanvar	meanvar	no	no	SUCCESS	934	0.962755	1.000	5.2383176022877712	5.2435559198900581	E+	E (adición)		7bc4d8b238da
+ex8_4_2bis	benchs/optim/unsolved/ex8_4_2bis.bch	ex8_4_2	ex8_4	sí	no	TIME_OUT	45910	59.999480	0.436	0	0.53959439276566235	out	fuera	TIME_OUT, LP 0.44 < 0.5	7d5759ef3c94
+ex8_4_1bis	benchs/optim/unsolved/ex8_4_1bis.bch	ex8_4_1	ex8_4	sí	no	TIME_OUT	70340	59.999555	0.013	0.2589351396438186	0.64482302469490261	out	fuera	TIME_OUT, LP 0.01 < 0.5	823f2372a477
+ex5_3_3	benchs/optim/unsolved/ex5_3_3.bch	ex5_3_3	ex5_3	no	no	TIME_OUT	3102	59.994022	0.003	2.1652315459201175	inf	out	fuera	TIME_OUT, LP 0.00 < 0.5	8efebfeab144
+abelter-1	benchs/optim/unsolved/abelter-1.bch	abel	abel	no	no	TIME_OUT	15680	59.999401	1.000	57.860535188713741	250.94096477086896	D2	fuera	mismo grupo (abel) que abel, que lo representa	947dbf7d93c8
+ex8_4_5-1	benchs/optim/others/ex8_4_5-1.bch	ex8_4_5	ex8_4	sí	sí	TIME_OUT	12580	59.997536	0.991	0.00030194765713431138	0.00030765348978977002	D2	fuera	mismo grupo (ex8_4_5) que ex8_4_5, que lo representa	9af843517bd1
+ex5_4_4	benchs/optim/unsolved/ex5_4_4.bch	ex5_4_4	ex5_4	no	no	SUCCESS	6774	53.835237	0.400	10068.324843284993	10078.393168128276	out	fuera	SUCCESS, LP 0.40 < 0.5	9f9673b0e56e
+chakra-1	benchs/optim/unsolved/chakra-1.bch	chakra	chakra	no	no	TIME_OUT	2922	59.997363	0.945	-213.45069170298032	inf	D2	fuera	mismo grupo (chakra) que chakra, que lo representa	a48f217f76d6
+chenery	benchs/optim/unsolved/chenery.bch	chenery	chenery	no	no	TIME_OUT	6100	59.998137	0.375	-1310.9443214127641	inf	out	fuera	TIME_OUT, LP 0.38 < 0.5	a58ea548154a
+ex8_4_6	benchs/optim/blowup/ex8_4_6.bch	ex8_4_6	ex8_4	sí	no	TIME_OUT	26798	59.999965	0.679	-0	0.28216080534134081	D2	fuera	familia ex8_4 ya representada en D2	acf51063da15
+ex8_4_5bis	benchs/optim/others/ex8_4_5bis.bch	ex8_4_5	ex8_4	sí	sí	SUCCESS	92434	37.290025	0.000	0.00030718699461205877	0.00030749418160667079	out	fuera	SUCCESS, LP 0.00 < 0.5	b13ff2c79da5
+ex8_5_6	benchs/optim/blowup/ex8_5_6.bch	ex8_5_6	ex8_5	sí	no	SUCCESS	5352	5.184803	0.981	-0.0011683621114483848	-0.0011671937493369366	E+	fuera	familia ex8_5 ya tiene 3 en E	bcbd168703a1
+water	benchs/optim/unsolved/water.bch	water	water	no	no	TIME_OUT	6404	59.946646	0.000	625.54129741891689	inf	out	fuera	TIME_OUT, LP 0.00 < 0.5	bd1bf8ec658e
+water1-abs	benchs/optim/unsolved/water1-abs.bch	water	water	no	no	TIME_OUT	5212	59.994467	0.792	145.2988483021523	inf	D2	fuera	mismo grupo (water) que water-abs, que lo representa	c0c2d6aa0066
+ex8_2_1	benchs/optim/blowup/ex8_2_1.bch	ex8_2_1	ex8_2	no	no	SUCCESS	12	0.139215	1.000	-980.08115669480412	-979.10107553810939	out	fuera	SUCCESS con 12 < 50 celdas	c5c3578f06b0
+polygon25	benchs/optim/others/polygon25.bch	polygon25	polygon25	no	sí	TIME_OUT	1824	59.027006	0.999	-7.90625	inf	D2	fuera	D2 completo (8)	c78cd4a503a9
+ex5_2_5	benchs/optim/unsolved/ex5_2_5.bch	ex5_2_5	ex5_2	no	no	TIME_OUT	13074	59.998974	0.999	-14040.624953593751	-3214.1976079487653	D2	fuera	D2 completo (8)	cbf7d7337af4
+hydro	benchs/optim/blowup/hydro.bch	hydro	hydro	no	no	SUCCESS	454	3.784044	1.000	4366465.9052257138	4370832.3711309387	E+	E (adición)		d03758c2bdaf
+srcpm-1	benchs/optim/unsolved/srcpm-1.bch	srcpm	srcpm	no	no	SUCCESS	364	3.184348	1.000	2108.0986892416182	2110.2067879308593	E+	fuera	mismo grupo (srcpm) que srcpm, que lo representa	d3be7577bb2e
+ex8_4_6ter	benchs/optim/blowup/ex8_4_6ter.bch	ex8_4_6	ex8_4	sí	no	TIME_OUT	13626	59.984017	0.557	1.333144928502398e-05	0.0014381905859970177	D2	fuera	mismo grupo (ex8_4_6) que ex8_4_6, que lo representa	d4bf5d5acbf5
+hhfair	benchs/optim/blowup/hhfair.bch	hhfair	hhfair	no	no	SUCCESS	1692	8.560826	0.975	-87.175673857634762	-87.121797041563482	E+	fuera	adiciones a E completas (8)	d8638523cb2b
+ex8_4_2	benchs/optim/unsolved/ex8_4_2.bch	ex8_4_2	ex8_4	sí	no	TIME_OUT	12130	59.997424	0.929	0	1.1176480631377537	D2	fuera	familia ex8_4 ya representada en D2	dff79c9666f7
+ramseybis	benchs/optim/blowup/ramseybis.bch	ramsey	ramsey	no	no	SUCCESS	94	0.738950	1.000	-2.4884377988603527	-2.4870155436435794	E+	fuera	mismo grupo (ramsey) que ramsey, que lo representa	e2568c579f14
+chakra	benchs/optim/unsolved/chakra.bch	chakra	chakra	no	no	TIME_OUT	2538	59.989041	0.981	-215.80768261350175	inf	D2	fuera	D2 completo (8)	e9c7709fa4f1
+hhfair1	benchs/optim/blowup/hhfair1.bch	hhfair	hhfair	no	no	SUCCESS	354	1.509542	0.597	-87.189232258925642	-87.102043026666734	E+	fuera	mismo grupo (hhfair) que hhfair, que lo representa	eb248812a00d
+srcpm	benchs/optim/unsolved/srcpm.bch	srcpm	srcpm	no	no	SUCCESS	364	3.183633	1.000	2108.0986892416182	2110.2067879308593	E+	fuera	adiciones a E completas (8)	ebc7e2d7b21d
+process	benchs/optim/blowup/process.bch	process	process	no	no	SUCCESS	154	0.280803	1.000	-1161.5345138131547	-1160.3729792993417	E+	fuera	adiciones a E completas (8)	f5c4e6f0e249
+qp1	benchs/optim/unsolved/qp1.bch	qp1	qp	no	no	TIME_OUT	1064	59.960715	1.000	-6.6130626624183239	0.036446569890993604	D2	fuera	familia qp ya representada en D2	f93130143d04
+ex8_4_5	benchs/optim/blowup/ex8_4_5.bch	ex8_4_5	ex8_4	sí	no	TIME_OUT	14312	59.997582	0.990	0.00030472521929440219	0.00030775720737406495	D2	fuera	familia ex8_4 ya representada en D2	fa8660b23196

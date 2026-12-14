@@ -1,0 +1,9 @@
+# F4-2 stratum D2 (frozen after F4-2a), sha256 order
+benchs/optim/unsolved/prolog.bch
+benchs/optim/blowup/ex6_2_13.bch
+benchs/optim/unsolved/abel.bch
+benchs/optim/unsolved/ex8_4_1.bch
+benchs/optim/unsolved/pollut.bch
+benchs/optim/unsolved/harker.bch
+benchs/optim/unsolved/qp2.bch
+benchs/optim/unsolved/water-abs.bch

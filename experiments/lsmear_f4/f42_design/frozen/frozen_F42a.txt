@@ -1,0 +1,32 @@
+# F4-2a: V1-only screen, classification and frozen lists (f42a_select.py)
+pool screened: 58; status counts: {'SUCCESS': 21, 'TIME_OUT': 37}
+classes: {'E+': 15, 'D2': 25, 'out': 18}; qualifying groups: 30
+I-E control (16 E reproduce the F2 screen: status, cells, uplo, loup): PASS 16/16
+
+stratum E final: 24 = 16 + 8 additions
+  + benchs/optim/blowup/ex6_1_1.bch  family=ex6_1  cells=6524  LP=1.00
+  + benchs/optim/blowup/ex7_2_4.bch  family=ex7_2  cells=2320  LP=1.00
+  + benchs/optim/unsolved/ex7_2_9.bch  family=ex7_2  cells=7264  LP=0.64
+  + benchs/optim/blowup/ex7_2_8.bch  family=ex7_2  cells=1576  LP=1.00
+  + benchs/optim/unsolved/linear.bch  family=linear  cells=322  LP=1.00
+  + benchs/optim/blowup/ramsey.bch  family=ramsey  cells=112  LP=1.00
+  + benchs/optim/blowup/meanvar.bch  family=meanvar  cells=934  LP=1.00
+  + benchs/optim/blowup/hydro.bch  family=hydro  cells=454  LP=1.00
+stratum D2: 8
+  benchs/optim/unsolved/prolog.bch  family=prolog  dev_family=no  cells@60s=11204  LP=1.00  sha=03f295ca2213
+  benchs/optim/blowup/ex6_2_13.bch  family=ex6_2  dev_family=yes  cells@60s=82180  LP=1.00  sha=0a3f8f6f3853
+  benchs/optim/unsolved/abel.bch  family=abel  dev_family=no  cells@60s=18496  LP=1.00  sha=16112149fb71
+  benchs/optim/unsolved/ex8_4_1.bch  family=ex8_4  dev_family=yes  cells@60s=17946  LP=1.00  sha=3032fbfda7b4
+  benchs/optim/unsolved/pollut.bch  family=pollut  dev_family=no  cells@60s=9180  LP=1.00  sha=3c9cbc62b15f
+  benchs/optim/unsolved/harker.bch  family=harker  dev_family=no  cells@60s=23368  LP=1.00  sha=4c944c6b1da6
+  benchs/optim/unsolved/qp2.bch  family=qp  dev_family=no  cells@60s=2214  LP=1.00  sha=4d3677a79454
+  benchs/optim/unsolved/water-abs.bch  family=water  dev_family=no  cells@60s=5112  LP=0.85  sha=5581203ffddf
+
+sha256:
+  eb1bf5fa183ead101c32178bffa9e017a8bc46bf7e1f597dcbf7bbe984107f71  lsmear_f4/results/f42a_pool_s1_t60.tsv
+  0839e4b5d64e6f82bf767900fa9d4e78f180e7f1daa6031d097ac10db8abba9b  lsmear_f4/results/f42a_IE_s1_t60.tsv
+  3e0754874e87da235b6a8acebb474f3a21cec581ef2d0433e4caa2471250497f  lsmear_f4/f42_design/frozen/frozen_F42a.tsv
+  21e62a1a64cc6b894433b6758c6dc645aacf76b6ea85d71dad01487dad639769  lsmear_f4/f42_design/frozen/instances_E_final.txt
+  d4d0e6c896e78bed5e18e4cdca65e3f7437ed603848f661b63566ed558289699  lsmear_f4/f42_design/frozen/instances_D2.txt
+  184c0e8fd22b1815fba0eed192a4e010709e7d812ab9e2658db4a964951e3818  lsmear_f4/f42_design/f42a_select.py
+  1167828355fb711b1e5dc95c473065b3e94fb62f59dd8a2c951aaefe92a21a29  lsmear_f4/f42_design/f42_lib.py

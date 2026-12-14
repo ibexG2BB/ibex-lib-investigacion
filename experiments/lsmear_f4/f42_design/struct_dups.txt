@@ -1,0 +1,63 @@
+== same normalized objective
+  easy/ex3_1_1 | easy/ex5_4_2 | easy/ex5_4_2bis | easy/ex7_2_3 | easy/ex7_2_3bis    obj= v0+v1+v2
+  easy/ex3_1_3 | easy/ex3_1_3bis    obj= (-25*(v0-2)^2)-(v1-2)^2-(v2-1)^2-(v3-4)^2-(v4-1)^2-(v5-4)^2
+  easy/ex5_2_2_case1 | easy/ex5_2_2_case2    obj= -9*v0-15*v1+6*v2+16*v3+10*v4+10*v5
+  easy/ex8_1_4 | others/test_infinity3    obj= 12*v0^2-6.3*v0^4+v0^6-6*v0*v1+6*v1^2
+  easy/ex8_1_6 | easy/ex8_1_6bis    obj= (-1/(0.1+(v0-4)^2+(v1-4)^2))-1/(0.2+(v0-1)^2+(v1-1)^2)-1/(0.2+(v0-8)^2+(v1-8)^2)
+  easy/ex8_1_7 | easy/m4wd    obj= (v0-1)^2+(v0-v1)^2+(v1-v2)^3+(v2-v3)^4+(v3-v4)^4
+  easy/ex8_4inf-1 | easy/test_infinity1    obj= -v0^2+6*v1^2
+  easy/ex8_5_3-1 | easy/ex8_5_3    obj= v0*ln(v0)+v1*ln(v1)-ln(v2-v3)+v2-v4*ln(1+v3/v2)/v3+5.0464317551216*v0+0.36687705
+  easy/ex8_5_6-1 | blowup/ex8_5_6    obj= v0*ln(v0)+v1*ln(v1)+v2*ln(v2)-ln(v3-v4)+v3-0.353553390593274*v5*ln((v3+2.4142135
+  easy/ex9_1_10 | easy/ex9_1_8    obj= -2*v0+v1+0.5*v2
+  easy/ex9_2_1 | easy/ex9_2_7    obj= (v0-5)^2+(1+2*v1)^2
+  easy/exinfinity2 | easy/exinfinity3    obj= 12*v0^2+6*v1^2
+  easy/ship-1 | others/ship    obj= (0.0039*v0+0.0039*v1)*(495*v2+385*v3+315*v4)/v5
+  medium/alkyl | medium/alkylbis    obj= -6.3*v0*v1+5.04*v2+0.35*v3+v4+3.36*v5
+  medium/ex2_1_7 | blowup/ex2_1_7    obj= -0.5*((v0-2)^2+2*(v1-2)^2+3*(v2-2)^2+4*(v3-2)^2+5*(v4-2)^2+6*(v5-2)^2+7*(v6-2)^2
+  medium/ex8_5_2_1 | blowup/ex8_5_2    obj= v0*ln(v0)+v1*ln(v1)+v2*ln(v2)+v3/(v4-v3)-ln(v4-v3)-2*v5/v4+0.585616681390832*v0+
+  medium/like-1 | medium/like    obj= -(ln(0.398942448887604*(v0/v1*exp(-0.5*((95-v2)/v1)^2)+v3/v4*exp(-0.5*((95-v5)/v
+  hard/chem-1 | hard/chem    obj= v0*(ln(v0/v1)-6.05576803624071)+v2*(ln(v2/v1)-17.1307680362407)+v3*(ln(v3/v1)-34
+  others/ex8_4_5-1 | blowup/ex8_4_5    obj= (v0-0.1957)^2+(v1-0.1947)^2+(v2-0.1735)^2+(v3-0.16)^2+(v4-0.0844)^2+(v5-0.0627)^
+  unsolved/abelbis-1 | unsolved/abelbis    obj= 0.5*((0.0625*v0-24.425578125)*(v0-390.80925)+(v1-85.93975)^2+(0.0625*v2-24.60876
+  unsolved/chakra-1 | unsolved/chakra    obj= -(10*exp(ln(v0)*0.1)+9.70873786407767*exp(ln(v1)*0.1)+9.42595909133755*exp(ln(v2
+  unsolved/chenery-1 | unsolved/chenery    obj= -v0-v1-v2-v3
+  unsolved/ex8_4_1 | unsolved/ex8_4_2    obj= v0^2+(v1-5.9)^2+(v2-0.9)^2+(v3-5.4)^2+(v4-1.8)^2+(v5-4.4)^2+(v6-2.6)^2+(v7-4.6)^
+  unsolved/qp1-1 | unsolved/qp1    obj= 0.0281500000000001*v0*v0+0.0256821428571429*v0*v1+0.0167714285714286*v0*v2+0.004
+  unsolved/srcpm-1 | unsolved/srcpm    obj= -(-3865470.56640001*v0^(-4)-5130022.82472*v1^(-4)-423446.8691225*v2^(-4)-1808.40
+  unsolved/water-abs | unsolved/water | unsolved/water1-abs | unsolved/water1    obj= 10*v0+v1+10*v2
+  blowup/ex8_4_4-1 | blowup/ex8_4_4    obj= (v0-5)^2+(5+v1)^2+(v2-3)^2+(2+v3)^2+(v4-2)^2+(1+v5)^2+(v6-1.5)^2+(0.5+v7)^2+(v8-
+  blowup/ex8_5_1-1 | blowup/ex8_5_1    obj= v0*ln(v0)+v1*ln(v1)+v2*ln(v2)+v3/(v4-v3)-ln(v4-v3)-2*v5/v4+0.430983578191493*v0+
+  blowup/hhfair | blowup/hhfair1    obj= -v0*v1^0.944*v2^0.891136
+  blowup/ramsey | blowup/ramseybis    obj= -(0.95*ln(v0)+0.9025*ln(v1)+0.857375*ln(v2)+0.81450625*ln(v3)+0.7737809375*ln(v4
+== same nvar and same multiset of bounds
+  4 easy/chance | easy/ex7_3_1
+  5 easy/ex14_2_4 | easy/ex14_2_6
+  4 easy/ex14_2_8 | easy/ex14_2_9
+  20 easy/ex2_1_10 | medium/ex2_1_7 | blowup/ex2_1_7
+  10 easy/ex2_1_5 | easy/ex2_1_5bis | easy/ex2_1_6 | medium/ex2_1_9 | medium/ex2_1_9fact
+  8 easy/ex3_1_1 | easy/ex5_4_2 | easy/ex5_4_2bis | easy/ex7_2_3 | easy/ex7_2_3bis
+  5 easy/ex3_1_2 | easy/ex7_2_5
+  6 easy/ex3_1_3 | easy/ex3_1_3bis
+  9 easy/ex5_2_2_case1 | medium/ex5_2_2_case3
+  7 easy/ex7_2_1 | easy/ex7_2_1bis
+  6 easy/ex7_2_2 | easy/ex8_1_8 | easy/ex8_1_8bis
+  5 easy/ex8_5_3-1 | easy/ex8_5_3
+  5 easy/ex8_5_4 | easy/ex8_5_5-1 | easy/ex8_5_5
+  6 easy/ex8_5_6-1 | blowup/ex8_5_1-1 | blowup/ex8_5_1 | blowup/ex8_5_6
+  14 easy/ex9_1_10 | easy/ex9_1_8
+  10 easy/ex9_2_1 | easy/ex9_2_7
+  14 medium/alkyl | medium/alkylbis
+  3 medium/ex6_2_11 | medium/ex6_2_6 | medium/ex6_2_8
+  4 medium/ex6_2_12 | medium/ex6_2_14 | medium/ex6_2_9
+  6 medium/ex8_5_2_1 | blowup/ex8_5_2
+  15 medium/himmel16 | hard/sambal
+  5 medium/schwefel5-abs | medium/schwefel5
+  9 others/dualc1 | blowup/ex2_1_9bis
+  15 others/ex8_4_5-1 | blowup/ex8_4_5
+  28 unsolved/abel | unsolved/abelbis-1 | unsolved/abelter-1
+  50 unsolved/qp1 | unsolved/qp2
+  41 unsolved/water-abs | unsolved/water1
+  41 unsolved/water | unsolved/water1-abs
+  17 blowup/ex8_4_4-1 | blowup/ex8_4_4
+  14 blowup/ex8_4_6 | blowup/ex8_4_6ter
+  31 blowup/ramsey | blowup/ramseybis

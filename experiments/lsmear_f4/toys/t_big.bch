@@ -1,0 +1,11 @@
+// F4 toy (T3): same problem as t_small.bch on a large box (same LP optimum, interior).
+variables
+x1 in [0.4, 0.6];
+x2 in [0.2, 0.4];
+
+minimize x1^2 + 0.3*x2;
+
+constraints
+x1 >= 0.5;
+0.7*x2 >= 0.21;
+end

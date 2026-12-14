@@ -1,0 +1,3 @@
+# SHA-256 del prerregistro F4, calculado al escribirlo (antes de implementar V2-N y de correr)
+# fecha UTC: 2026-12-14T02:47:43Z   rama: exp/lsmear-f4   HEAD: 147d62685bc5e8ec1027511f10a0293fe2d272a6
+3cb27389933e828795a03bc31a51e97df445de7360941c448ad8e7da3095cdec  PREREG_F4.md

@@ -1,0 +1,114 @@
+== I1: f4_run without options vs lbhist base A
+I1 compared=57 identical=57 different=0 skipped_timeout=0 unmatched=0
+I1: PASS  (57/57 required)
+
+== I1b: v1 logs vs F2a logs
+  medium__ex2_1_7__s1          identical: OK
+  medium__ex2_1_7__s2          identical: OK
+  medium__ex2_1_7__s3          identical: OK
+  medium__ex2_1_8__s1          identical: OK
+  medium__ex2_1_8__s2          identical: OK
+  medium__ex2_1_8__s3          identical: OK
+  medium__ex2_1_9__s1          identical: OK
+  medium__ex2_1_9__s2          identical: OK
+  medium__ex2_1_9__s3          identical: OK
+  medium__bearing__s1          identical: OK
+  medium__bearing__s2          identical: OK
+  medium__bearing__s3          identical: OK
+  medium__himmel16__s1         identical: OK
+  medium__himmel16__s2         identical: OK
+  medium__himmel16__s3         identical: OK
+  hard__ex8_5_1bis__s1         identical: OK
+  hard__ex8_5_1bis__s2         identical: OK
+  hard__ex8_5_1bis__s3         identical: OK
+  medium__ex6_2_12__s1         identical: OK
+  medium__ex6_2_12__s2         identical: OK
+  medium__ex6_2_12__s3         identical: OK
+  easy__ex7_2_3__s1            prefix: OK
+  easy__ex7_2_3__s2            prefix: OK
+  easy__ex7_2_3__s3            prefix: OK
+  hard__sambal__s1             prefix: OK
+  hard__sambal__s2             prefix: OK
+  hard__sambal__s3             prefix: OK
+I1b: PASS  27/27 runs
+
+== I2: v2 logs vs F3 verification logs
+  medium__ex2_1_7__s1          identical: OK
+  medium__ex2_1_7__s2          identical: OK
+  medium__ex2_1_7__s3          identical: OK
+  medium__ex2_1_8__s1          identical: OK
+  medium__ex2_1_8__s2          identical: OK
+  medium__ex2_1_8__s3          identical: OK
+  medium__ex2_1_9__s1          identical: OK
+  medium__ex2_1_9__s2          identical: OK
+  medium__ex2_1_9__s3          identical: OK
+  medium__bearing__s1          identical: OK
+  medium__bearing__s2          identical: OK
+  medium__bearing__s3          identical: OK
+  medium__himmel16__s1         identical: OK
+  medium__himmel16__s2         identical: OK
+  medium__himmel16__s3         identical: OK
+  hard__ex8_5_1bis__s1         identical: OK
+  hard__ex8_5_1bis__s2         identical: OK
+  hard__ex8_5_1bis__s3         identical: OK
+  medium__ex6_2_12__s1         identical: OK
+  medium__ex6_2_12__s2         identical: OK
+  medium__ex6_2_12__s3         identical: OK
+  easy__ex7_2_3__s1            prefix: OK
+  easy__ex7_2_3__s2            prefix: OK
+  easy__ex7_2_3__s3            prefix: OK
+  hard__sambal__s1             prefix: OK
+  hard__sambal__s2             prefix: OK
+  hard__sambal__s3             prefix: OK
+I2: PASS  27/27 runs
+
+== I3: V2-N logs vs V2 logs (identical up to the first rescue, path 8)
+== I4: V2-N active choice vs passive computation
+  medium__ex2_1_7__s1          decisions    987  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  medium__ex2_1_7__s2          decisions    885  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  medium__ex2_1_7__s3          decisions    902  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  medium__ex2_1_8__s1          decisions    256  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  medium__ex2_1_8__s2          decisions    228  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  medium__ex2_1_8__s3          decisions    253  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  medium__ex2_1_9__s1          decisions   1683  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  medium__ex2_1_9__s2          decisions   1719  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  medium__ex2_1_9__s3          decisions   1694  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  medium__bearing__s1          decisions    949  act   464  rescues   464 (y   294)  I3 identical up to first rescue (dec 81, E1 row 93): OK  I4: OK (V2-run prediction at first rescue = 13, active = 13)
+  medium__bearing__s2          decisions    949  act   464  rescues   464 (y   294)  I3 identical up to first rescue (dec 81, E1 row 93): OK  I4: OK (V2-run prediction at first rescue = 13, active = 13)
+  medium__bearing__s3          decisions    916  act   383  rescues   383 (y   239)  I3 identical up to first rescue (dec 180, E1 row 202): OK  I4: OK (V2-run prediction at first rescue = 0, active = 0)
+  medium__himmel16__s1         decisions    940  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  medium__himmel16__s2         decisions   1440  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  medium__himmel16__s3         decisions   1440  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  hard__ex8_5_1bis__s1         decisions   1865  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  hard__ex8_5_1bis__s2         decisions   1875  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  hard__ex8_5_1bis__s3         decisions   1942  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  medium__ex6_2_12__s1         decisions   3700  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  medium__ex6_2_12__s2         decisions   3692  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  medium__ex6_2_12__s3         decisions   3692  act     0  rescues     0 (y     0)  I3 no rescue: complete identity: OK  I4: OK
+  easy__ex7_2_3__s1            decisions   3439  act     0  rescues     0 (y     0)  I3 no rescue: common prefix: OK  I4: OK
+  easy__ex7_2_3__s2            decisions   3439  act     0  rescues     0 (y     0)  I3 no rescue: common prefix: OK  I4: OK
+  easy__ex7_2_3__s3            decisions   2463  act     0  rescues     0 (y     0)  I3 no rescue: common prefix: OK  I4: OK
+  hard__sambal__s1             decisions  10102  act     0  rescues     0 (y     0)  I3 no rescue: common prefix: OK  I4: OK
+  hard__sambal__s2             decisions   9869  act     0  rescues     0 (y     0)  I3 no rescue: common prefix: OK  I4: OK
+  hard__sambal__s3             decisions   9760  act     0  rescues     0 (y     0)  I3 no rescue: common prefix: OK  I4: OK
+I3: PASS  27/27 runs
+I4: PASS  27/27 runs
+
+== C1: structural zeros (all decisions of the 81 logged runs)
+  decisions 272408; x with lin_r=1 (decision x variable pairs) 527635; above eps: 0; max V2/eps of lin_r x: 0.02499
+  sampled rows of structurally linear x: 35594; above eps: 0; max V2/eps: 0.01136
+  rescues (V2-N runs): 1311; choosing a linear x (lin_r or structural): 0
+  rho/(u S) / (R+2), max over eligible variables per decision: median 0.0162, p99 0.254, max 374; decisions with rho > (R+2) u S: 583
+  same, over lin_r x only: median 0, p99 0.0311, max 0.0555  (reported, not a pass condition)
+C1: PASS  (a) lin_r above eps = 0, (b) structural above eps = 0, (c) linear rescues = 0
+
+== C2: reduced costs always read (V2, V2-N)
+C2: PASS  runs with lsm_v2_rc_fail != 0: 0 of 54
+
+== T: toys (expected values: toys/README.md)
+  T1: V2 -> x1 [SSR_NO_LVAR (4)], V2-N -> y [LSMEAR_LP_V2N (8)] v2n_act=1 v2n_win=1 v2n_y=1; passive pred 2 = active 2: OK
+  T2: V2 -> x1 [SSR_NO_LVAR (4)], V2-N -> x1 [LSMEAR_LP_V2N (8)] v2n_act=1 v2n_win=1 v2n_y=0; passive pred 0 = active 0: OK
+  T3: V2 -> x1 [LSMEAR_LP (1)], V2-N -> x1 [LSMEAR_LP (1)] v2n_act=0 v2n_win=0 v2n_y=0; passive pred 0 = active 0: OK
+T: PASS  
+
+ALL F4-0 TESTS PASS

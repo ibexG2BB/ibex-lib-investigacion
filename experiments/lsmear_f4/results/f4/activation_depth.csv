@@ -1,0 +1,4 @@
+inst,seed,n,median,q1,q3,min,max,tree_max_depth,median_pct_of_max,rescue_median_depth
+medium/bearing,1,464,44.0,38.0,48.0,24,56,57,0.7719298245614035,44.0
+medium/bearing,2,464,44.0,38.0,48.0,24,56,57,0.7719298245614035,44.0
+medium/bearing,3,383,40.0,36.5,44.0,26,69,69,0.5797101449275363,40.0

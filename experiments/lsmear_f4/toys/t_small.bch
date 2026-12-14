@@ -1,0 +1,13 @@
+// F4 toy (T1, T2): tiny box around the LP optimum, like the deep boxes of bearing.
+// x1 is nonlinear (x1^2 in the objective), x2 is linear everywhere.
+// LP optimum at the midpoint: x1 = 0.5, x2 = 0.3, y = 0.5^2 + 0.3*0.3 = 0.34.
+variables
+x1 in [0.4999995, 0.5000005];
+x2 in [0.2999995, 0.3000005];
+
+minimize x1^2 + 0.3*x2;
+
+constraints
+x1 >= 0.5;
+0.7*x2 >= 0.21;
+end

@@ -1,0 +1,129 @@
+### T1: f4_toy toys/t_small.bch 0.3399995 0.3400005 data/toys/T1
+== F4 toy: toys/t_small.bch
+box: x1=[0.49999950000000005,0.50000050000000007] (w=1.00001e-06) x2=[0.29999950000000004,0.30000050000000001] (w=1e-06) y=[0.33999950000000002,0.34000050000000004] (w=1.00001e-06)
+n=3 (with y), m=3 (constraints of the extended system, goal row first)
+  J[0][x1] on box = [0.99999900000000009, 1.0000010000000002]   a = mid(J2) = 1
+  J[0][x2] on box = [0.30000000000000005, 0.30000000000000005]   a = mid(J2) = 0.30000000000000005
+  J[0][y] on box = [-1, -1]   a = mid(J2) = -1
+  J[1][x1] on box = [-1, -1]   a = mid(J2) = -1
+  J[1][x2] on box = [-0, 0]   a = mid(J2) = 0
+  J[1][y] on box = [-0, 0]   a = mid(J2) = 0
+  J[2][x1] on box = [-0, 0]   a = mid(J2) = 0
+  J[2][x2] on box = [-0.70000000000000006, -0.70000000000000006]   a = mid(J2) = -0.70000000000000006
+  J[2][y] on box = [-0, 0]   a = mid(J2) = 0
+
+[V1] var_to_bisect -> x1   path SSR_NO_LVAR (4)   counters: v2n_act=0 v2n_win=0 v2n_y=0 v2_rc_fail=0 lp_decisions=0
+
+[V2] var_to_bisect -> x1   path SSR_NO_LVAR (4)   counters: v2n_act=0 v2n_win=0 v2n_y=0 v2_rc_fail=0 lp_decisions=0
+
+[V2N] var_to_bisect -> y   path LSMEAR_LP_V2N (8)   counters: v2n_act=1 v2n_win=1 v2n_y=1 v2_rc_fail=0 lp_decisions=1
+  LP: minimize +1*y 
+  row 0: (bound) 0.49999950000000005 <= 1*x1 <= 0.50000050000000007
+  row 1: (bound) 0.29999950000000004 <= 1*x2 <= 0.30000050000000001
+  row 2: (bound) -10000000000 <= 1*y <= 10000000000
+  row 3: -1e+100 <= 1*x1 + 0.30000000000000005*x2 + -1*y <= 0.25000000000000006
+  row 4: -1e+100 <= -1*x1 <= -0.5
+  row 5: -1e+100 <= -0.70000000000000006*x2 <= -0.20999999999999999
+  column bound: 0.49999950000000005 <= x1 <= 0.50000050000000007
+  column bound: 0.29999950000000004 <= x2 <= 0.30000050000000001
+  column bound: -10000000000 <= y <= 10000000000
+  LP minimum = 0.33999999999999992   (y_ok = LP min > y.lb: 1)   rc read: 1
+  primal x*: x1=0.5 x2=0.29999999999999999 y=0.33999999999999992
+  row duals pi: -0 -0 -0 -1 -1 -0.4285714285714286
+  reduced costs r: 0 0 0
+  eps_j = (2m+R+10) u w_j S_j with 2m+R+10 = 22, (2m+R+10)u = 2.4425e-15
+  var            w             V2              S            eps       V2/eps       E1 bound       rho/(uS)
+  x1   1.00001e-06    1.00001e-12        2.00001    4.88499e-21    2.048e+08    3.10863e-21              0
+  x2         1e-06    5.55112e-23       0.600001     1.4655e-21      0.03788    9.32588e-22         0.8334
+  y    1.00001e-06    1.00001e-06              2    4.88499e-21    2.048e+14    3.10863e-21              0
+
+passive data/toys/T1.v2n.csv:
+  dec,bis,m,R,v2n_on,lvar,lvar_fin,rc_ok,v2_win,v2_k,act_case,n2_win,n2_k,n2_s1,n2_s2,pred,n_above,n_x_above,n_x_linr,n_x_linr_above,max_linr_ratio,max_x_ratio,y_ratio,n2_win_linr,rho_max,rho_linr_max
+  0,0,3,6,1,-1,2,1,-1,1,2,2,2,1.0000000000287557e-06,1.0000000001685338e-12,2,2,1,1,0,0.037878787878787873,204708971.6455142,204709073971386.19,-1,0.83333333333333315,0.83333333333333315
+
+### T2: f4_toy toys/t_small.bch 0.35 0.36 data/toys/T2
+== F4 toy: toys/t_small.bch
+box: x1=[0.49999950000000005,0.50000050000000007] (w=1.00001e-06) x2=[0.29999950000000004,0.30000050000000001] (w=1e-06) y=[0.35000000000000004,0.36000000000000005] (w=0.0100001)
+n=3 (with y), m=3 (constraints of the extended system, goal row first)
+  J[0][x1] on box = [0.99999900000000009, 1.0000010000000002]   a = mid(J2) = 1
+  J[0][x2] on box = [0.30000000000000005, 0.30000000000000005]   a = mid(J2) = 0.30000000000000005
+  J[0][y] on box = [-1, -1]   a = mid(J2) = -1
+  J[1][x1] on box = [-1, -1]   a = mid(J2) = -1
+  J[1][x2] on box = [-0, 0]   a = mid(J2) = 0
+  J[1][y] on box = [-0, 0]   a = mid(J2) = 0
+  J[2][x1] on box = [-0, 0]   a = mid(J2) = 0
+  J[2][x2] on box = [-0.70000000000000006, -0.70000000000000006]   a = mid(J2) = -0.70000000000000006
+  J[2][y] on box = [-0, 0]   a = mid(J2) = 0
+
+[V1] var_to_bisect -> x1   path SSR_NO_LVAR (4)   counters: v2n_act=0 v2n_win=0 v2n_y=0 v2_rc_fail=0 lp_decisions=0
+
+[V2] var_to_bisect -> x1   path SSR_NO_LVAR (4)   counters: v2n_act=0 v2n_win=0 v2n_y=0 v2_rc_fail=0 lp_decisions=0
+
+[V2N] var_to_bisect -> x1   path LSMEAR_LP_V2N (8)   counters: v2n_act=1 v2n_win=1 v2n_y=0 v2_rc_fail=0 lp_decisions=1
+  LP: minimize +1*y 
+  row 0: (bound) 0.49999950000000005 <= 1*x1 <= 0.50000050000000007
+  row 1: (bound) 0.29999950000000004 <= 1*x2 <= 0.30000050000000001
+  row 2: (bound) -10000000000 <= 1*y <= 10000000000
+  row 3: -1e+100 <= 1*x1 + 0.30000000000000005*x2 + -1*y <= 0.25000000000000006
+  row 4: -1e+100 <= -1*x1 <= -0.5
+  row 5: -1e+100 <= -0.70000000000000006*x2 <= -0.20999999999999999
+  column bound: 0.49999950000000005 <= x1 <= 0.50000050000000007
+  column bound: 0.29999950000000004 <= x2 <= 0.30000050000000001
+  column bound: -10000000000 <= y <= 10000000000
+  LP minimum = 0.33999999999999992   (y_ok = LP min > y.lb: 0)   rc read: 1
+  primal x*: x1=0.5 x2=0.29999999999999999 y=0.33999999999999992
+  row duals pi: -0 -0 -0 -1 -1 -0.4285714285714286
+  reduced costs r: 0 0 0
+  eps_j = (2m+R+10) u w_j S_j with 2m+R+10 = 22, (2m+R+10)u = 2.4425e-15
+  var            w             V2              S            eps       V2/eps       E1 bound       rho/(uS)
+  x1   1.00001e-06    1.00001e-12        2.00001    4.88499e-21    2.048e+08    3.10863e-21              0
+  x2         1e-06    5.55112e-23       0.600001     1.4655e-21      0.03788    9.32588e-22         0.8334
+  y      0.0100001      0.0100001              2    4.88499e-17    2.048e+14    3.10863e-17              0
+
+passive data/toys/T2.v2n.csv:
+  dec,bis,m,R,v2n_on,lvar,lvar_fin,rc_ok,v2_win,v2_k,act_case,n2_win,n2_k,n2_s1,n2_s2,pred,n_above,n_x_above,n_x_linr,n_x_linr_above,max_linr_ratio,max_x_ratio,y_ratio,n2_win_linr,rho_max,rho_linr_max
+  0,0,3,6,1,-1,0,1,-1,0,1,0,1,1.0000000001685338e-12,0,0,2,1,1,0,0.037878787878787873,204708971.6455142,204709073971386.19,0,0.83333333333333315,0.83333333333333315
+
+### T3: f4_toy toys/t_big.bch 0.3399995 0.3400005 data/toys/T3
+== F4 toy: toys/t_big.bch
+box: x1=[0.40000000000000003,0.60000000000000009] (w=0.200001) x2=[0.20000000000000002,0.40000000000000003] (w=0.200001) y=[0.33999950000000002,0.34000050000000004] (w=1.00001e-06)
+n=3 (with y), m=3 (constraints of the extended system, goal row first)
+  J[0][x1] on box = [0.80000000000000005, 1.2000000000000002]   a = mid(J2) = 1
+  J[0][x2] on box = [0.30000000000000005, 0.30000000000000005]   a = mid(J2) = 0.30000000000000005
+  J[0][y] on box = [-1, -1]   a = mid(J2) = -1
+  J[1][x1] on box = [-1, -1]   a = mid(J2) = -1
+  J[1][x2] on box = [-0, 0]   a = mid(J2) = 0
+  J[1][y] on box = [-0, 0]   a = mid(J2) = 0
+  J[2][x1] on box = [-0, 0]   a = mid(J2) = 0
+  J[2][x2] on box = [-0.70000000000000006, -0.70000000000000006]   a = mid(J2) = -0.70000000000000006
+  J[2][y] on box = [-0, 0]   a = mid(J2) = 0
+
+[V1] var_to_bisect -> x1   path LSMEAR_LP (1)   counters: v2n_act=0 v2n_win=0 v2n_y=0 v2_rc_fail=0 lp_decisions=1
+
+[V2] var_to_bisect -> x1   path LSMEAR_LP (1)   counters: v2n_act=0 v2n_win=0 v2n_y=0 v2_rc_fail=0 lp_decisions=1
+
+[V2N] var_to_bisect -> x1   path LSMEAR_LP (1)   counters: v2n_act=0 v2n_win=0 v2n_y=0 v2_rc_fail=0 lp_decisions=1
+  LP: minimize +1*y 
+  row 0: (bound) 0.40000000000000003 <= 1*x1 <= 0.60000000000000009
+  row 1: (bound) 0.20000000000000002 <= 1*x2 <= 0.40000000000000003
+  row 2: (bound) -10000000000 <= 1*y <= 10000000000
+  row 3: -1e+100 <= 1*x1 + 0.30000000000000005*x2 + -1*y <= 0.25000000000000006
+  row 4: -1e+100 <= -1*x1 <= -0.5
+  row 5: -1e+100 <= -0.70000000000000006*x2 <= -0.20999999999999999
+  column bound: 0.40000000000000003 <= x1 <= 0.60000000000000009
+  column bound: 0.20000000000000002 <= x2 <= 0.40000000000000003
+  column bound: -10000000000 <= y <= 10000000000
+  LP minimum = 0.33999999999999992   (y_ok = LP min > y.lb: 1)   rc read: 1
+  primal x*: x1=0.5 x2=0.29999999999999999 y=0.33999999999999992
+  row duals pi: -0 -0 -0 -1 -1 -0.4285714285714286
+  reduced costs r: 0 0 0
+  eps_j = (2m+R+10) u w_j S_j with 2m+R+10 = 22, (2m+R+10)u = 2.4425e-15
+  var            w             V2              S            eps       V2/eps       E1 bound       rho/(uS)
+  x1      0.200001      0.0400001        2.20001     1.0747e-15    3.722e+13    6.83898e-16              0
+  x2      0.200001    1.11023e-17       0.600001    2.93099e-16      0.03788    1.86518e-16         0.8334
+  y    1.00001e-06    1.00001e-06              2    4.88499e-21    2.048e+14    3.10863e-21              0
+
+passive data/toys/T3.v2n.csv:
+  dec,bis,m,R,v2n_on,lvar,lvar_fin,rc_ok,v2_win,v2_k,act_case,n2_win,n2_k,n2_s1,n2_s2,pred,n_above,n_x_above,n_x_linr,n_x_linr_above,max_linr_ratio,max_x_ratio,y_ratio,n2_win_linr,rho_max,rho_linr_max
+  0,0,3,6,1,0,0,1,0,2,0,-1,0,0,0,0,2,1,1,0,0.037878787878787866,37219831631161.149,204709073971386.19,-1,0.83333333333333315,0.83333333333333315
+

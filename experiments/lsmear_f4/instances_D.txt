@@ -1,0 +1,3 @@
+# F4 (same as F3 pilot), stratum D (hard, partial search), B protocol (60 s).
+benchs/optim/easy/ex7_2_3.bch
+benchs/optim/hard/sambal.bch

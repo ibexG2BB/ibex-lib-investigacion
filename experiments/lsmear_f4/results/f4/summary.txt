@@ -1,0 +1,181 @@
+F4-0 gate: PASS (results/f40_verify.txt)
+timed runs: 81 (expected 81), CRASH: 0, max load1 before a run: 1.26
+V-c control: timed vs logged cells, runs finished in both: 69, different: 0
+
+=== Per instance (timed runs; GM over seeds; R = GM of per-seed ratios where both finish)
+stratum instance             solved V1/V2/V2N   cells GM V1         V2        V2N R_c V2N/V1 R_t V2N/V1  R_c V2/V1 R_c V2N/V2
+D   easy/ex7_2_3         0/3/3                   205042      28188      28188        nan        nan        nan      1.000
+L   hard/ex8_5_1bis      3/3/3                     3873       3834       3834      0.990      0.978      0.990      1.000
+D   hard/sambal          0/0/0                    21841      21868      22363        nan        nan        nan        nan
+H   medium/bearing       3/3/3                     1902       5727       2626      1.381      1.398      3.011      0.458
+H   medium/ex2_1_7       3/3/3                     2463       1847       1847      0.750      0.856      0.750      1.000
+H   medium/ex2_1_8       3/3/3                     1694        491        491      0.290      0.378      0.290      1.000
+H   medium/ex2_1_9       3/3/3                     5089       3397       3397      0.668      0.791      0.668      1.000
+L   medium/ex6_2_12      3/3/3                     7836       7836       7836      1.000      0.982      1.000      1.000
+H   medium/himmel16      3/3/3                     3736       2499       2499      0.669      0.686      0.669      1.000
+
+=== Per seed (status, cells, time, LB, UB, relative gap)
+D easy/ex7_2_3         s1  V1: TIME_OUT   219762 c    60.00 s LB 4851.261554 UB 7267.802537 rg 0.332  |  V2: SUCCESS     31834 c    10.90 s LB 7046.330751 UB 7053.377082 rg 0.000999  |  V2N: SUCCESS     31834 c    11.29 s LB 7046.330751 UB 7053.377082 rg 0.000999
+D easy/ex7_2_3         s2  V1: TIME_OUT   209338 c    60.00 s LB 4851.261554 UB 7267.802537 rg 0.332  |  V2: SUCCESS     31834 c    11.39 s LB 7046.330751 UB 7053.377082 rg 0.000999  |  V2N: SUCCESS     31834 c    11.44 s LB 7046.330751 UB 7053.377082 rg 0.000999
+D easy/ex7_2_3         s3  V1: TIME_OUT   187382 c    60.00 s LB 6497.212211 UB 7110.316582 rg 0.0862  |  V2: SUCCESS     22102 c     8.52 s LB 7045.249892 UB 7052.295142 rg 0.000999  |  V2N: SUCCESS     22102 c     8.29 s LB 7045.249892 UB 7052.295142 rg 0.000999
+L hard/ex8_5_1bis      s1  V1: SUCCESS      3782 c     3.51 s LB -6.130480177e-07 UB -5.130480177e-07 rg 0.195  |  V2: SUCCESS      3782 c     3.62 s LB -6.130480177e-07 UB -5.130480177e-07 rg 0.195  |  V2N: SUCCESS      3782 c     3.46 s LB -6.130480177e-07 UB -5.130480177e-07 rg 0.195
+L hard/ex8_5_1bis      s2  V1: SUCCESS      3906 c     3.66 s LB -5.978065778e-07 UB -4.978065778e-07 rg 0.201  |  V2: SUCCESS      3788 c     3.52 s LB -6.065038976e-07 UB -5.065038976e-07 rg 0.197  |  V2N: SUCCESS      3788 c     3.53 s LB -6.065038976e-07 UB -5.065038976e-07 rg 0.197
+L hard/ex8_5_1bis      s3  V1: SUCCESS      3934 c     3.68 s LB -6.08341322e-07 UB -5.08341322e-07 rg 0.197  |  V2: SUCCESS      3934 c     3.68 s LB -6.08341322e-07 UB -5.08341322e-07 rg 0.197  |  V2N: SUCCESS      3934 c     3.63 s LB -6.08341322e-07 UB -5.08341322e-07 rg 0.197
+D hard/sambal          s1  V1: TIME_OUT    21682 c    60.00 s LB 2.895597086 UB 4.115517314 rg 0.296  |  V2: TIME_OUT    22160 c    59.99 s LB 2.962893618 UB 4.121410303 rg 0.281  |  V2N: TIME_OUT    21872 c    59.99 s LB 2.954383559 UB 4.121410303 rg 0.283
+D hard/sambal          s2  V1: TIME_OUT    21518 c    60.00 s LB 2.891544092 UB 4.115517314 rg 0.297  |  V2: TIME_OUT    21940 c    60.00 s LB 2.955912046 UB 4.121410303 rg 0.283  |  V2N: TIME_OUT    22330 c    60.00 s LB 2.970979182 UB 4.121410303 rg 0.279
+D hard/sambal          s3  V1: TIME_OUT    22330 c    60.00 s LB 2.991051431 UB 4.118759737 rg 0.274  |  V2: TIME_OUT    21510 c    59.99 s LB 3.014101949 UB 4.121475591 rg 0.269  |  V2N: TIME_OUT    22900 c    60.00 s LB 3.046158493 UB 4.121475591 rg 0.261
+H medium/bearing       s1  V1: SUCCESS      1870 c     6.15 s LB 1.951065975 UB 1.951074036 rg 4.13e-06  |  V2: SUCCESS      5782 c    13.53 s LB 1.951065956 UB 1.951069189 rg 1.66e-06  |  V2N: SUCCESS      2620 c     8.73 s LB 1.951065981 UB 1.951074236 rg 4.23e-06
+H medium/bearing       s2  V1: SUCCESS      1870 c     6.09 s LB 1.951065975 UB 1.951074036 rg 4.13e-06  |  V2: SUCCESS      5782 c    13.43 s LB 1.951065956 UB 1.951069189 rg 1.66e-06  |  V2N: SUCCESS      2620 c     8.54 s LB 1.951065981 UB 1.951074236 rg 4.23e-06
+H medium/bearing       s3  V1: SUCCESS      1968 c     6.06 s LB 1.951065977 UB 1.951071446 rg 2.8e-06  |  V2: SUCCESS      5620 c    11.90 s LB 1.951065962 UB 1.951076794 rg 5.55e-06  |  V2N: SUCCESS      2638 c     8.32 s LB 1.951065976 UB 1.951067774 rg 9.22e-07
+H medium/ex2_1_7       s1  V1: SUCCESS      2460 c     6.95 s LB -4154.564698 UB -4150.410134 rg 0.001  |  V2: SUCCESS      1974 c     6.16 s LB -4154.564698 UB -4150.410134 rg 0.001  |  V2N: SUCCESS      1974 c     6.22 s LB -4154.564698 UB -4150.410134 rg 0.001
+H medium/ex2_1_7       s2  V1: SUCCESS      2400 c     6.99 s LB -4154.564698 UB -4150.410134 rg 0.001  |  V2: SUCCESS      1770 c     5.77 s LB -4154.564698 UB -4150.410134 rg 0.001  |  V2N: SUCCESS      1770 c     5.93 s LB -4154.564698 UB -4150.410134 rg 0.001
+H medium/ex2_1_7       s3  V1: SUCCESS      2530 c     7.31 s LB -4154.564698 UB -4150.410134 rg 0.001  |  V2: SUCCESS      1804 c     6.12 s LB -4154.564698 UB -4150.410134 rg 0.001  |  V2N: SUCCESS      1804 c     6.03 s LB -4154.564698 UB -4150.410134 rg 0.001
+H medium/ex2_1_8       s1  V1: SUCCESS      1850 c     7.05 s LB 15623.37661 UB 15638.99998 rg 0.000999  |  V2: SUCCESS       512 c     2.43 s LB 15623.37661 UB 15638.99998 rg 0.000999  |  V2N: SUCCESS       512 c     2.61 s LB 15623.37661 UB 15638.99998 rg 0.000999
+H medium/ex2_1_8       s2  V1: SUCCESS      1612 c     5.84 s LB 15623.37661 UB 15638.99998 rg 0.000999  |  V2: SUCCESS       456 c     2.34 s LB 15623.37661 UB 15638.99998 rg 0.000999  |  V2N: SUCCESS       456 c     2.28 s LB 15623.37661 UB 15638.99998 rg 0.000999
+H medium/ex2_1_8       s3  V1: SUCCESS      1630 c     6.32 s LB 15623.37661 UB 15638.99998 rg 0.000999  |  V2: SUCCESS       506 c     2.52 s LB 15623.37661 UB 15638.99998 rg 0.000999  |  V2N: SUCCESS       506 c     2.37 s LB 15623.37661 UB 15638.99998 rg 0.000999
+H medium/ex2_1_9       s1  V1: SUCCESS      5010 c     4.74 s LB -0.3753753821 UB -0.3750000068 rg 0.001  |  V2: SUCCESS      3366 c     3.57 s LB -0.3753753821 UB -0.3750000068 rg 0.001  |  V2N: SUCCESS      3366 c     3.60 s LB -0.3753753821 UB -0.3750000068 rg 0.001
+H medium/ex2_1_9       s2  V1: SUCCESS      5192 c     4.62 s LB -0.3753752761 UB -0.3749999008 rg 0.001  |  V2: SUCCESS      3438 c     3.63 s LB -0.3753753821 UB -0.3750000068 rg 0.001  |  V2N: SUCCESS      3438 c     3.66 s LB -0.3753753821 UB -0.3750000068 rg 0.001
+H medium/ex2_1_9       s3  V1: SUCCESS      5068 c     4.58 s LB -0.3753617013 UB -0.3749863396 rg 0.001  |  V2: SUCCESS      3388 c     3.51 s LB -0.3753723362 UB -0.3749969639 rg 0.001  |  V2N: SUCCESS      3388 c     3.76 s LB -0.3753723362 UB -0.3749969639 rg 0.001
+L medium/ex6_2_12      s1  V1: SUCCESS      7840 c     3.18 s LB 0.2889068017 UB 0.2891957085 rg 0.000999  |  V2: SUCCESS      7840 c     3.02 s LB 0.2889068017 UB 0.2891957085 rg 0.000999  |  V2N: SUCCESS      7840 c     3.05 s LB 0.2889068017 UB 0.2891957085 rg 0.000999
+L medium/ex6_2_12      s2  V1: SUCCESS      7834 c     3.15 s LB 0.2889068375 UB 0.2891957443 rg 0.000999  |  V2: SUCCESS      7834 c     3.17 s LB 0.2889068375 UB 0.2891957443 rg 0.000999  |  V2N: SUCCESS      7834 c     3.12 s LB 0.2889068375 UB 0.2891957443 rg 0.000999
+L medium/ex6_2_12      s3  V1: SUCCESS      7834 c     3.22 s LB 0.2889068375 UB 0.2891957443 rg 0.000999  |  V2: SUCCESS      7834 c     3.15 s LB 0.2889068375 UB 0.2891957443 rg 0.000999  |  V2N: SUCCESS      7834 c     3.21 s LB 0.2889068375 UB 0.2891957443 rg 0.000999
+H medium/himmel16      s1  V1: SUCCESS      2782 c     7.05 s LB -0.8664068207 UB -0.8655404139 rg 0.001  |  V2: SUCCESS      1882 c     5.44 s LB -0.8667812908 UB -0.8659145095 rg 0.001  |  V2N: SUCCESS      1882 c     5.22 s LB -0.8667812908 UB -0.8659145095 rg 0.001
+H medium/himmel16      s2  V1: SUCCESS      4330 c    10.86 s LB -0.8668922813 UB -0.8660253891 rg 0.001  |  V2: SUCCESS      2880 c     7.19 s LB -0.866561328 UB -0.8656947667 rg 0.001  |  V2N: SUCCESS      2880 c     7.05 s LB -0.866561328 UB -0.8656947667 rg 0.001
+H medium/himmel16      s3  V1: SUCCESS      4330 c    10.81 s LB -0.8668922813 UB -0.8660253891 rg 0.001  |  V2: SUCCESS      2880 c     7.14 s LB -0.866561328 UB -0.8656947667 rg 0.001  |  V2N: SUCCESS      2880 c     7.27 s LB -0.866561328 UB -0.8656947667 rg 0.001
+
+=== Aggregates (GM over instances where both finish all 3 seeds; n = number of instances)
+  H      V2N/V1: GM_cells 0.669  GM_time 0.755  (n=5)
+  H      V2/V1: GM_cells 0.782  GM_time 0.818  (n=5)
+  H      V2N/V2: GM_cells 0.856  GM_time 0.923  (n=5)
+  L      V2N/V1: GM_cells 0.995  GM_time 0.980  (n=2)
+  L      V2/V1: GM_cells 0.995  GM_time 0.987  (n=2)
+  L      V2N/V2: GM_cells 1.000  GM_time 0.993  (n=2)
+  H+L    V2N/V1: GM_cells 0.749  GM_time 0.814  (n=7)
+  H+L    V2/V1: GM_cells 0.838  GM_time 0.863  (n=7)
+  H+L    V2N/V2: GM_cells 0.895  GM_time 0.943  (n=7)
+  all 9  V2N/V1: GM_cells 0.749  GM_time 0.814  (n=7)
+  all 9  V2/V1: GM_cells 0.838  GM_time 0.863  (n=7)
+  all 9  V2N/V2: GM_cells 0.907  GM_time 0.950  (n=8)
+
+=== Mechanism (logged runs; fractions of bisections; act = V2-N second pass executed or, in V1/V2 runs, would be executed)
+  easy/ex7_2_3         V1   bisections=108183,108888,96800  path1=0.120,0.121,0.236  path8=0.000,0.000,0.000  path4=0.004,0.004,0.018  path3=0.876,0.875,0.746  path2=0.000,0.000,0.000  y_share=0.001,0.001,0.001  act=649,665,2598  act_a=649,665,2598  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  easy/ex7_2_3         V2   bisections=15917,15917,11051  path1=0.216,0.216,0.223  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.784,0.784,0.777  path2=0.000,0.000,0.000  y_share=0.016,0.016,0.018  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  easy/ex7_2_3         V2N  bisections=15917,15917,11051  path1=0.216,0.216,0.223  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.784,0.784,0.777  path2=0.000,0.000,0.000  y_share=0.016,0.016,0.018  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  hard/ex8_5_1bis      V1   bisections=1891,1953,1967  path1=0.986,0.990,0.987  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.014,0.010,0.013  path2=0.000,0.000,0.000  y_share=0.212,0.222,0.227  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  hard/ex8_5_1bis      V2   bisections=1891,1894,1967  path1=0.986,0.990,0.987  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.014,0.010,0.013  path2=0.000,0.000,0.000  y_share=0.212,0.230,0.227  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  hard/ex8_5_1bis      V2N  bisections=1891,1894,1967  path1=0.986,0.990,0.987  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.014,0.010,0.013  path2=0.000,0.000,0.000  y_share=0.212,0.230,0.227  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  hard/sambal          V1   bisections=11274,11095,10927  path1=0.997,0.997,0.997  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.003,0.003,0.003  path2=0.000,0.000,0.000  y_share=0.218,0.217,0.215  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  hard/sambal          V2   bisections=10722,10776,11063  path1=0.997,0.997,0.997  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.003,0.003,0.003  path2=0.000,0.000,0.000  y_share=0.199,0.200,0.198  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  hard/sambal          V2N  bisections=10134,9901,9792  path1=0.997,0.997,0.997  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.003,0.003,0.003  path2=0.000,0.000,0.000  y_share=0.196,0.196,0.191  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  medium/bearing       V1   bisections=935,935,984  path1=0.650,0.650,0.653  path8=0.000,0.000,0.000  path4=0.098,0.098,0.067  path3=0.251,0.251,0.279  path2=0.000,0.000,0.000  y_share=0.320,0.320,0.339  act=241,241,267  act_a=105,105,90  act_b=136,136,177  rescues=0,0,0  rescues_y=0,0,0
+  medium/bearing       V2   bisections=2891,2891,2810  path1=0.186,0.186,0.203  path8=0.000,0.000,0.000  path4=0.625,0.625,0.605  path3=0.189,0.189,0.192  path2=0.000,0.000,0.000  y_share=0.100,0.100,0.120  act=1807,1807,1699  act_a=111,111,150  act_b=1696,1696,1549  rescues=0,0,0  rescues_y=0,0,0
+  medium/bearing       V2N  bisections=1310,1310,1319  path1=0.370,0.370,0.404  path8=0.354,0.354,0.290  path4=0.000,0.000,0.000  path3=0.276,0.276,0.306  path2=0.000,0.000,0.000  y_share=0.420,0.420,0.396  act=464,464,383  act_a=173,173,144  act_b=291,291,239  rescues=464,464,383  rescues_y=294,294,239
+  medium/ex2_1_7       V1   bisections=1230,1200,1265  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.081,0.076,0.084  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  medium/ex2_1_7       V2   bisections=987,885,902  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.148,0.142,0.145  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  medium/ex2_1_7       V2N  bisections=987,885,902  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.148,0.142,0.145  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  medium/ex2_1_8       V1   bisections=925,806,815  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.078,0.079,0.080  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  medium/ex2_1_8       V2   bisections=256,228,253  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.160,0.180,0.154  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  medium/ex2_1_8       V2N  bisections=256,228,253  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.160,0.180,0.154  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  medium/ex2_1_9       V1   bisections=2505,2596,2534  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.028,0.030,0.030  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  medium/ex2_1_9       V2   bisections=1683,1719,1694  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.106,0.102,0.103  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  medium/ex2_1_9       V2N  bisections=1683,1719,1694  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.106,0.102,0.103  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  medium/ex6_2_12      V1   bisections=3920,3917,3917  path1=0.944,0.943,0.943  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.056,0.057,0.057  path2=0.000,0.000,0.000  y_share=0.059,0.062,0.062  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  medium/ex6_2_12      V2   bisections=3920,3917,3917  path1=0.944,0.943,0.943  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.056,0.057,0.057  path2=0.000,0.000,0.000  y_share=0.059,0.062,0.062  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  medium/ex6_2_12      V2N  bisections=3920,3917,3917  path1=0.944,0.943,0.943  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.056,0.057,0.057  path2=0.000,0.000,0.000  y_share=0.059,0.062,0.062  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  medium/himmel16      V1   bisections=1391,2165,2165  path1=1.000,0.999,0.999  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.001,0.001  path2=0.000,0.000,0.000  y_share=0.098,0.083,0.083  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  medium/himmel16      V2   bisections=941,1440,1440  path1=0.999,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.001,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.052,0.126,0.126  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  medium/himmel16      V2N  bisections=941,1440,1440  path1=0.999,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.001,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.052,0.126,0.126  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+
+=== y share by depth band (V2-N logged runs, pooled over seeds) and in rescues
+  easy/ex7_2_3         V1   0-10: 0.02  11-20: 0.02  21-30: 0.01  31-40: 0.00  41-60: 0.00  61-inf: 0.00
+  easy/ex7_2_3         V2   0-10: 0.02  11-20: 0.02  21-30: 0.01  31-40: 0.00  41-60: 0.00  61-inf: 0.00
+  easy/ex7_2_3         V2N  0-10: 0.02  11-20: 0.02  21-30: 0.01  31-40: 0.00  41-60: 0.00  61-inf: 0.00
+  hard/ex8_5_1bis      V1   0-10: 0.10  11-20: 0.22  21-30: 0.31  31-40: 0.18  41-60: 0.08  61-inf: -
+  hard/ex8_5_1bis      V2   0-10: 0.10  11-20: 0.23  21-30: 0.32  31-40: 0.17  41-60: 0.07  61-inf: -
+  hard/ex8_5_1bis      V2N  0-10: 0.10  11-20: 0.23  21-30: 0.32  31-40: 0.17  41-60: 0.07  61-inf: -
+  hard/sambal          V1   0-10: 0.00  11-20: 0.00  21-30: 0.00  31-40: 0.00  41-60: 0.00  61-inf: 0.22
+  hard/sambal          V2   0-10: 0.00  11-20: 0.00  21-30: 0.00  31-40: 0.00  41-60: 0.10  61-inf: 0.23
+  hard/sambal          V2N  0-10: 0.00  11-20: 0.00  21-30: 0.00  31-40: 0.00  41-60: 0.09  61-inf: 0.23
+  medium/bearing       V1   0-10: 0.23  11-20: 0.49  21-30: 0.57  31-40: 0.19  41-60: 0.29  61-inf: 0.19
+  medium/bearing       V2   0-10: 0.22  11-20: 0.53  21-30: 0.62  31-40: 0.08  41-60: 0.00  61-inf: 0.00
+  medium/bearing       V2N  0-10: 0.23  11-20: 0.52  21-30: 0.55  31-40: 0.34  41-60: 0.46  61-inf: 0.30   in rescues: 0.631 (1311)
+  medium/ex2_1_7       V1   0-10: 0.15  11-20: 0.07  21-30: 0.05  31-40: 0.06  41-60: 0.06  61-inf: 0.07
+  medium/ex2_1_7       V2   0-10: 0.19  11-20: 0.12  21-30: 0.04  31-40: -  41-60: -  61-inf: -
+  medium/ex2_1_7       V2N  0-10: 0.19  11-20: 0.12  21-30: 0.04  31-40: -  41-60: -  61-inf: -
+  medium/ex2_1_8       V1   0-10: 0.15  11-20: 0.09  21-30: 0.03  31-40: 0.06  41-60: 0.10  61-inf: -
+  medium/ex2_1_8       V2   0-10: 0.19  11-20: 0.11  21-30: -  31-40: -  41-60: -  61-inf: -
+  medium/ex2_1_8       V2N  0-10: 0.19  11-20: 0.11  21-30: -  31-40: -  41-60: -  61-inf: -
+  medium/ex2_1_9       V1   0-10: 0.03  11-20: 0.05  21-30: 0.03  31-40: 0.02  41-60: 0.03  61-inf: 0.02
+  medium/ex2_1_9       V2   0-10: 0.14  11-20: 0.10  21-30: 0.10  31-40: 0.11  41-60: 0.14  61-inf: -
+  medium/ex2_1_9       V2N  0-10: 0.14  11-20: 0.10  21-30: 0.10  31-40: 0.11  41-60: 0.14  61-inf: -
+  medium/ex6_2_12      V1   0-10: 0.04  11-20: 0.07  21-30: 0.09  31-40: -  41-60: -  61-inf: -
+  medium/ex6_2_12      V2   0-10: 0.04  11-20: 0.07  21-30: 0.09  31-40: -  41-60: -  61-inf: -
+  medium/ex6_2_12      V2N  0-10: 0.04  11-20: 0.07  21-30: 0.09  31-40: -  41-60: -  61-inf: -
+  medium/himmel16      V1   0-10: 0.06  11-20: 0.07  21-30: 0.18  31-40: 0.45  41-60: 0.50  61-inf: -
+  medium/himmel16      V2   0-10: 0.08  11-20: 0.10  21-30: 0.35  31-40: 0.53  41-60: -  61-inf: -
+  medium/himmel16      V2N  0-10: 0.08  11-20: 0.10  21-30: 0.35  31-40: 0.53  41-60: -  61-inf: -
+
+=== Depth of the V2-N activations
+  medium/bearing       s1: n=464, median 44 (IQR 38-48), min 24, max 56; tree max depth 57; median/max 0.77; rescue median depth 44.0
+  medium/bearing       s2: n=464, median 44 (IQR 38-48), min 24, max 56; tree max depth 57; median/max 0.77; rescue median depth 44.0
+  medium/bearing       s3: n=383, median 40 (IQR 36-44), min 26, max 69; tree max depth 69; median/max 0.58; rescue median depth 40.0
+
+=== Cells before the first feasible point (2*B_f+1) and bisection reaching the final loup
+  easy/ex7_2_3         V1: 15,15,15 / final at 3935,3935,8901  |  V2: 15,15,15 / final at 15641,15641,10363  |  V2N: 15,15,15 / final at 15641,15641,10363
+  hard/ex8_5_1bis      V1: 37,35,83 / final at 1717,1581,1717  |  V2: 37,35,83 / final at 1717,1598,1717  |  V2N: 37,35,83 / final at 1717,1598,1717
+  hard/sambal          V1: 61,61,61 / final at 9892,9892,8084  |  V2: 61,61,61 / final at 8225,8225,7247  |  V2N: 61,61,61 / final at 8225,8225,7247
+  medium/bearing       V1: 1871,1871,1045 / final at 935,935,984  |  V2: 5783,5783,5621 / final at 2891,2891,2810  |  V2N: 2621,2621,2639 / final at 1310,1310,1319
+  medium/ex2_1_7       V1: 1,1,1 / final at 148,90,89  |  V2: 1,1,1 / final at 89,85,86  |  V2N: 1,1,1 / final at 89,85,86
+  medium/ex2_1_8       V1: 1,1,1 / final at 875,554,565  |  V2: 1,1,1 / final at 106,73,126  |  V2N: 1,1,1 / final at 106,73,126
+  medium/ex2_1_9       V1: 1,1,1 / final at 264,2527,2120  |  V2: 1,1,1 / final at 529,188,1416  |  V2N: 1,1,1 / final at 529,188,1416
+  medium/ex6_2_12      V1: 1,1,1 / final at 3107,3100,3100  |  V2: 1,1,1 / final at 3107,3100,3100  |  V2N: 1,1,1 / final at 3107,3100,3100
+  medium/himmel16      V1: 43,59,59 / final at 660,1478,1478  |  V2: 93,91,91 / final at 498,927,927  |  V2N: 93,91,91 / final at 498,927,927
+
+=== Time per cell (timed runs, GM over seeds, ms)
+  easy/ex7_2_3         V1: 0.2926  V2: 0.3614  V2N: 0.3629
+  hard/ex8_5_1bis      V1: 0.9339  V2: 0.9397  V2N: 0.9230
+  hard/sambal          V1: 2.7471  V2: 2.7434  V2N: 2.6827
+  medium/bearing       V1: 3.2060  V2: 2.2573  V2N: 3.2474
+  medium/ex2_1_7       V1: 2.8752  V2: 3.2568  V2N: 3.2814
+  medium/ex2_1_8       V1: 3.7687  V2: 4.9503  V2N: 4.9238
+  medium/ex2_1_9       V1: 0.9127  V2: 1.0513  V2N: 1.0815
+  medium/ex6_2_12      V1: 0.4064  V2: 0.3972  V2N: 0.3989
+  medium/himmel16      V1: 2.5136  V2: 2.6152  V2N: 2.5784
+
+=== Systematically ignored original variables (eligible >= 50% of sampled decisions, 0 bisections)
+  hard/ex8_5_1bis      x4: ignored in V1 3/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.000; new with V2-N: False
+  hard/ex8_5_1bis      x5: ignored in V1 3/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.000; new with V2-N: False
+  medium/bearing       x6: ignored in V1 3/3, V2 0/3, V2-N 3/3 seeds; min V1 share 0.000; new with V2-N: False
+  medium/bearing       x10: ignored in V1 0/3, V2 3/3, V2-N 1/3 seeds; min V1 share 0.001; new with V2-N: False
+  medium/ex2_1_7       x0: ignored in V1 0/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.029; new with V2-N: True
+  medium/ex2_1_7       x1: ignored in V1 0/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.031; new with V2-N: True
+  medium/ex2_1_8       x1: ignored in V1 3/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.000; new with V2-N: False
+  medium/ex2_1_8       x2: ignored in V1 0/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.006; new with V2-N: False
+  medium/ex2_1_8       x3: ignored in V1 0/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.056; new with V2-N: True
+  medium/ex2_1_8       x7: ignored in V1 3/3, V2 0/3, V2-N 0/3 seeds; min V1 share 0.000; new with V2-N: False
+  medium/ex2_1_8       x11: ignored in V1 0/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.075; new with V2-N: True
+  medium/ex2_1_8       x16: ignored in V1 3/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.000; new with V2-N: False
+  medium/ex2_1_8       x21: ignored in V1 3/3, V2 0/3, V2-N 0/3 seeds; min V1 share 0.000; new with V2-N: False
+  medium/ex2_1_8       x22: ignored in V1 0/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.014; new with V2-N: True
+  medium/ex2_1_8       x23: ignored in V1 0/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.021; new with V2-N: True
+  medium/himmel16      x9: ignored in V1 3/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.000; new with V2-N: False
+  medium/himmel16      x10: ignored in V1 3/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.000; new with V2-N: False
+  medium/himmel16      x11: ignored in V1 3/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.000; new with V2-N: False
+  medium/himmel16      x12: ignored in V1 3/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.000; new with V2-N: False
+  medium/himmel16      x13: ignored in V1 3/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.000; new with V2-N: False
+  medium/himmel16      x14: ignored in V1 3/3, V2 3/3, V2-N 3/3 seeds; min V1 share 0.000; new with V2-N: False
+
+=== Pre-registered criteria (PREREG_F4.md section 7)
+  B1 bearing path-4 share with V2-N per seed: 0.000, 0.000, 0.000 (<= 0.15 all): True
+  B2 bearing r_s(V2-N/V1): 1.401, 1.401, 1.340; GM 1.381 (<= 1.5), max 1.401 (<= 2.0): True
+  B3 bearing t_s(V2-N/V1): 1.419, 1.403, 1.374; GM 1.398 (<= 1.5): True
+  Bearing hypothesis (reducing the SSR fallback translates into performance): CONFIRMED
+  G1 GM_cells(H)(V2-N/V1) = 0.669 (<= 0.90, n=5); GM_time(H) = 0.755 (<= 0.95); R_cells(V2-N/V2): ex2_1_7 1.000, ex2_1_8 1.000, ex2_1_9 1.000, himmel16 1.000 (<= 1.05): True
+  G2 (no important new regressions): GM_cells(L) = 0.995 (n=2); ex7_2_3 solved V1 0, V2-N 3; violations: none: True
+  G3 instances solved by both in all seeds (n=7): GM_cells 0.749 (<= 0.95), GM_time 0.814 (<= 1.00): True
+  Alarm (Y) costly excess of y bisections: none
+  Alarm (V) new ignored variable with R > 1.05: none
+  Prediction (not a criterion): no V2-N activation outside bearing -> ex7_2_3: act 0, ex8_5_1bis: act 0, sambal: act 0, bearing: act 1311, ex2_1_7: act 0, ex2_1_8: act 0, ex2_1_9: act 0, ex6_2_12: act 0, himmel16: act 0
+
+VERDICT (section 7): CONTINUE (prepare, without running, the F4-2 design)
+criteria: B1=yes, B2=yes, B3=yes, G1=yes, G2=yes, G3=yes, hypothesis=CONFIRMED, alarms Y=0 V=0, close-conditions=False

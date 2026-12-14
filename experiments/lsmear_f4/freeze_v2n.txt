@@ -1,0 +1,26 @@
+# F4 freeze (PREREG_F4.md section 4): code state used for ALL timed runs of F4-1. Written BEFORE the timing block.
+utc=2026-12-14T03:08:58Z
+branch=exp/lsmear-f4 head=147d62685bc5e8ec1027511f10a0293fe2d272a6 (uncommitted working tree on top)
+diff_147d626_src_lp_lib_wrapper_sha256=aef8b0e0811512350710b4fb15e7946d7e5534e0d0ea5b9397da3968179b4e15
+# changed source files:
+#    src/bisector/ibex_BisectionLog.h    |   3 +-
+#    src/bisector/ibex_LSmear.cpp        |  80 ++++++++++++++++++++++--
+#    src/bisector/ibex_LSmear.h          |  32 +++++++++-
+#    src/bisector/ibex_LSmearDualLog.cpp | 118 +++++++++++++++++++++++++++++++++++-
+#    src/bisector/ibex_LSmearDualLog.h   |  15 ++++-
+#    5 files changed, 238 insertions(+), 10 deletions(-)
+# harness:
+3dc346b4b514b6b42785c90699c4f00505aad17eb15812c3431c4ce8084073d9  experiments/lsmear_f4/f4_run.cpp
+3bea0b9ed192389e98db7498a3c16d390e59f85f7e54b4791d94d62bf11df9a6  experiments/lsmear_f4/f4_toy.cpp
+a2fd15ed7b9ea7f3cabaee8d40130a3c8b6be2fdc709c3d40f5184c7234ffba9  experiments/lsmear_f4/Makefile
+981de0ebf75a4faf693a982a2bd54dbf48e3d1c7bdcc2e22023e6d0019bd130e  experiments/lsmear_f4/run_f4.sh
+198c999c9c26813c3470adf8ba16558270a836dbfef3331c04a27111ccf24788  experiments/lsmear_f4/run_timing.sh
+5efe734c3c148a1e9289598ae996b474e2aececa245e2b25c7be25ad084a572a  experiments/lsmear_f4/instances_H.txt
+0d9812b1efd7134d4760156e5bca645908ec04afed27db183424149ba4b85c8e  experiments/lsmear_f4/instances_L.txt
+41e66582052f88faaf94ba19ced6cc123bd00ea627d42977dde8bbd01acf475d  experiments/lsmear_f4/instances_D.txt
+e14f0a3cb7fa2c11312233983e6089ce0df92ec7234a6493cead3429bc1054d9  experiments/lsmear_f4/f40_verify.py
+a71ed23ae36de6d825e1c89e30e9a67a4bb41861a4760375d3fda51c07504e58  experiments/lsmear_f4/f4_analyze.py
+3cb27389933e828795a03bc31a51e97df445de7360941c448ad8e7da3095cdec  experiments/lsmear_f4/PREREG_F4.md
+# binary (Release, LP_LIB=soplex, INTERVAL_LIB=gaol):
+875183823986d274b2f00860691219c748cf1fc7e58b7e3677757eb1a894c29f  bin_f4/f4_run
+# verification before the freeze: results/f40_verify.txt

@@ -1,0 +1,7 @@
+# Grupo B: dificiles, agotan el tiempo (TIME_OUT) en la seleccion. Solo observacion
+# (busqueda parcial, limite 60 s); excluidas de las pruebas de identidad.
+benchs/optim/hard/ex6_2_10.bch
+benchs/optim/hard/chem.bch
+benchs/optim/hard/sambal.bch
+benchs/optim/medium/ex8_4_4bis.bch
+benchs/optim/easy/ex7_2_3.bch

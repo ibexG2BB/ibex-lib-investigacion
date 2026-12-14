@@ -379,6 +379,15 @@ Vector LPSolver::not_proved_dual_sol() const {
     return uncertified_dual_;
 }
 
+// (Experimental, passive, exp/lsmear-f2) not implemented for CPLEX
+bool LPSolver::not_proved_reduced_costs(Vector& rc) const {
+    return false;
+}
+
+bool LPSolver::basis_status(int* row_status, int* col_status) const {
+    return false;
+}
+
 bool LPSolver::uncertified_infeasible_dir(Vector& infeasible_dir) const {
     if(has_infeasible_dir_) {
         infeasible_dir = uncertified_infeasible_dir_;

@@ -435,6 +435,34 @@ Vector LPSolver::not_proved_dual_sol() const {
     return uncertified_dual_;
 }
 
+// (Experimental, passive) read-only access to the reduced costs stored by SoPlex
+// after the last solve. SoPlex::getRedCostReal only copies the stored real solution.
+bool LPSolver::not_proved_reduced_costs(Vector& rc) const {
+    if(!has_solution_ || rc.size() != nb_vars()) {
+        return false;
+    }
+    DVectorReal dvec_rc(nb_vars());
+    if(!mysoplex->getRedCostReal(dvec_rc)) {
+        return false;
+    }
+    rc = dvec2ivec(dvec_rc);
+    return true;
+}
+
+// (Experimental, passive) read-only access to the basis status stored by SoPlex.
+bool LPSolver::basis_status(int* row_status, int* col_status) const {
+    if(!has_solution_ || !mysoplex->hasBasis()) {
+        return false;
+    }
+    for(int i = 0; i < nb_rows(); ++i) {
+        row_status[i] = (int) mysoplex->basisRowStatus(i);
+    }
+    for(int j = 0; j < nb_vars(); ++j) {
+        col_status[j] = (int) mysoplex->basisColStatus(j);
+    }
+    return true;
+}
+
 bool LPSolver::uncertified_infeasible_dir(Vector& infeasible_dir) const {
     if(has_infeasible_dir_) {
         infeasible_dir = uncertified_infeasible_dir_;

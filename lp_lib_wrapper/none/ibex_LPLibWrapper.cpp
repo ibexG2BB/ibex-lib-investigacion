@@ -181,6 +181,16 @@ Vector LPSolver::not_proved_dual_sol() const  {
   return Vector (0,0.); /* need this return, otherwise some compilers complain */
 }
 
+bool LPSolver::not_proved_reduced_costs(Vector& rc) const {
+	ibex_error("LPSolver method called but no LPSolver has been configured");
+  return false; /* need this return, otherwise some compilers complain */
+}
+
+bool LPSolver::basis_status(int* row_status, int* col_status) const {
+	ibex_error("LPSolver method called but no LPSolver has been configured");
+  return false; /* need this return, otherwise some compilers complain */
+}
+
 bool LPSolver::uncertified_infeasible_dir(Vector& infeasible_dir) const {
 	ibex_error("LPSolver method called but no LPSolver has been configured");
   return false; /* need this return, otherwise some compilers complain */

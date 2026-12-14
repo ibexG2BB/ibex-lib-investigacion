@@ -14,6 +14,10 @@
 #include "ibex_OptimLargestFirst.h"
 #include "ibex_LPSolver.h"
 #include "ibex_ExtendedSystem.h"
+#include "ibex_LSmearDualLog.h"
+
+#include <vector>
+
 namespace ibex {
 
 typedef enum{ LSMEAR=0, LSMEAR_MG } lsmear_mode;
@@ -91,10 +95,54 @@ public :
 	 */
 	lsmear_mode lsmode;
 
+	/**
+	 * \brief (Experimental, F2a) Attach a passive recorder of the LP dual solution.
+	 *
+	 * NULL (the default) disables it. The recorder only reads values: the choice of
+	 * the variable is unchanged (checked by identity tests, experiments/lsmear_f2).
+	 */
+	void set_dual_log(LSmearDualLog* log);
+
+	/**
+	 * \brief (Experimental, F2b) Variant C1: keep the goal row in the LP of getdual()
+	 * even when goal_to_consider() is false (objective equal to +-one variable).
+	 *
+	 * Default: false (original LSmear). Only the LP is affected: the SmearSumRelative
+	 * fallback still ignores the goal in that case.
+	 */
+	void set_keep_goal_row(bool keep);
+
+	/*---- (Experimental, F2) passive counters: incremented only, never used to decide ----*/
+	/** Calls to var_to_bisect. */
+	mutable long nb_var_to_bisect = 0;
+	/** Calls to getdual. */
+	mutable long nb_getdual = 0;
+	/** Calls to getdual where the goal row was left out of the LP because goal_to_consider() was false. */
+	mutable long nb_goal_row_skips = 0;
+	/** Decisions taken with the LP dual solution (no fallback). */
+	mutable long nb_lp_decisions = 0;
+	/** Calls to getdual where the goal row was kept only because of C1 (0 when C1 is off). */
+	mutable long nb_goal_row_kept_c1 = 0;
+
+protected:
+	/** (Experimental, F2b) variant C1, false by default. */
+	bool keep_goal_row = false;
+	/** (Experimental, F2a) passive recorder, NULL by default. */
+	LSmearDualLog* dlog = NULL;
+	/** (Experimental, F2a) number of LP rows of each constraint in the last getdual (filled only if dlog). */
+	mutable std::vector<int> dlog_nb_lctrs;
 
 };
 
 /*============================================ inline implementation ============================================ */
+
+inline void LSmear::set_dual_log(LSmearDualLog* log) {
+	dlog = log;
+}
+
+inline void LSmear::set_keep_goal_row(bool keep) {
+	keep_goal_row = keep;
+}
 
 inline LSmear::LSmear(ExtendedSystem& sys,  double prec, double ratio, lsmear_mode lsmode) : SmearSumRelative(sys,prec,ratio),
 		lsmode(lsmode) {

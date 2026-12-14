@@ -312,6 +312,26 @@ public:
      */
     Vector not_proved_dual_sol() const ;
 
+    /**
+     * \brief (Experimental, passive) Reduced costs of the last optimal solve,
+     * read from the underlying LP library.
+     *
+     * Only reads the solution stored by the library: it does not modify the LP,
+     * the basis or any cached value. Returns false if not available.
+     * Added for the diagnostic of branch exp/lsmear-f2.
+     */
+    bool not_proved_reduced_costs(Vector& rc) const;
+
+    /**
+     * \brief (Experimental, passive) Basis status of every row and column after the last solve.
+     *
+     * Codes (SoPlex SPxSolver::VarStatus): 0 ON_UPPER, 1 ON_LOWER, 2 FIXED, 3 ZERO, 4 BASIC, 5 UNDEFINED.
+     * row_status must have nb_rows() elements and col_status nb_vars() elements.
+     * Only reads; returns false if not available.
+     * Added for the diagnostic of branch exp/lsmear-f2.
+     */
+    bool basis_status(int* row_status, int* col_status) const;
+
     // A voir
     /**
      * Return true only if point is proved to be inside the feasible polytope,

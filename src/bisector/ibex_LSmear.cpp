@@ -23,6 +23,7 @@ LSmear::~LSmear() {
 
   LPSolver::Status LSmear::getdual(IntervalMatrix& J, const IntervalVector& box, Vector& dual) const {
 
+    nb_getdual++; // passive counter (experimental, F2)
     int  _goal_var = goal_var();
     bool minimize=true;
     if (_goal_var == -1){
@@ -67,11 +68,19 @@ LSmear::~LSmear() {
 		}
 		else if (goal_to_consider(J,i) ||sys.f_ctrs.image_dim()==1 )
 		  mylinearsolver->add_constraint( row1, LEQ, (-ev).ub());
-		else // the goal is equal to a variable : the goal constraint is useless.
+		else if (keep_goal_row) { // experimental variant C1 (F2b, default off): keep the goal row anyway
+		  mylinearsolver->add_constraint( row1, LEQ, (-ev).ub());
+		  nb_goal_row_kept_c1++; // passive counter (experimental, F2)
+		}
+		else { // the goal is equal to a variable : the goal constraint is useless.
 		  nb_lctrs[i]=0;
+		  nb_goal_row_skips++; // passive counter (experimental, F2)
+		}
 
 	}
 
+
+	if (dlog) dlog_nb_lctrs.assign(nb_lctrs, nb_lctrs+sys.f_ctrs.image_dim()); // passive recording (experimental, F2a)
 
 	//the linear system is solved
 	LPSolver::Status stat=LPSolver::Status::Unknown;
@@ -113,6 +122,7 @@ LSmear::~LSmear() {
 
 int LSmear::var_to_bisect(IntervalMatrix& J, const IntervalVector& box) const {
   int lvar = -1;
+  nb_var_to_bisect++; // passive counter (experimental, F2)
 
 	if (box.is_unbounded()) {
 		if (blog) blog->set_path(BisectionLog::PATH_SSR_UNBOUNDED); // passive recording (experimental)
@@ -145,9 +155,13 @@ int LSmear::var_to_bisect(IntervalMatrix& J, const IntervalVector& box) const {
 
 		if (blog) blog->begin_scores(BisectionLog::SCORE_LSMEAR);
 
+		std::vector<char> elig; // passive recording (experimental, F2a): eligibility of each variable
+		if (dlog) elig.assign(sys.nb_var, 0);
+
 		for (int j=0; j<sys.nb_var; j++) {
 			Interval lsmear=Interval(0.0);
 			if ((!too_small(box,j)) && (box[j].mag() <1 ||  box[j].diam()/ box[j].mag() >= prec(j))){
+				if (dlog) elig[j]=1;
 				lsmear=dual_solution[j];
 
 				for (int i=0; i<sys.f_ctrs.image_dim(); i++){
@@ -168,6 +182,10 @@ int LSmear::var_to_bisect(IntervalMatrix& J, const IntervalVector& box) const {
 		}
 
 		if (k==1 && lvar==goal_var()) { lvar=-1; }
+
+		if (dlog) // passive recording (experimental, F2a): reads the LP, never changes lvar
+			dlog->record(*mylinearsolver, goal_var(), dlog_nb_lctrs, J, box, dual_solution, elig,
+					mylinearsolver->minimum().mid() > box[goal_var()].lb(), lvar, blog ? blog->nb_rows() : -1);
 	}
 	if (lvar==-1) {
 	  if (blog) blog->set_path(stat == LPSolver::Status::Optimal ?
@@ -175,7 +193,10 @@ int LSmear::var_to_bisect(IntervalMatrix& J, const IntervalVector& box) const {
 	  //	  std::cout << "ssr " << std::endl;
 	  lvar=SmearSumRelative::var_to_bisect(J, box);
 	}
-	else if (blog) blog->set_path(BisectionLog::PATH_LSMEAR_LP);
+	else {
+		nb_lp_decisions++; // passive counter (experimental, F2)
+		if (blog) blog->set_path(BisectionLog::PATH_LSMEAR_LP);
+	}
 	//	std::cout << "lsmear " << lvar << std::endl;
 	return lvar;
 }

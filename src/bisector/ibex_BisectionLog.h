@@ -46,7 +46,8 @@ public:
 		PATH_SSR_NO_LVAR   = 4, // LSmear fallback: LP optimal but no usable variable -> SmearSumRelative
 		PATH_LF_INF_DERIV  = 5, // SmearFunction fallback: infinite derivative -> LargestFirst
 		PATH_LF_NO_VAR     = 6, // SmearFunction fallback: no variable or not bisectable -> LargestFirst
-		PATH_SMEAR_DIRECT  = 7  // a plain Smear variant (not LSmear) chose the variable
+		PATH_SMEAR_DIRECT  = 7, // a plain Smear variant (not LSmear) chose the variable
+		PATH_LSMEAR_LP_V2N = 8  // (F4) LSmear V2-N: chosen by the second pass (noise-floor threshold) instead of SSR
 	};
 
 	/** \brief Kind of the recorded scores. */

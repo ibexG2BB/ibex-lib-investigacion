@@ -90,19 +90,37 @@ LSmearDualLog::LSmearDualLog(const std::string& prefix, long var_every, long var
 			",robust,n_lin,win_lin,v1y_rel,y_atb\n");
 
 	fprintf(fvar, "dec,j,elig,lb,ub,w,x,cstat,rstat,pirow,rc,mu,atb,B_lo,B_hi,N_lo,N_hi,lin,V0,V1,V2,V3,Sid,smin,smax\n");
+
+	// (F4) V2-N, passive and independent of LSmear (experiments/lsmear_f4/PREREG_F4.md, 2.6)
+	fv2n    = fopen((prefix+".v2n.csv").c_str(), "w");
+	fv2nvar = fopen((prefix+".v2nvar.csv").c_str(), "w");
+	if (!fv2n || !fv2nvar) ibex_error("[LSmearDualLog] cannot open the V2-N log files");
+	buf_v2n = new char[1<<20];
+	buf_v2nvar = new char[1<<20];
+	setvbuf(fv2n, buf_v2n, _IOFBF, 1<<20);
+	setvbuf(fv2nvar, buf_v2nvar, _IOFBF, 1<<20);
+	fprintf(fv2n, "dec,bis,m,R,v2n_on,lvar,lvar_fin,rc_ok,v2_win,v2_k,act_case,n2_win,n2_k,n2_s1,n2_s2,pred"
+			",n_above,n_x_above,n_x_linr,n_x_linr_above,max_linr_ratio,max_x_ratio,y_ratio,n2_win_linr"
+			",rho_max,rho_linr_max\n");
+	fprintf(fv2nvar, "dec,j,elig,w,V2,S,eps,ratio,linr,rho_u\n");
 }
 
 LSmearDualLog::~LSmearDualLog() {
 	fclose(fdec);
 	fclose(fvar);
 	fclose(fraw);
+	fclose(fv2n);
+	fclose(fv2nvar);
 	delete[] buf_dec;
 	delete[] buf_var;
+	delete[] buf_v2n;
+	delete[] buf_v2nvar;
 }
 
 void LSmearDualLog::record(const LPSolver& lp, int goal_var, const std::vector<int>& nb_lctrs,
 		const IntervalMatrix& J, const IntervalVector& box, const Vector& dual,
-		const std::vector<char>& elig, bool y_ok, int lvar, long bis_row) {
+		const std::vector<char>& elig, bool y_ok, int lvar, long bis_row,
+		int lvar_fin, bool v2n_on) {
 
 	const int n = lp.nb_vars();
 	const int m = (int) nb_lctrs.size();
@@ -339,6 +357,104 @@ void LSmearDualLog::record(const LPSolver& lp, int goal_var, const std::vector<i
 		fprintf(fraw, "],\"J_ub\":[");
 		for (int i=0; i<m; i++) { if (i) fprintf(fraw, ","); json_vec(fraw, J[i].ub()); }
 		fprintf(fraw, "]}\n");
+	}
+
+	/*------------- (F4) V2-N: passive computation, independent of LSmear (PREREG_F4.md, 2.3-2.6) -------------*/
+	{
+		const double U = std::ldexp(1.0, -53);           // unit roundoff of binary64
+		const double K = (2.0*m + R + 10) * U;           // eps_j = (2m+R+10) u w_j S_j
+
+		std::vector<int> row_ctr(R, -1);                 // constraint that generated each LP row (-1: bound row)
+		{
+			int rr=n;
+			for (int i=0; i<m; i++) for (int t=0; t<nb_lctrs[i]; t++) row_ctr[rr++]=i;
+			if (rr!=R) ibex_error("[LSmearDualLog] V2-N: unexpected number of LP rows");
+		}
+
+		std::vector<double> S(n, 0.0), eps(n, 0.0), rho_u(n, NAN);
+		std::vector<char> linr(n, 0);
+		for (int j=0; j<n; j++) {
+			if (!elig[j]) continue;
+			double s = std::fabs(c[j]);
+			s += std::fabs(pi[j]);
+			s += std::fabs(rc[j]);
+			for (int r=n; r<R; r++) s += std::fabs(pi[r]) * J[row_ctr[r]][j].mag();
+			S[j] = s;
+			eps[j] = (K * box[j].diam()) * s;
+
+			// stationarity residual rho_j = c_j - pi_row_j - r_j - sum_i d_i a_ij, in units of u*S_j
+			double rh = c[j] - pi[j] - rc[j];
+			for (int i=0; i<m; i++) rh -= dual[n+i]*a[i][j];
+			rho_u[j] = s>0 ? std::fabs(rh)/(U*s) : NAN;
+
+			// linearity at the decision (lin_r): every constraint row with pi_r != 0 has a
+			// Jacobian entry of width <= 8u mag equal to its LP coefficient within 8u mag
+			bool l=true;
+			for (int r=n; r<R && l; r++) {
+				if (pi[r]==0.0) continue;
+				const Interval& Jrj = J[row_ctr[r]][j];
+				const double mg = Jrj.mag();
+				if (Jrj.diam() > 8*U*mg || std::fabs(Jrj.mid()-rows[r][j]) > 8*U*mg) l=false;
+			}
+			linr[j]=l;
+		}
+
+		// second pass, only where V2 (first pass) has no usable variable
+		int act_case = -1; // -1: V2 undefined (reduced costs not read); 0: V2 has a variable; 1: k=0; 2: k=1, goal only
+		Sel sn; sn.win=-1; sn.k=0; sn.s1=0.0; sn.s2=0.0;
+		if (rc_ok) {
+			if (sel2.win!=-1) act_case=0;
+			else {
+				act_case = (sel2.k==0) ? 1 : 2;
+				double max=0.0;
+				for (int j=0; j<n; j++) {
+					if (elig[j] && V2[j] > eps[j] && (j!=goal_var || y_ok)) {
+						sn.k++;
+						if (V2[j] > max) { sn.s2=max; max=V2[j]; sn.win=j; }
+						else if (V2[j] > sn.s2) sn.s2=V2[j];
+					}
+				}
+				sn.s1=max;
+				if (sn.k==1 && sn.win==goal_var) sn.win=-1;
+			}
+		}
+		const int pred = act_case==0 ? sel2.win : (act_case>0 ? sn.win : -2);
+
+		int n_above=0, n_x_above=0, n_x_linr=0, n_x_linr_above=0;
+		double max_linr_ratio=NAN, max_x_ratio=NAN, y_ratio=NAN, rho_max=NAN, rho_linr_max=NAN;
+		for (int j=0; j<n; j++) {
+			if (!elig[j]) continue;
+			const double ratio = eps[j]>0 ? V2[j]/eps[j] : NAN;
+			const bool above = V2[j] > eps[j];
+			if (above) n_above++;
+			if (j==goal_var) y_ratio = ratio;
+			else {
+				if (above) n_x_above++;
+				max_x_ratio = std::fmax(max_x_ratio, ratio);
+				if (linr[j]) {
+					n_x_linr++;
+					if (above) n_x_linr_above++;
+					max_linr_ratio = std::fmax(max_linr_ratio, ratio);
+					rho_linr_max = std::fmax(rho_linr_max, rho_u[j]);
+				}
+			}
+			rho_max = std::fmax(rho_max, rho_u[j]);
+		}
+		const int n2_win_linr = (sn.win>=0 && sn.win!=goal_var) ? (int) linr[sn.win] : -1;
+
+		fprintf(fv2n, "%ld,%ld,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%d,%.17g,%.17g,%d",
+				dec, bis_row, m, R, v2n_on?1:0, lvar, lvar_fin, rc_ok?1:0, sel2.win, sel2.k, act_case,
+				sn.win, sn.k, sn.s1, sn.s2, pred);
+		fprintf(fv2n, ",%d,%d,%d,%d,%.17g,%.17g,%.17g,%d,%.17g,%.17g\n",
+				n_above, n_x_above, n_x_linr, n_x_linr_above, max_linr_ratio, max_x_ratio, y_ratio, n2_win_linr,
+				rho_max, rho_linr_max);
+
+		if (dec < var_first || (var_every>0 && dec % var_every == 0)) {
+			for (int j=0; j<n; j++)
+				fprintf(fv2nvar, "%ld,%d,%d,%.17g,%.17g,%.17g,%.17g,%.17g,%d,%.17g\n",
+						dec, j, (int) elig[j], box[j].diam(), V2[j], S[j], eps[j],
+						eps[j]>0 ? V2[j]/eps[j] : NAN, (int) linr[j], rho_u[j]);
+		}
 	}
 
 	dec++;

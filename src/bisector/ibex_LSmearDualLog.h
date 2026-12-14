@@ -74,9 +74,18 @@ public:
 	 * \param lvar      variable actually chosen by LSmear (-1 = fallback)
 	 * \param bis_row   index of the bisection in the BisectionLog (-1 if none)
 	 */
+	/*
+	 * lvar: decision of the first pass of LSmear (-1: no usable variable).
+	 * lvar_fin (F4): decision of LSmear after the V2-N second pass, if any (-1: SSR fallback).
+	 * v2n_on (F4): whether V2-N is active in this run.
+	 * The files .dec/.var/.raw only use lvar (unchanged since F2a). The files .v2n.csv and
+	 * .v2nvar.csv (F4) hold an independent, passive computation of the V2-N threshold and
+	 * second pass, written in every run (any arm).
+	 */
 	void record(const LPSolver& lp, int goal_var, const std::vector<int>& nb_lctrs,
 			const IntervalMatrix& J, const IntervalVector& box, const Vector& dual,
-			const std::vector<char>& elig, bool y_ok, int lvar, long bis_row);
+			const std::vector<char>& elig, bool y_ok, int lvar, long bis_row,
+			int lvar_fin, bool v2n_on);
 
 	/** \brief Number of recorded decisions. */
 	long nb_decisions() const;
@@ -87,8 +96,12 @@ private:
 	FILE* fdec;
 	FILE* fvar;
 	FILE* fraw;
+	FILE* fv2n;    // (F4)
+	FILE* fv2nvar; // (F4)
 	char* buf_dec;
 	char* buf_var;
+	char* buf_v2n;
+	char* buf_v2nvar;
 	long var_every, var_first, raw_every, raw_first;
 	long dec;
 };

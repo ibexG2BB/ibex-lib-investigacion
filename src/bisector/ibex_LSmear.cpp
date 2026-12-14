@@ -11,6 +11,9 @@
 #include "ibex_ExtendedSystem.h"
 #include "ibex_Random.h"
 #include "ibex_OptimLargestFirst.h"
+#include "ibex_Exception.h"
+
+#include <cmath>
 
 using std::pair;
 
@@ -80,7 +83,8 @@ LSmear::~LSmear() {
 	}
 
 
-	if (dlog) dlog_nb_lctrs.assign(nb_lctrs, nb_lctrs+sys.f_ctrs.image_dim()); // passive recording (experimental, F2a)
+	// passive recording (experimental, F2a); also needed by the V2-N second pass (F4) to map LP rows to constraints
+	if (dlog || (canonical_v2 && v2_noise_floor)) dlog_nb_lctrs.assign(nb_lctrs, nb_lctrs+sys.f_ctrs.image_dim());
 
 	//the linear system is solved
 	LPSolver::Status stat=LPSolver::Status::Unknown;
@@ -157,19 +161,24 @@ int LSmear::var_to_bisect(IntervalMatrix& J, const IntervalVector& box) const {
 
 	if (blog) blog->set_lp_status((int) stat); // passive recording (experimental)
 
+	bool v2n_rescue = false; // (F4) true if the V2-N second pass chose the variable
+
 	if (stat == LPSolver::Status::Optimal) {
 		double max_Lmagn = 0.0;
 		int k=0;
+		const bool v2n = canonical_v2 && v2_noise_floor; // (F4) V2-N active
 
 		if (blog) blog->begin_scores(BisectionLog::SCORE_LSMEAR);
 
-		std::vector<char> elig; // passive recording (experimental, F2a): eligibility of each variable
-		if (dlog) elig.assign(sys.nb_var, 0);
+		std::vector<char> elig; // passive recording (experimental, F2a): eligibility of each variable (also used by V2-N, F4)
+		if (dlog || v2n) elig.assign(sys.nb_var, 0);
+		std::vector<double> v2score; // (F4) V2 score of each variable, kept for the V2-N second pass
+		if (v2n) v2score.assign(sys.nb_var, 0.0);
 
 		for (int j=0; j<sys.nb_var; j++) {
 			Interval lsmear=Interval(0.0);
 			if ((!too_small(box,j)) && (box[j].mag() <1 ||  box[j].diam()/ box[j].mag() >= prec(j))){
-				if (dlog) elig[j]=1;
+				if (dlog || v2n) elig[j]=1;
 				if (canonical_v2) // (F3) V2: full bound multiplier pi_row_j + r_j (same operations as LSmearDualLog)
 					lsmear=Interval(dual_solution[j]) + rc[j];
 				else
@@ -181,6 +190,7 @@ int LSmear::var_to_bisect(IntervalMatrix& J, const IntervalVector& box) const {
 			}
 
 			lsmear*=(box[j].diam());
+			if (v2n) v2score[j]=lsmear.mag();
 
 			if (lsmear.mag() > 1e-10  && (j!=goal_var() || mylinearsolver->minimum().mid() > box[goal_var()].lb() )) {
 				k++;
@@ -194,9 +204,67 @@ int LSmear::var_to_bisect(IntervalMatrix& J, const IntervalVector& box) const {
 
 		if (k==1 && lvar==goal_var()) { lvar=-1; }
 
+		const int lvar_first = lvar; // decision of the first pass (= V2 when canonical_v2)
+
+		// (Experimental, F4) V2-N second pass: only when V2 has no usable variable with an
+		// optimal LP. Same eligible variables, same V2 scores, same LP (no extra LP: the stored
+		// dual solution is only read). A variable is a candidate iff V2_j > eps_j with
+		//   eps_j = (2m + R + 10) * u * w_j * S_j,  u = 2^-53,
+		//   S_j   = |c_j| + |pi_row_j| + |r_j| + sum_{constraint rows r} |pi_r| * mag(J_{i(r) j})
+		// (experiments/lsmear_f4/PREREG_F4.md, section 2). Same argmax and goal-variable rule.
+		if (v2n && lvar==-1) {
+			nb_v2n_act++;
+			const int n = sys.nb_var;
+			const int m = sys.f_ctrs.image_dim();
+			const int R = mylinearsolver->nb_rows();
+			const Vector pi = mylinearsolver->not_proved_dual_sol(); // one dual per LP row
+			const double K = (2.0*m + R + 10) * std::ldexp(1.0, -53);
+
+			// constraint that generated each LP row (rows 0..n-1 are the bound rows)
+			std::vector<int> row_ctr(R, -1);
+			int rr = n;
+			for (int i=0; i<m; i++)
+				for (int t=0; t<dlog_nb_lctrs[i]; t++) row_ctr[rr++] = i;
+			if (rr != R) ibex_error("[LSmear] V2-N: unexpected number of LP rows");
+
+			std::vector<int> cand;
+			int lvar2 = -1;
+			double max2 = 0.0;
+			for (int j=0; j<n; j++) {
+				if (!elig[j]) continue;
+				double S = std::fabs(mylinearsolver->cost(j));
+				S += std::fabs(pi[j]);
+				S += std::fabs(rc[j]);
+				for (int r=n; r<R; r++)
+					S += std::fabs(pi[r]) * J[row_ctr[r]][j].mag();
+				const double eps = (K * box[j].diam()) * S;
+
+				if (v2score[j] > eps && (j!=goal_var() || mylinearsolver->minimum().mid() > box[goal_var()].lb())) {
+					cand.push_back(j);
+					if (v2score[j] > max2) {
+						max2 = v2score[j];
+						lvar2 = j;
+					}
+				}
+			}
+			if (cand.size()==1 && lvar2==goal_var()) { lvar2=-1; }
+
+			if (lvar2 != -1) {
+				lvar = lvar2;
+				v2n_rescue = true;
+				nb_v2n_win++;
+				if (lvar==goal_var()) nb_v2n_y++;
+				if (blog) { // passive recording: the scores of the second pass replace those of the first one
+					blog->begin_scores(BisectionLog::SCORE_LSMEAR);
+					for (size_t c=0; c<cand.size(); c++) blog->add_score(cand[c], v2score[cand[c]]);
+				}
+			}
+		}
+
 		if (dlog) // passive recording (experimental, F2a): reads the LP, never changes lvar
 			dlog->record(*mylinearsolver, goal_var(), dlog_nb_lctrs, J, box, dual_solution, elig,
-					mylinearsolver->minimum().mid() > box[goal_var()].lb(), lvar, blog ? blog->nb_rows() : -1);
+					mylinearsolver->minimum().mid() > box[goal_var()].lb(), lvar_first, blog ? blog->nb_rows() : -1,
+					lvar, v2n);
 	}
 	if (lvar==-1) {
 	  if (blog) blog->set_path(stat == LPSolver::Status::Optimal ?
@@ -206,7 +274,7 @@ int LSmear::var_to_bisect(IntervalMatrix& J, const IntervalVector& box) const {
 	}
 	else {
 		nb_lp_decisions++; // passive counter (experimental, F2)
-		if (blog) blog->set_path(BisectionLog::PATH_LSMEAR_LP);
+		if (blog) blog->set_path(v2n_rescue ? BisectionLog::PATH_LSMEAR_LP_V2N : BisectionLog::PATH_LSMEAR_LP);
 	}
 	//	std::cout << "lsmear " << lvar << std::endl;
 	return lvar;

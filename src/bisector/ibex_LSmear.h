@@ -124,6 +124,23 @@ public :
 	 */
 	void set_canonical_v2(bool v2);
 
+	/**
+	 * \brief (Experimental, F4) Variant V2-N: when V2 (set_canonical_v2) finds no usable
+	 * variable with an optimal LP, the selection is repeated with a threshold based on
+	 * the rounding error of the score instead of the absolute 1e-10.
+	 *
+	 * First pass: V2 unchanged. Only if it returns no variable (no candidate, or the goal
+	 * variable alone), a second pass keeps the same eligible variables and the same V2
+	 * scores and accepts j iff V2_j > eps_j, with
+	 *     eps_j = (2m + R + 10) * u * w_j * S_j,   u = 2^-53,
+	 *     S_j   = |c_j| + |pi_row_j| + |r_j| + sum_{constraint rows r} |pi_r| * mag(J_{i(r) j}),
+	 * m = image_dim, R = number of LP rows, w_j = diam(x_j), c = LP cost, pi = LP duals
+	 * (one per row), r = reduced costs (experiments/lsmear_f4/PREREG_F4.md, section 2).
+	 * Same argmax and goal-variable rule; the SmearSumRelative fallback otherwise.
+	 * No extra LP is solved. Default: false. Has no effect when V2 is off.
+	 */
+	void set_v2_noise_floor(bool v2n);
+
 	/*---- (Experimental, F2) passive counters: incremented only, never used to decide ----*/
 	/** Calls to var_to_bisect. */
 	mutable long nb_var_to_bisect = 0;
@@ -137,15 +154,24 @@ public :
 	mutable long nb_goal_row_kept_c1 = 0;
 	/** (F3) Decisions where V2 could not read the reduced costs and the SSR fallback was used (0 when V2 is off). */
 	mutable long nb_v2_rc_fail = 0;
+	/** (F4) Decisions where the V2-N second pass was executed (0 when V2-N is off). */
+	mutable long nb_v2n_act = 0;
+	/** (F4) Decisions rescued by the V2-N second pass (a variable chosen instead of the SSR fallback). */
+	mutable long nb_v2n_win = 0;
+	/** (F4) Rescued decisions where the chosen variable is the goal variable. */
+	mutable long nb_v2n_y = 0;
 
 protected:
 	/** (Experimental, F2b) variant C1, false by default. */
 	bool keep_goal_row = false;
 	/** (Experimental, F3) variant V2, false by default. */
 	bool canonical_v2 = false;
+	/** (Experimental, F4) variant V2-N, false by default (acts only with canonical_v2). */
+	bool v2_noise_floor = false;
 	/** (Experimental, F2a) passive recorder, NULL by default. */
 	LSmearDualLog* dlog = NULL;
-	/** (Experimental, F2a) number of LP rows of each constraint in the last getdual (filled only if dlog). */
+	/** (Experimental, F2a) number of LP rows of each constraint in the last getdual
+	 *  (filled only if dlog, or if V2-N is active: F4). */
 	mutable std::vector<int> dlog_nb_lctrs;
 
 };
@@ -162,6 +188,10 @@ inline void LSmear::set_keep_goal_row(bool keep) {
 
 inline void LSmear::set_canonical_v2(bool v2) {
 	canonical_v2 = v2;
+}
+
+inline void LSmear::set_v2_noise_floor(bool v2n) {
+	v2_noise_floor = v2n;
 }
 
 inline LSmear::LSmear(ExtendedSystem& sys,  double prec, double ratio, lsmear_mode lsmode) : SmearSumRelative(sys,prec,ratio),

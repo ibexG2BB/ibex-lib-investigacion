@@ -1,0 +1,11 @@
+# SHA-256 del prerregistro F4-2 y de los archivos que congela, calculados ANTES del cribado F4-2a
+# fecha UTC: 2026-12-14T23:42:21Z   rama: exp/lsmear-f4   HEAD: 4d2a96dd35001fd00aec410129b9ff242bbdf6f7
+0f10d4615379c7254bbb9d79269b6a771647d03227ef07fa61af281342c897bb  PREREG_F4-2.md
+d760c1cea936a594c5e769c788d324f1cd0b932e7011f49fefde0740916f1c6c  run_f42a.sh
+981de0ebf75a4faf693a982a2bd54dbf48e3d1c7bdcc2e22023e6d0019bd130e  run_f4.sh
+1167828355fb711b1e5dc95c473065b3e94fb62f59dd8a2c951aaefe92a21a29  f42_design/f42_lib.py
+184c0e8fd22b1815fba0eed192a4e010709e7d812ab9e2658db4a964951e3818  f42_design/f42a_select.py
+39c3a4c6ce5f855d781f61401d71800d9b8ff7af11aa4257a954d05b1b29f3ea  f42_design/select_pool.py
+962656d493b5aa7cd219cf4e71f4b0a7c2c857ce3bc667d46b06f41a7860da2e  f42_design/instances_F42a_pool.txt
+e57e066f0d5fe6c08f2edc371af44b8b66a07e411363998bce22d477989d5331  f42_design/instances_E16.txt
+d5baf8f59fd6df6a1c6c3d10da2e12adc4b77879fc17a635436b33d9bf391479  freeze_v2n.txt

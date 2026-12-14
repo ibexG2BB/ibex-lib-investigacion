@@ -1,6 +1,8 @@
 # F4-2: diseño de la evaluación independiente de V2-N. Versión 2, para revisión
 
-**Estado: no aprobada y no ejecutada.** No se corrió nada de F4-2, tampoco el cribado F4-2a.
+**Estado (2026-12-14): aprobada por el equipo con decisiones y aclaraciones, que fija `PREREG_F4-2.md`.** Donde
+este diseño y el prerregistro difieran, manda el prerregistro. Al escribir esta nota no se había corrido nada de
+F4-2.
 
 - La versión 1 está en el commit `e309084`. Los cambios y los errores que corrige están en §16.
 - Todo lo que sigue se obtuvo con datos que ya existían, todos producidos por LSmear original (V1), y con la

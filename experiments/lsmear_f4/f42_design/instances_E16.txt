@@ -1,0 +1,17 @@
+# Stratum E (16), frozen in F4-2_DISENO.md v2 (selection.txt)
+benchs/optim/easy/ex5_2_4.bch
+benchs/optim/easy/ex2_1_10.bch
+benchs/optim/medium/ex5_3_2.bch
+benchs/optim/medium/alkyl.bch
+benchs/optim/medium/haverly.bch
+benchs/optim/easy/hs071.bch
+benchs/optim/easy/ex2_1_3.bch
+benchs/optim/medium/ex6_1_4.bch
+benchs/optim/medium/launch.bch
+benchs/optim/easy/ex8_5_3.bch
+benchs/optim/easy/ex8_1_7.bch
+benchs/optim/easy/ex8_5_5.bch
+benchs/optim/easy/ship-1.bch
+benchs/optim/easy/ex8_5_4.bch
+benchs/optim/easy/ex2_1_6.bch
+benchs/optim/others/dualc1.bch

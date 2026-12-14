@@ -1,0 +1,140 @@
+[NOT pre-registered; post-F3 diagnostic on existing logs only; no new runs]
+====================================================================================================
+G1. V2 trajectory (F3 verification runs): decisions where V2-Guard would act
+    trigger = LP optimal and V2 has no winner (path 4 = SSR 'no lvar'); y = goal variable = n-1
+    g_V1 = V1 winner on the same LP (else SSR); g_V0 = V0 winner (else SSR)
+====================================================================================================
+                          s      bis   lp_opt     trig       k0   y_only    v1_ok  v1_is_y  g1!=ssr    v0_ok  v0_is_y   v0==v1 ssr_is_y 1st_trig_row 1st_trig_depth above_trig
+ex2_1_7                   1      987      987        0        0        0        0        0        0        0        0        0        0       -1       -1      987
+ex2_1_7                   2      885      885        0        0        0        0        0        0        0        0        0        0       -1       -1      885
+ex2_1_7                   3      902      902        0        0        0        0        0        0        0        0        0        0       -1       -1      902
+ex2_1_8                   1      256      256        0        0        0        0        0        0        0        0        0        0       -1       -1      256
+ex2_1_8                   2      228      228        0        0        0        0        0        0        0        0        0        0       -1       -1      228
+ex2_1_8                   3      253      253        0        0        0        0        0        0        0        0        0        0       -1       -1      253
+ex2_1_9                   1     1683     1683        0        0        0        0        0        0        0        0        0        0       -1       -1     1683
+ex2_1_9                   2     1719     1719        0        0        0        0        0        0        0        0        0        0       -1       -1     1719
+ex2_1_9                   3     1694     1694        0        0        0        0        0        0        0        0        0        0       -1       -1     1694
+bearing                   1     2891     2344     1807      111     1696     1736     1639     1731     1807     1653     1652        0       93       32      808
+bearing                   2     2891     2344     1807      111     1696     1736     1639     1731     1807     1653     1652        0       93       32      808
+bearing                   3     2810     2270     1699      150     1549     1627     1498     1618     1699     1464     1463        0      202       28      852
+himmel16                  1      941      940        0        0        0        0        0        0        0        0        0        0       -1       -1      941
+himmel16                  2     1440     1440        0        0        0        0        0        0        0        0        0        0       -1       -1     1440
+himmel16                  3     1440     1440        0        0        0        0        0        0        0        0        0        0       -1       -1     1440
+ex8_5_1bis                1     1891     1865        0        0        0        0        0        0        0        0        0        0       -1       -1     1891
+ex8_5_1bis                2     1894     1875        0        0        0        0        0        0        0        0        0        0       -1       -1     1894
+ex8_5_1bis                3     1967     1942        0        0        0        0        0        0        0        0        0        0       -1       -1     1967
+ex6_2_12                  1     3920     3700        0        0        0        0        0        0        0        0        0        0       -1       -1     3920
+ex6_2_12                  2     3917     3692        0        0        0        0        0        0        0        0        0        0       -1       -1     3917
+ex6_2_12                  3     3917     3692        0        0        0        0        0        0        0        0        0        0       -1       -1     3917
+ex7_2_3                   1    15917     3439        0        0        0        0        0        0        0        0        0        0       -1       -1    15917
+ex7_2_3                   2    15917     3439        0        0        0        0        0        0        0        0        0        0       -1       -1    15917
+ex7_2_3                   3    11051     2463        0        0        0        0        0        0        0        0        0        0       -1       -1    11051
+sambal                    1    11670    11637        0        0        0        0        0        0        0        0        0        0       -1       -1    11670
+sambal                    2    11731    11698        0        0        0        0        0        0        0        0        0        0       -1       -1    11731
+sambal                    3    11948    11915        0        0        0        0        0        0        0        0        0        0       -1       -1    11948
+
+Columns: bis = bisections (E1 rows); lp_opt = LP-optimal decisions; trig = guard actions;
+  k0 = no candidate at all; y_only = y is the only candidate (rule k==1 && y);
+  v1_ok / v1_is_y = V1 has a winner / the winner is y; g1!=ssr = guard choice differs from what V2 did;
+  v0_* = same for V0 (canonical: no bound-row dual); ssr_is_y = SSR chose y;
+  above_trig = bisections whose branch has no guard action above them (incl. the guard rows themselves).
+
+Runs where the guard never acts (=> V2-Guard run identical to V2 run, decision by decision): 24/27: ex2_1_7/s1, ex2_1_7/s2, ex2_1_7/s3, ex2_1_8/s1, ex2_1_8/s2, ex2_1_8/s3, ex2_1_9/s1, ex2_1_9/s2, ex2_1_9/s3, himmel16/s1, himmel16/s2, himmel16/s3, ex8_5_1bis/s1, ex8_5_1bis/s2, ex8_5_1bis/s3, ex6_2_12/s1, ex6_2_12/s2, ex6_2_12/s3, ex7_2_3/s1, ex7_2_3/s2, ex7_2_3/s3, sambal/s1, sambal/s2, sambal/s3
+Note: for D (60 s, partial searches) identity holds only for the part of the search that was logged.
+
+====================================================================================================
+G2. bearing: V2 tree vs V1 tree; first feasible point; split-robustness of V1's choices
+====================================================================================================
+s1: V1 bisections 935 (y chosen 299, 32.0 %); V2 bisections 2891 (y chosen 289); V2 guard actions 1807
+    V2: first guard action of each branch ('frontier'): 56 cells, depth median 40 (min 23, max 47); bisections below the frontier 2083; above or at it 808
+    V1: final loup 1.951074036, first reached (within 1e-5 rel.) at bisection 934 of 935
+    V2: final loup 1.951069189, first reached (within 1e-5 rel.) at bisection 2890 of 2891
+    V1 by depth: d0-10: n=211 LP=93% ssr_nolvar=0% y=23%; d11-20: n=206 LP=83% ssr_nolvar=0% y=48%; d21-30: n=96 LP=79% ssr_nolvar=5% y=68%; d31-40: n=151 LP=22% ssr_nolvar=36% y=9%; d41-60: n=226 LP=54% ssr_nolvar=15% y=29%; d61-1000: n=45 LP=27% ssr_nolvar=0% y=18%
+    V2 by depth: d0-10: n=211 LP=93% ssr_nolvar=0% y=22%; d11-20: n=241 LP=87% ssr_nolvar=0% y=50%; d21-30: n=145 LP=76% ssr_nolvar=7% y=72%; d31-40: n=264 LP=8% ssr_nolvar=45% y=7%; d41-60: n=1130 LP=0% ssr_nolvar=92% y=0%; d61-1000: n=900 LP=0% ssr_nolvar=71% y=0%
+    V1 trajectory: V1 chose y where V2 would fall back: 72; robust to the split of the bound multipliers: 0 (dual-log column 'robust'). All V1 y-choices: 299, robust 53
+s2: V1 bisections 935 (y chosen 299, 32.0 %); V2 bisections 2891 (y chosen 289); V2 guard actions 1807
+    V2: first guard action of each branch ('frontier'): 56 cells, depth median 40 (min 23, max 47); bisections below the frontier 2083; above or at it 808
+    V1: final loup 1.951074036, first reached (within 1e-5 rel.) at bisection 934 of 935
+    V2: final loup 1.951069189, first reached (within 1e-5 rel.) at bisection 2890 of 2891
+    V1 by depth: d0-10: n=211 LP=93% ssr_nolvar=0% y=23%; d11-20: n=206 LP=83% ssr_nolvar=0% y=48%; d21-30: n=96 LP=79% ssr_nolvar=5% y=68%; d31-40: n=151 LP=22% ssr_nolvar=36% y=9%; d41-60: n=226 LP=54% ssr_nolvar=15% y=29%; d61-1000: n=45 LP=27% ssr_nolvar=0% y=18%
+    V2 by depth: d0-10: n=211 LP=93% ssr_nolvar=0% y=22%; d11-20: n=241 LP=87% ssr_nolvar=0% y=50%; d21-30: n=145 LP=76% ssr_nolvar=7% y=72%; d31-40: n=264 LP=8% ssr_nolvar=45% y=7%; d41-60: n=1130 LP=0% ssr_nolvar=92% y=0%; d61-1000: n=900 LP=0% ssr_nolvar=71% y=0%
+    V1 trajectory: V1 chose y where V2 would fall back: 72; robust to the split of the bound multipliers: 0 (dual-log column 'robust'). All V1 y-choices: 299, robust 53
+s3: V1 bisections 984 (y chosen 334, 33.9 %); V2 bisections 2810 (y chosen 337); V2 guard actions 1699
+    V2: first guard action of each branch ('frontier'): 58 cells, depth median 38 (min 27, max 44); bisections below the frontier 1958; above or at it 852
+    V1: final loup 1.951071446, first reached (within 1e-5 rel.) at bisection 983 of 984
+    V2: final loup 1.951076794, first reached (within 1e-5 rel.) at bisection 2809 of 2810
+    V1 by depth: d0-10: n=191 LP=94% ssr_nolvar=0% y=23%; d11-20: n=215 LP=88% ssr_nolvar=0% y=51%; d21-30: n=105 LP=49% ssr_nolvar=6% y=37%; d31-40: n=206 LP=46% ssr_nolvar=12% y=33%; d41-60: n=255 LP=49% ssr_nolvar=14% y=28%; d61-1000: n=12 LP=42% ssr_nolvar=8% y=25%
+    V2 by depth: d0-10: n=213 LP=92% ssr_nolvar=0% y=23%; d11-20: n=278 LP=89% ssr_nolvar=0% y=59%; d21-30: n=175 LP=49% ssr_nolvar=14% y=47%; d31-40: n=351 LP=9% ssr_nolvar=49% y=9%; d41-60: n=1143 LP=1% ssr_nolvar=90% y=1%; d61-1000: n=650 LP=0% ssr_nolvar=73% y=0%
+    V1 trajectory: V1 chose y where V2 would fall back: 120; robust to the split of the bound multipliers: 0 (dual-log column 'robust'). All V1 y-choices: 334, robust 70
+Note: in bearing the first feasible point (loup) appears at the very end of the search, so the number of cells
+is essentially the number of cells processed before a feasible point is certified. The part of the V2 tree
+above the frontier is NOT a lower bound for a guarded variant (processing order and termination change).
+
+====================================================================================================
+G3. V1 trajectory (F2a runs): where would V2-Guard differ from V1?
+    guard = V2 winner if any, else V1 winner, else SSR. On this trajectory it differs from V1 exactly
+    where V2 has a winner different from V1's.
+====================================================================================================
+stratum       inst  s  lp_opt  guard_ne_v1  pct  mean_depth_diff  v2_fail_v1_ok  v1_is_y_there  v1_y_total
+      H    ex2_1_7  1    1230          851 69.2             20.8              0              0         100
+      H    ex2_1_7  2    1200          824 68.7             21.1              0              0          91
+      H    ex2_1_7  3    1265          888 70.2             22.6              0              0         106
+      H    ex2_1_8  1     925          702 75.9             20.8              0              0          72
+      H    ex2_1_8  2     806          616 76.4             19.3              0              0          64
+      H    ex2_1_8  3     815          629 77.2             19.6              0              0          65
+      H    ex2_1_9  1    2505         1358 54.2             29.4              0              0          71
+      H    ex2_1_9  2    2596         1469 56.6             28.5              0              0          78
+      H    ex2_1_9  3    2534         1431 56.5             28.7              0              0          75
+      H    bearing  1     700            7  1.0             26.9            149             72         299
+      H    bearing  2     700            7  1.0             26.9            149             72         299
+      H    bearing  3     709            7  1.0             24.6            201            120         334
+      H   himmel16  1    1391          262 18.8             16.0              0              0         136
+      H   himmel16  2    2163          427 19.7             15.0              0              0         180
+      H   himmel16  3    2163          427 19.7             15.0              0              0         180
+      L ex8_5_1bis  1    1865            0  0.0              NaN              0              0         400
+      L ex8_5_1bis  2    1934            1  0.1             26.0              0              0         434
+      L ex8_5_1bis  3    1942            0  0.0              NaN              0              0         447
+      L   ex6_2_12  1    3700            0  0.0              NaN              0              0         233
+      L   ex6_2_12  2    3692            0  0.0              NaN              0              0         244
+      L   ex6_2_12  3    3692            0  0.0              NaN              0              0         244
+      D    ex7_2_3  1   11584          441  3.8             43.7            194              0          92
+      D    ex7_2_3  2   11484          441  3.8             43.7            194              0          92
+      D    ex7_2_3  3   20990         3735 17.8             50.3            660              0         116
+      D     sambal  1    8785           41  0.5             53.5              0              0        1873
+      D     sambal  2    8749           41  0.5             53.5              0              0        1868
+      D     sambal  3   10159           36  0.4             52.9              0              0        2157
+Columns: guard_ne_v1 = decisions where the guard would choose V2's (different) winner;
+  v2_fail_v1_ok = V2 would fall back but V1 has a winner (guard keeps V1); v1_is_y_there = and it is y.
+
+====================================================================================================
+G4. Rounding noise of the V2 score (all 9 instances, both trajectories; raw samples = first 5 decisions + every
+    1000th, with the complete LP and Jacobian). Floor eps_j = (m+3+R) u w_j S_j, where
+    S_j = |pi_row_j| + |r_j| + sum_i |dual_i| mag(J_ij). It is a worst-case bound for the m+2 interval terms of the
+    score plus SoPlex's r_j = c_j - A^T pi over R rows (u = 2^-53). The logged V2 (the exact IBEX value) comes
+    from the .var rows of the same decision.
+====================================================================================================
+   decisions              428
+   x_rows                 5212
+   lin_rows               689
+   lin_above_eps          0
+   dropped                0
+   winner_dropped         0
+   flips                  11
+   flips_at_v2_fallback   11
+   v2_fallbacks           11
+   nonlin_max_le_eps      0
+   max V2/eps over linear-only x rows (exact V2 = 0): 0.0382
+   nonlinear x rows in V2-fallback decisions: 84; V2/eps median 3.18e+06, min 4.92e+04; V2 median 7.79e-16
+   dropped = x rows with 1e-10 < V2 <= eps (a floor-only rule would remove a candidate the original filter keeps);
+   flips = decisions where 'some x passes' differs between the original filter (1e-10) and the floor;
+   nonlin_max_le_eps = decisions where no nonlinear x is above its floor.
+
+====================================================================================================
+G5. bearing, V2 trajectory, sampled .var rows (first 100 decisions + every 10th): scale of y vs x
+====================================================================================================
+   linear-only x (exact V2 = 0)   guard decisions              n=   733  V2 median 5.26e-24  q90 1.42e-22  exactly 0: 25.5 %
+   linear-only x (exact V2 = 0)   decisions with a V2 winner   n=   463  V2 median 8.43e-17  q90 2.52e-16  exactly 0: 9.1 %
+   nonlinear x                    guard decisions              n=  6365  V2 median 1.96e-14  q90 2.79e-12  exactly 0: 0.0 %
+   nonlinear x                    decisions with a V2 winner   n=  5010  V2 median 8.02e-01  q90 1.11e+01  exactly 0: 0.0 %
+   guard decisions sampled: 546; V2 of y (= w_y): median 5.67e-07, q10 1.77e-08; best x: median 2.38e-13; ratio y/best-x median 2.66e+06, min 2.88e+04
+   -> if the best x is accepted as a candidate (k >= 2), argmax picks y in 100.0 % of these decisions.

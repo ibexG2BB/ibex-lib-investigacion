@@ -248,6 +248,19 @@ V3 es una estrategia distinta solo en el trato del objetivo, no una corrección 
     - no puede ajustarse con estas 9 instancias;
     - necesitaría un diagnóstico propio y luego una evaluación independiente.
 
+### 7.1 Análisis posterior no prerregistrado (`post_guard/`)
+
+Después de aceptar el veredicto, se analizaron los registros existentes de F3 y F2a para estudiar una protección
+del respaldo de V2. El análisis:
+- no fue prerregistrado y se hizo después de ver los resultados;
+- no usó corridas nuevas;
+- **no cambia el veredicto INCONCLUSO de F3, ni sus criterios, ni sus resultados**.
+
+Ahí se recomienda la variante V2-N (`post_guard/README.md`) y se deja un borrador de piloto
+(`post_guard/PROPUESTA_F4.md`). El equipo aprobó V2-N como variante principal de F4, que se desarrolla en otra
+rama (`exp/lsmear-f4`) con su propio prerregistro. Las nueve instancias de F3 no cuentan como evidencia
+independiente para V2-N, porque V2-N surgió de su análisis.
+
 ## 8. Limitaciones
 
 - La muestra es de 9 instancias, de A ∪ B, no independientes y elegidas por su tasa de cambio en F2a. El estrato H

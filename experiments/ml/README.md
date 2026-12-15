@@ -1,0 +1,88 @@
+# Línea ML: aprendizaje en el B&B de IbexOpt
+
+Rama `research/lucas/ml-initial`, creada desde `research/lucas/ibexopt-baseline`
+(la exploración inicial queda en `experiments/complejidad/` y
+`experiments/componentes/`).
+
+**Pregunta:** ¿puede un modelo aprender *cuándo* y *qué* componente usar en cada
+nodo (Ipopt, relajación, cota convexa) para cerrar antes la búsqueda, sin tocar
+el rigor? Y, como banco de prueba escalable, ¿cómo se comporta IbexOpt en
+problemas con redes neuronales embebidas (Sec. 10.7 del paper)?
+
+El código usado es `upstream/ml-branching` (226c9712e), compilado en
+`/home/user/wt-ml/build-fix/bin/ibexopt-ml`. Ver
+`experiments/componentes/README.md` para el build.
+
+## Antecedentes: lo que ya hizo `ml-branching`
+
+La rama se creó para **aprender la regla de bisección** y trae la
+infraestructura: recolección de muestras por nodo con etiquetas por *dives*
+(`python/collect_dataset.py`), modo servidor, modelos lineales/GBDT evaluados en
+C++ (`--model`), DAgger. Sus resultados (`results/headroom`, `oracle`,
+`model-guard10`, `node-selection`, `ablation`):
+
+| Experimento | Resultado |
+|---|---|
+| Margen por nodo (45 instancias) | La mejor variable ahorra ~1/3 del subárbol; LSmear acierta la mejor en el 40% de los nodos (regret 1.54) |
+| Modelo de atención que imita las etiquetas | Regret por nodo 1.12×, pero árboles **2× más grandes**: el error se acumula en la trayectoria |
+| GBDT sobre las 30 features del solver | No le gana a LSmear (1.268 vs 1.243) |
+| Oráculo de un paso | Árboles 0.67× en instancias normales; falla en las "secuestradas" |
+| Mirar un paso adelante (strong branching) | Cierra ~60% de la distancia al oráculo; cuesta 2 contracciones por candidato |
+| Selección de nodos | Poco margen: el UB final aparece en los primeros nodos |
+| **Calendario adaptativo de Ipopt** (`--ipopt-adaptive`) | Nodos 0.73, **tiempo 1.00 [0.95, 1.04]**; mejora la integral primal un 28% |
+| **Reparto del tiempo** | Ipopt ≈ 5–6% del tiempo total; cota lagrangiana ≈ 0.3% |
+
+Consecuencias para esta línea:
+
+1. Aprender *qué variable bisecar* ya se intentó; no repetirlo desde cero.
+2. Aprender *cuándo llamar a Ipopt* tiene poco margen **en tiempo de cierre**
+   (Ipopt es ~5% del tiempo y la regla adaptativa ya existe). Su valor está en
+   el lado primal (soluciones antes). Se reorienta la Fase 2.
+3. El tiempo se va casi todo en la contracción: decidir **qué relajación correr
+   en cada nodo** (o si correr el polytope hull) es donde más hay que ganar, si
+   hay margen.
+4. Lecciones de método: medir el margen con un oráculo antes de entrenar;
+   evaluar árbol completo y tiempo, no precisión por nodo; validación agrupada
+   por familia; modelo evaluado en C++.
+
+## Plan
+
+| Fase | Qué | Criterio |
+|---|---|---|
+| 0 | Reproducir la infraestructura de `ml-branching` | Mismos números o diferencias explicadas |
+| 1 | **Oráculo de componentes**: en nodos muestreados, subárbol con y sin cada decisión (relajación `xtaylor`/`affine`/`both`, polytope hull sí/no, cota convexa sí/no) | Si el oráculo no gana ≳ 10–15%, cortar la línea (resultado negativo barato) |
+| 2 | Aprender la decisión con más margen de la Fase 1 (modelo lineal/GBDT en el solver) | Tiempo total vs configuración fija, validación por familia |
+| 3 | Segunda decisión / combinación | Ídem |
+| 4 | Familias con redes embebidas (MLP `tanh` en Minibex, escaladas en ancho y profundidad) | n máximo resuelto por componente; ¿generalizan las reglas aprendidas? |
+
+## Fase 0: reproducción (`fase0/`)
+
+    ML=/home/user/wt-ml JOBS=2 sh fase0/scripts/reproducir_headroom.sh
+    python3 fase0/scripts/comparar_headroom.py
+
+Repite `results/headroom/collect.sh` (mismos parámetros: `lsmear-guard:10`,
+`--relax both --loup ipoptxn`, `--no-prune --budget 500`, 20 muestras, semilla
+1) en 12 de las 45 instancias, y compara muestra a muestra.
+
+**Resultado** (`fase0/resultados/comparacion_headroom.txt`):
+
+- La infraestructura funciona: recolección, etiquetas y análisis corren igual.
+- **No es bit a bit**: de 104 muestras emparejadas, 59% están en el mismo nodo y
+  31% tienen las mismas etiquetas. Idénticas en `chenery-1`, `hs099`,
+  `eigencco`; distintas en el resto.
+- **Causa:** las muestras originales son del 2026-09-29 y el solver cambió
+  mucho después (Ipopt: calendario, corrección en cascada, cuelgues; cota
+  lagrangiana; arreglos del LP; ~25 commits en `src/` hasta 2026-11-14). En
+  `launch`, por ejemplo, el binario actual encuentra el UB antes (26 nodos en
+  total) y las dos primeras muestras originales, tomadas con UB = +∞, ya no
+  existen; la tercera coincide exactamente.
+- **La conclusión cualitativa se mantiene**: hay margen por nodo. Regret de
+  `lsmear-guard:10` (media geométrica entre las 10 instancias informativas):
+  2.02 nuestro, 2.44 original. Ambos mayores que el 1.58 del estudio completo
+  porque el subconjunto se eligió con instancias de margen alto.
+- Problema encontrado y corregido: varias corridas en paralelo escriben el
+  mismo `ipopt.out` en el directorio actual y una (`launch`) terminó sin
+  muestras. El script ahora corre cada instancia en su propio directorio y
+  registra el código de salida (`resultados/headroom/estado.txt`).
+
+Las muestras (`*.jsonl`, ~12 MB) no se versionan; se regeneran con el script.

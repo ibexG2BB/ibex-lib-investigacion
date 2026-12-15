@@ -1,0 +1,21 @@
+# SHA-256 de PREREG_F4-2.md con la enmienda 1 (§8bis) y de los archivos de la etapa 2 de F4-2,
+# calculados ANTES de cualquier corrida con V2 o V2-N sobre las instancias de F4-2.
+# fecha UTC: 2026-12-15T00:53:54Z   rama: exp/lsmear-f4   HEAD: 12c852489d5809ed7df1bb423089903e5130d646
+# La versión 1 del prerregistro (sha 0f10d461...97bb, commit 3583936) y los archivos de F4-2a están en
+# prereg_hashes_f42.txt; ese archivo ya no verifica PREREG_F4-2.md porque la enmienda 1 lo modificó.
+b1f406680108bf871926a4b8dd624e47cb876b8109f081b3d076297dc62080c5  PREREG_F4-2.md
+08722bcb548a04264ea17b2db62403e8f68206336dd74aa0a35d2a07c26d171d  run_f42b.sh
+5a421f2bb80b40cb6dd3a1a929ca5b7daa62894b2fed793e5cd7e634c8aecccb  run_timing_f42.sh
+981de0ebf75a4faf693a982a2bd54dbf48e3d1c7bdcc2e22023e6d0019bd130e  run_f4.sh
+6bd16e68dc294c6fd40ccc54a1f17b426be02dd4a3f20cd8dc8c663934a207f7  f42_analyze.py
+f13998a0a4acf44a685fff2661fb017b9601820094120ca7d5253454b56bf8e9  f42_manifest.json
+64ca8da433bc8e147f93f7747d71ab0ee3fb1a3e6b97ec43d18588ef3355859e  f42_design/test_f41_manifest.json
+1167828355fb711b1e5dc95c473065b3e94fb62f59dd8a2c951aaefe92a21a29  f42_design/f42_lib.py
+696e20789f5f0ec2f2921bcc9e61edf5317bc7dd30e7d29dca794af2ec067687  f42_design/f42b_lists.py
+3e0754874e87da235b6a8acebb474f3a21cec581ef2d0433e4caa2471250497f  f42_design/frozen/frozen_F42a.tsv
+561c79f742e8384afb0117a7bb9fc660beca161a440e03ff80591d7bc473d9cb  f42_design/frozen/frozen_F42a.txt
+21e62a1a64cc6b894433b6758c6dc645aacf76b6ea85d71dad01487dad639769  f42_design/frozen/instances_E_final.txt
+d4d0e6c896e78bed5e18e4cdca65e3f7437ed603848f661b63566ed558289699  f42_design/frozen/instances_D2.txt
+efa457b6b514775691094e5cdaf091ec1fd6254e21db6cbe065f967390a26afe  f42_design/frozen/instances_E_short.txt
+e57e066f0d5fe6c08f2edc371af44b8b66a07e411363998bce22d477989d5331  f42_design/instances_E16.txt
+d5baf8f59fd6df6a1c6c3d10da2e12adc4b77879fc17a635436b33d9bf391479  freeze_v2n.txt

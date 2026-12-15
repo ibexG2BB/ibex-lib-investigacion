@@ -1,7 +1,11 @@
 # PREREG_F4-2: evaluación independiente de V2-N (prerregistro)
 
-- **Fecha**: 2026-12-14. Escrito **antes** del cribado F4-2a y antes de cualquier corrida de F4-2. El sha256 está en
-  `prereg_hashes_f42.txt`.
+- **Fecha**: 2026-12-14. Escrito **antes** del cribado F4-2a y antes de cualquier corrida de F4-2. El sha256 de esa
+  versión 1 (`0f10d461…97bb`, commit `3583936`) está en `prereg_hashes_f42.txt`.
+- **Enmienda 1**: 2026-12-15, §8bis. Escrita después de F4-2a (solo V1) y **antes** de cualquier corrida con V2 o
+  V2-N sobre las instancias de F4-2, a pedido del equipo. Agrega análisis descriptivos y precisiones de
+  implementación; no cambia la lista congelada, P1-P6, las alarmas, el veredicto ni V2-N. El sha256 de esta versión
+  y de los archivos de la etapa 2 está en `prereg_hashes_f42_etapa2.txt`.
 - **Base**: `F4-2_DISENO.md` versión 2 (commit `4d2a96d`), revisada y aprobada por el equipo con las decisiones de
   §0. Donde este documento y el diseño difieran, manda este documento.
 - **Código congelado**: V2-N, ε, contractores, buffer, partición, criterios de parada y binario no cambian
@@ -294,6 +298,87 @@ se informa.
   El término `R+2` del error de SoPlex se informa como **estimación**, no como cota: solo `2(m+4)u·w·S` está
   demostrado.
 
+## 8bis. Enmienda 1 (2026-12-15): análisis descriptivos y precisiones, antes de la etapa 2
+
+Escrita después del cribado F4-2a, en el que solo corrió V1, y **antes** de cualquier corrida con V2 o V2-N sobre E o
+D2. El equipo aprobó la lista congelada y pidió estos análisis por el peso de las familias conocidas en E
+(3 instancias de ex7_2, la familia de ex7_2_3). **No cambian** la lista, P1-P6, las alarmas, el veredicto ni V2-N.
+
+### 8bis.1 Análisis descriptivos (no modifican el veredicto oficial)
+
+Se informan junto al veredicto, rotulados como descriptivos. Usan S, `R_i` y el bootstrap de §6.4-§6.5.
+
+| Análisis | Definición |
+|---|---|
+| **D-1** GM con igual peso por familia | Para cada familia f con instancias en S, `GM_f = exp(media de ln R_i, i ∈ S ∩ f)`. D-1 = `exp(media de ln GM_f sobre las familias)`. IC 95 % con el bootstrap de 6.5, promediando las familias sorteadas en lugar de las instancias |
+| **D-2** P1 solo con familias nuevas | `GM_cells` sobre S ∩ familias nuevas e IC 95 % con el bootstrap de 6.5 sobre esas familias. Si hay menos de 5 familias nuevas en S, el IC se marca "poco fiable" |
+| **D-3** sensibilidad sin ex7_2 | `GM_cells` sobre S sin las instancias de la familia ex7_2, con su IC 95 % (6.5); cociente con la GM principal; fracción de `Σ ln R_i` que aporta ex7_2. Como referencia, la misma exclusión para cada familia de S ("dejar una familia fuera"), ordenada por efecto |
+
+Ningún resultado de D-1, D-2 o D-3 cambia P1-P6 ni el veredicto de §7.
+
+### 8bis.2 Conjunto S y corridas que no terminan (confirmación de §6, sin cambios)
+
+- **S** se define por los resultados: instancias de E ∪ D2 en que V1 y V2-N **resuelven** (SUCCESS) las 3 semillas
+  en las corridas cronometradas (6.1, 6.4). No puede listarse antes de correr; las 32 instancias congeladas son
+  candidatas.
+  - En E, V1 resolvió las 24 en el cribado en a lo sumo 11 s: entran en S salvo que V1 o V2-N no resuelvan alguna
+    semilla.
+  - En D2, V1 no resolvió ninguna en 60 s: entra en S solo si ambos brazos resuelven las 3 semillas en 300 s.
+  - Una instancia con alarma X sale de S y de todos los criterios, y se informa (6.9; X lleva a NO APOYADO).
+- **Corridas que no terminan** (TIME_OUT, CRASH repetido u otro estado distinto de SUCCESS):
+  - sus celdas **nunca** se comparan ni entran en razones (6.6);
+  - en E, si V1 resuelve la semilla y V2-N no, es un fallo nuevo (P3a), con la cota mínima
+    `celdas_al_límite(V2-N)/celdas(V1)`; el caso contrario es una victoria de V2-N y se informa (6.7);
+  - en D2, cada semilla se decide por 6.8: resuelve > tiene factible > brecha g > `uplo`.
+
+### 8bis.3 Precisiones de implementación (no son criterios; se fijan antes de ver datos)
+
+1. **Corridas cronometradas** (`run_timing_f42.sh`, lanzado por `run_f42b.sh`):
+   - una a la vez y sin otros trabajos, con `ulimit -v` de 8 GB, en tríos V1/V2/V2-N con orden rotado como en F4-1;
+     el contador de tríos sigue de E (0-71) a D2 (72-95);
+   - instancias cortas: las 15 de E con tiempo de V1 < 1 s en el cribado (`frozen_F42a.tsv`, columna `tiempo_s`; para
+     las 16 de E-diseño el cribado F2 da el mismo lado de 1 s), listadas en `f42_design/frozen/instances_E_short.txt`
+     por `f42_design/f42b_lists.py`;
+   - su trío se repite hasta 5 veces seguidas con el mismo orden, y deja de repetirse después de una repetición en
+     la que alguna corrida pasa de 10 s o termina en CRASH;
+   - tiempo = mediana de las repeticiones; estado, celdas, `uplo` y `loup` deben coincidir (control de
+     determinismo; si no coinciden, se informa y se usa la primera repetición).
+2. **CRASH**: la corrida se repite una vez, en seguida. Se guardan las dos líneas y vale la última.
+3. **Reanudación**: cada repetición de un trío se escribe completa. Si el contenedor se reinicia, se omiten las ya
+   escritas. Si se pierde el binario, se recompila desde `54b3911`, se repite I1 (57/57) y se registra el sha nuevo.
+4. **Orden de las fases**: cronometradas E → cronometradas D2 → con registro (E y D2, 4 en paralelo, 3 GB,
+   `run_f4.sh`). Las fases nunca se superponen. Las corridas con registro solo sirven para el mecanismo, el control
+   V-c y las alarmas Y, V y N; los criterios usan las cronometradas.
+5. **Bootstrap** (6.5 y 8bis.1): familias en orden alfabético; `rng = numpy.random.default_rng(2026)`, uno nuevo
+   para cada IC; `idx = rng.integers(0, K, size=(10000, K))`; percentiles con `numpy.percentile` (lineal).
+6. **Alarma X** (6.9): por instancia, con **todas** sus corridas (cronometradas y con registro, cualquier semilla y
+   brazo). Intervalos disjuntos: `max uplo > min loup` entre las corridas que resuelven, sin tolerancia.
+7. **Alarma Y**: fracción de bisecciones de y en las corridas con registro de V2-N, sumando las 3 semillas, y `R_i`
+   de 6.3. Si la instancia no tiene `R_i`, Y no puede activarse y la fracción se informa igual.
+8. **Alarma V**: definición de F4 §6.6 con las corridas con registro (`.var` y E1) y `R_i` de 6.3.
+9. **Alarma N**: como la prueba C1 de F4-0, en todas las decisiones de todas las corridas con registro: x con
+   `lin_r` = 1 sobre ε, x estructuralmente lineal (jacobiano de la primera decisión) sobre ε en las filas
+   muestreadas, y rescates de V2-N que eligen una x lineal. La tasa de `ρ > (R+2)·u·S` se informa como estimación,
+   no como cota.
+10. **A** (§9): instancias con al menos una activación (`act_case` 1 o 2 en el registro dual) en alguna corrida con
+    registro de V2-N. `R_i(V2-N/V2)` según 6.3.
+11. **Sensibilidad con semillas 2 y 3** (§8): S, `R_i`, P1-P6 y alarmas recalculados solo con esas semillas. En D2,
+    una instancia gana si gana las 2 semillas y pierde si pierde las 2. Se informa qué umbrales cambian de lado; el
+    veredicto de esa variante es descriptivo.
+12. **Árboles distintos**: número de valores distintos de celdas entre las semillas resueltas, por instancia y brazo.
+13. **Análisis**: `f42_analyze.py` con `f42_manifest.json`. Se probó **solo** con datos de F4-1
+    (`f42_design/test_f41_manifest.json`, y copias de esos datos con perturbaciones para ejercitar cada rama:
+    repeticiones, CRASH, falta de corridas, alarma X y reglas de D2). Sobre los datos de F4-1 reproduce exactamente
+    las razones por instancia, el mecanismo, las variables ignoradas y la prueba C1 de `f4_analyze.py` y
+    `f40_verify.py`.
+
+### 8bis.4 Presupuesto (sin cambios respecto de §10)
+
+- Cronometradas: E ≈ 15-20 min (15 instancias cortas × 3 semillas × hasta 5 tríos; 9 largas, 1 trío cada una);
+  D2 ≤ 72 × 300 s = 6 h.
+- Con registro: ≈ 1,5-2 h, casi todo D2 (72 corridas de 300 s, 4 en paralelo).
+- Cota dura de §10, sin ampliación.
+
 ## 9. V2-N frente a V2 (secundario)
 
 Igual que `F4-2_DISENO.md` §11:
@@ -333,3 +418,9 @@ Sus sha256 están en `prereg_hashes_f42.txt`:
 - `f42_design/f42_lib.py`, `f42a_select.py` y `select_pool.py`;
 - `f42_design/instances_F42a_pool.txt` e `instances_E16.txt`;
 - `freeze_v2n.txt`.
+
+Con la enmienda 1 (§8bis), `prereg_hashes_f42_etapa2.txt` registra, antes de la primera corrida con V2 o V2-N, el
+sha256 de: esta versión del prerregistro; `run_f42b.sh`, `run_timing_f42.sh` y `run_f4.sh`; `f42_analyze.py`,
+`f42_manifest.json` y `f42_design/test_f41_manifest.json`; `f42_design/f42_lib.py` y `f42b_lists.py`; las listas y la
+tabla congeladas de `f42_design/frozen/`, más `instances_E16.txt`; y `freeze_v2n.txt`. `run_f42b.sh` verifica todos
+esos hashes y el del binario antes de cada fase.

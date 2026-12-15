@@ -1,0 +1,14 @@
+{
+ "_comment": "TEST ONLY: f42_analyze.py on F4-1 data (PREREG_F4-2.md section 5). H+L play the role of E (300 s), D of D2 (60 s). All F4-1 families are known; new_override marks some as 'new' only to exercise P5 and D-2.",
+ "strata": {"E": ["lsmear_f4/instances_H.txt", "lsmear_f4/instances_L.txt"], "D2": ["lsmear_f4/instances_D.txt"]},
+ "e_design": "lsmear_f4/instances_H.txt",
+ "labels_table": null,
+ "timeout": {"E": 300, "D2": 60},
+ "timed": ["lsmear_f4/results/f4_timing_H.tsv", "lsmear_f4/results/f4_timing_L.tsv", "lsmear_f4/results/f4_timing_D.tsv"],
+ "logged": {"V1": ["lsmear_f4/results/logged_v1_H.tsv", "lsmear_f4/results/logged_v1_L.tsv", "lsmear_f4/results/logged_v1_D.tsv"],
+            "V2": ["lsmear_f4/results/logged_v2_H.tsv", "lsmear_f4/results/logged_v2_L.tsv", "lsmear_f4/results/logged_v2_D.tsv"],
+            "V2N": ["lsmear_f4/results/logged_v2n_H.tsv", "lsmear_f4/results/logged_v2n_L.tsv", "lsmear_f4/results/logged_v2n_D.tsv"]},
+ "data": {"V1": "lsmear_f4/data/v1", "V2": "lsmear_f4/data/v2", "V2N": "lsmear_f4/data/v2n"},
+ "sens_family": "ex7_2",
+ "new_override": ["ex2_1", "himmel16", "sambal", "ex8_5"]
+}

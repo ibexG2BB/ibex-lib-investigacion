@@ -1,0 +1,16 @@
+# F4-2 stage 2: E instances whose timed triples are repeated (V1 < 1 s in the screen, frozen_F42a.tsv)
+benchs/optim/easy/ex5_2_4.bch
+benchs/optim/easy/ex2_1_10.bch
+benchs/optim/medium/ex5_3_2.bch
+benchs/optim/medium/alkyl.bch
+benchs/optim/medium/haverly.bch
+benchs/optim/easy/hs071.bch
+benchs/optim/easy/ex2_1_3.bch
+benchs/optim/medium/ex6_1_4.bch
+benchs/optim/easy/ex8_5_3.bch
+benchs/optim/easy/ex8_1_7.bch
+benchs/optim/easy/ex8_5_5.bch
+benchs/optim/easy/ship-1.bch
+benchs/optim/easy/ex8_5_4.bch
+benchs/optim/easy/ex2_1_6.bch
+benchs/optim/blowup/meanvar.bch

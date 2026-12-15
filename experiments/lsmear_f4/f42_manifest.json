@@ -1,0 +1,15 @@
+{
+ "_comment": "F4-2 stage 2 (PREREG_F4-2.md section 8bis). Paths relative to experiments/. Used by f42_analyze.py.",
+ "strata": {"E": ["lsmear_f4/f42_design/frozen/instances_E_final.txt"],
+            "D2": ["lsmear_f4/f42_design/frozen/instances_D2.txt"]},
+ "e_design": "lsmear_f4/f42_design/instances_E16.txt",
+ "labels_table": "lsmear_f4/f42_design/frozen/frozen_F42a.tsv",
+ "timeout": {"E": 300, "D2": 300},
+ "timed": ["lsmear_f4/results/f42b_timed_E.tsv", "lsmear_f4/results/f42b_timed_D2.tsv"],
+ "logged": {"V1": ["lsmear_f4/results/f42b_logged_v1_E.tsv", "lsmear_f4/results/f42b_logged_v1_D2.tsv"],
+            "V2": ["lsmear_f4/results/f42b_logged_v2_E.tsv", "lsmear_f4/results/f42b_logged_v2_D2.tsv"],
+            "V2N": ["lsmear_f4/results/f42b_logged_v2n_E.tsv", "lsmear_f4/results/f42b_logged_v2n_D2.tsv"]},
+ "data": {"V1": "lsmear_f4/data/f42/v1", "V2": "lsmear_f4/data/f42/v2", "V2N": "lsmear_f4/data/f42/v2n"},
+ "sens_family": "ex7_2",
+ "new_override": null
+}

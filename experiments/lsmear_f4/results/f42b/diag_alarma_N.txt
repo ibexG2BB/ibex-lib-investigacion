@@ -1,0 +1,45 @@
+F4-2: diagnóstico POST HOC de la alarma N (descriptivo; no forma parte del prerregistro y no cambia el veredicto)
+Fuente: registros con --dual-log de data/f42 (las mismas corridas que usa f42_analyze.py).
+
+Instancias con alguna x lineal (lin_r = 1, distinta de y) por encima de ε: prolog, water-abs
+Las demás instancias de E y D2: 0 pares por encima de ε en los tres brazos.
+
+prolog     V1   decisiones 64225; pares (decisión, x lineal) 899150, sobre ε 20450
+                filas muestreadas de x lineal 93716, sobre ε 1997 (2.13%); con V2 = w·S exacto: 0
+                V2/ε          q10 9.35  q50 218  q90 1.39e+03  máx 2.96e+13
+                ρ/(u·S·(R+2)) q10 20.3  q50 473  q90 3.02e+03  máx 6.43e+13
+                S_j           q10 1.48e-05  q50 0.501  q90 1e+04  máx 1e+04
+prolog     V2   decisiones 69277; pares (decisión, x lineal) 969878, sobre ε 22523
+                filas muestreadas de x lineal 100786, sobre ε 2141 (2.12%); con V2 = w·S exacto: 0
+                V2/ε          q10 9.95  q50 239  q90 1.25e+03  máx 3.98e+13
+                ρ/(u·S·(R+2)) q10 21.6  q50 520  q90 2.71e+03  máx 8.65e+13
+                S_j           q10 1.52e-05  q50 0.501  q90 1e+04  máx 1e+04
+prolog     V2N  decisiones 67618; pares (decisión, x lineal) 946652, sobre ε 21767; rescates V2-N 0, con x lineal 0
+                filas muestreadas de x lineal 98462, sobre ε 2082 (2.11%); con V2 = w·S exacto: 0
+                V2/ε          q10 9.95  q50 239  q90 1.23e+03  máx 3.98e+13
+                ρ/(u·S·(R+2)) q10 21.6  q50 519  q90 2.67e+03  máx 8.65e+13
+                S_j           q10 1.53e-05  q50 0.501  q90 1e+04  máx 1e+04
+water-abs  V1   decisiones 25928; pares (decisión, x lineal) 233359, sobre ε 2439
+                filas muestreadas de x lineal 25781, sobre ε 310 (1.20%); con V2 = w·S exacto: 9
+                V2/ε          q10 1.2  q50 4.02  q90 4.94e+12  máx 4.39e+13
+                ρ/(u·S·(R+2)) q10 2.59  q50 8.68  q90 1.07e+13  máx 9.48e+13
+                S_j           q10 8.13e-15  q50 5.56  q90 26.3  máx 65
+water-abs  V2   decisiones 27682; pares (decisión, x lineal) 249153, sobre ε 2328
+                filas muestreadas de x lineal 27356, sobre ε 293 (1.07%); con V2 = w·S exacto: 9
+                V2/ε          q10 1.25  q50 3.42  q90 5.4e+12  máx 4.39e+13
+                ρ/(u·S·(R+2)) q10 2.68  q50 7.38  q90 1.17e+13  máx 9.48e+13
+                S_j           q10 5.45e-15  q50 4.99  q90 22.4  máx 54.8
+water-abs  V2N  decisiones 24087; pares (decisión, x lineal) 216894, sobre ε 1985; rescates V2-N 22, con x lineal 0
+                filas muestreadas de x lineal 24124, sobre ε 265 (1.10%); con V2 = w·S exacto: 9
+                V2/ε          q10 1.24  q50 3.47  q90 6.22e+12  máx 4.39e+13
+                ρ/(u·S·(R+2)) q10 2.67  q50 7.49  q90 1.34e+13  máx 9.48e+13
+                S_j           q10 4.17e-15  q50 5.12  q90 22.2  máx 48.3
+
+Lectura (descriptiva):
+- Para una x lineal con c_j = 0, V2_j/w_j es el residuo de estacionariedad del LP con las duales que devuelve
+  SoPlex. Que supere ε significa que esas duales no cumplen la estacionariedad con la precisión que supone ε.
+- El cálculo es pasivo y aparece igual en V1, V2 y V2-N: es una propiedad del LP de estas instancias, no de las
+  decisiones de V2-N. Ningún rescate de V2-N eligió una x lineal.
+- La parte demostrada de ε es 2(m+4)·u·w·S; el término (R+2) para SoPlex es una ESTIMACIÓN. Aquí la estimación
+  falla: el residuo supera (R+2)·u·S por factores de cientos (prolog) o unidades a decenas (water-abs), y por
+  factores enormes cuando S_j es casi cero (todas las duales de la columna son ruido de SoPlex).

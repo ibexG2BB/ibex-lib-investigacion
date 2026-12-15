@@ -1,4 +1,180 @@
-# F4: V2-N (V2 con re-selección por umbral de error numérico). F4-0 y F4-1
+# F4: V2-N (V2 con re-selección por umbral de error numérico). F4-0, F4-1 y F4-2
+
+> **F4-2 (evaluación independiente, 2026-12-15): veredicto oficial INCONCLUSO.** Ver la sección siguiente. Lo que
+> viene después de ella (desde "Rama `exp/lsmear-f4`…") es el informe de F4-0 y F4-1 tal como se escribió el
+> 2026-12-14; donde dice "No se ejecutó F4-2", se refiere a ese momento.
+
+## F4-2: evaluación independiente de V2-N (etapa 2). Veredicto: **INCONCLUSO**
+
+### Qué se hizo y con qué garantías
+
+- **Prerregistro**: `PREREG_F4-2.md` (v1 sha `0f10d461…`, commit `3583936`) + **enmienda 1** (§8bis, sha
+  `b1f40668…`). La enmienda solo añade análisis descriptivos (D-1, D-2, D-3) y precisiones de implementación. No
+  cambia la lista, ni P1-P6, ni V2-N.
+- **Lista**: congelada en F4-2a, solo con V1 (`f42_design/frozen/`). E tiene 24 instancias: 16 E-diseño y 8
+  E-adición, de 16 familias (12 nuevas). D2 tiene 8 instancias difíciles, de 8 familias (6 nuevas).
+- **Antes** de cualquier corrida con V2 o V2-N:
+  - se verificaron y registraron los sha256 de `prereg_hashes_f42_etapa2.txt`, que cubren el prerregistro, el
+    arnés, las listas y `f42_analyze.py`;
+  - `f42_analyze.py` se probó **solo con datos de F4-1**: cruces exactos con `f4_analyze.py` y `f40_verify.py`, y
+    pruebas de perturbación;
+  - todo eso se publicó en el commit `49f2eee`.
+- **Binario**: el de `freeze_v2n.txt` (sha `87518382…`), comprobado al inicio de cada fase y anotado en
+  `results/f42b_log.txt`.
+- **Fases** (no se solapan):
+  1. **Cronometrada E**, 00:54-01:04 UTC: 216 combinaciones; 15 instancias cortas repetidas hasta 5 veces
+     (mediana).
+  2. **Cronometrada D2**, 01:05-07:13 UTC: 72 corridas.
+  3. **Con registro**, 07:13-08:52 UTC: 288 corridas.
+  - Las cronometradas fueron **secuenciales**: una corrida a la vez, tríos con orden rotado y carga previa ≤ 1,10.
+  - Las corridas con registro, en paralelo (4), solo alimentan el mecanismo, el control V-c y las alarmas.
+- **Controles** (`results/f42b/summary.txt`): todos pasan.
+  - 0 CRASH y 0 corridas faltantes;
+  - repeticiones deterministas (estado, celdas, uplo y loup idénticos);
+  - V-c: celdas cronometradas = celdas con registro en las 216 corridas que terminan en ambas;
+  - las activaciones del registro dual coinciden con el contador.
+- **Desviación operativa documentada**: la fase D2 se detuvo a propósito tras un trío completo (12 líneas) y se
+  reanudó desacoplada, porque la herramienta corta las esperas a las 2 h. Hay una nota en `results/f42b_log.txt`. El
+  trío interrumpido no se escribió y se repitió entero.
+- **Nada se ajustó** después de ver resultados: ni V2-N ni los criterios. El análisis oficial es `f42_analyze.py`
+  con el hash registrado. `f42_diag_N.py` es posterior a los resultados, **descriptivo** y no prerregistrado.
+
+### Conjunto S y corridas no terminadas (confirmación de §8bis.2)
+
+- **S** = las 24 instancias de E: V1 y V2-N resuelven las 3 semillas en todas, sin alarma X.
+- **D2**: ningún brazo resolvió ninguna semilla (72/72 TIME_OUT a 300 s). Por eso D2 **no** entra en S. Se compara
+  solo por la regla §6.8: resuelve > factible > brecha g, con banda de empate de 1 %.
+- Ninguna celda de una corrida no terminada se comparó con otra.
+
+### Criterios (semillas 1-3)
+
+| | Valor | Umbral | ¿Cumple? |
+|---|---|---|---|
+| **P1** | GM_cells(S) = **0,968**, IC 95 % [0,884; 1,037], K = 16 familias | ≤ 0,95 y extremo sup. < 1 | **NO** |
+| **P2** | GM_time(S) = 0,985 | ≤ 1,00 | sí |
+| **P3** | 0 fallos nuevos; 0 instancias con R > 2; 0 con 1,5 < R ≤ 2 (máx. 1,441, ship-1) | 0 / 0 / ≤ 1 | sí |
+| **P4** | familias ganadas: dualc1, ex5_3, ramsey (3); perdidas: launch, ship (2) | ganadas > perdidas | sí (3 > 2) |
+| **P5** | familias nuevas: GM 0,951 (13 instancias) | ≤ 1,00 con ≥ 4 | sí |
+| **P6** | D2: semillas resueltas V1 0 = V2-N 0; por instancia 2 victorias (harker, qp2), 3 derrotas (prolog, abel, water-abs), 3 empates | (a) ≥; (b) vict. ≥ derr. | **NO** (b) |
+| **Alarma Y** | ninguna | vacía | sí |
+| **Alarma V** | launch: x6, x7, x8 nunca bisecadas con V2-N (sí con V1 y V2), R = 1,220 | vacía | **NO** |
+| **Alarma N** | 71 492 pares (decisión, x lineal) sobre ε; 7 088 filas estructuralmente lineales sobre ε; 0 rescates con x lineal | vacía | **NO** |
+| **Alarma X** | ninguna | vacía | sí |
+
+**Veredicto (§7)**: no es APOYADO, porque fallan P1 y P6 y hay alarmas V y N. Tampoco es NO APOYADO:
+- GM < 1;
+- P3 se cumple;
+- en D2, V2-N no resuelve menos semillas que V1;
+- no hay alarma X.
+
+Por tanto, **INCONCLUSO**. Con solo las semillas 2 y 3 (sensibilidad), el veredicto es el mismo y ningún umbral
+cambia de lado: P1 GM 0,961 [0,874; 1,031].
+
+### V1, V2 y V2-N
+
+| Comparación (24 instancias de E) | GM celdas | GM tiempo |
+|---|---|---|
+| V2/V1 | 0,966 | 0,986 |
+| **V2-N/V1** (principal) | **0,968** | **0,985** |
+| V2-N/V2 | 1,002 | 0,999 |
+
+- **V2-N es V2 en 23 de 24 instancias de E**: mismas celdas en todas las semillas, sin activaciones. Solo actúa en
+  launch (rescates en las 3 semillas; R(V2-N/V2) = 1,048) y, en D2, en water-abs semilla 3 (22 rescates). Lo que se
+  mide como V2-N/V1 es casi por completo el efecto de V2.
+- §9 (V2-N frente a V2): A = {launch, water-abs}, |A| = 2 < 3, así que **no es evaluable**.
+- En 9 de las 24 instancias de E, V2-N y V1 hacen **el mismo árbol** (R = 1 exacto). En las otras 15:
+  - 5 mejoran (R < 0,95): ex5_3_2 0,457; dualc1 0,739; ex2_1_10 0,880; ramsey 0,884; haverly 0,921;
+  - 2 empeoran (R > 1,05): ship-1 1,441; launch 1,220;
+  - 8 quedan entre medias.
+- **D2** (sin resolver; brecha g a los 300 s):
+  - harker: g baja de ≈ 1,66 a 0,84-1,11 en las 3 semillas;
+  - qp2: mejora un 3-5 %;
+  - prolog, abel y water-abs pierden. Algunas derrotas son por poco (1-3 %), justo por encima de la banda de empate
+    del 1 %; otras son claras (abel s2 +16 %, water-abs s1 +8 %).
+  - V2 y V2-N siguen el mismo árbol en D2, salvo water-abs s3. Sus diferencias de celdas son de velocidad, no de
+    decisiones.
+
+### Análisis descriptivos (§8bis.1; NO cambian el veredicto)
+
+| | GM | IC 95 % | K |
+|---|---|---|---|
+| D-1: igual peso por familia | 0,959 | [0,847; 1,059] | 16 |
+| D-2: solo familias nuevas | 0,951 | [0,815; 1,082] | 12 |
+| D-3: sin la familia ex7_2 | 0,964 | [0,867; 1,044] | 15 |
+
+- ex7_2 apenas pesa: aporta el 0,5 % de Σ ln R_i, y el cociente con la GM principal es 0,996.
+- **Dejar una familia fuera**: sin **ex5_3**, una sola instancia (ex5_3_2, R = 0,457), la GM pasa a **1,001**. La
+  mejora agregada depende casi entera de una instancia pequeña: 54-72 celdas con V1 y 24-38 con V2-N. Sin ship, la
+  GM baja a 0,952; sin dualc1 sube a 0,980; sin launch baja a 0,959. El resto de recortes la mueven menos de
+  ±0,005.
+
+### Alarma N: de dónde sale (`results/f42b/diag_alarma_N.txt`, post hoc, descriptivo)
+
+- Solo aparece en **dos instancias de D2, prolog y water-abs**, y en los **tres brazos** por igual, V1 incluido. El
+  cálculo es pasivo. En las otras 30 instancias, 0 pares sobre ε.
+- Ningún rescate de V2-N eligió una x lineal: prolog no tuvo rescates; water-abs s3 tuvo 22, ninguno con x lineal.
+- Mecanismo. En estos LP, c_j = 0 para toda x (comprobado en los registros `.raw`). Entonces, para una x lineal,
+  V2_j/w_j es el **residuo de estacionariedad** del LP con las duales de SoPlex. Ese residuo supera (R+2)·u·S:
+  - en prolog, por un factor de mediana ≈ 500. En las decisiones inspeccionadas hay coeficientes de ~5·10³ y
+    duales de ~2·10³;
+  - en water-abs, por un factor de mediana ≈ 8;
+  - en ambas, por factores de hasta 10¹³ cuando S_j ≈ 10⁻¹⁴: todas las duales de esa columna son ruido.
+- La tasa global de ρ > (R+2)·u·S sube a **1,06 %** de las decisiones (0,214 % en F4-0). Casi todo viene de
+  water-abs (16,6 %) y prolog (9,3 %).
+- **Lectura**: el término (R+2) del error de SoPlex es una **estimación**, no una cota, y aquí falla. Las duales de
+  SoPlex cumplen la estacionariedad con la tolerancia del propio SoPlex, no con precisión de redondeo. Solo
+  2(m+4)·u·w·S está demostrado. En problemas así de mal escalados, el umbral ε de V2-N **no** separa con fiabilidad
+  "ruido numérico" de "señal".
+
+### Lectura crítica
+
+1. **No hay evidencia de una mejora robusta de V2-N sobre V1.**
+   - La GM de celdas (0,968) apunta a favor, pero el IC incluye 1.
+   - Sin una sola instancia (ex5_3_2), la GM queda en 1,001.
+   - En D2 el balance es desfavorable (2 victorias frente a 3 derrotas).
+2. **V2-N no añade nada medible sobre V2** en este conjunto: actúa en 1 de 24 instancias de E. Donde actúa
+   (launch), empeora frente a V2 (1,048) y frente a V1 (1,220), con variables que V2-N deja de bisecar (alarma V).
+   Es el mismo patrón que bearing en F4-1: V2-N mejora a V2 cuando V2 cae en SSR, pero no lo lleva por debajo de V1.
+3. **El supuesto numérico de V2-N no se sostiene en general** (alarma N): el umbral se apoya en una estimación del
+   error de SoPlex que falla en dos instancias mal escaladas.
+4. Lo que **sí** se puede decir: V2 (y por tanto V2-N) no produjo fallos nuevos, ni regresiones > 1,5 en E (la
+   mayor, ship-1, 1,44), ni estados incompatibles. El tiempo total es neutro (0,985).
+5. **Recomendación**: no promover V2-N ni presentarlo como mejora de LSmear. Si el equipo quiere seguir con la idea
+   de V2, el diagnóstico apunta a dos frentes, que tendrían que decidirse **antes** de cualquier nueva medición y
+   con instancias nuevas:
+   - el desajuste de escala entre y (O(w)) y x (O(w²)), que ε no resuelve (§1.1-1.2). Aquí **no** hay evidencia de
+     que explique ship-1 o launch: sus fracciones de y no suben;
+   - un umbral que use la tolerancia real de SoPlex en lugar de (R+2).
+   No los he probado; serían una variante nueva con su propio prerregistro.
+
+### Archivos de F4-2
+
+| Archivo | Contenido |
+|---|---|
+| `PREREG_F4-2.md` | Prerregistro + enmienda 1 (§8bis) |
+| `prereg_hashes_f42.txt`, `prereg_hashes_f42_etapa2.txt` | Hashes de la v1 y de la etapa 2 (registrados antes de correr V2/V2-N) |
+| `f42_design/` | Selección, auditorías y lista congelada (F4-2a) |
+| `run_f42a.sh`, `run_f42b.sh`, `run_timing_f42.sh` | Cribado V1; fases de la etapa 2; medición secuencial con tríos rotados |
+| `f42_analyze.py`, `f42_manifest.json` | Análisis oficial (§6-§9, §8bis) |
+| `f42_diag_N.py` | Diagnóstico post hoc de la alarma N (descriptivo) |
+| `results/f42a_*` | Cribado F4-2a |
+| `results/f42b_timed_{E,D2}.tsv` | Corridas cronometradas (una línea por repetición) |
+| `results/f42b_logged_{v1,v2,v2n}_{E,D2}.tsv` | Corridas con registro |
+| `results/f42b_log.txt` | Horas, sha del binario, HEAD y carga de cada fase |
+| `results/f42b/summary.txt` | Informe completo: controles, tablas, P1-P6, alarmas, D-1/D-2/D-3, sensibilidad, §9, mecanismo y modelo numérico |
+| `results/f42b/criteria.json` | Criterios en formato máquina |
+| `results/f42b/*.csv` | Por semilla, instancia y familia; D2; mecanismo; numérico; profundidad; factibles; variables |
+| `results/f42b/diag_alarma_N.txt` | Salida de `f42_diag_N.py` |
+
+**Respaldo** (`data/` y `export/` no se versionan):
+- `./export_data.sh export` generó `export/f4_data_52b29f1ae.tar` (1,29 GB; 2238 registros, de ellos 1728 de
+  `data/f42`; sha256 `f4c5feadbcda75b274a9cd5c3332fe594bd2370a1069884e89703b66edbab447`) y `export/MANIFEST.txt`.
+- Prueba de restauración en un directorio aparte: pasan el sha del tar y los 2238 registros contra el manifiesto, y
+  el conjunto de archivos es idéntico al de `data/`.
+- Reproducir el análisis desde `experiments/`:
+  `python3 -I lsmear_f4/f42_analyze.py lsmear_f4/f42_manifest.json lsmear_f4/results/f42b`.
+
+---
 
 - Rama `exp/lsmear-f4`, creada desde `exp/lsmear-f3` (`147d626`). Commiteada y publicada el 2026-12-14 con
   autorización del equipo, que aceptó el veredicto CONTINUAR. Ningún archivo de resultados ni de análisis cambió

@@ -1,0 +1,25 @@
+family,new,instances,in_S,GM_R_V2N_V1
+abel,True,abel,0,
+alkyl,True,alkyl,1,1.0
+dualc1,True,dualc1,1,0.7387031304397011
+ex2_1,False,ex2_1_10 ex2_1_3 ex2_1_6,3,0.9622083707553509
+ex5_2,True,ex5_2_4 haverly,2,0.9756414645971047
+ex5_3,True,ex5_3_2,1,0.45675921583539153
+ex6_1,False,ex6_1_4 ex6_1_1,2,1.0
+ex6_2,False,ex6_2_13,0,
+ex7_2,False,ex7_2_4 ex7_2_9 ex7_2_8,3,0.9987782583792256
+ex8_1,True,ex8_1_7,1,1.0440887349351708
+ex8_4,False,ex8_4_1,0,
+ex8_5,False,ex8_5_3 ex8_5_5 ex8_5_4,3,1.0
+harker,True,harker,0,
+hs071,True,hs071,1,1.0
+hydro,True,hydro,1,1.0
+launch,True,launch,1,1.2202741287846581
+linear,True,linear,1,1.0
+meanvar,True,meanvar,1,0.9993489138421939
+pollut,True,pollut,0,
+prolog,True,prolog,0,
+qp,True,qp2,0,
+ramsey,True,ramsey,1,0.8836278714513026
+ship,True,ship-1,1,1.440641905716048
+water,True,water-abs,0,

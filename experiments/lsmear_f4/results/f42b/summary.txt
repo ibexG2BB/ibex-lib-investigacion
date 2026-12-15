@@ -1,0 +1,624 @@
+F4-2 etapa 2: análisis prerregistrado (PREREG_F4-2.md §6-§9 y §8bis). Comparación principal V2-N/V1.
+instancias: 32 (E 24, D2 8); familias: 24
+
+=== Controles
+  corridas cronometradas (líneas finales): 828; faltantes (instancia, semilla, brazo): 0
+  repeticiones de CRASH: 0; CRASH finales: 0; load1 máximo antes de una corrida: 1.10
+  determinismo de las repeticiones (estado, celdas, uplo, loup iguales): OK
+  banderas y límite de tiempo de cada línea: OK
+  V-c (celdas cronometradas = con registro, corridas que terminan en ambas): 216 comparadas, 0 distintas
+  corridas con registro faltantes: 0; registros ilegibles: 0
+  activaciones del registro dual = contador lsm_v2n_act (V2-N): OK
+
+=== Por instancia (corridas cronometradas). R = GM de r_s sobre las semillas en que ambos resuelven (6.3)
+estrato    instancia    familia   tipo      resueltas V1/V2/V2N   R V2N/V1  n  T V2N/V1  R V2/V1  R V2N/V2  en S
+E-diseño   ex5_2_4      ex5_2     nueva     3/3/3                    1.034  3     1.077    1.034     1.000    sí
+E-diseño   ex2_1_10     ex2_1     conocida  3/3/3                    0.880  3     1.013    0.880     1.000    sí
+E-diseño   ex5_3_2      ex5_3     nueva     3/3/3                    0.457  3     0.446    0.457     1.000    sí
+E-diseño   alkyl        alkyl     nueva     3/3/3                    1.000  3     1.007    1.000     1.000    sí
+E-diseño   haverly      ex5_2     nueva     3/3/3                    0.921  3     0.938    0.921     1.000    sí
+E-diseño   hs071        hs071     nueva     3/3/3                    1.000  3     0.995    1.000     1.000    sí
+E-diseño   ex2_1_3      ex2_1     conocida  3/3/3                    0.995  3     1.014    0.995     1.000    sí
+E-diseño   ex6_1_4      ex6_1     conocida  3/3/3                    1.000  3     1.016    1.000     1.000    sí
+E-diseño   launch       launch    nueva     3/3/3                    1.220  3     1.085    1.164     1.048    sí
+E-diseño   ex8_5_3      ex8_5     conocida  3/3/3                    1.000  3     1.002    1.000     1.000    sí
+E-diseño   ex8_1_7      ex8_1     nueva     3/3/3                    1.044  3     1.101    1.044     1.000    sí
+E-diseño   ex8_5_5      ex8_5     conocida  3/3/3                    1.000  3     0.997    1.000     1.000    sí
+E-diseño   ship-1       ship      nueva     3/3/3                    1.441  3     1.523    1.441     1.000    sí
+E-diseño   ex8_5_4      ex8_5     conocida  3/3/3                    1.000  3     1.013    1.000     1.000    sí
+E-diseño   ex2_1_6      ex2_1     conocida  3/3/3                    1.018  3     1.039    1.018     1.000    sí
+E-diseño   dualc1       dualc1    nueva     3/3/3                    0.739  3     0.893    0.739     1.000    sí
+E-adición  ex6_1_1      ex6_1     conocida  3/3/3                    1.000  3     0.994    1.000     1.000    sí
+E-adición  ex7_2_4      ex7_2     conocida  3/3/3                    1.048  3     1.058    1.048     1.000    sí
+E-adición  ex7_2_9      ex7_2     conocida  3/3/3                    0.966  3     0.969    0.966     1.000    sí
+E-adición  ex7_2_8      ex7_2     conocida  3/3/3                    0.985  3     0.967    0.985     1.000    sí
+E-adición  linear       linear    nueva     3/3/3                    1.000  3     0.998    1.000     1.000    sí
+E-adición  ramsey       ramsey    nueva     3/3/3                    0.884  3     0.926    0.884     1.000    sí
+E-adición  meanvar      meanvar   nueva     3/3/3                    0.999  3     0.958    0.999     1.000    sí
+E-adición  hydro        hydro     nueva     3/3/3                    1.000  3     0.997    1.000     1.000    sí
+D2         prolog       prolog    nueva     0/0/0                        —  0         —        —         —    no
+D2         ex6_2_13     ex6_2     conocida  0/0/0                        —  0         —        —         —    no
+D2         abel         abel      nueva     0/0/0                        —  0         —        —         —    no
+D2         ex8_4_1      ex8_4     conocida  0/0/0                        —  0         —        —         —    no
+D2         pollut       pollut    nueva     0/0/0                        —  0         —        —         —    no
+D2         harker       harker    nueva     0/0/0                        —  0         —        —         —    no
+D2         qp2          qp        nueva     0/0/0                        —  0         —        —         —    no
+D2         water-abs    water     nueva     0/0/0                        —  0         —        —         —    no
+
+=== Por instancia y semilla (estado, celdas, tiempo [mediana de repeticiones], LB, UB, brecha g)
+E-diseño   ex5_2_4      s1 V1: SUCCESS          50 c    0.058 s(x5) LB -450.45047 UB -450.00002 g 0.001 | V2: SUCCESS          62 c    0.073 s(x5) LB -450.45047 UB -450.00002 g 0.001 | V2N: SUCCESS          62 c    0.073 s(x5) LB -450.45047 UB -450.00002 g 0.001
+E-diseño   ex5_2_4      s2 V1: SUCCESS          50 c    0.061 s(x5) LB -450.45047 UB -450.00002 g 0.001 | V2: SUCCESS          62 c    0.074 s(x5) LB -450.45047 UB -450.00002 g 0.001 | V2N: SUCCESS          62 c    0.074 s(x5) LB -450.45047 UB -450.00002 g 0.001
+E-diseño   ex5_2_4      s3 V1: SUCCESS          64 c    0.073 s(x5) LB -450.45047 UB -450.00002 g 0.001 | V2: SUCCESS          46 c    0.058 s(x5) LB -450.45047 UB -450.00002 g 0.001 | V2N: SUCCESS          46 c    0.059 s(x5) LB -450.45047 UB -450.00002 g 0.001
+E-diseño   ex2_1_10     s1 V1: SUCCESS          52 c    0.255 s(x5) LB 49268.749 UB 49318.018 g 0.000999 | V2: SUCCESS          52 c    0.294 s(x5) LB 49268.749 UB 49318.018 g 0.000999 | V2N: SUCCESS          52 c    0.287 s(x5) LB 49268.749 UB 49318.018 g 0.000999
+E-diseño   ex2_1_10     s2 V1: SUCCESS          50 c    0.255 s(x5) LB 49268.749 UB 49318.018 g 0.000999 | V2: SUCCESS          40 c    0.242 s(x5) LB 49268.749 UB 49318.018 g 0.000999 | V2N: SUCCESS          40 c    0.244 s(x5) LB 49268.749 UB 49318.018 g 0.000999
+E-diseño   ex2_1_10     s3 V1: SUCCESS          54 c    0.272 s(x5) LB 49268.749 UB 49318.018 g 0.000999 | V2: SUCCESS          46 c    0.263 s(x5) LB 49268.749 UB 49318.018 g 0.000999 | V2N: SUCCESS          46 c    0.263 s(x5) LB 49268.749 UB 49318.018 g 0.000999
+E-diseño   ex5_3_2      s1 V1: SUCCESS          54 c    0.377 s(x5) LB 1.8641595 UB 1.8641595 g 3.62e-09 | V2: SUCCESS          26 c    0.184 s(x5) LB 1.8641595 UB 1.8655635 g 0.000753 | V2N: SUCCESS          26 c    0.184 s(x5) LB 1.8641595 UB 1.8655635 g 0.000753
+E-diseño   ex5_3_2      s2 V1: SUCCESS          72 c    0.503 s(x5) LB 1.8641595 UB 1.8653881 g 0.000659 | V2: SUCCESS          38 c    0.241 s(x5) LB 1.8641595 UB 1.8641763 g 9.02e-06 | V2N: SUCCESS          38 c    0.240 s(x5) LB 1.8641595 UB 1.8641763 g 9.02e-06
+E-diseño   ex5_3_2      s3 V1: SUCCESS          64 c    0.432 s(x5) LB 1.8641595 UB 1.8659622 g 0.000966 | V2: SUCCESS          24 c    0.164 s(x5) LB 1.8641594 UB 1.8641595 g 2.93e-09 | V2N: SUCCESS          24 c    0.164 s(x5) LB 1.8641594 UB 1.8641595 g 2.93e-09
+E-diseño   alkyl        s1 V1: SUCCESS          54 c    0.133 s(x5) LB -1.765055 UB -1.764967 g 4.98e-05 | V2: SUCCESS          54 c    0.134 s(x5) LB -1.765055 UB -1.764967 g 4.98e-05 | V2N: SUCCESS          54 c    0.135 s(x5) LB -1.765055 UB -1.764967 g 4.98e-05
+E-diseño   alkyl        s2 V1: SUCCESS          42 c    0.111 s(x5) LB -1.7650642 UB -1.7646249 g 0.000249 | V2: SUCCESS          42 c    0.110 s(x5) LB -1.7650642 UB -1.7646249 g 0.000249 | V2N: SUCCESS          42 c    0.110 s(x5) LB -1.7650642 UB -1.7646249 g 0.000249
+E-diseño   alkyl        s3 V1: SUCCESS          68 c    0.158 s(x5) LB -1.7650118 UB -1.7649757 g 2.04e-05 | V2: SUCCESS          68 c    0.163 s(x5) LB -1.7650118 UB -1.7649757 g 2.04e-05 | V2N: SUCCESS          68 c    0.160 s(x5) LB -1.7650118 UB -1.7649757 g 2.04e-05
+E-diseño   haverly      s1 V1: SUCCESS          74 c    0.141 s(x5) LB -400.4004 UB -400 g 0.001 | V2: SUCCESS          68 c    0.127 s(x5) LB -400.4004 UB -400 g 0.001 | V2N: SUCCESS          68 c    0.128 s(x5) LB -400.4004 UB -400 g 0.001
+E-diseño   haverly      s2 V1: SUCCESS          80 c    0.158 s(x5) LB -400 UB -400 g 3.04e-10 | V2: SUCCESS          66 c    0.144 s(x5) LB -400 UB -400 g 1.46e-09 | V2N: SUCCESS          66 c    0.141 s(x5) LB -400 UB -400 g 1.46e-09
+E-diseño   haverly      s3 V1: SUCCESS          68 c    0.130 s(x5) LB -400.4004 UB -400 g 0.001 | V2: SUCCESS          70 c    0.131 s(x5) LB -400.4004 UB -400 g 0.001 | V2N: SUCCESS          70 c    0.132 s(x5) LB -400.4004 UB -400 g 0.001
+E-diseño   hs071        s1 V1: SUCCESS         118 c    0.059 s(x5) LB 17.001948 UB 17.01895 g 0.000999 | V2: SUCCESS         118 c    0.058 s(x5) LB 17.001948 UB 17.01895 g 0.000999 | V2N: SUCCESS         118 c    0.059 s(x5) LB 17.001948 UB 17.01895 g 0.000999
+E-diseño   hs071        s2 V1: SUCCESS         108 c    0.054 s(x5) LB 16.999034 UB 17.016033 g 0.000999 | V2: SUCCESS         108 c    0.055 s(x5) LB 16.999034 UB 17.016033 g 0.000999 | V2N: SUCCESS         108 c    0.055 s(x5) LB 16.999034 UB 17.016033 g 0.000999
+E-diseño   hs071        s3 V1: SUCCESS         178 c    0.104 s(x5) LB 16.997069 UB 17.014066 g 0.000999 | V2: SUCCESS         178 c    0.101 s(x5) LB 16.997069 UB 17.014066 g 0.000999 | V2N: SUCCESS         178 c    0.102 s(x5) LB 16.997069 UB 17.014066 g 0.000999
+E-diseño   ex2_1_3      s1 V1: SUCCESS         122 c    0.105 s(x5) LB -15.015015 UB -15 g 0.001 | V2: SUCCESS         120 c    0.111 s(x5) LB -15.015015 UB -15 g 0.001 | V2N: SUCCESS         120 c    0.111 s(x5) LB -15.015015 UB -15 g 0.001
+E-diseño   ex2_1_3      s2 V1: SUCCESS         134 c    0.130 s(x5) LB -15.015015 UB -15 g 0.001 | V2: SUCCESS         134 c    0.127 s(x5) LB -15.015015 UB -15 g 0.001 | V2N: SUCCESS         134 c    0.128 s(x5) LB -15.015015 UB -15 g 0.001
+E-diseño   ex2_1_3      s3 V1: SUCCESS          96 c    0.085 s(x5) LB -15.015015 UB -15 g 0.001 | V2: SUCCESS          96 c    0.085 s(x5) LB -15.015015 UB -15 g 0.001 | V2N: SUCCESS          96 c    0.085 s(x5) LB -15.015015 UB -15 g 0.001
+E-diseño   ex6_1_4      s1 V1: SUCCESS         156 c    0.161 s(x5) LB -0.29467995 UB -0.29438527 g 0.000295 | V2: SUCCESS         156 c    0.161 s(x5) LB -0.29467995 UB -0.29438527 g 0.000295 | V2N: SUCCESS         156 c    0.162 s(x5) LB -0.29467995 UB -0.29438527 g 0.000295
+E-diseño   ex6_1_4      s2 V1: SUCCESS         182 c    0.159 s(x5) LB -0.29472998 UB -0.29443525 g 0.000295 | V2: SUCCESS         182 c    0.160 s(x5) LB -0.29472998 UB -0.29443525 g 0.000295 | V2N: SUCCESS         182 c    0.161 s(x5) LB -0.29472998 UB -0.29443525 g 0.000295
+E-diseño   ex6_1_4      s3 V1: SUCCESS         182 c    0.162 s(x5) LB -0.29467996 UB -0.29438528 g 0.000295 | V2: SUCCESS         182 c    0.168 s(x5) LB -0.29467996 UB -0.29438528 g 0.000295 | V2N: SUCCESS         182 c    0.167 s(x5) LB -0.29467996 UB -0.29438528 g 0.000295
+E-diseño   launch       s1 V1: SUCCESS         174 c    1.921 s LB 2255.542 UB 2257.7976 g 0.000999 | V2: SUCCESS         250 c    2.334 s LB 2255.5421 UB 2257.7976 g 0.000999 | V2N: SUCCESS         218 c    2.064 s LB 2255.542 UB 2257.7976 g 0.000999
+E-diseño   launch       s2 V1: SUCCESS         230 c    2.453 s LB 2257.7976 UB 2257.7976 g 4.27e-09 | V2: SUCCESS         276 c    2.745 s LB 2257.7976 UB 2257.7976 g 3.73e-08 | V2N: SUCCESS         234 c    2.522 s LB 2257.7976 UB 2257.7976 g 8.77e-09
+E-diseño   launch       s3 V1: SUCCESS         188 c    2.241 s LB 2257.7976 UB 2257.7976 g 1.42e-08 | V2: SUCCESS         172 c    2.117 s LB 2257.7976 UB 2257.7977 g 7.59e-08 | V2N: SUCCESS         268 c    2.589 s LB 2257.7976 UB 2257.7976 g 3.44e-09
+E-diseño   ex8_5_3      s1 V1: SUCCESS         200 c    0.193 s(x5) LB -0.0041395815 UB -0.004135442 g 4.14e-06 | V2: SUCCESS         200 c    0.195 s(x5) LB -0.0041395815 UB -0.004135442 g 4.14e-06 | V2N: SUCCESS         200 c    0.197 s(x5) LB -0.0041395815 UB -0.004135442 g 4.14e-06
+E-diseño   ex8_5_3      s2 V1: SUCCESS         298 c    0.264 s(x5) LB -0.004138974 UB -0.004134835 g 4.14e-06 | V2: SUCCESS         298 c    0.264 s(x5) LB -0.004138974 UB -0.004134835 g 4.14e-06 | V2N: SUCCESS         298 c    0.263 s(x5) LB -0.004138974 UB -0.004134835 g 4.14e-06
+E-diseño   ex8_5_3      s3 V1: SUCCESS         200 c    0.192 s(x5) LB -0.0041395815 UB -0.004135442 g 4.14e-06 | V2: SUCCESS         200 c    0.193 s(x5) LB -0.0041395815 UB -0.004135442 g 4.14e-06 | V2N: SUCCESS         200 c    0.191 s(x5) LB -0.0041395815 UB -0.004135442 g 4.14e-06
+E-diseño   ex8_1_7      s1 V1: SUCCESS         378 c    0.268 s(x5) LB 0.029286777 UB 0.029316064 g 2.93e-05 | V2: SUCCESS         394 c    0.303 s(x5) LB 0.02929567 UB 0.029324966 g 2.93e-05 | V2N: SUCCESS         394 c    0.308 s(x5) LB 0.02929567 UB 0.029324966 g 2.93e-05
+E-diseño   ex8_1_7      s2 V1: SUCCESS         378 c    0.270 s(x5) LB 0.029286777 UB 0.029316064 g 2.93e-05 | V2: SUCCESS         394 c    0.307 s(x5) LB 0.02929567 UB 0.029324966 g 2.93e-05 | V2N: SUCCESS         394 c    0.308 s(x5) LB 0.02929567 UB 0.029324966 g 2.93e-05
+E-diseño   ex8_1_7      s3 V1: SUCCESS         336 c    0.254 s(x5) LB 0.029287172 UB 0.029316459 g 2.93e-05 | V2: SUCCESS         352 c    0.256 s(x5) LB 0.029283956 UB 0.02931324 g 2.93e-05 | V2N: SUCCESS         352 c    0.259 s(x5) LB 0.029283956 UB 0.02931324 g 2.93e-05
+E-diseño   ex8_5_5      s1 V1: SUCCESS         460 c    0.472 s(x5) LB -0.010762703 UB -0.01075194 g 1.08e-05 | V2: SUCCESS         460 c    0.471 s(x5) LB -0.010762703 UB -0.01075194 g 1.08e-05 | V2N: SUCCESS         460 c    0.477 s(x5) LB -0.010762703 UB -0.01075194 g 1.08e-05
+E-diseño   ex8_5_5      s2 V1: SUCCESS         450 c    0.422 s(x5) LB -0.010763678 UB -0.010752914 g 1.08e-05 | V2: SUCCESS         450 c    0.413 s(x5) LB -0.010763678 UB -0.010752914 g 1.08e-05 | V2N: SUCCESS         450 c    0.414 s(x5) LB -0.010763678 UB -0.010752914 g 1.08e-05
+E-diseño   ex8_5_5      s3 V1: SUCCESS         488 c    0.511 s(x5) LB -0.010764365 UB -0.0107536 g 1.08e-05 | V2: SUCCESS         488 c    0.514 s(x5) LB -0.010764365 UB -0.0107536 g 1.08e-05 | V2N: SUCCESS         488 c    0.510 s(x5) LB -0.010764365 UB -0.0107536 g 1.08e-05
+E-diseño   ship-1       s1 V1: SUCCESS         590 c    0.435 s(x5) LB -0 UB 4.9209455e-08 g 4.92e-08 | V2: SUCCESS         866 c    0.701 s(x5) LB -0 UB 6.1376959e-08 g 6.14e-08 | V2N: SUCCESS         866 c    0.694 s(x5) LB -0 UB 6.1376959e-08 g 6.14e-08
+E-diseño   ship-1       s2 V1: SUCCESS         380 c    0.256 s(x5) LB -0 UB 9.5698835e-08 g 9.57e-08 | V2: SUCCESS         820 c    0.594 s(x5) LB -0 UB 5.7639335e-08 g 5.76e-08 | V2N: SUCCESS         820 c    0.602 s(x5) LB -0 UB 5.7639335e-08 g 5.76e-08
+E-diseño   ship-1       s3 V1: SUCCESS         750 c    0.655 s(x5) LB -0 UB 6.7082646e-08 g 6.71e-08 | V2: SUCCESS         708 c    0.621 s(x5) LB -0 UB 4.6396699e-08 g 4.64e-08 | V2N: SUCCESS         708 c    0.616 s(x5) LB -0 UB 4.6396699e-08 g 4.64e-08
+E-diseño   ex8_5_4      s1 V1: SUCCESS         616 c    0.521 s(x5) LB -0.00042561706 UB -0.00042519144 g 4.26e-07 | V2: SUCCESS         616 c    0.526 s(x5) LB -0.00042561706 UB -0.00042519144 g 4.26e-07 | V2N: SUCCESS         616 c    0.527 s(x5) LB -0.00042561706 UB -0.00042519144 g 4.26e-07
+E-diseño   ex8_5_4      s2 V1: SUCCESS         532 c    0.438 s(x5) LB -0.00042561428 UB -0.00042518866 g 4.26e-07 | V2: SUCCESS         532 c    0.444 s(x5) LB -0.00042561428 UB -0.00042518866 g 4.26e-07 | V2N: SUCCESS         532 c    0.443 s(x5) LB -0.00042561428 UB -0.00042518866 g 4.26e-07
+E-diseño   ex8_5_4      s3 V1: SUCCESS         500 c    0.426 s(x5) LB -0.00042561165 UB -0.00042518604 g 4.26e-07 | V2: SUCCESS         500 c    0.428 s(x5) LB -0.00042561165 UB -0.00042518604 g 4.26e-07 | V2N: SUCCESS         500 c    0.431 s(x5) LB -0.00042561165 UB -0.00042518604 g 4.26e-07
+E-diseño   ex2_1_6      s1 V1: SUCCESS         640 c    0.717 s(x5) LB -39.039039 UB -39 g 0.001 | V2: SUCCESS         648 c    0.737 s(x5) LB -39.039039 UB -39 g 0.001 | V2N: SUCCESS         648 c    0.738 s(x5) LB -39.039039 UB -39 g 0.001
+E-diseño   ex2_1_6      s2 V1: SUCCESS         618 c    0.697 s(x5) LB -39.039039 UB -39 g 0.001 | V2: SUCCESS         658 c    0.736 s(x5) LB -39.039039 UB -39 g 0.001 | V2N: SUCCESS         658 c    0.738 s(x5) LB -39.039039 UB -39 g 0.001
+E-diseño   ex2_1_6      s3 V1: SUCCESS         648 c    0.723 s(x5) LB -39.039039 UB -39 g 0.001 | V2: SUCCESS         634 c    0.739 s(x5) LB -39.039039 UB -39 g 0.001 | V2N: SUCCESS         634 c    0.744 s(x5) LB -39.039039 UB -39 g 0.001
+E-diseño   dualc1       s1 V1: SUCCESS         994 c    7.103 s LB 6149.7726 UB 6155.9224 g 0.000999 | V2: SUCCESS         794 c    7.228 s LB 6150.039 UB 6156.1891 g 0.000999 | V2N: SUCCESS         794 c    7.329 s LB 6150.039 UB 6156.1891 g 0.000999
+E-diseño   dualc1       s2 V1: SUCCESS        1064 c    7.836 s LB 6149.7085 UB 6155.8582 g 0.000999 | V2: SUCCESS         784 c    5.968 s LB 6149.8776 UB 6156.0275 g 0.000999 | V2N: SUCCESS         784 c    5.846 s LB 6149.8776 UB 6156.0275 g 0.000999
+E-diseño   dualc1       s3 V1: SUCCESS        1136 c    7.058 s LB 6150.1093 UB 6156.2594 g 0.000999 | V2: SUCCESS         778 c    6.493 s LB 6150.1602 UB 6156.3104 g 0.000999 | V2N: SUCCESS         778 c    6.540 s LB 6150.1602 UB 6156.3104 g 0.000999
+E-adición  ex6_1_1      s1 V1: SUCCESS        6524 c   10.720 s LB -0.020217935 UB -0.020197717 g 2.02e-05 | V2: SUCCESS        6524 c   10.853 s LB -0.020217935 UB -0.020197717 g 2.02e-05 | V2N: SUCCESS        6524 c   10.706 s LB -0.020217935 UB -0.020197717 g 2.02e-05
+E-adición  ex6_1_1      s2 V1: SUCCESS        6402 c   10.588 s LB -0.020218465 UB -0.020198247 g 2.02e-05 | V2: SUCCESS        6402 c   10.717 s LB -0.020218465 UB -0.020198247 g 2.02e-05 | V2N: SUCCESS        6402 c   10.563 s LB -0.020218465 UB -0.020198247 g 2.02e-05
+E-adición  ex6_1_1      s3 V1: SUCCESS        6484 c   11.042 s LB -0.020217959 UB -0.020197741 g 2.02e-05 | V2: SUCCESS        6484 c   11.004 s LB -0.020217959 UB -0.020197741 g 2.02e-05 | V2N: SUCCESS        6484 c   10.894 s LB -0.020217959 UB -0.020197741 g 2.02e-05
+E-adición  ex7_2_4      s1 V1: SUCCESS        2320 c    2.754 s LB 3.9146183 UB 3.918533 g 0.000999 | V2: SUCCESS        2320 c    2.799 s LB 3.9146183 UB 3.918533 g 0.000999 | V2N: SUCCESS        2320 c    2.782 s LB 3.9146183 UB 3.918533 g 0.000999
+E-adición  ex7_2_4      s2 V1: SUCCESS        1778 c    2.131 s LB 3.9146285 UB 3.9185431 g 0.000999 | V2: SUCCESS        1956 c    2.360 s LB 3.9145772 UB 3.9184918 g 0.000999 | V2N: SUCCESS        1956 c    2.346 s LB 3.9145772 UB 3.9184918 g 0.000999
+E-adición  ex7_2_4      s3 V1: SUCCESS        2304 c    2.735 s LB 3.9144252 UB 3.9183396 g 0.000999 | V2: SUCCESS        2408 c    2.880 s LB 3.9146523 UB 3.9185669 g 0.000999 | V2N: SUCCESS        2408 c    2.916 s LB 3.9146523 UB 3.9185669 g 0.000999
+E-adición  ex7_2_9      s1 V1: SUCCESS        7264 c    6.740 s LB 1.143013 UB 1.144156 g 0.000999 | V2: SUCCESS        6628 c    6.039 s LB 1.1428822 UB 1.1440251 g 0.000999 | V2N: SUCCESS        6628 c    6.103 s LB 1.1428822 UB 1.1440251 g 0.000999
+E-adición  ex7_2_9      s2 V1: SUCCESS        4856 c    4.620 s LB 1.1429895 UB 1.1441325 g 0.000999 | V2: SUCCESS        4790 c    4.574 s LB 1.1426965 UB 1.1438392 g 0.000999 | V2N: SUCCESS        4790 c    4.627 s LB 1.1426965 UB 1.1438392 g 0.000999
+E-adición  ex7_2_9      s3 V1: SUCCESS        4482 c    4.390 s LB 1.1428271 UB 1.14397 g 0.000999 | V2: SUCCESS        4482 c    4.358 s LB 1.1428271 UB 1.14397 g 0.000999 | V2N: SUCCESS        4482 c    4.409 s LB 1.1428271 UB 1.14397 g 0.000999
+E-adición  ex7_2_8      s1 V1: SUCCESS        1576 c    1.925 s LB -6.0875726 UB -6.0814851 g 0.001 | V2: SUCCESS        1614 c    1.933 s LB -6.086854 UB -6.0807672 g 0.001 | V2N: SUCCESS        1614 c    1.872 s LB -6.086854 UB -6.0807672 g 0.001
+E-adición  ex7_2_8      s2 V1: SUCCESS        1870 c    2.166 s LB -6.0873113 UB -6.081224 g 0.001 | V2: SUCCESS        1870 c    2.195 s LB -6.0873113 UB -6.081224 g 0.001 | V2N: SUCCESS        1870 c    2.169 s LB -6.0873113 UB -6.081224 g 0.001
+E-adición  ex7_2_8      s3 V1: SUCCESS        1678 c    1.948 s LB -6.0867156 UB -6.0806289 g 0.001 | V2: SUCCESS        1566 c    1.794 s LB -6.0868242 UB -6.0807374 g 0.001 | V2N: SUCCESS        1566 c    1.808 s LB -6.0868242 UB -6.0807374 g 0.001
+E-adición  linear       s1 V1: SUCCESS         322 c    2.629 s LB 88.978779 UB 89.067757 g 0.000999 | V2: SUCCESS         322 c    2.595 s LB 88.978779 UB 89.067757 g 0.000999 | V2N: SUCCESS         322 c    2.587 s LB 88.978779 UB 89.067757 g 0.000999
+E-adición  linear       s2 V1: SUCCESS         352 c    2.641 s LB 88.985649 UB 89.074635 g 0.000999 | V2: SUCCESS         352 c    2.684 s LB 88.985649 UB 89.074635 g 0.000999 | V2N: SUCCESS         352 c    2.694 s LB 88.985649 UB 89.074635 g 0.000999
+E-adición  linear       s3 V1: SUCCESS         314 c    2.405 s LB 88.955586 UB 89.044541 g 0.000999 | V2: SUCCESS         314 c    2.362 s LB 88.955586 UB 89.044541 g 0.000999 | V2N: SUCCESS         314 c    2.380 s LB 88.955586 UB 89.044541 g 0.000999
+E-adición  ramsey       s1 V1: SUCCESS         112 c    1.023 s LB -2.4877869 UB -2.4872224 g 0.000227 | V2: SUCCESS         102 c    0.993 s LB -2.4877869 UB -2.4870223 g 0.000307 | V2N: SUCCESS         102 c    0.977 s LB -2.4877869 UB -2.4870223 g 0.000307
+E-adición  ramsey       s2 V1: SUCCESS          60 c    0.606 s LB -2.4881114 UB -2.4857689 g 0.000942 | V2: SUCCESS          60 c    0.609 s LB -2.4881114 UB -2.4857689 g 0.000942 | V2N: SUCCESS          60 c    0.620 s LB -2.4881114 UB -2.4857689 g 0.000942
+E-adición  ramsey       s3 V1: SUCCESS          66 c    0.642 s LB -2.4897938 UB -2.487304 g 0.001 | V2: SUCCESS          50 c    0.532 s LB -2.4898211 UB -2.4873313 g 0.001 | V2N: SUCCESS          50 c    0.521 s LB -2.4898211 UB -2.4873313 g 0.001
+E-adición  meanvar      s1 V1: SUCCESS         934 c    1.028 s(x5) LB 5.2383176 UB 5.2435559 g 0.000999 | V2: SUCCESS         872 c    0.909 s(x5) LB 5.2383137 UB 5.243552 g 0.000999 | V2N: SUCCESS         872 c    0.915 s(x5) LB 5.2383137 UB 5.243552 g 0.000999
+E-adición  meanvar      s2 V1: SUCCESS         892 c    0.964 s(x5) LB 5.2393972 UB 5.2446366 g 0.000999 | V2: SUCCESS         888 c    0.976 s(x5) LB 5.2383577 UB 5.2435961 g 0.000999 | V2N: SUCCESS         888 c    0.961 s(x5) LB 5.2383577 UB 5.2435961 g 0.000999
+E-adición  meanvar      s3 V1: SUCCESS         894 c    0.982 s(x5) LB 5.2393439 UB 5.2445833 g 0.000999 | V2: SUCCESS         960 c    0.986 s(x5) LB 5.238319 UB 5.2435573 g 0.000999 | V2N: SUCCESS         960 c    0.973 s(x5) LB 5.238319 UB 5.2435573 g 0.000999
+E-adición  hydro        s1 V1: SUCCESS         454 c    3.984 s LB 4366465.9 UB 4370832.4 g 0.000999 | V2: SUCCESS         454 c    3.932 s LB 4366465.9 UB 4370832.4 g 0.000999 | V2N: SUCCESS         454 c    3.948 s LB 4366465.9 UB 4370832.4 g 0.000999
+E-adición  hydro        s2 V1: SUCCESS         352 c    2.571 s LB 4364973.4 UB 4369081.9 g 0.00094 | V2: SUCCESS         352 c    2.662 s LB 4364973.4 UB 4369081.9 g 0.00094 | V2N: SUCCESS         352 c    2.617 s LB 4364973.4 UB 4369081.9 g 0.00094
+E-adición  hydro        s3 V1: SUCCESS         324 c    2.838 s LB 4364847.5 UB 4369212.3 g 0.000999 | V2: SUCCESS         324 c    2.833 s LB 4364847.5 UB 4369212.3 g 0.000999 | V2N: SUCCESS         324 c    2.790 s LB 4364847.5 UB 4369212.3 g 0.000999
+D2         prolog       s1 V1: TIME_OUT      53254 c  299.995 s LB -47162.234 UB 2.0956286e-06 g 4.72e+04 | V2: TIME_OUT      52988 c  299.998 s LB -47265.241 UB 2.0643001e-06 g 4.73e+04 | V2N: TIME_OUT      52666 c  299.985 s LB -47478.932 UB 2.0643001e-06 g 4.75e+04  [D2: tie, g 4.748e+04 ~ 4.716e+04]
+D2         prolog       s2 V1: TIME_OUT      52858 c  299.999 s LB -47537.813 UB 2.1213418e-06 g 4.75e+04 | V2: TIME_OUT      52688 c  299.998 s LB -48319.228 UB 1.9430154e-06 g 4.83e+04 | V2N: TIME_OUT      52918 c  300.000 s LB -48042.051 UB 1.9430154e-06 g 4.8e+04  [D2: loss, g 4.804e+04 > 4.754e+04]
+D2         prolog       s3 V1: TIME_OUT      52554 c  299.996 s LB -46531.254 UB 1.1753473e-06 g 4.65e+04 | V2: TIME_OUT      52520 c  299.990 s LB -48506.639 UB 2.0705556e-06 g 4.85e+04 | V2N: TIME_OUT      52880 c  299.995 s LB -48104.095 UB 2.0705556e-06 g 4.81e+04  [D2: loss, g 4.81e+04 > 4.653e+04]
+D2         ex6_2_13     s1 V1: TIME_OUT     404202 c  299.999 s LB -0.22922539 UB -0.21620947 g 0.013 | V2: TIME_OUT     403488 c  299.999 s LB -0.22927453 UB -0.21620947 g 0.0131 | V2N: TIME_OUT     402802 c  299.999 s LB -0.22932734 UB -0.21620947 g 0.0131  [D2: tie, g 0.01312 ~ 0.01302]
+D2         ex6_2_13     s2 V1: TIME_OUT     403818 c  300.000 s LB -0.22924581 UB -0.21620947 g 0.013 | V2: TIME_OUT     404656 c  299.998 s LB -0.22919348 UB -0.21620947 g 0.013 | V2N: TIME_OUT     408628 c  300.000 s LB -0.22892804 UB -0.21620947 g 0.0127  [D2: win, g 0.01272 < 0.01304]
+D2         ex6_2_13     s3 V1: TIME_OUT     407888 c  300.000 s LB -0.22897995 UB -0.21620947 g 0.0128 | V2: TIME_OUT     405270 c  299.999 s LB -0.22915453 UB -0.21620947 g 0.0129 | V2N: TIME_OUT     407826 c  299.998 s LB -0.22898328 UB -0.21620947 g 0.0128  [D2: tie, g 0.01277 ~ 0.01277]
+D2         abel         s1 V1: TIME_OUT      78284 c  299.991 s LB -1075106.2 UB 232160.74 g 5.63 | V2: TIME_OUT      66126 c  299.984 s LB -1088169.4 UB 250028.06 g 5.35 | V2N: TIME_OUT      65882 c  299.988 s LB -1088169.4 UB 250028.06 g 5.35  [D2: win, g 5.352 < 5.631]
+D2         abel         s2 V1: TIME_OUT      76166 c  299.985 s LB -1146445.4 UB 300207.07 g 4.82 | V2: TIME_OUT      76216 c  300.000 s LB -975225.13 UB 213339.29 g 5.57 | V2N: TIME_OUT      76208 c  299.993 s LB -975225.13 UB 213339.29 g 5.57  [D2: loss, g 5.571 > 4.819]
+D2         abel         s3 V1: TIME_OUT      75336 c  299.993 s LB -1075106.2 UB 232160.74 g 5.63 | V2: TIME_OUT      63222 c  299.993 s LB -1103758 UB 232160.74 g 5.75 | V2N: TIME_OUT      63870 c  299.998 s LB -1103758 UB 232160.74 g 5.75  [D2: loss, g 5.754 > 5.631]
+D2         ex8_4_1      s1 V1: TIME_OUT      82548 c  299.994 s LB 0.13440676 UB 0.66104041 g 0.527 | V2: TIME_OUT      80568 c  299.992 s LB 0.13113717 UB 0.64799539 g 0.517 | V2N: TIME_OUT      80232 c  299.994 s LB 0.13113717 UB 0.64799539 g 0.517  [D2: win, g 0.5169 < 0.5266]
+D2         ex8_4_1      s2 V1: TIME_OUT      80164 c  299.997 s LB 0.13464914 UB 0.65310351 g 0.518 | V2: TIME_OUT      80114 c  299.999 s LB 0.13094951 UB 0.65198051 g 0.521 | V2N: TIME_OUT      80076 c  299.999 s LB 0.13094951 UB 0.65198051 g 0.521  [D2: tie, g 0.521 ~ 0.5185]
+D2         ex8_4_1      s3 V1: TIME_OUT      79836 c  299.995 s LB 0.13541683 UB 0.6551584 g 0.52 | V2: TIME_OUT      80942 c  299.996 s LB 0.13576671 UB 0.65813777 g 0.522 | V2N: TIME_OUT      81036 c  299.995 s LB 0.13576671 UB 0.65813777 g 0.522  [D2: tie, g 0.5224 ~ 0.5197]
+D2         pollut       s1 V1: TIME_OUT      40612 c  299.999 s LB -5693922.2 UB -5353167.1 g 0.0637 | V2: TIME_OUT      40924 c  299.995 s LB -5693922.2 UB -5353167.1 g 0.0637 | V2N: TIME_OUT      40604 c  299.991 s LB -5693922.2 UB -5353167.1 g 0.0637  [D2: tie, g 0.06365 ~ 0.06365]
+D2         pollut       s2 V1: TIME_OUT      41124 c  299.998 s LB -5693922.2 UB -5353167.1 g 0.0637 | V2: TIME_OUT      41178 c  299.979 s LB -5693922.2 UB -5353167.1 g 0.0637 | V2N: TIME_OUT      41670 c  299.992 s LB -5693922.2 UB -5353167.1 g 0.0637  [D2: tie, g 0.06365 ~ 0.06365]
+D2         pollut       s3 V1: TIME_OUT      41332 c  299.995 s LB -5693922.2 UB -5353167.1 g 0.0637 | V2: TIME_OUT      41492 c  299.997 s LB -5693922.2 UB -5353167.1 g 0.0637 | V2N: TIME_OUT      41430 c  299.996 s LB -5693922.2 UB -5353167.1 g 0.0637  [D2: tie, g 0.06365 ~ 0.06365]
+D2         harker       s1 V1: TIME_OUT     118534 c  299.996 s LB -2415.1244 UB -918.09198 g 1.63 | V2: TIME_OUT     121284 c  300.000 s LB -1770.9386 UB -963.44137 g 0.838 | V2N: TIME_OUT     121128 c  299.998 s LB -1770.9386 UB -963.44137 g 0.838  [D2: win, g 0.8381 < 1.631]
+D2         harker       s2 V1: TIME_OUT     119156 c  300.000 s LB -2405.3952 UB -896.875 g 1.68 | V2: TIME_OUT     120954 c  299.998 s LB -1770.9386 UB -963.44137 g 0.838 | V2N: TIME_OUT     120596 c  299.997 s LB -1770.9386 UB -963.44137 g 0.838  [D2: win, g 0.8381 < 1.682]
+D2         harker       s3 V1: TIME_OUT     120306 c  300.000 s LB -2405.3952 UB -898.04239 g 1.68 | V2: TIME_OUT     125010 c  299.997 s LB -2070.6634 UB -953.80463 g 1.17 | V2N: TIME_OUT     127288 c  299.996 s LB -2016.5016 UB -953.80463 g 1.11  [D2: win, g 1.114 < 1.678]
+D2         qp2          s1 V1: TIME_OUT      10352 c  299.974 s LB -4.4287249 UB 0.021256479 g 4.45 | V2: TIME_OUT      10666 c  299.961 s LB -4.2344108 UB 0.047770062 g 4.28 | V2N: TIME_OUT      10598 c  299.974 s LB -4.2344108 UB 0.047770062 g 4.28  [D2: win, g 4.282 < 4.45]
+D2         qp2          s2 V1: TIME_OUT       9698 c  299.973 s LB -4.4806312 UB 0.016022156 g 4.5 | V2: TIME_OUT      10700 c  299.993 s LB -4.250456 UB 0.022133729 g 4.27 | V2N: TIME_OUT      10640 c  299.933 s LB -4.250456 UB 0.022133729 g 4.27  [D2: win, g 4.273 < 4.497]
+D2         qp2          s3 V1: TIME_OUT      10166 c  300.000 s LB -4.4224073 UB 0.021447907 g 4.44 | V2: TIME_OUT      10298 c  299.970 s LB -4.3023847 UB 0.021718236 g 4.32 | V2N: TIME_OUT      10228 c  299.956 s LB -4.3023847 UB 0.021718236 g 4.32  [D2: win, g 4.324 < 4.444]
+D2         water-abs    s1 V1: TIME_OUT      21974 c  299.974 s LB 406.3552 UB 1716.6166 g 0.763 | V2: TIME_OUT      21584 c  299.994 s LB 403.38646 UB 2325.8722 g 0.827 | V2N: TIME_OUT      21878 c  299.983 s LB 403.47671 UB 2325.8722 g 0.827  [D2: loss, g 0.8265 > 0.7633]
+D2         water-abs    s2 V1: TIME_OUT      21474 c  299.995 s LB 410.68619 UB 1898.6832 g 0.784 | V2: TIME_OUT      21346 c  299.986 s LB 404.0177 UB 2127.5715 g 0.81 | V2N: TIME_OUT      21574 c  299.986 s LB 404.19681 UB 2127.5715 g 0.81  [D2: loss, g 0.81 > 0.7837]
+D2         water-abs    s3 V1: TIME_OUT      23026 c  299.984 s LB 230.10961 UB 1781.059 g 0.871 | V2: TIME_OUT      22836 c  299.988 s LB 227.99936 UB 1911.3766 g 0.881 | V2N: TIME_OUT      22812 c  299.982 s LB 227.99936 UB 1911.3766 g 0.881  [D2: loss, g 0.8807 > 0.8708]
+
+=== Criterios P1-P6, alarmas y veredicto oficial (§7) (semillas [1, 2, 3])
+  S (24): ex5_2_4, ex2_1_10, ex5_3_2, alkyl, haverly, hs071, ex2_1_3, ex6_1_4, launch, ex8_5_3, ex8_1_7, ex8_5_5, ship-1, ex8_5_4, ex2_1_6, dualc1, ex6_1_1, ex7_2_4, ex7_2_9, ex7_2_8, linear, ramsey, meanvar, hydro
+  P1 GM_cells(S) = 0.968, IC 95 % [0.884, 1.037], K = 16 familias (umbral: GM ≤ 0,95, extremo superior < 1,00, K ≥ 5): NO CUMPLE
+  P2 GM_time(S) = 0.985 (≤ 1,00): CUMPLE
+  P3 (a) fallos nuevos en E: 0 ; (b) R_i > 2,0: []; (c) 1,5 < R_i ≤ 2,0: []: CUMPLE
+     R_i con una sola semilla (marcadas): []; victorias de V2-N en E (V1 no resuelve): []
+  P4 familias ganadas (GM < 0,95): ['dualc1', 'ex5_3', 'ramsey']; perdidas (GM > 1,05): ['launch', 'ship']: CUMPLE
+  P5 familias nuevas: GM 0.951 sobre 13 instancias (≤ 1,00 con ≥ 4): CUMPLE
+  P6 D2: semillas resueltas V1 0, V2-N 0 (CUMPLE); por instancia victorias 2, derrotas 3 (NO CUMPLE): NO CUMPLE
+     prolog       loss  s1: tie (g 4.748e+04 ~ 4.716e+04); s2: loss (g 4.804e+04 > 4.754e+04); s3: loss (g 4.81e+04 > 4.653e+04)
+     ex6_2_13     tie   s1: tie (g 0.01312 ~ 0.01302); s2: win (g 0.01272 < 0.01304); s3: tie (g 0.01277 ~ 0.01277)
+     abel         loss  s1: win (g 5.352 < 5.631); s2: loss (g 5.571 > 4.819); s3: loss (g 5.754 > 5.631)
+     ex8_4_1      tie   s1: win (g 0.5169 < 0.5266); s2: tie (g 0.521 ~ 0.5185); s3: tie (g 0.5224 ~ 0.5197)
+     pollut       tie   s1: tie (g 0.06365 ~ 0.06365); s2: tie (g 0.06365 ~ 0.06365); s3: tie (g 0.06365 ~ 0.06365)
+     harker       win   s1: win (g 0.8381 < 1.631); s2: win (g 0.8381 < 1.682); s3: win (g 1.114 < 1.678)
+     qp2          win   s1: win (g 4.282 < 4.45); s2: win (g 4.273 < 4.497); s3: win (g 4.324 < 4.444)
+     water-abs    loss  s1: loss (g 0.8265 > 0.7633); s2: loss (g 0.81 > 0.7837); s3: loss (g 0.8807 > 0.8708)
+  Alarma Y: ninguna
+  Alarma V: ['launch: variable(s) ignorada(s) nueva(s) [6, 7, 8], R_i 1.220']
+  Alarma N: ['x con lin_r=1 sobre ε: 71492', 'x estructuralmente lineal sobre ε: 7088']
+  Alarma X: ninguna
+  VEREDICTO: INCONCLUSO
+
+=== Separaciones (§8; GM de R_i V2-N/V1 sobre S)
+  E-diseño                 GM 0.961 (n=16)
+  E-adición                GM 0.984 (n=8)
+  D2                       GM — (n=0)
+  familias conocidas       GM 0.989 (n=11)
+  familias nuevas          GM 0.951 (n=13)
+  con contacto previo V1   GM 0.961 (n=16)
+  sin contacto previo V1   GM 0.984 (n=8)
+  por familia: alkyl 1.000, dualc1 0.739, ex2_1 0.962, ex5_2 0.976, ex5_3 0.457, ex6_1 1.000, ex7_2 0.999, ex8_1 1.044, ex8_5 1.000, hs071 1.000, hydro 1.000, launch 1.220, linear 1.000, meanvar 0.999, ramsey 0.884, ship 1.441
+  V2/V1: GM_cells 0.966, GM_time 0.986 sobre 24 instancias resueltas por ambos
+  V2N/V2: GM_cells 1.002, GM_time 0.999 sobre 24 instancias resueltas por ambos
+
+=== Análisis descriptivos (§8bis.1; NO modifican el veredicto oficial)
+  D-1 GM con igual peso por familia: 0.959, IC 95 % [0.847, 1.059], K = 16
+  D-2 P1 solo familias nuevas: GM 0.951 (n=13), IC 95 % [0.815, 1.082], K = 12
+  D-3 sin la familia ex7_2 (3 instancias en S): GM 0.964, IC 95 % [0.867, 1.044], K = 15; cociente con la principal 0.996; fracción de Σ ln R_i que aporta ex7_2: 0.005
+      dejar una familia fuera (GM sin esa familia), de mayor a menor efecto: ex5_3 1.001, ship 0.952, dualc1 0.980, launch 0.959, ex8_5 0.964, ex7_2 0.964, ramsey 0.972, ex8_1 0.965, ex6_1 0.966, alkyl 0.967, hs071 0.967, linear 0.967, hydro 0.967, meanvar 0.967, ex2_1 0.969, ex5_2 0.968
+
+=== Sensibilidad: solo semillas 2 y 3 (§8) (semillas [2, 3])
+  S (24): ex5_2_4, ex2_1_10, ex5_3_2, alkyl, haverly, hs071, ex2_1_3, ex6_1_4, launch, ex8_5_3, ex8_1_7, ex8_5_5, ship-1, ex8_5_4, ex2_1_6, dualc1, ex6_1_1, ex7_2_4, ex7_2_9, ex7_2_8, linear, ramsey, meanvar, hydro
+  P1 GM_cells(S) = 0.961, IC 95 % [0.874, 1.031], K = 16 familias (umbral: GM ≤ 0,95, extremo superior < 1,00, K ≥ 5): NO CUMPLE
+  P2 GM_time(S) = 0.976 (≤ 1,00): CUMPLE
+  P3 (a) fallos nuevos en E: 0 ; (b) R_i > 2,0: []; (c) 1,5 < R_i ≤ 2,0: []: CUMPLE
+     R_i con una sola semilla (marcadas): []; victorias de V2-N en E (V1 no resuelve): []
+  P4 familias ganadas (GM < 0,95): ['dualc1', 'ex2_1', 'ex5_2', 'ex5_3', 'ramsey']; perdidas (GM > 1,05): ['launch', 'ship']: CUMPLE
+  P5 familias nuevas: GM 0.940 sobre 13 instancias (≤ 1,00 con ≥ 4): CUMPLE
+  P6 D2: semillas resueltas V1 0, V2-N 0 (CUMPLE); por instancia victorias 2, derrotas 3 (NO CUMPLE): NO CUMPLE
+     prolog       loss  s2: loss (g 4.804e+04 > 4.754e+04); s3: loss (g 4.81e+04 > 4.653e+04)
+     ex6_2_13     tie   s2: win (g 0.01272 < 0.01304); s3: tie (g 0.01277 ~ 0.01277)
+     abel         loss  s2: loss (g 5.571 > 4.819); s3: loss (g 5.754 > 5.631)
+     ex8_4_1      tie   s2: tie (g 0.521 ~ 0.5185); s3: tie (g 0.5224 ~ 0.5197)
+     pollut       tie   s2: tie (g 0.06365 ~ 0.06365); s3: tie (g 0.06365 ~ 0.06365)
+     harker       win   s2: win (g 0.8381 < 1.682); s3: win (g 1.114 < 1.678)
+     qp2          win   s2: win (g 4.273 < 4.497); s3: win (g 4.324 < 4.444)
+     water-abs    loss  s2: loss (g 0.81 > 0.7837); s3: loss (g 0.8807 > 0.8708)
+  Alarma Y: ninguna
+  Alarma V: ['launch: variable(s) ignorada(s) nueva(s) [6, 7, 8], R_i 1.204']
+  Alarma N: ['x con lin_r=1 sobre ε: 71492', 'x estructuralmente lineal sobre ε: 7088']
+  Alarma X: ninguna
+  VEREDICTO: INCONCLUSO
+  umbrales que cambian de lado respecto de las 3 semillas: ninguno; veredicto con semillas 2-3: INCONCLUSO (descriptivo)
+
+=== V2-N frente a V2 (§9, secundario): A = ['launch', 'water-abs']
+  launch       R_i(V2-N/V2) 1.048 (n=3)
+  resultado: no evaluable (|A| = 2 < 3)
+
+=== Mecanismo (corridas con registro; fracciones de bisecciones; act = segunda pasada de V2-N, en V1/V2 pasiva)
+  ex5_2_4      V1   bisections=25,25,32  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.000,0.000,0.000  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex5_2_4      V2   bisections=31,31,23  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.032,0.032,0.043  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex5_2_4      V2N  bisections=31,31,23  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.032,0.032,0.043  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex2_1_10     V1   bisections=26,25,27  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.115,0.120,0.111  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex2_1_10     V2   bisections=26,20,23  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.346,0.350,0.348  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex2_1_10     V2N  bisections=26,20,23  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.346,0.350,0.348  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex5_3_2      V1   bisections=27,36,32  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.222,0.222,0.188  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex5_3_2      V2   bisections=13,19,12  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.692,0.789,0.667  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex5_3_2      V2N  bisections=13,19,12  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.692,0.789,0.667  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  alkyl        V1   bisections=27,21,34  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.593,0.667,0.588  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  alkyl        V2   bisections=27,21,34  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.593,0.667,0.588  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  alkyl        V2N  bisections=27,21,34  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.593,0.667,0.588  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  haverly      V1   bisections=37,40,34  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.027,0.050,0.029  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  haverly      V2   bisections=34,33,35  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.118,0.091,0.143  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  haverly      V2N  bisections=34,33,35  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.118,0.091,0.143  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  hs071        V1   bisections=59,54,89  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.559,0.481,0.427  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  hs071        V2   bisections=59,54,89  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.559,0.481,0.427  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  hs071        V2N  bisections=59,54,89  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.559,0.481,0.427  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex2_1_3      V1   bisections=61,67,48  path1=0.836,0.851,0.792  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.164,0.149,0.208  path2=0.000,0.000,0.000  y_share=0.180,0.149,0.188  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex2_1_3      V2   bisections=60,67,48  path1=0.833,0.851,0.812  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.167,0.149,0.188  path2=0.000,0.000,0.000  y_share=0.217,0.209,0.229  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex2_1_3      V2N  bisections=60,67,48  path1=0.833,0.851,0.812  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.167,0.149,0.188  path2=0.000,0.000,0.000  y_share=0.217,0.209,0.229  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex6_1_4      V1   bisections=78,91,91  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.026,0.022,0.022  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex6_1_4      V2   bisections=78,91,91  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.026,0.022,0.022  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex6_1_4      V2N  bisections=78,91,91  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.026,0.022,0.022  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  launch       V1   bisections=87,115,94  path1=0.954,0.974,0.989  path8=0.000,0.000,0.000  path4=0.046,0.026,0.011  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.241,0.348,0.383  act=16,38,26  act_a=10,13,18  act_b=6,25,8  rescues=0,0,0  rescues_y=0,0,0
+  launch       V2   bisections=125,138,86  path1=0.568,0.558,0.791  path8=0.000,0.000,0.000  path4=0.432,0.442,0.209  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.136,0.210,0.326  act=54,61,18  act_a=54,61,18  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  launch       V2N  bisections=109,117,134  path1=0.651,0.658,0.507  path8=0.349,0.342,0.493  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.229,0.308,0.284  act=38,40,66  act_a=30,33,56  act_b=8,7,10  rescues=38,40,66  rescues_y=8,7,10
+  ex8_5_3      V1   bisections=100,149,100  path1=0.890,0.913,0.890  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.030,0.027,0.030  path2=0.000,0.000,0.000  y_share=0.270,0.349,0.270  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex8_5_3      V2   bisections=100,149,100  path1=0.890,0.913,0.890  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.030,0.027,0.030  path2=0.000,0.000,0.000  y_share=0.270,0.349,0.270  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex8_5_3      V2N  bisections=100,149,100  path1=0.890,0.913,0.890  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.030,0.027,0.030  path2=0.000,0.000,0.000  y_share=0.270,0.349,0.270  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex8_1_7      V1   bisections=189,189,168  path1=0.963,0.963,0.958  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.037,0.037,0.042  path2=0.000,0.000,0.000  y_share=0.296,0.296,0.339  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex8_1_7      V2   bisections=197,197,176  path1=0.964,0.964,0.960  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.036,0.036,0.040  path2=0.000,0.000,0.000  y_share=0.294,0.294,0.330  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex8_1_7      V2N  bisections=197,197,176  path1=0.964,0.964,0.960  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.036,0.036,0.040  path2=0.000,0.000,0.000  y_share=0.294,0.294,0.330  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex8_5_5      V1   bisections=230,225,244  path1=0.948,0.964,0.943  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.013,0.009,0.020  path2=0.000,0.000,0.000  y_share=0.300,0.320,0.287  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex8_5_5      V2   bisections=230,225,244  path1=0.948,0.964,0.943  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.013,0.009,0.020  path2=0.000,0.000,0.000  y_share=0.300,0.320,0.287  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex8_5_5      V2N  bisections=230,225,244  path1=0.948,0.964,0.943  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.013,0.009,0.020  path2=0.000,0.000,0.000  y_share=0.300,0.320,0.287  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ship-1       V1   bisections=295,190,375  path1=0.115,0.084,0.168  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.085,0.132,0.067  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ship-1       V2   bisections=433,410,354  path1=0.090,0.093,0.136  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.062,0.063,0.073  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ship-1       V2N  bisections=433,410,354  path1=0.090,0.093,0.136  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.062,0.063,0.073  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex8_5_4      V1   bisections=308,266,250  path1=0.981,0.974,0.972  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.003,0.008,0.008  path2=0.000,0.000,0.000  y_share=0.344,0.357,0.364  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex8_5_4      V2   bisections=308,266,250  path1=0.981,0.974,0.972  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.003,0.008,0.008  path2=0.000,0.000,0.000  y_share=0.344,0.357,0.364  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex8_5_4      V2N  bisections=308,266,250  path1=0.981,0.974,0.972  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.003,0.008,0.008  path2=0.000,0.000,0.000  y_share=0.344,0.357,0.364  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex2_1_6      V1   bisections=320,309,324  path1=0.875,0.845,0.880  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.125,0.155,0.120  path2=0.000,0.000,0.000  y_share=0.106,0.078,0.071  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex2_1_6      V2   bisections=324,329,317  path1=0.864,0.875,0.890  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.136,0.125,0.110  path2=0.000,0.000,0.000  y_share=0.117,0.112,0.126  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex2_1_6      V2N  bisections=324,329,317  path1=0.864,0.875,0.890  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.136,0.125,0.110  path2=0.000,0.000,0.000  y_share=0.117,0.112,0.126  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  dualc1       V1   bisections=497,532,568  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.016,0.021,0.012  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  dualc1       V2   bisections=397,392,389  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.184,0.156,0.159  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  dualc1       V2N  bisections=397,392,389  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.184,0.156,0.159  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex6_1_1      V1   bisections=3262,3201,3242  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.026,0.030,0.029  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex6_1_1      V2   bisections=3262,3201,3242  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.026,0.030,0.029  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex6_1_1      V2N  bisections=3262,3201,3242  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.026,0.030,0.029  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex7_2_4      V1   bisections=1160,889,1152  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.103,0.072,0.100  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex7_2_4      V2   bisections=1160,978,1204  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.103,0.093,0.114  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex7_2_4      V2N  bisections=1160,978,1204  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.103,0.093,0.114  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex7_2_9      V1   bisections=3632,2428,2241  path1=0.639,0.769,0.779  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.361,0.231,0.221  path2=0.000,0.000,0.000  y_share=0.046,0.045,0.050  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex7_2_9      V2   bisections=3314,2395,2241  path1=0.615,0.835,0.779  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.385,0.165,0.221  path2=0.000,0.000,0.000  y_share=0.035,0.045,0.050  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex7_2_9      V2N  bisections=3314,2395,2241  path1=0.615,0.835,0.779  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.385,0.165,0.221  path2=0.000,0.000,0.000  y_share=0.035,0.045,0.050  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex7_2_8      V1   bisections=788,935,839  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.074,0.072,0.068  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex7_2_8      V2   bisections=807,935,783  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.064,0.072,0.063  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex7_2_8      V2N  bisections=807,935,783  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.064,0.072,0.063  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  linear       V1   bisections=161,176,157  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.031,0.023,0.045  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  linear       V2   bisections=161,176,157  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.031,0.023,0.045  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  linear       V2N  bisections=161,176,157  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.031,0.023,0.045  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ramsey       V1   bisections=56,30,33  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.375,0.333,0.455  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ramsey       V2   bisections=51,30,25  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.392,0.333,0.520  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ramsey       V2N  bisections=51,30,25  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.392,0.333,0.520  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  meanvar      V1   bisections=467,446,447  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.079,0.096,0.089  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  meanvar      V2   bisections=436,444,480  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.172,0.189,0.198  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  meanvar      V2N  bisections=436,444,480  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.172,0.189,0.198  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  hydro        V1   bisections=227,176,162  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.322,0.432,0.327  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  hydro        V2   bisections=227,176,162  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.322,0.432,0.327  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  hydro        V2N  bisections=227,176,162  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.322,0.432,0.327  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  prolog       V1   bisections=21488,21362,21375  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.014,0.015,0.016  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  prolog       V2   bisections=23163,23239,22875  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.044,0.048,0.047  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  prolog       V2N  bisections=22399,22744,22475  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.044,0.047,0.047  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex6_2_13     V1   bisections=155341,167039,165149  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.080,0.080,0.080  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex6_2_13     V2   bisections=169512,161148,161471  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.080,0.081,0.081  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex6_2_13     V2N  bisections=164899,159953,158996  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.080,0.080,0.080  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  abel         V1   bisections=34339,34334,35709  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.002,0.002,0.002  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  abel         V2   bisections=28626,33559,27479  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.002,0.001,0.002  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  abel         V2N  bisections=28603,33953,26705  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.002,0.001,0.002  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex8_4_1      V1   bisections=38904,37382,37445  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.180,0.183,0.181  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex8_4_1      V2   bisections=33078,33064,33044  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.174,0.183,0.174  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  ex8_4_1      V2N  bisections=31579,31477,32119  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.174,0.183,0.173  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  pollut       V1   bisections=18890,19014,19209  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.140,0.142,0.133  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  pollut       V2   bisections=17132,17290,17220  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.145,0.143,0.128  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  pollut       V2N  bisections=17026,16807,16628  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.144,0.145,0.125  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  harker       V1   bisections=54036,54628,54734  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.172,0.165,0.162  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  harker       V2   bisections=49616,54984,57547  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.156,0.155,0.207  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  harker       V2N  bisections=48155,48930,50718  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.158,0.156,0.205  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  qp2          V1   bisections=4791,4531,4595  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.196,0.196,0.200  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  qp2          V2   bisections=4939,4924,5075  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.379,0.383,0.378  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  qp2          V2N  bisections=4343,4420,4397  path1=1.000,1.000,1.000  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.000,0.000,0.000  path2=0.000,0.000,0.000  y_share=0.365,0.376,0.371  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  water-abs    V1   bisections=9867,9710,10503  path1=0.875,0.850,0.861  path8=0.000,0.000,0.000  path4=0.000,0.000,0.000  path3=0.125,0.150,0.139  path2=0.000,0.000,0.000  y_share=0.025,0.021,0.013  act=0,0,0  act_a=0,0,0  act_b=0,0,0  rescues=0,0,0  rescues_y=0,0,0
+  water-abs    V2   bisections=10738,10598,11179  path1=0.857,0.844,0.850  path8=0.000,0.000,0.000  path4=0.000,0.000,0.003  path3=0.143,0.156,0.147  path2=0.000,0.000,0.000  y_share=0.024,0.024,0.010  act=0,0,29  act_a=0,0,1  act_b=0,0,28  rescues=0,0,0  rescues_y=0,0,0
+  water-abs    V2N  bisections=9378,9169,9857  path1=0.856,0.842,0.844  path8=0.000,0.000,0.002  path4=0.000,0.000,0.000  path3=0.144,0.158,0.154  path2=0.000,0.000,0.000  y_share=0.025,0.024,0.011  act=0,0,22  act_a=0,0,18  act_b=0,0,4  rescues=0,0,22  rescues_y=0,0,4
+
+=== Fracción de bisecciones de y por franja de profundidad (V2-N, sumando semillas)
+  ex5_2_4      global 0.035  0-10: 0.04  11-20: 0.00  21-30: -  31-40: -  41-60: -  61-inf: -
+  ex2_1_10     global 0.348  0-10: 0.37  11-20: 0.00  21-30: -  31-40: -  41-60: -  61-inf: -
+  ex5_3_2      global 0.727  0-10: 0.64  11-20: 1.00  21-30: -  31-40: -  41-60: -  61-inf: -
+  alkyl        global 0.610  0-10: 0.65  11-20: 0.52  21-30: 0.50  31-40: -  41-60: -  61-inf: -
+  haverly      global 0.118  0-10: 0.00  11-20: 0.00  21-30: 0.18  31-40: 1.00  41-60: -  61-inf: -
+  hs071        global 0.480  0-10: 0.38  11-20: 0.47  21-30: 0.69  31-40: -  41-60: -  61-inf: -
+  ex2_1_3      global 0.217  0-10: 0.21  11-20: 1.00  21-30: -  31-40: -  41-60: -  61-inf: -
+  ex6_1_4      global 0.023  0-10: 0.05  11-20: 0.00  21-30: 0.00  31-40: -  41-60: -  61-inf: -
+  launch       global 0.275  0-10: 0.46  11-20: 0.81  21-30: 0.33  31-40: 0.00  41-60: 0.00  61-inf: 0.18
+  ex8_5_3      global 0.304  0-10: 0.27  11-20: 0.35  21-30: 0.27  31-40: -  41-60: -  61-inf: -
+  ex8_1_7      global 0.305  0-10: 0.11  11-20: 0.34  21-30: 0.41  31-40: -  41-60: -  61-inf: -
+  ex8_5_5      global 0.302  0-10: 0.20  11-20: 0.37  21-30: -  31-40: -  41-60: -  61-inf: -
+  ship-1       global 0.066  0-10: 0.00  11-20: 0.00  21-30: 0.01  31-40: 0.03  41-60: 0.20  61-inf: 0.20
+  ex8_5_4      global 0.354  0-10: 0.41  11-20: 0.33  21-30: 0.38  31-40: -  41-60: -  61-inf: -
+  ex2_1_6      global 0.119  0-10: 0.10  11-20: 0.15  21-30: 0.00  31-40: -  41-60: -  61-inf: -
+  dualc1       global 0.166  0-10: 0.31  11-20: 0.18  21-30: 0.06  31-40: -  41-60: -  61-inf: -
+  ex6_1_1      global 0.028  0-10: 0.06  11-20: 0.01  21-30: 0.03  31-40: 0.00  41-60: -  61-inf: -
+  ex7_2_4      global 0.104  0-10: 0.07  11-20: 0.09  21-30: 0.14  31-40: 0.11  41-60: -  61-inf: -
+  ex7_2_9      global 0.042  0-10: 0.00  11-20: 0.01  21-30: 0.08  31-40: 0.09  41-60: 0.01  61-inf: 0.01
+  ex7_2_8      global 0.067  0-10: 0.05  11-20: 0.06  21-30: 0.10  31-40: 0.00  41-60: 0.00  61-inf: -
+  linear       global 0.032  0-10: 0.06  11-20: 0.01  21-30: 0.00  31-40: -  41-60: -  61-inf: -
+  ramsey       global 0.406  0-10: 0.48  11-20: 0.33  21-30: 0.00  31-40: -  41-60: -  61-inf: -
+  meanvar      global 0.187  0-10: 0.11  11-20: 0.20  21-30: 0.22  31-40: 0.19  41-60: -  61-inf: -
+  hydro        global 0.358  0-10: 0.38  11-20: 0.28  21-30: 0.35  31-40: 0.45  41-60: 0.52  61-inf: 0.75
+  prolog       global 0.046  0-10: 0.02  11-20: 0.02  21-30: 0.06  31-40: 0.08  41-60: 0.00  61-inf: 0.09
+  ex6_2_13     global 0.080  0-10: 0.16  11-20: 0.09  21-30: 0.06  31-40: 0.00  41-60: 0.00  61-inf: -
+  abel         global 0.001  0-10: 0.07  11-20: 0.00  21-30: 0.00  31-40: 0.02  41-60: -  61-inf: -
+  ex8_4_1      global 0.176  0-10: 0.00  11-20: 0.16  21-30: 0.26  31-40: 0.18  41-60: -  61-inf: -
+  pollut       global 0.138  0-10: 0.10  11-20: 0.09  21-30: 0.25  31-40: -  41-60: -  61-inf: -
+  harker       global 0.173  0-10: 0.00  11-20: 0.07  21-30: 0.13  31-40: 0.23  41-60: 0.05  61-inf: -
+  qp2          global 0.371  0-10: 0.21  11-20: 0.32  21-30: 0.36  31-40: 0.38  41-60: 0.39  61-inf: 0.00
+  water-abs    global 0.020  0-10: 0.17  11-20: 0.00  21-30: 0.00  31-40: 0.00  41-60: 0.00  61-inf: 0.08
+
+=== Profundidad de las activaciones de V2-N
+  launch       s1: n=38, mediana 86 (IQR 77-96), mín 68, máx 105; profundidad máxima del árbol 105
+  launch       s2: n=40, mediana 78 (IQR 69-88), mín 59, máx 98; profundidad máxima del árbol 98
+  launch       s3: n=66, mediana 82 (IQR 66-99), mín 50, máx 115; profundidad máxima del árbol 115
+  water-abs    s3: n=22, mediana 142 (IQR 136-147), mín 131, máx 152; profundidad máxima del árbol 152
+
+=== Variables originales ignoradas (elegibles en ≥ 50 % de las decisiones muestreadas, 0 bisecciones)
+  ex5_2_4      x0: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_2_4      x1: ignorada V1 3/3, V2 2/3, V2-N 2/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_2_4      x2: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_2_4      x5: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_2_4      x6: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex2_1_10     x0: ignorada V1 3/3, V2 0/3, V2-N 0/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex2_1_10     x1: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.037; nueva con V2-N: True
+  ex2_1_10     x4: ignorada V1 0/3, V2 2/3, V2-N 2/3; participación mínima en V1 0.037; nueva con V2-N: False
+  ex2_1_10     x5: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.037; nueva con V2-N: True
+  ex2_1_10     x8: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.077; nueva con V2-N: True
+  ex2_1_10     x10: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.038; nueva con V2-N: True
+  ex2_1_10     x11: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.038; nueva con V2-N: True
+  ex2_1_10     x12: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex2_1_10     x13: ignorada V1 1/3, V2 0/3, V2-N 0/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex2_1_10     x14: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex2_1_10     x15: ignorada V1 3/3, V2 0/3, V2-N 0/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex2_1_10     x16: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex2_1_10     x17: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.037; nueva con V2-N: True
+  ex2_1_10     x18: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.037; nueva con V2-N: True
+  ex2_1_10     x19: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.037; nueva con V2-N: True
+  ex5_3_2      x0: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_3_2      x1: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_3_2      x2: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_3_2      x3: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_3_2      x4: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_3_2      x5: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_3_2      x6: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_3_2      x7: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_3_2      x8: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_3_2      x9: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.167; nueva con V2-N: True
+  ex5_3_2      x10: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.185; nueva con V2-N: True
+  ex5_3_2      x11: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_3_2      x12: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_3_2      x13: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_3_2      x14: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.148; nueva con V2-N: True
+  ex5_3_2      x15: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_3_2      x16: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.125; nueva con V2-N: True
+  ex5_3_2      x17: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_3_2      x18: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex5_3_2      x20: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  alkyl        x0: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  alkyl        x1: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  alkyl        x2: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  alkyl        x3: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  alkyl        x4: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  alkyl        x5: ignorada V1 2/3, V2 2/3, V2-N 2/3; participación mínima en V1 0.000; nueva con V2-N: False
+  alkyl        x6: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  alkyl        x8: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  alkyl        x9: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  alkyl        x10: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  alkyl        x11: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  alkyl        x12: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  alkyl        x13: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  haverly      x0: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  haverly      x1: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  haverly      x2: ignorada V1 1/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  haverly      x3: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  haverly      x4: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  haverly      x5: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  haverly      x6: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  haverly      x7: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.029; nueva con V2-N: True
+  haverly      x8: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  haverly      x9: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.059; nueva con V2-N: True
+  haverly      x10: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hs071        x1: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex2_1_3      x4: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex2_1_3      x5: ignorada V1 2/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex2_1_3      x6: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex2_1_3      x7: ignorada V1 2/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex2_1_3      x8: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex2_1_3      x12: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex6_1_4      x3: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex6_1_4      x4: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex6_1_4      x5: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x3: ignorada V1 3/3, V2 0/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x4: ignorada V1 2/3, V2 0/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x5: ignorada V1 1/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x6: ignorada V1 0/3, V2 0/3, V2-N 3/3; participación mínima en V1 0.034; nueva con V2-N: True
+  launch       x7: ignorada V1 0/3, V2 0/3, V2-N 3/3; participación mínima en V1 0.011; nueva con V2-N: True
+  launch       x8: ignorada V1 0/3, V2 0/3, V2-N 3/3; participación mínima en V1 0.034; nueva con V2-N: True
+  launch       x10: ignorada V1 3/3, V2 0/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x11: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x12: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x16: ignorada V1 1/3, V2 0/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x18: ignorada V1 2/3, V2 0/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x24: ignorada V1 3/3, V2 3/3, V2-N 1/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x25: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x26: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x27: ignorada V1 2/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x28: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x29: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x30: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x31: ignorada V1 3/3, V2 1/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x32: ignorada V1 3/3, V2 1/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x33: ignorada V1 3/3, V2 1/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x34: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x35: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x36: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  launch       x37: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex8_5_3      x4: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex8_5_5      x4: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex8_5_4      x4: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  dualc1       x5: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.086; nueva con V2-N: True
+  dualc1       x6: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.046; nueva con V2-N: True
+  dualc1       x7: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.030; nueva con V2-N: True
+  ex6_1_1      x4: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex6_1_1      x5: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex6_1_1      x6: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex6_1_1      x7: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex7_2_4      x4: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex7_2_4      x5: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex7_2_8      x3: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex7_2_8      x7: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  linear       x1: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  linear       x2: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  linear       x3: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  linear       x4: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  linear       x12: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  linear       x14: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  linear       x15: ignorada V1 2/3, V2 2/3, V2-N 2/3; participación mínima en V1 0.000; nueva con V2-N: False
+  linear       x20: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  linear       x21: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  linear       x22: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  linear       x23: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x0: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x1: ignorada V1 1/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x2: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x3: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x4: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x5: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x6: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x7: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x8: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x10: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x11: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x12: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x13: ignorada V1 2/3, V2 2/3, V2-N 2/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x14: ignorada V1 2/3, V2 2/3, V2-N 2/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x15: ignorada V1 1/3, V2 1/3, V2-N 1/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x21: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x22: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x23: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x24: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x25: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x26: ignorada V1 2/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x27: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x28: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x29: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ramsey       x30: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x6: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x7: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x8: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x9: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x10: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x11: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x12: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x13: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x14: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x15: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x16: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x17: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x18: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x19: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x20: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x21: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x22: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x23: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x24: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x25: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x26: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x27: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x28: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  hydro        x29: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  prolog       x1: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  prolog       x3: ignorada V1 1/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  prolog       x4: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  prolog       x5: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.005; nueva con V2-N: False
+  prolog       x6: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.007; nueva con V2-N: False
+  prolog       x7: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  prolog       x8: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  prolog       x9: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  prolog       x10: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.003; nueva con V2-N: False
+  prolog       x11: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  prolog       x12: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.011; nueva con V2-N: True
+  prolog       x13: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.010; nueva con V2-N: False
+  prolog       x14: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  prolog       x15: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.007; nueva con V2-N: False
+  prolog       x16: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  prolog       x17: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.001; nueva con V2-N: False
+  prolog       x18: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  prolog       x19: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  abel         x0: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  abel         x1: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  abel         x2: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  abel         x3: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  abel         x4: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  abel         x5: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  abel         x21: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  abel         x22: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  abel         x23: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  abel         x24: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  abel         x25: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  abel         x26: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  abel         x27: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex8_4_1      x20: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  ex8_4_1      x21: ignorada V1 2/3, V2 0/3, V2-N 0/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x8: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x9: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x10: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x18: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x20: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x21: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x22: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x23: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x24: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x25: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x28: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x29: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x30: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x31: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x33: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x37: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x38: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x39: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x40: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  pollut       x41: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  harker       x14: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.001; nueva con V2-N: False
+  harker       x15: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  harker       x16: ignorada V1 0/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x0: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x4: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x6: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x10: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x11: ignorada V1 3/3, V2 0/3, V2-N 0/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x13: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x15: ignorada V1 3/3, V2 0/3, V2-N 0/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x17: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x18: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x19: ignorada V1 1/3, V2 0/3, V2-N 0/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x21: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x22: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x25: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x27: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x29: ignorada V1 1/3, V2 0/3, V2-N 0/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x34: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x36: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x40: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x41: ignorada V1 3/3, V2 2/3, V2-N 2/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x44: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x45: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  qp2          x46: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  water-abs    x5: ignorada V1 1/3, V2 0/3, V2-N 1/3; participación mínima en V1 0.000; nueva con V2-N: False
+  water-abs    x28: ignorada V1 1/3, V2 0/3, V2-N 0/3; participación mínima en V1 0.000; nueva con V2-N: False
+  water-abs    x30: ignorada V1 3/3, V2 1/3, V2-N 1/3; participación mínima en V1 0.000; nueva con V2-N: False
+  water-abs    x31: ignorada V1 3/3, V2 2/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  water-abs    x32: ignorada V1 3/3, V2 2/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  water-abs    x33: ignorada V1 1/3, V2 2/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  water-abs    x34: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  water-abs    x35: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  water-abs    x38: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  water-abs    x39: ignorada V1 3/3, V2 3/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+  water-abs    x40: ignorada V1 3/3, V2 2/3, V2-N 3/3; participación mínima en V1 0.000; nueva con V2-N: False
+
+=== Modelo de error numérico (como C1 de F4-0, todas las corridas con registro)
+  decisiones 3097856; pares (decisión, x) con lin_r=1: 4245403, sobre ε: 71492; máximo V2/ε de esas x: 9.007e+13
+  filas muestreadas de x estructuralmente lineales: 473668, sobre ε: 7088; máximo V2/ε: 4.394e+13
+  rescates de V2-N: 166; que eligen una x lineal: 0
+  ρ/(u·S)/(R+2), máximo por decisión: mediana 0.00932, p99 1.2, máximo 1.96e+14; decisiones con ρ > (R+2)·u·S: 32769 de 3097856 (1.058 %). El término R+2 es una ESTIMACIÓN, no una cota demostrada; solo 2(m+4)·u·w·S está demostrado.
+
+VEREDICTO OFICIAL F4-2 (§7): INCONCLUSO
+criterios: P1=no, P2=sí, P3=sí, P4=sí, P5=sí, P6=no; alarmas Y=0 V=1 N=2 X=0; |S|=24, |D2|=8

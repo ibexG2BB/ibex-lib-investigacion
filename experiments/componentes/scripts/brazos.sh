@@ -21,6 +21,12 @@ opciones() {
     ipopt_cvx)   echo "$comun $ipopt $cvx" ;;           # + Ipopt + cota lagrangiana
     relax_ipopt) echo "$comun $relax $ipopt" ;;         # completo sin cota lagrangiana (= abase)
     completo)    echo "$comun $relax $ipopt $cvx" ;;    # todo lo disponible (= acvx0)
+    # línea ML, fase 1: la relajación afín sola, sin el LP de X-Taylor
+    completo_affine) echo "$comun --bisector lsmear-lffix --relax affine $ipopt $cvx" ;;
+    relax_affine)    echo "$comun --bisector lsmear-lffix --relax affine" ;;
+    # réplicas para comparar en las mismas condiciones de máquina
+    completo_r2) opciones completo ;;
+    relax_r2)    opciones relax ;;
     *) echo "brazo desconocido: $1" >&2; exit 1 ;;
   esac
 }

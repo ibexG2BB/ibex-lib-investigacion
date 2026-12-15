@@ -55,6 +55,13 @@ Consecuencias para esta línea:
 | 3 | Segunda decisión / combinación | Ídem |
 | 4 | Familias con redes embebidas (MLP `tanh` en Minibex, escaladas en ancho y profundidad) | n máximo resuelto por componente; ¿generalizan las reglas aprendidas? |
 
+## Estado
+
+| Fase | Estado | Resultado |
+|---|---|---|
+| 0 | Hecha | Infraestructura reproducida; diferencias explicadas por cambios posteriores del solver |
+| 1 | Hecha (`fase1/README.md`) | Ipopt y cota lagrangiana: sin margen en tiempo (el margen de Ipopt en subárboles era artefacto; verificado en el árbol real). Relajación: ~8–14% en el mejor caso, solo por costo por nodo. Lateral: `--relax affine` 0.88× frente a `both` |
+
 ## Fase 0: reproducción (`fase0/`)
 
     ML=/home/user/wt-ml JOBS=2 sh fase0/scripts/reproducir_headroom.sh

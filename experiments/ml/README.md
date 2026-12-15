@@ -60,7 +60,7 @@ Consecuencias para esta línea:
 | Fase | Estado | Resultado |
 |---|---|---|
 | 0 | Hecha | Infraestructura reproducida; diferencias explicadas por cambios posteriores del solver |
-| 1 | Hecha (`fase1/README.md`) | Ipopt y cota lagrangiana: sin margen en tiempo (el margen de Ipopt en subárboles era artefacto; verificado en el árbol real). Relajación: ~8–14% en el mejor caso, solo por costo por nodo. Lateral: `--relax affine` 0.88× frente a `both` |
+| 1 | Hecha (`fase1/README.md`) | Ipopt y cota lagrangiana: sin margen en tiempo (el margen de Ipopt en subárboles era artefacto; verificado en el árbol real). Relajación: ~8–14% en el mejor caso, solo por costo por nodo. Confirmación en 275: `affine` sola no domina (≈1.00 con timeouts, −2 resueltas); techo de elegir bien ~8% por instancia |
 
 ## Fase 0: reproducción (`fase0/`)
 

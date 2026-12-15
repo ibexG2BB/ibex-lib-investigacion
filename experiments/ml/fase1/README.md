@@ -90,6 +90,40 @@ En la búsqueda real, `--relax affine` tarda **0.88×** lo que `--relax both`
 estas instancias. Nuestra ablación de componentes solo comparó `both` contra
 `xtaylor`; falta confirmarlo en las 275 instancias.
 
+### 5. Confirmación en las 275 instancias (`resultados/confirmar_affine.md`)
+
+Cuatro brazos corridos a la vez (`completo_r2`, `completo_affine`, `relax_r2`,
+`relax_affine`; 60 s; `scripts/confirmar_affine.py`):
+
+| `--relax affine` / `--relax both` | Ambas resueltas | Alguna > 1 s | Nodos | +/− |
+|---|---|---|---|---|
+| Con Ipopt y cota, todas | 1.04 [1.00, 1.09] (n=223) | 0.94 [0.81, 1.12] (n=31) | 1.19 | +0 / −2 |
+| Con Ipopt y cota, suites | 1.02 [0.97, 1.07] | **0.88 [0.81, 0.95]** (n=26; 15 más rápidas, 3 más lentas) | 1.26 | +0 / −2 |
+| Sin Ipopt ni cota, todas | **0.90 [0.86, 0.95]** (n=201) | 0.86 [0.76, 1.01] (n=39) | 1.15 | +1 / −2 |
+
+- **Ninguna domina.** En las suites, la afín sola es ~12% más rápida en las
+  instancias que tardan más de 1 s (igual que en la muestra de 22: 0.88),
+  pero hace ~20–26% más nodos, es algo más lenta en las triviales y **pierde
+  dos instancias**: `ex5_4_4` (31 s con `both`, timeout con `affine`) y
+  `chenery-1` (58.8 s, en el límite).
+- Contando timeouts (PAR2, 68 instancias con alguna corrida > 1 s): `affine`
+  fija / `both` = **1.00**; el oráculo por instancia (la mejor de las dos en
+  cada instancia) = **0.92**. Elegir bien por instancia vale ~8%.
+- Familias: mismo n máximo con Ipopt y cota; sin ellos, `affine` llega más
+  lejos en trid (10 contra 8) y menos en cadena (15 contra 20).
+- **Determinismo:** `completo_r2` y `relax_r2` repiten los nodos de la
+  ablación anterior en 219/221 y 199/199 instancias (difieren `launch` y
+  `ex9_2_5`, sensibles a Ipopt), así que esa ablación no quedó afectada por
+  correr brazos en paralelo. Los tiempos absolutos sí cambian entre sesiones
+  (razón 0.81 contra la corrida antigua): **solo se comparan brazos corridos
+  juntos**.
+- Rigor: 0 intervalos [lb, ub] contradictorios entre los 4 brazos (254 instancias).
+
+**Conclusión de la confirmación:** `--relax affine` no reemplaza a `both`
+como configuración fija (empate con timeouts incluidos, −2 resueltas). Pero es
+justo el caso donde una elección por instancia o por región tiene sentido: el
+techo medido es ~8% por instancia y ~8–14% por región.
+
 ## Conclusión
 
 Con las decisiones de componentes disponibles, **el margen para aprender es

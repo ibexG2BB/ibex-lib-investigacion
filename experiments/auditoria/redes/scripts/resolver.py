@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+"""Resuelve una instancia .npz con un resolvedor y escribe una línea JSON.
+
+    resolver.py inst.npz {scip,maingo} {red,full} TLIM
+
+red : espacio reducido (la red como expresión anidada; sin variables auxiliares).
+full: espacio completo (una variable z por neurona y una igualdad z = tanh(a)).
+Tolerancias por defecto de cada resolvedor (factibilidad 1e-6); brechas de
+optimalidad ajustadas a 1e-9 para que el error no se confunda con la brecha.
+"""
+import json, sys
+import numpy as np
+
+inst, solver, form, tlim = sys.argv[1], sys.argv[2], sys.argv[3], float(sys.argv[4])
+D = np.load(inst)
+L = int(D["L"]); tipo = str(D["tipo"]); q = float(D["q"])
+Ws = [D[f"W{k}"] for k in range(L + 1)]; Bs = [D[f"b{k}"] for k in range(L + 1)]
+d = Ws[0].shape[0]
+res = dict(solver=solver, form=form)
+
+if solver == "scip":
+    from pyscipopt import Model, exp
+    m = Model(); m.hideOutput()
+    m.setParam("limits/time", tlim); m.setParam("limits/gap", 1e-9); m.setParam("limits/absgap", 1e-9)
+    x = [m.addVar(f"x{i}", lb=-1, ub=1) for i in range(d)]
+    h = x
+    for k in range(L):
+        nh = []
+        for j in range(Ws[k].shape[1]):
+            a = sum(float(Ws[k][i, j]) * h[i] for i in range(len(h))) + float(Bs[k][j])
+            t = 1 - 2 / (exp(2 * a) + 1)                     # tanh(a)
+            if form == "full":
+                z = m.addVar(f"z{k}_{j}", lb=-1, ub=1); m.addCons(z == t); nh.append(z)
+            else:
+                nh.append(t)
+        h = nh
+    out = sum(float(Ws[L][i, 0]) * h[i] for i in range(len(h))) + float(Bs[L][0])
+    if tipo == "min":
+        tv = m.addVar("t", lb=-1e4, ub=1e4); m.addCons(out - tv <= 0); m.setObjective(tv)
+    else:
+        m.addCons(out <= q); m.setObjective(sum(x))
+    m.optimize()
+    res["status"] = m.getStatus()
+    res["dual"] = m.getDualbound()
+    if m.getNSols():
+        res["obj"] = m.getObjVal(); res["x"] = [m.getVal(v) for v in x]
+    res["nodes"] = m.getNNodes(); res["time"] = m.getSolvingTime()
+else:
+    import maingopy as mg
+
+    class P(mg.MAiNGOmodel):
+        def __init__(s):
+            super().__init__()
+
+        def get_variables(s):
+            v = [mg.OptimizationVariable(mg.Bounds(-1, 1), f"x{i}") for i in range(d)]
+            if form == "full":
+                for k in range(L):
+                    v += [mg.OptimizationVariable(mg.Bounds(-1, 1), f"z{k}_{j}") for j in range(Ws[k].shape[1])]
+            return v
+
+        def evaluate(s, v):
+            r = mg.EvaluationContainer(); eq = []
+            h = list(v[:d]); pos = d
+            for k in range(L):
+                nh = []
+                for j in range(Ws[k].shape[1]):
+                    a = float(Bs[k][j])
+                    for i in range(len(h)):
+                        a = a + float(Ws[k][i, j]) * h[i]
+                    if form == "full":
+                        z = v[pos]; pos += 1; eq.append(z - mg.tanh(a)); nh.append(z)
+                    else:
+                        nh.append(mg.tanh(a))
+                h = nh
+            out = float(Bs[L][0])
+            for i in range(len(h)):
+                out = out + float(Ws[L][i, 0]) * h[i]
+            if tipo == "min":
+                r.objective = out
+            else:
+                o = v[0]
+                for i in range(1, d):
+                    o = o + v[i]
+                r.objective = o; r.ineq = [out - q]
+            if eq:
+                r.eq = eq
+            return r
+
+    p = P(); m = mg.MAiNGO(p)
+    for k, val in [("outstreamVerbosity", 0), ("writeLog", 0), ("epsilonA", 1e-9), ("epsilonR", 1e-9),
+                   ("maxTime", tlim)]:
+        m.set_option(k, val)
+    st = m.solve()
+    res["status"] = str(st)
+    try:
+        res["obj"] = m.get_objective_value(); res["x"] = list(m.get_solution_point())[:d]
+    except Exception:
+        pass
+    try:
+        res["dual"] = m.get_final_LBD()
+    except Exception:
+        pass
+    try:
+        res["nodes"] = m.get_iterations(); res["time"] = m.get_cpu_solution_time()
+    except Exception:
+        pass
+print(json.dumps(res))

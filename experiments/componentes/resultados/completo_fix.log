@@ -130,3 +130,9 @@ medium     ex6_2_12                     resuelta     cpu=0.9468770000000002 nodo
 medium     ex6_2_14                     resuelta     cpu=0.23094300000000006 nodos=438
 medium     ex7_3_4                      resuelta     cpu=0.3370060000000001 nodos=126
 medium     ex8_5_2_1                    resuelta     cpu=3.2598260000000012 nodos=3894
+hard       chem-1                       resuelta     cpu=36.44305600000001 nodos=28808
+hard       chem                         resuelta     cpu=36.317710000000005 nodos=28808
+hard       chembis                      resuelta     cpu=16.621239000000006 nodos=15140
+hard       ex8_5_1bis                   resuelta     cpu=1.3794540000000006 nodos=864
+hard       sambal                       resuelta     cpu=0.12936800000000004 nodos=78
+hard       ex6_1_3                      resuelta     cpu=10.722995000000004 nodos=4528

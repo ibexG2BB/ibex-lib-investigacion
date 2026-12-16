@@ -107,3 +107,8 @@ medium     ex5_2_2_case3                resuelta     cpu=0.011708000000000005 no
 medium     ex6_1_3bis                   resuelta     cpu=11.249856000000003 nodos=2846
 medium     ex7_3_4bis                   resuelta     cpu=0.9304040000000002 nodos=286
 medium     ex7_3_5bis                   resuelta     cpu=6.633807000000002 nodos=1048
+medium     ex8_4_4bis                   timeout      cpu=60.00132300000001 nodos=29766
+medium     haverly                      resuelta     cpu=1.0495830000000004 nodos=6
+medium     himmel16                     resuelta     cpu=6.912036000000001 nodos=1202
+medium     launch                       resuelta     cpu=0.7950720000000001 nodos=2
+medium     like-1                       timeout      cpu=60.017203 nodos=2418

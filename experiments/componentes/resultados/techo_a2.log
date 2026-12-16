@@ -131,3 +131,14 @@ medium     ex6_2_14                     resuelta     cpu=1.6033570000000004 nodo
 medium     ex7_3_4                      resuelta     cpu=0.3706340000000001 nodos=94
 medium     ex8_5_2_1                    resuelta     cpu=28.773029000000008 nodos=3912
 hard       chem-1                       timeout      cpu=60.000878000000014 nodos=16200
+hard       chem                         timeout      cpu=60.004421000000015 nodos=16282
+hard       chembis                      resuelta     cpu=45.70476900000001 nodos=15140
+hard       ex8_5_1bis                   resuelta     cpu=11.188156000000003 nodos=868
+hard       sambal                       resuelta     cpu=0.06894800000000002 nodos=32
+hard       ex6_1_3                      resuelta     cpu=22.999144000000005 nodos=4326
+hard       ex6_2_10                     timeout      cpu=60.000574000000015 nodos=12252
+unsolved   abel                         resuelta     cpu=0.020391000000000006 nodos=0
+unsolved   abelbis-1                    resuelta     cpu=0.017090000000000008 nodos=0
+unsolved   abelbis                      resuelta     cpu=0.5332550000000001 nodos=232
+unsolved   abelter-1                    resuelta     cpu=0.016896000000000022 nodos=0
+unsolved   chakra-1                     timeout      cpu=60.013615000000016 nodos=1852

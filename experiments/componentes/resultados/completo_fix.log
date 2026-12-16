@@ -145,3 +145,9 @@ unsolved   chakra-1                     timeout      cpu=60.00773800000002 nodos
 unsolved   chakra                       timeout      cpu=60.00547400000001 nodos=3928
 unsolved   chenery-1                    resuelta     cpu=49.29461100000002 nodos=6520
 unsolved   chenery                      timeout      cpu=60.00069300000001 nodos=9576
+unsolved   ex8_4_1bis                   timeout      cpu=60.001784000000015 nodos=81684
+unsolved   ex8_4_2bis                   timeout      cpu=60.00073900000001 nodos=47036
+unsolved   harker                       resuelta     cpu=0.009748000000000003 nodos=0
+unsolved   immun                        resuelta     cpu=0.5582390000000002 nodos=0
+unsolved   least                        timeout      cpu=61.28030100000001 nodos=20580
+unsolved   linear                       timeout      cpu=60.00015100000001 nodos=28262

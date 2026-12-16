@@ -12,7 +12,7 @@ y los pesos?, ¿depende de la formulación?
   * `styb`, `trid`: MLP entrenado como sustituto de styblinski/trid (8 neuronas, L = 1..4), igual que P1.
 * **Problemas:** `min` = minimizar NN(x); `ctr` = minimizar x₁+x₂ s.a. NN(x) ≤ q (q = cuantil 20 %).
   80 instancias.
-* **Resolvedores** (`scripts/resolver.py`, 30 s): SCIP 10.0 y MAiNGO 0.10.3, cada uno en
+* **Resolvedores** (`scripts/resolver.py`, 30 s): SCIP 10.0, MAiNGO 0.10.3 y Gurobi 14, cada uno en
   * espacio reducido (`red`: la red como una expresión) y
   * espacio completo (`full`: una variable por neurona y una igualdad z = tanh(a), como OMLT).
   Tolerancias de factibilidad por defecto (10⁻⁶); brechas de optimalidad 10⁻⁹.
@@ -85,6 +85,65 @@ En estas redes chicas IbexOpt (afín corregida) resuelve todo a 10⁻⁸ con med
 (17/80 sin terminar en 30 s; desventaja por no tener `tanh` nativa). MAiNGO en espacio
 completo no termina en 47/80. Confirma, a escala chica, que el espacio reducido es lo que conviene.
 
+### 4. Gurobi (agregado después)
+
+Gurobi 14 con la licencia restringida que trae `pip install gurobipy` (≤ 2 000 variables y
+restricciones), `tanh` nativa, `FeasibilityTol` por defecto (10⁻⁶), brecha 10⁻⁹.
+
+| piloto (80) | declara óptimo | bajo > 10⁻⁶ | máx bajo | viol > 10⁻⁶ | máx viol | t mediano |
+|---|---|---|---|---|---|---|
+| Gurobi reducido | 76/76 | 19 | 7,5·10⁻⁵ | 7 | 1,6·10⁻⁵ | 0,05 s |
+| Gurobi completo | 80/80 | 25 | 5,1·10⁻⁵ | 11 | 2,1·10⁻⁵ | 0,04 s |
+
+* Gurobi linealiza por dentro (una variable auxiliar por operación), así que su "espacio
+  reducido" se comporta como espacio completo: también amplifica (ρ = +0,35 en reducido, +0,56 en completo).
+* En espacio reducido Gurobi expande la red como árbol, sin compartir subexpresiones: las
+  redes de 4×8 superan el límite de la licencia (4 instancias del piloto, 16 de escala:
+  `limite_licencia`).
+
+### 5. Separación de mecanismos (`scripts/mecanismos.py`)
+
+En los problemas `ctr`, el error en el objetivo se descompone como
+
+  bajo ≈ λ · viol,   λ = ‖c_F‖ / ‖∇NN_F‖ (condicionamiento),   viol = 10⁻⁶ · A (A: amplificación)
+
+La relación se cumple: bajo / (λ·viol) tiene mediana 0,99 [p10–p90: 0,81–1,00] en el piloto
+(92 casos) y 0,96 [0,48–0,99] en escala (50 casos).
+
+| A = viol / 10⁻⁶ en `ctr` que declaran óptimo | piloto: mediana / p90 / máx | escala: mediana / p90 / máx |
+|---|---|---|
+| SCIP reducido | 0,09 / 1,0 / 1,0 | 0,00 / 0,2 / 0,3 |
+| MAiNGO reducido | 0,97 / 1,0 / 2,0 | 1,01 / 1,5 / 2,4 |
+| SCIP completo | 0,53 / 20 / 60 | 0,02 / 34 / 80 |
+| Gurobi reducido | 0,01 / 1,8 / 16 | 0,57 / 37 / 76 |
+| Gurobi completo | 0,04 / 13 / 21 | **5,0 / 76 / 213** |
+
+λ tiene mediana ~12–18 en el piloto (máx ~6 400, la restricción casi plana) y ~2 en escala.
+
+### 6. Escala (`instancias_escala/`, 64 instancias, 60 s)
+
+d ∈ {4, 6} entradas, w ∈ {8, 16}, L ∈ {2, 3}; `rand` (s ∈ {1, 4}) y `styb`/`trid` entrenadas.
+Árbitro verificado con 2·10⁶ puntos aleatorios + búsqueda local: 0/64 inconsistencias
+(es una verificación más débil que la grilla; IbexOpt terminó 48/64, en el resto se usa su cota al cortar).
+
+* **La amplificación crece con el tamaño.** Gurobi completo declara óptimo en 53/64 y en
+  las redes entrenadas `ctr` viola la red en 14/15 casos, hasta 2,1·10⁻⁴ (**213× la
+  tolerancia**; `styb_d4_w16_L3_ctr`). Spearman con la cota de amplificación: ρ = +0,75
+  (p < 0,001). SCIP completo llega a 80×. En espacio reducido SCIP y MAiNGO no pasan de 2,4×.
+* **Velocidad (terminadas / tiempo mediano):**
+
+| | d = 4 | d = 6 |
+|---|---|---|
+| IbexOpt | 29/32, 2,7 s | 19/32, 28 s |
+| MAiNGO reducido | 30/32, 1,2 s | 21/32, 9,3 s |
+| Gurobi completo | 26/32, 1,8 s | 27/32, 1,3 s |
+| Gurobi reducido | 21/32, 2,0 s | 19/32, 2,6 s |
+| SCIP reducido / completo | 4/32, 6/32 | 4/32, 7/32 |
+| MAiNGO completo | 2/32 | 4/32 |
+
+  Al escalar, MAiNGO reducido es 2–3× más rápido que IbexOpt, y Gurobi es el más rápido
+  en d = 6, pero con las violaciones de arriba. SCIP sufre por no tener `tanh` nativa.
+
 ## Lectura
 
 * **Corrección:** hay errores reales y medibles. El caso más fuerte es el de espacio
@@ -98,10 +157,13 @@ completo no termina en 47/80. Confirma, a escala chica, que el espacio reducido 
 
 ## Siguiente
 
-1. Repetir P1 con el parche y ver si cambian los nodos o las cotas.
-2. Escalar: 4–8 entradas, 8–32 neuronas, un sustituto realista (proceso químico).
-3. Separar condicionamiento de amplificación con sensibilidad (‖∇NN‖ en la frontera).
-4. Reportar el error de `Atanh` a los mantenedores (decisión del grupo).
+1. ~~Repetir P1 con el parche~~: hecho, conclusiones iguales (ver `experiments/ml/p1_redes/README.md`).
+2. ~~Escalar a 4–6 entradas~~: hecho (sección 6). Falta un sustituto realista (proceso químico).
+3. ~~Separar condicionamiento de amplificación~~: hecho (sección 5).
+4. BARON (versión demo: ≤ 10 variables, 10 restricciones, 50 operaciones no lineales; solo
+   cabe el espacio reducido de redes chicas).
+5. Variar la tolerancia de factibilidad (10⁻⁶ → 10⁻⁹) para ver si el error escala con δ.
+6. Reportar el error de `Atanh` a los mantenedores (decisión del grupo).
 
 ## Reproducir
 

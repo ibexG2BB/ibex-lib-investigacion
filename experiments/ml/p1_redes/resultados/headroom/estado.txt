@@ -1,0 +1,12 @@
+styb_min_d3_L2_w8.bch exit=0
+styb_min_d4_L2_w8.bch exit=0
+styb_min_d6_L2_w8.bch exit=0
+styb_min_d2_L4_w8.bch exit=0
+styb_min_d2_L2_w32.bch exit=0
+trid_min_d4_L2_w8.bch exit=0
+trid_min_d6_L2_w8.bch exit=0
+trid_min_d3_L2_w8.bch exit=0
+styb_ctr_d3_L2_w8.bch exit=0
+styb_ctr_d6_L2_w8.bch exit=0
+styb_ctr_d8_L2_w8.bch exit=0
+trid_ctr_d4_L2_w8.bch exit=0

@@ -31,6 +31,10 @@ opciones() {
     completo_r3)      opciones completo ;;
     completo_sb)      echo "$(opciones completo) --oracle --oracle-score sb" ;;
     completo_sbcons)  echo "$(opciones completo) --oracle --oracle-score sb --sb-ratio 0.1" ;;
+    # verificación A(ii): binario con el parche cvx-sin-restricciones (BIN=build-fix)
+    completo_fix)     opciones completo ;;
+    # techo de A(ii): multiplicadores frescos en cada nodo (Ipopt en todos los nodos, cota revisada siempre)
+    techo_a2)         echo "$comun $relax $ipopt --ipopt-freq 1 --cvx-close --cvx-backoff=0 --cvx-test 2" ;;
     *) echo "brazo desconocido: $1" >&2; exit 1 ;;
   esac
 }

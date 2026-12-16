@@ -103,3 +103,5 @@ easy,ex9_2_8,--random-seed 1 --bisector lsmear-lffix --relax both --loup ipoptxn
 medium,alkyl,--random-seed 1 --bisector lsmear-lffix --relax both --loup ipoptxn --ipopt-diam=1e8 --ipopt-freq 1,60.0,resuelta,-1.766766848751151,-1.7650000819024,0.04160000000000002,2,0.058,14,7,7,28,74
 medium,alkylbis,--random-seed 1 --bisector lsmear-lffix --relax both --loup ipoptxn --ipopt-diam=1e8 --ipopt-freq 1,60.0,resuelta,-1.7667668378870185,-1.7650000710491316,0.036406000000000015,2,0.052,14,7,7,28,74
 medium,bearing,--random-seed 1 --bisector lsmear-lffix --relax both --loup ipoptxn --ipopt-diam=1e8 --ipopt-freq 1,60.0,resuelta,1.9497816170131954,1.9517313986302085,0.25106300000000004,42,0.273,13,12,9,14,102
+medium,ex2_1_9fact,--random-seed 1 --bisector lsmear-lffix --relax both --loup ipoptxn --ipopt-diam=1e8 --ipopt-freq 1,60.0,resuelta,-0.37537538213015076,-0.37500000674802064,11.506356000000004,4908,11.580,10,1,1,41,21
+medium,ex5_2_2_case3,--random-seed 1 --bisector lsmear-lffix --relax both --loup ipoptxn --ipopt-diam=1e8 --ipopt-freq 1,60.0,resuelta,-750.7507511568086,-750.0000004056519,0.011499000000000002,2,0.020,9,6,4,27,39

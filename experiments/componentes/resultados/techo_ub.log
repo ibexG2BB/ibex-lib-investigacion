@@ -102,3 +102,5 @@ easy       ex9_2_8                      resuelta     cpu=0.006280000000000001 no
 medium     alkyl                        resuelta     cpu=0.04160000000000002 nodos=2
 medium     alkylbis                     resuelta     cpu=0.036406000000000015 nodos=2
 medium     bearing                      resuelta     cpu=0.25106300000000004 nodos=42
+medium     ex2_1_9fact                  resuelta     cpu=11.506356000000004 nodos=4908
+medium     ex5_2_2_case3                resuelta     cpu=0.011499000000000002 nodos=2

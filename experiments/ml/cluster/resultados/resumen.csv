@@ -1,0 +1,2 @@
+instancia,grupo,nvar,resueltos,pendiente,pendiente_fina,n_0.01,n_0.001,n_0.0001,n_1e-05,n_1e-06,n_1e-07,nodos_volcado,tras_ultimo_loup,cerca_1e2,cerca_1e3,contiene_x,ancho_mediano,gap_mediano,pend/(n/2)
+cadena_15,familias,15,6,0.02,-0.0,348,476,480,456,460,472,483,0.17,0.182,0.17,0.157,0.3122498742426783,0.10106646110506892,-0.0

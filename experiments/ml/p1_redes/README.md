@@ -81,3 +81,18 @@ correcta (0.84 en tiempo, +1 resuelta frente a `both`).
 Limitaciones: 44 instancias, una semilla de entrenamiento, d ≤ 8, MLP chicos
 con `tanh` (sin ReLU); el margen de la bisección en d > 8 no se midió porque
 esas instancias no terminan.
+
+## Revisión tras corregir la relajación afín de `tanh` (16-12)
+
+La relajación afín de `tanh` de Ibex subestimaba su error en intervalos asimétricos
+(ver `experiments/auditoria/redes/README.md` y `afin-tanh.patch`). Se repitieron los
+brazos `both` y `affine` con el parche (`resultados/{both,affine}_tanhfix.csv`):
+
+* Las conclusiones se mantienen: X-Taylor usa 5,9× los nodos de `both` corregido (antes 6,05×);
+  nodos de `both` corregido / con error = 0,97 (media geométrica, 41 instancias resueltas por ambos).
+* Ninguna cota de las corridas con error queda por encima de una solución conocida
+  (no se detectó una respuesta incorrecta en P1).
+* Cambian solo las 3 instancias más difíciles (d = 6 y 8): `both` pierde `styb_min_d6_L2_w8`
+  (resuelta con 77 780 nodos con el error, timeout con el parche) y `affine` pierde
+  `trid_min_d8_L2_w8`. Las corridas con el parche se hicieron en paralelo con otras, así
+  que parte de la diferencia de tiempo puede ser contención de CPU.

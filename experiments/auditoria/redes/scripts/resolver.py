@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Resuelve una instancia .npz con un resolvedor y escribe una línea JSON.
 
-    resolver.py inst.npz {scip,maingo} {red,full} TLIM
+    resolver.py inst.npz {scip,maingo,gurobi} {red,full} TLIM
 
 red : espacio reducido (la red como expresión anidada; sin variables auxiliares).
 full: espacio completo (una variable z por neurona y una igualdad z = tanh(a)).
@@ -45,6 +45,44 @@ if solver == "scip":
     if m.getNSols():
         res["obj"] = m.getObjVal(); res["x"] = [m.getVal(v) for v in x]
     res["nodes"] = m.getNNodes(); res["time"] = m.getSolvingTime()
+elif solver == "gurobi":
+    import gurobipy as gp
+    from gurobipy import nlfunc
+    m = gp.Model(); m.Params.OutputFlag = 0; m.Params.TimeLimit = tlim; m.Params.Threads = 1
+    m.Params.MIPGap = 1e-9; m.Params.MIPGapAbs = 1e-9
+    x = [m.addVar(lb=-1, ub=1, name=f"x{i}") for i in range(d)]
+    h = x
+    for k in range(L):
+        nh = []
+        for j in range(Ws[k].shape[1]):
+            a = gp.quicksum(float(Ws[k][i, j]) * h[i] for i in range(len(h))) + float(Bs[k][j])
+            if form == "full":
+                z = m.addVar(lb=-1, ub=1, name=f"z{k}_{j}"); m.addGenConstrNL(z, nlfunc.tanh(a)); nh.append(z)
+            else:
+                nh.append(nlfunc.tanh(a))
+        h = nh
+    out = sum(float(Ws[L][i, 0]) * h[i] for i in range(len(h))) + float(Bs[L][0])
+    if form == "red":
+        o = m.addVar(lb=-1e4, ub=1e4, name="out"); m.addGenConstrNL(o, out)
+    else:
+        o = m.addVar(lb=-1e4, ub=1e4, name="out"); m.addConstr(o == out)
+    if tipo == "min":
+        m.setObjective(o)
+    else:
+        m.addConstr(o <= q); m.setObjective(gp.quicksum(x))
+    try:
+        m.optimize()
+    except gp.GurobiError as e:  # licencia restringida de pip: <= 2000 variables/restricciones
+        print(json.dumps(dict(res, status="limite_licencia" if "size-limited" in str(e) else "error_gurobi")))
+        sys.exit(0)
+    res["status"] = {2: "optimal", 9: "timelimit", 3: "infeasible"}.get(m.Status, str(m.Status))
+    try:
+        res["dual"] = m.ObjBound
+    except Exception:
+        pass
+    if m.SolCount:
+        res["obj"] = m.ObjVal; res["x"] = [v.X for v in x]
+    res["nodes"] = m.NodeCount; res["time"] = m.Runtime
 else:
     import maingopy as mg
 

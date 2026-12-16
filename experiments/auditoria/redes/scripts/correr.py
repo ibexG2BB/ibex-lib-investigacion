@@ -35,16 +35,19 @@ def una(tarea, tlim):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--tlim", type=float, default=30); ap.add_argument("--jobs", type=int, default=3)
+    ap.add_argument("--dir", default="instancias"); ap.add_argument("--salida", default=SAL)
     a = ap.parse_args()
+    SAL_ = a.salida
     hechos = set()
-    if os.path.exists(SAL):
-        for l in open(SAL):
+    if os.path.exists(SAL_):
+        for l in open(SAL_):
             r = json.loads(l); hechos.add((r["instancia"], r["solver"], r["form"]))
-    tareas = [(i, s, f) for i in sorted(glob.glob(os.path.join(AQUI, "instancias", "*.npz")))
-              for s, f in [("ibex", "red"), ("scip", "red"), ("scip", "full"), ("maingo", "red"), ("maingo", "full")]
+    tareas = [(i, s, f) for i in sorted(glob.glob(os.path.join(AQUI, a.dir, "*.npz")))
+              for s, f in [("ibex", "red"), ("scip", "red"), ("scip", "full"), ("maingo", "red"), ("maingo", "full"),
+                                   ("gurobi", "red"), ("gurobi", "full")]
               if (os.path.basename(i)[:-4], s, f) not in hechos]
     print(len(tareas), "corridas pendientes", file=sys.stderr)
-    with ThreadPoolExecutor(a.jobs) as ex, open(SAL, "a") as fh:
+    with ThreadPoolExecutor(a.jobs) as ex, open(SAL_, "a") as fh:
         for r in ex.map(lambda t: una(t, a.tlim), tareas):
             fh.write(json.dumps(r) + "\n"); fh.flush()
 

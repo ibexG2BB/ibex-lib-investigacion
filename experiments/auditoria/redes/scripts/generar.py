@@ -12,13 +12,15 @@ Tipos de problema (x in [-1,1]^d):
   min: minimizar NN(x).
   ctr: minimizar x1+x2 s.t. NN(x) <= q, q = cuantil 20% de NN sobre la caja.
 
-    python3 scripts/generar.py
+    python3 scripts/generar.py            # piloto (instancias/)
+    python3 scripts/generar.py --escala   # escala (instancias_escala/): d in {4,6}, w in {8,16},
+                                          # L in {2,3}; rand s in {1,4} y styb/trid entrenadas
 """
 import csv, os, sys
 import numpy as np
 
 AQUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(AQUI, "instancias")
+OUT = os.path.join(AQUI, "instancias_escala" if "--escala" in sys.argv else "instancias")
 sys.path.insert(0, os.path.join(AQUI, "..", "..", "ml", "p1_redes", "scripts"))
 from generar_redes import styb, trid  # noqa: E402
 
@@ -76,7 +78,46 @@ def guardar(nombre, Ws, Bs, meta, filas):
         filas.append(dict(instancia=n, tipo=tipo, q=q, amp_cota=amp, **meta))
 
 
+def entrenar(f, d, L, w):
+    from sklearn.neural_network import MLPRegressor
+    rng = np.random.default_rng(1 + 1000 * d + 100 * L + w)
+    n = 2000 * d
+    X = rng.uniform(-1, 1, size=(n, d)); y = f(X, d); ys = (y - y.mean()) / y.std()
+    red = MLPRegressor(hidden_layer_sizes=(w,) * L, activation="tanh", solver="lbfgs",
+                       max_iter=3000, random_state=1, tol=1e-7).fit(X, ys)
+    return list(red.coefs_), list(red.intercepts_)
+
+
+def aleatoria(d, L, w, s, sem):
+    rng = np.random.default_rng(1000 * sem + 100 * d + 10 * L + int(4 * s) + w)
+    Ws, Bs, n_in = [], [], d
+    for k in range(L):
+        Ws.append(rng.normal(size=(n_in, w)) * s / np.sqrt(n_in)); Bs.append(rng.normal(size=w) * 0.5)
+        n_in = w
+    Ws.append(rng.normal(size=(w, 1)) / np.sqrt(w)); Bs.append(rng.normal(size=1) * 0.5)
+    return Ws, Bs
+
+
+def escala():
+    os.makedirs(OUT, exist_ok=True)
+    filas = []
+    for d in [4, 6]:
+        for w in [8, 16]:
+            for L in [2, 3]:
+                for s in [1, 4]:
+                    Ws, Bs = aleatoria(d, L, w, s, 1)
+                    guardar(f"rand_d{d}_w{w}_L{L}_s{s:g}", Ws, Bs, dict(fam="rand", d=d, L=L, w=w, s=s, sem=1), filas)
+                for fn, f in [("styb", styb), ("trid", trid)]:
+                    Ws, Bs = entrenar(f, d, L, w)
+                    guardar(f"{fn}_d{d}_w{w}_L{L}", Ws, Bs, dict(fam=fn, d=d, L=L, w=w, s=np.nan, sem=1), filas)
+    with open(os.path.join(OUT, "redes.csv"), "w", newline="") as fh:
+        wr = csv.DictWriter(fh, fieldnames=list(filas[0])); wr.writeheader(); wr.writerows(filas)
+    print(len(filas), "instancias")
+
+
 def main():
+    if "--escala" in sys.argv:
+        return escala()
     os.makedirs(OUT, exist_ok=True)
     filas = []
     d, w = 2, 4

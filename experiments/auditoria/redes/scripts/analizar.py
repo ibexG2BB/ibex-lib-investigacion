@@ -8,11 +8,14 @@ Por corrida de SCIP/MAiNGO:
   mal   = f(x_rep) - óptimo_reportado en problemas min (valor real en el punto vs el que declara)
 Escribe resultados/auditoria.csv y un resumen a stdout.
 """
-import csv, json, os
+import csv, json, os, sys
 import numpy as np
 
 AQUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOL = 1e-6
+DIR = sys.argv[1] if len(sys.argv) > 1 else "instancias"
+SRC = sys.argv[2] if len(sys.argv) > 2 else "corridas.jsonl"
+SUF = sys.argv[3] if len(sys.argv) > 3 else ""
 
 
 def nn(D, x):
@@ -23,14 +26,14 @@ def nn(D, x):
 
 
 def main():
-    R = [json.loads(l) for l in open(os.path.join(AQUI, "resultados", "corridas.jsonl"))]
-    meta = {r["instancia"]: r for r in csv.DictReader(open(os.path.join(AQUI, "instancias", "redes.csv")))}
+    R = [json.loads(l) for l in open(os.path.join(AQUI, "resultados", SRC))]
+    meta = {r["instancia"]: r for r in csv.DictReader(open(os.path.join(AQUI, DIR, "redes.csv")))}
     ref = {r["instancia"]: r for r in R if r["solver"] == "ibex"}
     filas = []
     for r in R:
         if r["solver"] == "ibex" or "obj" not in r or r["instancia"] not in ref:
             continue
-        D = np.load(os.path.join(AQUI, "instancias", r["instancia"] + ".npz"))
+        D = np.load(os.path.join(AQUI, DIR, r["instancia"] + ".npz"))
         m = meta[r["instancia"]]; x = r["x"]; ib = ref[r["instancia"]]
         out = nn(D, np.clip(x, -1, 1))
         f = sum(x) if m["tipo"] == "ctr" else nn(D, x)
@@ -41,11 +44,11 @@ def main():
                           bajo=ib["dual"] - r["obj"], mal=f - r["obj"] if m["tipo"] == "min" else np.nan,
                           viol=out - float(m["q"]) if m["tipo"] == "ctr" else np.nan,
                           fuera=max(0.0, max(abs(v) for v in x) - 1), time=r.get("time"), nodes=r.get("nodes")))
-    with open(os.path.join(AQUI, "resultados", "auditoria.csv"), "w", newline="") as fh:
+    with open(os.path.join(AQUI, "resultados", f"auditoria{SUF}.csv"), "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(filas[0])); w.writeheader(); w.writerows(filas)
     print(f"Ibex: {sum(r['status']=='complete' for r in ref.values())}/{len(ref)} completas")
     print(f"{'resolvedor':12s} {'n':>4s} {'declara':>7s} {'bajo>1e-6':>9s} {'max bajo':>9s} {'viol>1e-6':>9s} {'max viol':>9s} {'fuera':>9s} {'t med':>6s}")
-    for s in ["scip", "maingo"]:
+    for s in ["scip", "maingo", "gurobi"]:
         for fo in ["red", "full"]:
             F = [x for x in filas if x["solver"] == s and x["form"] == fo]
             if not F:
@@ -58,7 +61,7 @@ def main():
     print(f"{'grupo':22s} {'n':>3s} {'viol>tol':>8s} {'med viol':>9s} {'max viol':>9s} {'bajo>tol':>8s} {'max bajo':>9s} {'max mal':>9s}")
     for tipo in ["ctr", "min"]:
         for fam in [("rand",), ("styb", "trid")]:
-            for s in ["scip", "maingo"]:
+            for s in ["scip", "maingo", "gurobi"]:
                 for fo in ["red", "full"]:
                     F = [x for x in filas if x["solver"] == s and x["form"] == fo and x["tipo"] == tipo
                          and x["fam"] in fam and x["declara_opt"]]
@@ -70,7 +73,7 @@ def main():
                     print(f"{tipo+' '+'/'.join(fam)+' '+s+'/'+fo:22s} {len(F):3d} {vv} {(b>TOL).sum():8d} {b.max():9.1e} {mal}")
     from scipy.stats import spearmanr
     print("\nViolación real vs cota de amplificación (ctr, declaran óptimo):")
-    for s in ["scip", "maingo"]:
+    for s in ["scip", "maingo", "gurobi"]:
         for fo in ["red", "full"]:
             F = [x for x in filas if x["solver"] == s and x["form"] == fo and x["tipo"] == "ctr" and x["declara_opt"]]
             if len(F) > 5:

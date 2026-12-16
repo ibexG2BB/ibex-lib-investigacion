@@ -144,3 +144,4 @@ unsolved   abelter-1                    resuelta     cpu=0.017456000000000013 no
 unsolved   chakra-1                     timeout      cpu=60.00773800000002 nodos=3884
 unsolved   chakra                       timeout      cpu=60.00547400000001 nodos=3928
 unsolved   chenery-1                    resuelta     cpu=49.29461100000002 nodos=6520
+unsolved   chenery                      timeout      cpu=60.00069300000001 nodos=9576

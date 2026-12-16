@@ -60,6 +60,7 @@ Consecuencias para esta línea:
 | Fase | Estado | Resultado |
 |---|---|---|
 | 0 | Hecha | Infraestructura reproducida; diferencias explicadas por cambios posteriores del solver |
+| P1, P2 | Hechos (`p1_redes/`, `p2_sb/`) | Ver mapa de margen |
 | 1 | Hecha (`fase1/README.md`) | Ipopt y cota lagrangiana: sin margen en tiempo (el margen de Ipopt en subárboles era artefacto; verificado en el árbol real). Relajación: ~8–14% en el mejor caso, solo por costo por nodo. Confirmación en 275: `affine` sola no domina (≈1.00 con timeouts, −2 resueltas); techo de elegir bien ~8% por instancia |
 
 ## Replanteamiento (después de la fase 1)
@@ -82,6 +83,23 @@ arma un mapa general (decisión × tipo de problema).
 | **P2** | Bisección por strong branching (`--oracle --oracle-score sb`), en la búsqueda completa | Si reduce el **tiempo**, no solo nodos (en `ml-branching` solo se midieron nodos en 10 instancias: 0.83) |
 | P3 | Instancias difíciles, con brecha cerrada a presupuesto fijo | Techo donde el oráculo por subárbol no llega |
 | P4 | Componentes caros (X2-Taylor, SC) | Bloqueado: no está el código |
+
+### Mapa de margen (estado actual)
+
+Techo de un selector perfecto sobre la mejor configuración fija, en tiempo de
+cierre salvo que se indique:
+
+| Decisión | COCONUT | Redes embebidas (P1) |
+|---|---|---|
+| Cuándo llamar a Ipopt | ~0 (Ipopt ~6% del tiempo; calendarios 1.01–1.02) | — |
+| Cota lagrangiana sí/no | ~0 (1.01) | — |
+| Qué relajación | ~8% por instancia, ~8–14% por región | **0**: la afín es siempre la mejor (regla fija) |
+| Qué variable bisecar | Por nodo 1.54 (regret de LSmear); en la búsqueda, SB conservador **0.83 en nodos** pero ~10× el costo por nodo (P2) | Por nodo 1.09 (pocos candidatos en espacio reducido) |
+| Selección de nodo | Poco (`ml-branching`) | — |
+
+Solo la bisección en COCONUT llega al borde del criterio (~17% en nodos si
+se predijera SB gratis), y los features baratos no la predicen. P3 (instancias
+difíciles) sigue pendiente.
 
 Criterio: si algún punto muestra un techo ≥ 15% (o que crece con el tamaño),
 la línea ML sigue enfocada ahí; si todos quedan bajo ~10%, el margen está en

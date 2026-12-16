@@ -62,6 +62,31 @@ Consecuencias para esta línea:
 | 0 | Hecha | Infraestructura reproducida; diferencias explicadas por cambios posteriores del solver |
 | 1 | Hecha (`fase1/README.md`) | Ipopt y cota lagrangiana: sin margen en tiempo (el margen de Ipopt en subárboles era artefacto; verificado en el árbol real). Relajación: ~8–14% en el mejor caso, solo por costo por nodo. Confirmación en 275: `affine` sola no domina (≈1.00 con timeouts, −2 resueltas); techo de elegir bien ~8% por instancia |
 
+## Replanteamiento (después de la fase 1)
+
+La fase 1 mostró que, en COCONUT y con los componentes actuales, elegir mejor
+entre componentes tiene un techo bajo (≤ 8–14%), y `ml-branching` mostró que
+la bisección sí tiene margen (~1/3 del subárbol por nodo) pero los features
+actuales no lo capturan. Razones probables: un selector solo ahorra el costo de
+lo innecesario (Ipopt ~6% del tiempo, cota lagrangiana ~0.3%, `both` contiene
+a `affine`); el tamaño mínimo del árbol lo fija la cota, no las decisiones;
+COCONUT es heterogéneo y sus heurísticas llevan años ajustadas sobre él.
+
+Nueva pregunta: **¿dónde hay margen para aprender en un B&B por intervalos?**
+Se mide el techo con oráculo en los puntos donde podría rendir y después se
+arma un mapa general (decisión × tipo de problema).
+
+| Punto | Qué | Mide |
+|---|---|---|
+| **P1** (`p1_redes/`) | Familias homogéneas con redes embebidas (MLP `tanh` entrenados como sustitutos de Styblinski-Tang y Trid; problema `min` y `ctr`; profundidad 1–4, ancho 4–32, dimensión 2–8) | Techo de elegir relajación (por instancia y por región) y de la bisección, según el tamaño de la red |
+| **P2** | Bisección por strong branching (`--oracle --oracle-score sb`), en la búsqueda completa | Si reduce el **tiempo**, no solo nodos (en `ml-branching` solo se midieron nodos en 10 instancias: 0.83) |
+| P3 | Instancias difíciles, con brecha cerrada a presupuesto fijo | Techo donde el oráculo por subárbol no llega |
+| P4 | Componentes caros (X2-Taylor, SC) | Bloqueado: no está el código |
+
+Criterio: si algún punto muestra un techo ≥ 15% (o que crece con el tamaño),
+la línea ML sigue enfocada ahí; si todos quedan bajo ~10%, el margen está en
+las cotas y la línea pivota hacia ellas, con el aprendizaje como apoyo.
+
 ## Fase 0: reproducción (`fase0/`)
 
     ML=/home/user/wt-ml JOBS=2 sh fase0/scripts/reproducir_headroom.sh

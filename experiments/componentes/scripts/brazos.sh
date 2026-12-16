@@ -27,6 +27,10 @@ opciones() {
     # réplicas para comparar en las mismas condiciones de máquina
     completo_r2) opciones completo ;;
     relax_r2)    opciones relax ;;
+    # línea ML, P2: bisección por strong branching (contraer los dos hijos de cada candidato)
+    completo_r3)      opciones completo ;;
+    completo_sb)      echo "$(opciones completo) --oracle --oracle-score sb" ;;
+    completo_sbcons)  echo "$(opciones completo) --oracle --oracle-score sb --sb-ratio 0.1" ;;
     *) echo "brazo desconocido: $1" >&2; exit 1 ;;
   esac
 }

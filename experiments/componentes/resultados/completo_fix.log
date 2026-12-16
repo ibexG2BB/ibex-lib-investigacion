@@ -136,3 +136,11 @@ hard       chembis                      resuelta     cpu=16.621239000000006 nodo
 hard       ex8_5_1bis                   resuelta     cpu=1.3794540000000006 nodos=864
 hard       sambal                       resuelta     cpu=0.12936800000000004 nodos=78
 hard       ex6_1_3                      resuelta     cpu=10.722995000000004 nodos=4528
+hard       ex6_2_10                     resuelta     cpu=43.48740200000002 nodos=67794
+unsolved   abel                         resuelta     cpu=0.020843 nodos=0
+unsolved   abelbis-1                    resuelta     cpu=0.017234999999999986 nodos=0
+unsolved   abelbis                      resuelta     cpu=1.0765230000000001 nodos=414
+unsolved   abelter-1                    resuelta     cpu=0.017456000000000013 nodos=0
+unsolved   chakra-1                     timeout      cpu=60.00773800000002 nodos=3884
+unsolved   chakra                       timeout      cpu=60.00547400000001 nodos=3928
+unsolved   chenery-1                    resuelta     cpu=49.29461100000002 nodos=6520

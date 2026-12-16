@@ -136,3 +136,11 @@ Repite `results/headroom/collect.sh` (mismos parámetros: `lsmear-guard:10`,
   registra el código de salida (`resultados/headroom/estado.txt`).
 
 Las muestras (`*.jsonl`, ~12 MB) no se versionan; se regeneran con el script.
+
+### Advertencia sobre el alcance del mapa de margen (2026-12-16)
+
+Los techos medidos dependen de los componentes disponibles, que son relajaciones de primer orden (afín, X-Taylor). No tenemos X2-Taylor ni la multiplicación afín exacta. Por eso, la conclusión válida es: "con relajaciones de primer orden, el margen está en las cotas". No se puede afirmar que "las decisiones no importan".
+
+Con X2-Taylor podrían aparecer márgenes que hoy no se ven:
+- **Fila lagrangiana agregada (B):** dejaría de ser redundante si la curvatura Σλᵢ∇²gᵢ se cancela.
+- **Cuándo usar X2:** como X2 es más cara, decidir en qué cajas aplicarla pasa a ser una decisión de costo y beneficio.

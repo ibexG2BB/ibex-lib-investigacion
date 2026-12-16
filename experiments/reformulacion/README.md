@@ -48,3 +48,24 @@ En 2D, con f* = −78,33, la caja [0, 5] × [−5, 5] tiene estas cotas inferior
 - Agrupación de ocurrencias: Araya, Neveu y Trombettoni, *Computing* 94 (2012).
 - Horner revisado para intervalos: Ceberio y Granvilliers (2002).
 - Simplificación simbólica: Csendes y Antal, que reportan un 18 % de problemas estándar simplificables.
+
+## Relación con la línea RAA-K / q2 (`JCGeraldo/ibex-lib`, rama `raak-experimentos`)
+
+Revisado el 2026-12-16 en `raak/README.md`, `raak/q2/README.md`, `raak/q2/doc/raak-cambio-de-enfoque.md`, `raak/docs/RESUMEN_IBEX.md` (§6), `REPORTE_IBEX_BASELINE.md` (§13) y la tabla de nivel 1.
+
+**De qué trata esa línea.** Ajustar la aritmética afín en productos y cuadrados de expresiones compuestas, con varias herramientas:
+- RAA-K;
+- el cuadrado de Chebyshev;
+- la multiplicación exacta de Skalna–Hladík;
+- las formas de grado 2 `q2`, y en particular `q2sq`, que usa como bloques los cuadrados que ya vienen escritos en la expresión.
+
+**Solapamientos:**
+- Tienen pendiente reescribir los objetivos QP (`ex2_1_*`) como residuo + Σ c·sqr(uᵀx). Su conclusión es que la ganancia solo aparece si el modelo llega ya reescrito. Eso es reformulación, restringida a funciones cuadráticas.
+- Su evaluación de rangos mide la sobreestimación: ~9,7× en `benchs-unconstrainedoptim` (donde está styblinski-tang), pero solo 1,3–1,6× en easy, medium y hard. Eso indica que la cobertura en COCONUT podría ser baja.
+- En QPLIB, reescribir y evaluar con fAF2 no reduce el radio (0 %). La ganancia viene de su aritmética.
+
+**Diferencias con nuestra idea:**
+- La nuestra actúa sobre la expresión, no sobre la aritmética.
+- Ataca la cancelación entre potencias de la misma variable (x⁴ y x²), es decir, grado mayor que 2.
+- Muestra efecto en el B&B con la aritmética estándar de IbexOpt.
+- Es complementaria con la de ellos: la reescritura produce cuadrados de expresiones compuestas, y `q2sq` y la multiplicación exacta acotan mejor justamente ese tipo de término.

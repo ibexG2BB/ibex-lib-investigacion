@@ -35,6 +35,8 @@ opciones() {
     completo_fix)     opciones completo ;;
     # techo de A(ii): multiplicadores frescos en cada nodo (Ipopt en todos los nodos, cota revisada siempre)
     techo_a2)         echo "$comun $relax $ipopt --ipopt-freq 1 --cvx-close --cvx-backoff=0 --cvx-test 2" ;;
+    # control del techo: Ipopt en todos los nodos SIN cota lagrangiana (separa el efecto de la mejor cota superior)
+    techo_ub)         echo "$comun $relax $ipopt --ipopt-freq 1" ;;
     *) echo "brazo desconocido: $1" >&2; exit 1 ;;
   esac
 }

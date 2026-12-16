@@ -172,3 +172,6 @@ unsolved   ex7_2_9                      resuelta     cpu=0.8934490000000003 nodo
 unsolved   ex8_1_3                      resuelta     cpu=6.5338160000000025 nodos=26594
 unsolved   ex8_2_4                      resuelta     cpu=2.6541200000000003 nodos=1872
 unsolved   ex8_4_1                      resuelta     cpu=26.598477000000006 nodos=10100
+unsolved   ex8_4_2                      timeout      cpu=60.00249000000001 nodos=13452
+unsolved   ex8_4_8                      timeout      cpu=60.000135000000014 nodos=5492
+unsolved   ex8_6_2                      timeout      cpu=60.00089200000001 nodos=30740

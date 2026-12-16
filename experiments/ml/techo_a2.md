@@ -44,6 +44,24 @@ Separé los efectos en 4 instancias, corriendo cada una con y sin Ipopt en cada 
 - En ship-1 y ex7_2_3, las mayores ganancias del techo vienen de la cota superior: Ipopt encuentra antes una buena solución. Los multiplicadores frescos no influyen.
 - Los multiplicadores frescos solo ayudan en abelbis (306 → 232, una razón de 0,76). En ex6_2_6 no ayudan.
 
-## Pendiente
+## Resultado 2: efecto aislado de A(ii), con el control techo_ub
 
-Correr `techo_ub` en las 275 instancias. El efecto propio de A(ii) se aísla con la razón techo_a2 / techo_ub. Esa razón se compara con completo / relax_ipopt, que es lo que la cota gana con los multiplicadores de la última llamada.
+Se usan las 198 instancias que resuelven los cuatro brazos. Para separar el efecto, se compara lo que la cota gana con multiplicadores frescos frente a lo que gana con los de la última llamada a Ipopt, ambos medidos contra el mismo régimen de Ipopt sin cota.
+
+| Comparación | Nodos [IC 95 %] |
+|---|---|
+| Cota con multiplicadores frescos: techo_a2 / techo_ub | 0,553 [0,43; 0,70] |
+| Cota con multiplicadores de la última llamada: completo_fix / relax_ipopt | 0,559 [0,43; 0,71] |
+| **Efecto propio de A(ii)** (cociente de las dos razones) | **0,990 [0,97; 1,01]** |
+| Solo cota superior: Ipopt en cada nodo, sin cota (techo_ub / relax_ipopt) | 0,768 [0,68; 0,86] |
+
+- Por grupo, el efecto propio de A(ii) va de 0,98 a 1,00. La excepción es hard, con 4 instancias: 0,79 [0,48; 1,00].
+- Mejora en sambal, schwefel5 y schwefel5-abs (de 0,38 a 0,49), pero empeora en launch (3,7).
+
+## Veredicto
+
+**A(ii) queda descartada.**
+- Con multiplicadores frescos en cada nodo, la cota gana lo mismo que con los de la última llamada a Ipopt. El techo es de 1 % (0,99).
+- Obtener los multiplicadores de los duales del LP no puede ganar más que eso, porque solo cambia de dónde salen.
+
+**Hallazgo lateral.** Llamar a Ipopt en todos los nodos mejora la cota superior: los nodos bajan a 0,77. Pero el tiempo sube (×1,28 sobre completo), así que es la misma pregunta de cuándo llamar a Ipopt, que en tiempo ya dio ~1,00.

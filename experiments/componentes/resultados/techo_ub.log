@@ -238,3 +238,13 @@ familias   styblinski_03                resuelta     cpu=0.11222000000000003 nod
 familias   styblinski_04                resuelta     cpu=1.2393060000000005 nodos=1062
 familias   styblinski_05                resuelta     cpu=6.748055000000003 nodos=5430
 familias   styblinski_06                resuelta     cpu=43.39904400000001 nodos=33030
+familias   styblinski_08                timeout      cpu=60.001393000000014 nodos=25658
+familias   styblinski_10                timeout      cpu=60.003178000000005 nodos=25482
+familias   trid_02                      resuelta     cpu=0.009329000000000002 nodos=10
+familias   trid_03                      resuelta     cpu=0.031609000000000005 nodos=36
+familias   trid_04                      resuelta     cpu=0.12697800000000004 nodos=140
+familias   trid_05                      resuelta     cpu=0.4687760000000001 nodos=502
+familias   trid_06                      resuelta     cpu=1.8031060000000003 nodos=1826
+familias   trid_08                      resuelta     cpu=24.30025700000001 nodos=22062
+familias   trid_10                      timeout      cpu=60.195560000000015 nodos=110
+familias   trid_12                      timeout      cpu=64.37792300000002 nodos=3068

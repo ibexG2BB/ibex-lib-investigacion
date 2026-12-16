@@ -130,3 +130,4 @@ medium     ex6_2_12                     resuelta     cpu=5.670706000000002 nodos
 medium     ex6_2_14                     resuelta     cpu=1.6033570000000004 nodos=442
 medium     ex7_3_4                      resuelta     cpu=0.3706340000000001 nodos=94
 medium     ex8_5_2_1                    resuelta     cpu=28.773029000000008 nodos=3912
+hard       chem-1                       timeout      cpu=60.000878000000014 nodos=16200

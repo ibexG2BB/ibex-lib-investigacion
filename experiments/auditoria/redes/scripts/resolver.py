@@ -175,7 +175,16 @@ elif solver in ("baron", "couenne") or solver.startswith("ampl-"):
         pass
     if len(r.solution) > 0:
         m.solutions.load_from(r)
-        res["obj"] = pyo.value(m.obj); res["x"] = [pyo.value(m.x[i]) for i in range(d)]
+        res["x"] = [pyo.value(m.x[i]) for i in range(d)]
+        res["obj_en_x"] = pyo.value(m.obj)        # objetivo recalculado en el punto devuelto
+        # Objetivo DECLARADO por el solver: los drivers AMPL lo informan en el mensaje
+        # (p. ej. "optimal solution; objective -1.5305400872"); el archivo .sol no lo trae.
+        import re
+        mo = re.findall(r"objective\s*[=:]?\s*([-+]?\d[\d.]*(?:[eE][-+]?\d+)?)", msg, flags=re.I)
+        if mo:
+            res["obj"] = float(mo[-1]); res["obj_fuente"] = "solver"
+        else:
+            res["obj"] = res["obj_en_x"]; res["obj_fuente"] = "recalculado"
     def _num(v):
         try:
             return float(v)

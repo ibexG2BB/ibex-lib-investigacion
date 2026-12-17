@@ -129,7 +129,10 @@ elif solver in ("baron", "couenne") or solver.startswith("ampl-"):
                 fh.write(f"time_limit {tlim}\nallowable_gap 1e-9\nallowable_fraction_gap 1e-9\n")
         OPC = {  # opciones de los drivers AMPL; tolerancias de factibilidad por defecto
             "baron": dict(maxtime=tlim, epsa=1e-9, epsr=1e-9),
-            "gurobi": {"lim:time": tlim, "mip:gap": 1e-9, "mip:gapabs": 1e-9, "threads": 1},
+            # optimalitytarget=0: óptimo global (por defecto -1 automático, puede dar un óptimo local);
+            # funcnonlinear=1: funciones no lineales exactas (por defecto 0 automático, puede aproximar por tramos)
+            "gurobi": {"lim:time": tlim, "mip:gap": 1e-9, "mip:gapabs": 1e-9, "threads": 1,
+                       "alg:optimalitytarget": 0, "pre:funcnonlinear": 1},
             "scip": {"lim:time": tlim, "lim:gap": 1e-9, "lim:absgap": 1e-9},
             "couenne": {},
         }

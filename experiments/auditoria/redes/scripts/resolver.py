@@ -148,6 +148,8 @@ elif solver in ("baron", "couenne") or solver.startswith("ampl-"):
         with open("couenne.opt", "w") as fh:   # Couenne lee couenne.opt del directorio actual
             fh.write(f"time_limit {tlim}\nallowable_gap 1e-9\nallowable_fraction_gap 1e-9\n")
         opt = pyo.SolverFactory("couenne")
+    import time as _t
+    t0 = _t.perf_counter()
     try:
         r = opt.solve(m, load_solutions=False, tee=False)
     except Exception as e:  # noqa: BLE001
@@ -160,14 +162,20 @@ elif solver in ("baron", "couenne") or solver.startswith("ampl-"):
         res["status"] = "limite_licencia"; res["msg"] = msg[:200]
     try:
         lb = r.problem.lower_bound
-        if lb is not None and abs(float(lb)) < 1e20:
+        if lb is not None and abs(float(lb)) < 1e20:  # float() falla con UndefinedData: se omite
             res["dual"] = float(lb)
     except Exception:
         pass
     if len(r.solution) > 0:
         m.solutions.load_from(r)
         res["obj"] = pyo.value(m.obj); res["x"] = [pyo.value(m.x[i]) for i in range(d)]
-    res["time"] = getattr(r.solver, "wallclock_time", None) or getattr(r.solver, "time", None)
+    def _num(v):
+        try:
+            return float(v)
+        except Exception:  # Pyomo deja UndefinedData si el driver no informa el dato
+            return None
+    res["time"] = (_num(getattr(r.solver, "wallclock_time", None)) or _num(getattr(r.solver, "time", None))
+                   or _t.perf_counter() - t0)
 else:
     import maingopy as mg
 
@@ -228,4 +236,4 @@ else:
         res["nodes"] = m.get_iterations(); res["time"] = m.get_cpu_solution_time()
     except Exception:
         pass
-print(json.dumps(res))
+print(json.dumps(res, default=lambda o: None))

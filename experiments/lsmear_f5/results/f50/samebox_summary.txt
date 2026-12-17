@@ -1,0 +1,104 @@
+F5-0 parte 1: V1 frente a V2 en la MISMA caja (registro dual pasivo; bearing excluido)
+
+=== Identidades del puntaje (decisiones muestreadas .var, x elegibles distintas de y)
+  filas x: 5936047; V2 = w·mag(N) (1e-6 rel. + 1e-9 del máximo de la decisión): 99.9812%; V1 = w·mag(N - r): 99.9813%
+  V1 < w|r|: 0 filas; |V1 - V2| > w|r|: 293 filas; V1 < V2: 5386 filas
+  filas con r != 0: 1073437; de ellas V1 = V2 + w|r| (aditivo): 99.59%; N simétrico en 51.97% de las filas x
+  filas de y con V1_y != V2_y: 0 de 403147
+  instancias donde alguna identidad no se cumple a 1e-6 o hay V1 < V2:
+    ex6_2_9        filas    10456  V2=w·mag(N) 1.0000  V1=w·mag(N-r) 1.0000  V1<V2      7  aditivo|r≠0 0.000  N simétrico 0.000
+    ex7_2_3        filas    62768  V2=w·mag(N) 1.0000  V1=w·mag(N-r) 1.0000  V1<V2   3637  aditivo|r≠0 0.800  N simétrico 0.493
+    ex7_2_4        filas    14408  V2=w·mag(N) 1.0000  V1=w·mag(N-r) 1.0000  V1<V2     28  aditivo|r≠0 0.556  N simétrico 0.274
+    ex7_2_8        filas    12600  V2=w·mag(N) 1.0000  V1=w·mag(N-r) 1.0000  V1<V2     36  aditivo|r≠0 0.731  N simétrico 0.311
+    ex7_2_9        filas    25595  V2=w·mag(N) 1.0000  V1=w·mag(N-r) 1.0000  V1<V2    231  aditivo|r≠0 0.750  N simétrico 0.109
+    ex8_1_7        filas     4875  V2=w·mag(N) 1.0000  V1=w·mag(N-r) 1.0000  V1<V2      6  aditivo|r≠0 0.075  N simétrico 0.200
+    ex8_5_2_1      filas     8994  V2=w·mag(N) 1.0000  V1=w·mag(N-r) 1.0000  V1<V2      4  aditivo|r≠0 0.684  N simétrico 0.000
+    prolog         filas   418520  V2=w·mag(N) 0.9973  V1=w·mag(N-r) 0.9973  V1<V2   1437  aditivo|r≠0 1.000  N simétrico 1.000
+  coherencia: variable bisecada = ganador del propio brazo (camino 1): mínimo por corrida 1.0000
+  transiciones imposibles por álgebra (y->x, none->any, other): 1, 0, 0
+
+=== Árboles de V1: decisiones LP 1550811 en 55 instancias
+  agree     1438399   92.75%
+  x->x'       74378    4.80%
+  x->y        36698    2.37%
+  x->none      1312    0.08%
+  y->none        23    0.00%
+
+=== Árboles de V2: decisiones LP 1107369 en 40 instancias
+  agree      936924   84.61%
+  x->x'      141738   12.80%
+  x->y        28549    2.58%
+  x->none       143    0.01%
+  y->none        15    0.00%
+
+=== Por instancia, árboles de V1 (fracción de decisiones LP; semillas sumadas)
+  fuente instancia           dec  desac.   x->x´    x->y x->none   y V1   y V2
+  DEV    ex2_1_7            3695   0.694   0.466   0.228   0.000  0.080  0.308
+  DEV    ex2_1_8            2546   0.765   0.522   0.243   0.000  0.079  0.322
+  DEV    ex2_1_9            7635   0.558   0.479   0.079   0.000  0.029  0.108
+  DEV    ex6_2_12          11084   0.000   0.000   0.000   0.000  0.065  0.065
+  DEV    ex7_2_3           51646   0.126   0.098   0.004   0.024  0.006  0.009
+  DEV    ex8_5_1bis         5741   0.000   0.000   0.000   0.000  0.223  0.223
+  DEV    himmel16           5717   0.195   0.154   0.041   0.000  0.087  0.128
+  DEV    sambal            33200   0.004   0.004   0.000   0.000  0.217  0.217
+  F2A    chem              62356   0.000   0.000   0.000   0.000  0.008  0.008
+  F2A    ex14_2_7              0     nan     nan     nan     nan    nan    nan
+  F2A    ex2_1_9fact        7658   0.563   0.482   0.080   0.000  0.029  0.109
+  F2A    ex6_1_3bis        15639   0.000   0.000   0.000   0.000  0.016  0.016
+  F2A    ex6_2_10          85585   0.000   0.000   0.000   0.000  0.072  0.072
+  F2A    ex6_2_11          34961   0.000   0.000   0.000   0.000  0.004  0.004
+  F2A    ex6_2_14           1386   0.000   0.000   0.000   0.000  0.102  0.102
+  F2A    ex6_2_6           80743   0.000   0.000   0.000   0.000  0.005  0.005
+  F2A    ex6_2_8           45163   0.000   0.000   0.000   0.000  0.061  0.061
+  F2A    ex6_2_9           23429   0.000   0.000   0.000   0.000  0.028  0.028
+  F2A    ex7_3_5bis            0     nan     nan     nan     nan    nan    nan
+  F2A    ex8_4_4bis            0     nan     nan     nan     nan    nan    nan
+  F2A    ex8_5_2_1         12270   0.000   0.000   0.000   0.000  0.120  0.120
+  F2A    schwefel5             0     nan     nan     nan     nan    nan    nan
+  F2A    schwefel5-abs         0     nan     nan     nan     nan    nan    nan
+  F42    abel             104382   0.119   0.118   0.001   0.000  0.002  0.003
+  F42    alkyl                82   0.000   0.000   0.000   0.000  0.610  0.610
+  F42    dualc1             1597   0.392   0.192   0.200   0.000  0.016  0.217
+  F42    ex2_1_10             78   0.795   0.269   0.526   0.000  0.115  0.641
+  F42    ex2_1_3             146   0.144   0.075   0.068   0.000  0.205  0.274
+  F42    ex2_1_6             826   0.304   0.155   0.149   0.000  0.098  0.247
+  F42    ex5_2_4              82   0.415   0.354   0.061   0.000  0.000  0.061
+  F42    ex5_3_2              95   0.695   0.042   0.653   0.000  0.211  0.863
+  F42    ex6_1_1            9705   0.000   0.000   0.000   0.000  0.028  0.028
+  F42    ex6_1_4             260   0.000   0.000   0.000   0.000  0.023  0.023
+  F42    ex6_2_13         487529   0.000   0.000   0.000   0.000  0.080  0.080
+  F42    ex7_2_4            3201   0.002   0.000   0.001   0.000  0.093  0.094
+  F42    ex7_2_8            2562   0.003   0.002   0.001   0.000  0.071  0.072
+  F42    ex7_2_9            5932   0.002   0.002   0.000   0.000  0.066  0.066
+  F42    ex8_1_7             525   0.027   0.010   0.017   0.000  0.322  0.339
+  F42    ex8_4_1          113731   0.101   0.093   0.008   0.000  0.181  0.190
+  F42    ex8_5_3             314   0.000   0.000   0.000   0.000  0.334  0.334
+  F42    ex8_5_4             804   0.000   0.000   0.000   0.000  0.363  0.363
+  F42    ex8_5_5             665   0.000   0.000   0.000   0.000  0.317  0.317
+  F42    harker           163398   0.324   0.179   0.145   0.000  0.166  0.311
+  F42    haverly             111   0.153   0.036   0.117   0.000  0.036  0.153
+  F42    hs071               202   0.000   0.000   0.000   0.000  0.480  0.480
+  F42    hydro               565   0.000   0.000   0.000   0.000  0.358  0.358
+  F42    launch              296   0.243   0.000   0.000   0.166  0.328  0.250
+  F42    linear              494   0.000   0.000   0.000   0.000  0.032  0.032
+  F42    meanvar            1360   0.554   0.348   0.206   0.000  0.088  0.294
+  F42    pollut            57113   0.000   0.000   0.000   0.000  0.138  0.138
+  F42    prolog            64225   0.046   0.009   0.037   0.000  0.015  0.052
+  F42    qp2               13917   0.669   0.283   0.386   0.000  0.197  0.583
+  F42    ramsey              119   0.059   0.059   0.000   0.000  0.387  0.387
+  F42    ship-1              113   0.327   0.327   0.000   0.000  0.000  0.000
+  F42    water-abs         25928   0.020   0.010   0.010   0.000  0.023  0.033
+
+=== Composición del puntaje del ganador de V1 (decisiones muestreadas; bshare = w|r| / V1)
+  agree    n= 139844  bshare mediana 0.000  p10 0.000  p90 0.000; μ del ganador en: row 59.4%, none 36.8%, col 3.9%
+  x->none  n=    168  bshare mediana 1.000  p10 1.000  p90 1.000; μ del ganador en: col 100.0%
+  x->x'    n=   8414  bshare mediana 0.410  p10 0.095  p90 0.812; μ del ganador en: col 100.0%, none 0.0%
+  x->y     n=   4320  bshare mediana 0.351  p10 0.134  p90 0.923; μ del ganador en: col 100.0%
+
+=== Desacuerdo por profundidad (árboles de V1, todas las instancias sumadas)
+  0-9    n=   35345  desacuerdo  0.053  x->x´  0.039  x->y  0.014  x->none  0.000  y(V1)  0.084  y(V2)  0.098
+  10-19  n=  699740  desacuerdo  0.031  x->x´  0.026  x->y  0.005  x->none  0.000  y(V1)  0.076  y(V2)  0.080
+  20-29  n=  533363  desacuerdo  0.087  x->x´  0.060  x->y  0.028  x->none  0.000  y(V1)  0.066  y(V2)  0.094
+  30-39  n=  164152  desacuerdo  0.170  x->x´  0.087  x->y  0.083  x->none  0.000  y(V1)  0.151  y(V2)  0.234
+  40-59  n=   51713  desacuerdo  0.223  x->x´  0.126  x->y  0.078  x->none  0.020  y(V1)  0.024  y(V2)  0.102
+  60+    n=   66498  desacuerdo  0.041  x->x´  0.029  x->y  0.008  x->none  0.004  y(V1)  0.122  y(V2)  0.130

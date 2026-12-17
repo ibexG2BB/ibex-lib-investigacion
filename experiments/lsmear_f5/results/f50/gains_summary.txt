@@ -1,0 +1,82 @@
+F5-0 parte 3: recompensas realizadas dentro de cada árbol (E1), ligadas al puntaje (bearing excluido)
+
+=== (a) Presión de cota: hija lejana (no contiene x*_j) frente a cercana, variable bisecada en decisiones muestreadas
+    f = fracción del gap cerrada (1 si la hija se elimina). Δ = f_lejana - f_cercana.
+  Árboles de V1: 151328 bisecciones de x muestreadas en 49 instancias
+    μ_j ≠ 0 (x* en cota activa)    n= 100448  f_lejana 0.584  f_cercana 0.540  Δ media +0.045  Δ>0 38.5%  Δ<0 21.5%  lejana eliminada 39.6%  cercana eliminada 34.3%
+    μ_j = 0                        n=  50880  f_lejana 0.591  f_cercana 0.522  Δ media +0.069  Δ>0 41.7%  Δ<0 15.7%  lejana eliminada 40.9%  cercana eliminada 32.8%
+    Spearman(|μ|w/2 / gap, f_lejana) con μ≠0: 0.175;  con f_cercana: -0.120
+      μ en columna (V1 lo ve)    n=  18193  Δ media +0.179  Δ>0 49.5%  Δ<0 10.6%
+      μ en fila (V1 no lo ve)    n=  82255  Δ media +0.015  Δ>0 36.1%  Δ<0 23.9%
+
+  Árboles de V2: 105239 bisecciones de x muestreadas en 37 instancias
+    μ_j ≠ 0 (x* en cota activa)    n=  64007  f_lejana 0.565  f_cercana 0.493  Δ media +0.072  Δ>0 38.8%  Δ<0 18.3%  lejana eliminada 40.1%  cercana eliminada 32.4%
+    μ_j = 0                        n=  41232  f_lejana 0.588  f_cercana 0.523  Δ media +0.066  Δ>0 41.4%  Δ<0 15.4%  lejana eliminada 41.9%  cercana eliminada 33.3%
+    Spearman(|μ|w/2 / gap, f_lejana) con μ≠0: 0.152;  con f_cercana: -0.170
+      μ en columna (V1 lo ve)    n=  10640  Δ media +0.242  Δ>0 44.0%  Δ<0 3.0%
+      μ en fila (V1 no lo ve)    n=  53367  Δ media +0.039  Δ>0 37.8%  Δ<0 21.3%
+
+  Por instancia (árboles de V1, μ_j ≠ 0): Δ media (lejana - cercana) y n; macro = media de las instancias con n ≥ 30
+    ex7_2_3        n=  2948  Δ -0.366  Δ>0 5.0%  Δ<0 41.1%
+    ex6_2_10       n=  5729  Δ -0.245  Δ>0 9.9%  Δ<0 70.9%
+    ex6_2_12       n=   611  Δ -0.072  Δ>0 29.3%  Δ<0 31.9%
+    ex6_1_3bis     n=  1443  Δ -0.072  Δ>0 27.8%  Δ<0 40.7%
+    ex6_2_13       n= 28494  Δ -0.050  Δ>0 33.4%  Δ<0 29.7%
+    ex6_2_8        n=  3536  Δ -0.012  Δ>0 34.5%  Δ<0 20.3%
+    ex6_2_11       n=  2996  Δ -0.004  Δ>0 38.5%  Δ<0 20.2%
+    ex6_2_9        n=  2160  Δ -0.003  Δ>0 37.9%  Δ<0 22.4%
+    ex6_2_6        n=  7175  Δ +0.010  Δ>0 39.7%  Δ<0 14.6%
+    ex6_2_14       n=   330  Δ +0.054  Δ>0 55.5%  Δ<0 25.5%
+    ex8_5_4        n=    83  Δ +0.056  Δ>0 37.3%  Δ<0 13.3%
+    ex8_5_3        n=    39  Δ +0.057  Δ>0 33.3%  Δ<0 5.1%
+    water-abs      n=  1993  Δ +0.067  Δ>0 62.5%  Δ<0 30.3%
+    ex6_1_1        n=   461  Δ +0.090  Δ>0 50.3%  Δ<0 21.0%
+    chem           n=  3369  Δ +0.093  Δ>0 51.5%  Δ<0 19.9%
+    ex8_5_5        n=   140  Δ +0.095  Δ>0 60.0%  Δ<0 10.0%
+    ex8_5_1bis     n=   406  Δ +0.102  Δ>0 41.9%  Δ<0 20.7%
+    abel           n=  9384  Δ +0.102  Δ>0 42.6%  Δ<0 7.8%
+    ex8_5_2_1      n=   838  Δ +0.105  Δ>0 48.8%  Δ<0 13.5%
+    ex7_2_9        n=   527  Δ +0.120  Δ>0 49.3%  Δ<0 21.1%
+    prolog         n=   922  Δ +0.125  Δ>0 40.0%  Δ<0 19.0%
+    hs071          n=    46  Δ +0.125  Δ>0 58.7%  Δ<0 4.3%
+    harker         n=  9686  Δ +0.146  Δ>0 40.0%  Δ<0 7.5%
+    ex8_1_7        n=   123  Δ +0.153  Δ>0 82.1%  Δ<0 1.6%
+    ex7_2_4        n=   408  Δ +0.185  Δ>0 57.6%  Δ<0 11.0%
+    ex7_2_8        n=   354  Δ +0.189  Δ>0 57.1%  Δ<0 13.0%
+    ex6_1_4        n=   121  Δ +0.209  Δ>0 61.2%  Δ<0 7.4%
+    pollut         n=  4448  Δ +0.224  Δ>0 28.8%  Δ<0 5.1%
+    himmel16       n=   313  Δ +0.233  Δ>0 51.4%  Δ<0 3.8%
+    ex2_1_3        n=    42  Δ +0.233  Δ>0 35.7%  Δ<0 4.8%
+    ex8_4_1        n=  4118  Δ +0.244  Δ>0 61.5%  Δ<0 4.3%
+    sambal         n=  1998  Δ +0.289  Δ>0 54.8%  Δ<0 3.4%
+    meanvar        n=   314  Δ +0.331  Δ>0 64.6%  Δ<0 6.1%
+    ex2_1_6        n=   252  Δ +0.339  Δ>0 35.3%  Δ<0 0.8%
+    ex5_2_4        n=    64  Δ +0.394  Δ>0 65.6%  Δ<0 6.2%
+    qp2            n=  1332  Δ +0.414  Δ>0 64.9%  Δ<0 0.0%
+    linear         n=    86  Δ +0.451  Δ>0 70.9%  Δ<0 4.7%
+    ex2_1_9fact    n=   883  Δ +0.470  Δ>0 69.4%  Δ<0 6.6%
+    ex2_1_9        n=   891  Δ +0.473  Δ>0 69.1%  Δ<0 6.7%
+    ex2_1_8        n=   433  Δ +0.526  Δ>0 58.7%  Δ<0 0.2%
+    dualc1         n=   347  Δ +0.558  Δ>0 79.3%  Δ<0 5.5%
+    ship-1         n=    51  Δ +0.582  Δ>0 86.3%  Δ<0 9.8%
+    ex2_1_7        n=   425  Δ +0.681  Δ>0 70.6%  Δ<0 0.0%
+    ex2_1_10       n=    64  Δ +0.869  Δ>0 89.1%  Δ<0 0.0%
+    macro (44 instancias): Δ +0.195; instancias con Δ>0: 36, con Δ<0: 8
+    control μ_j = 0, macro (43 instancias): Δ +0.079; con Δ>0: 39, con Δ<0: 4
+
+  Dentro de cada instancia (controla la composición): Δ(μ en columna) - Δ(μ = 0) y Δ(μ en fila) - Δ(μ = 0);
+  Spearman dentro de instancia entre |μ|w/2/gap y f_lejana (μ ≠ 0). Instancias con n ≥ 30 en ambos grupos.
+    V1: col-cero media +0.223 en 17 inst. (>0 en 13);  fila-cero media +0.041 en 36 inst. (>0 en 27);  Spearman intra mediana +0.260 en 44 inst. (>0 en 38)
+    V2: col-cero media +0.201 en 14 inst. (>0 en 11);  fila-cero media +0.083 en 27 inst. (>0 en 21);  Spearman intra mediana +0.229 en 32 inst. (>0 en 28)
+
+  ¿Asimetría o ganancia total? Spearman intra-instancia (μ ≠ 0) de |μ|w/2/gap con f_cercana, fmean, dmin y nº de hijas eliminadas
+    V1: f_near mediana +0.055 (>0 en 28/44)  fm mediana +0.182 (>0 en 34/44)  dm mediana +0.064 (>0 en 29/44)  nc mediana +0.189 (>0 en 36/44)
+    V1 dentro de (instancia, franja de profundidad): f_far mediana +0.265 (>0 en 109/135)  f_near mediana +0.025 (>0 en 71/135)  fm mediana +0.147 (>0 en 92/135)  nc mediana +0.189 (>0 en 105/131)
+    V2: f_near mediana -0.008 (>0 en 16/32)  fm mediana +0.077 (>0 en 26/32)  dm mediana -0.003 (>0 en 16/32)  nc mediana +0.152 (>0 en 27/32)
+    V2 dentro de (instancia, franja de profundidad): f_far mediana +0.177 (>0 en 59/83)  f_near mediana -0.037 (>0 en 39/83)  fm mediana +0.089 (>0 en 51/83)  nc mediana +0.168 (>0 en 56/80)
+
+=== (b) Árboles de V1: recompensa realizada de la bisección de V1 según la categoría en la misma caja
+    Comparación estratificada: diferencia (desacuerdo - acuerdo) dentro de cada (instancia, franja), luego media
+  x->x'    estratos 64 en 17 instancias; diferencia media por instancia: fmean -0.053, dmin -0.102, nclosed +0.024; instancias con fmean mayor en desacuerdo: 3 de 17
+  x->y     estratos 48 en 15 instancias; diferencia media por instancia: fmean -0.038, dmin -0.128, nclosed -0.000; instancias con fmean mayor en desacuerdo: 5 de 15
+  x->none  estratos 2 en 1 instancias; diferencia media por instancia: fmean -0.187, dmin -0.164, nclosed -0.511; instancias con fmean mayor en desacuerdo: 0 de 1

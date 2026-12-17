@@ -1,0 +1,33 @@
+F5-0 parte 2: evidencia contrafactual en la MISMA caja (sondas de E2 + registro dual de F2a; bearing excluido)
+
+Cajas de E2 (sin fallos): 4971; con decisión en el registro dual: 4971; rc_ok: 4971
+Validación del cruce: ganador de V1 en el registro dual = variable elegida en E2: 100.0000%
+Umbrales de ruido de E2 (p95 |rep i - rep j|, mínimo 0,01): fmean 0.370, dmin 0.391, prod 0.473, nclosed 1.000
+
+=== Qué elegiría V2 en las cajas sondeadas (estrato X = casi-empate de V1 entre x; Y = V1 eligió y)
+  estrato X: 3831 cajas; agree 3115, V2 elige algo no sondeado 372, V2 elige otra x (sondeada) 287, V2 elige y (sondeada) 57
+  estrato Y: 1140 cajas; agree 1140
+
+=== Cajas donde V2 elige OTRA variable sondeada: recompensa de un paso (media de 3 repeticiones), V2 - V1
+  V2 elige otra x (sondeada): 287 cajas en 4 instancias
+    fmean    Δ media +0.0652  mediana +0.0000  Δ>0 41.1%  Δ<0 28.9%  V2 claramente mejor 12.2%  V1 claramente mejor 3.5%
+    dmin     Δ media +0.1973  mediana +0.0000  Δ>0 44.3%  Δ<0 8.7%  V2 claramente mejor 11.5%  V1 claramente mejor 0.0%
+    prod     Δ media +0.1886  mediana +0.0000  Δ>0 48.8%  Δ<0 21.6%  V2 claramente mejor 11.1%  V1 claramente mejor 0.0%
+    nclosed  Δ media +0.0964  mediana +0.0000  Δ>0 31.4%  Δ<0 18.8%  V2 claramente mejor 0.0%  V1 claramente mejor 0.0%
+  V2 elige y (sondeada): 57 cajas en 4 instancias
+    fmean    Δ media +0.0775  mediana +0.1148  Δ>0 59.6%  Δ<0 31.6%  V2 claramente mejor 1.8%  V1 claramente mejor 3.5%
+    dmin     Δ media +0.1643  mediana +0.1373  Δ>0 54.4%  Δ<0 10.5%  V2 claramente mejor 24.6%  V1 claramente mejor 1.8%
+    prod     Δ media +0.1664  mediana +0.1373  Δ>0 68.4%  Δ<0 22.8%  V2 claramente mejor 19.3%  V1 claramente mejor 1.8%
+    nclosed  Δ media -0.1696  mediana +0.0000  Δ>0 1.8%  Δ<0 29.8%  V2 claramente mejor 0.0%  V1 claramente mejor 0.0%
+
+=== Por instancia (V2 elige otra x sondeada; fmean y nclosed)
+  ex2_1_7      n=  65  Δfmean -0.0341  V2 mejor 9.2%  V1 mejor 13.8% | Δnclosed -0.062  V2 mejor 0.0%  V1 mejor 0.0%
+  ex2_1_8      n=  80  Δfmean +0.2293  V2 mejor 30.0%  V1 mejor 0.0% | Δnclosed +0.458  V2 mejor 0.0%  V1 mejor 0.0%
+  ex2_1_9      n=  71  Δfmean +0.0726  V2 mejor 7.0%  V1 mejor 1.4% | Δnclosed +0.042  V2 mejor 0.0%  V1 mejor 0.0%
+  himmel16     n=  71  Δfmean -0.0361  V2 mejor 0.0%  V1 mejor 0.0% | Δnclosed -0.113  V2 mejor 0.0%  V1 mejor 0.0%
+
+=== Por instancia (V2 elige y sondeada; fmean, dmin y nclosed)
+  ex2_1_7      n=  22  Δfmean +0.0785  Δdmin +0.1949  Δnclosed -0.182  V1 mejor (fmean) 9.1%  V2 mejor (fmean) 0.0%
+  ex2_1_8      n=  21  Δfmean +0.0416  Δdmin +0.1082  Δnclosed -0.286  V1 mejor (fmean) 0.0%  V2 mejor (fmean) 0.0%
+  ex2_1_9      n=  10  Δfmean +0.1197  Δdmin +0.2057  Δnclosed +0.033  V1 mejor (fmean) 0.0%  V2 mejor (fmean) 10.0%
+  himmel16     n=   4  Δfmean +0.1553  Δdmin +0.1863  Δnclosed +0.000  V1 mejor (fmean) 0.0%  V2 mejor (fmean) 0.0%

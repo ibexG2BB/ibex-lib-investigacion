@@ -1,0 +1,139 @@
+F5-0 partes 4-5: árboles DIFERENTES (corridas con registro de F4-1 y F4-2) y tabla de instancias (bearing excluido)
+
+=== (4a) Primera divergencia V1 vs V2 (misma instancia y semilla; corridas deterministas)
+  pares (instancia, semilla): 120; árboles idénticos: 36
+  primera divergencia = primer desacuerdo en la misma caja registrado en el árbol de V1: 99.2% (119/120)
+  entre los que divergen: fila mediana 9, profundidad mediana 7, fracción del árbol de V1 previa a la divergencia: mediana 0.011, p90 0.765
+  no coinciden: launch s3 (árbol 70, caja 69)
+
+=== (4b) Mecanismo en las corridas con registro (media de 3 semillas): cuota de y y de SSR (caminos 2-4), V1 → V2
+  instancia     y V1   y V2   SSR V1  SSR V2   act V2-N
+  dualc1       0.016  0.166   0.000   0.000        0.0
+  ex2_1_10     0.115  0.348   0.000   0.000        0.0
+  ex2_1_3      0.172  0.218   0.174   0.168        0.0
+  ex2_1_6      0.085  0.119   0.134   0.124        0.0
+  ex2_1_7      0.080  0.145   0.000   0.000        0.0
+  ex2_1_8      0.079  0.165   0.000   0.000        0.0
+  ex2_1_9      0.029  0.103   0.000   0.000        0.0
+  ex5_2_4      0.000  0.036   0.000   0.000        0.0
+  ex5_3_2      0.211  0.716   0.000   0.000        0.0
+  ex7_2_3      0.001  0.017   0.841   0.782        0.0
+  ex7_2_9      0.047  0.043   0.271   0.257        0.0
+  haverly      0.035  0.117   0.000   0.000        0.0
+  launch       0.324  0.224   0.028   0.361       48.0
+  meanvar      0.088  0.186   0.000   0.000        0.0
+  prolog       0.015  0.046   0.000   0.000        0.0
+  qp2          0.197  0.380   0.000   0.000        0.0
+  ramsey       0.388  0.415   0.000   0.000        0.0
+  ship-1       0.094  0.066   0.000   0.000        0.0
+  water-abs    0.020  0.019   0.138   0.150        7.3
+  (se listan las instancias con |Δy| > 0,02, |ΔSSR| > 0,01 o activaciones de V2-N; 40 instancias en total)
+  instancias con más y en V2 que en V1: 21, con menos: 9
+
+=== (5a) Resultados V2 vs V1 (árboles distintos, corridas cronometradas) con rasgos medidos en la misma caja (árboles de V1)
+  dis = fracción de decisiones LP en que V2 elegiría otra cosa; x' / y / none = tipo de cambio; bsh = media de la parte
+  del puntaje del ganador de V1 que es presión de cota (w|r|/V1, muestra .var); ycaja1/2 = cuota de y elegida en la misma caja
+  instancia    conjunto  R V2/V1  clase                                 n    dis     x´      y   none    bsh ycaja1 ycaja2
+  ex2_1_8      F4-1        0.290  mejora                               25  0.765  0.522  0.243  0.000  0.627  0.079  0.322
+  ex5_3_2      F4-2 E      0.457  mejora                               23  0.693  0.042  0.651  0.000  0.822  0.211  0.861
+  ex2_1_9      F4-1        0.668  mejora                               11  0.558  0.479  0.079  0.000  0.287  0.029  0.108
+  himmel16     F4-1        0.669  mejora                               16  0.194  0.153  0.041  0.000  0.086  0.088  0.129
+  dualc1       F4-2 E      0.739  mejora                               10  0.392  0.192  0.200  0.000  0.447  0.016  0.216
+  ex2_1_7      F4-1        0.750  mejora                               21  0.694  0.466  0.227  0.000  0.479  0.080  0.308
+  ex2_1_10     F4-2 E      0.880  mejora                               21  0.795  0.268  0.527  0.000  0.734  0.115  0.643
+  ramsey       F4-2 E      0.884  mejora                               32  0.054  0.054  0.000  0.000  0.096  0.388  0.388
+  haverly      F4-2 E      0.921  mejora                               13  0.150  0.035  0.115  0.000  0.155  0.035  0.150
+  ex7_2_9      F4-2 E      0.966  mejora                               11  0.001  0.001  0.000  0.000  0.001  0.065  0.065
+  ex7_2_8      F4-2 E      0.985  mejora                                9  0.003  0.002  0.001  0.000  0.007  0.071  0.072
+  ex8_5_1bis   F4-1        0.990  mejora                                8  0.000  0.000  0.000  0.000  0.000  0.223  0.223
+  ex2_1_3      F4-2 E      0.995  mejora                               14  0.136  0.074  0.063  0.000  0.125  0.209  0.272
+  meanvar      F4-2 E      0.999  mejora                                8  0.554  0.348  0.206  0.000  0.287  0.088  0.294
+  ex7_2_3      F4-1          nan  mejora (solo V2 resuelve)             9  0.103  0.077  0.004  0.022  0.114  0.006  0.010
+  harker       F4-2 D2       nan  mejora (regla 6.8, win/win/win)      21  0.324  0.179  0.145  0.000  0.126  0.166  0.311
+  qp2          F4-2 D2       nan  mejora (regla 6.8, win/win/win)      51  0.669  0.283  0.386  0.000  0.478  0.197  0.583
+  ex6_2_12     F4-1        1.000  neutral                               5  0.000  0.000  0.000  0.000  0.000  0.065  0.065
+  alkyl        F4-2 E      1.000  neutral                              15  0.000  0.000  0.000  0.000  0.000  0.616  0.616
+  hs071        F4-2 E      1.000  neutral                               5  0.000  0.000  0.000  0.000  0.000  0.489  0.489
+  ex6_1_4      F4-2 E      1.000  neutral                               7  0.000  0.000  0.000  0.000  0.000  0.023  0.023
+  ex8_5_3      F4-2 E      1.000  neutral                               6  0.000  0.000  0.000  0.000  0.000  0.327  0.327
+  ex8_5_5      F4-2 E      1.000  neutral                               6  0.000  0.000  0.000  0.000  0.000  0.318  0.318
+  ex8_5_4      F4-2 E      1.000  neutral                               6  0.000  0.000  0.000  0.000  0.000  0.364  0.364
+  ex6_1_1      F4-2 E      1.000  neutral                               9  0.000  0.000  0.000  0.000  0.000  0.028  0.028
+  linear       F4-2 E      1.000  neutral                              25  0.000  0.000  0.000  0.000  0.000  0.033  0.033
+  hydro        F4-2 E      1.000  neutral                              31  0.000  0.000  0.000  0.000  0.000  0.360  0.360
+  sambal       F4-1          nan  sin resolver ambos                   16  0.004  0.004  0.000  0.000  0.007  0.217  0.217
+  ex6_2_13     F4-2 D2       nan  empate (regla 6.8, tie/tie/loss)      7  0.000  0.000  0.000  0.000  0.000  0.080  0.080
+  ex8_4_1      F4-2 D2       nan  empate (regla 6.8, win/tie/tie)      23  0.101  0.093  0.008  0.000  0.055  0.181  0.190
+  pollut       F4-2 D2       nan  empate (regla 6.8, tie/tie/tie)      43  0.000  0.000  0.000  0.000  0.000  0.138  0.138
+  ex2_1_6      F4-2 E      1.018  empeora                              11  0.304  0.154  0.149  0.000  0.056  0.098  0.248
+  ex5_2_4      F4-2 E      1.034  empeora                               8  0.418  0.355  0.064  0.000  0.192  0.000  0.064
+  ex8_1_7      F4-2 E      1.044  empeora                               6  0.026  0.009  0.017  0.000  0.055  0.323  0.340
+  ex7_2_4      F4-2 E      1.048  empeora                               9  0.002  0.000  0.001  0.000  0.007  0.092  0.093
+  launch       F4-2 E      1.164  empeora                              39  0.236  0.000  0.000  0.161  0.211  0.324  0.248
+  ship-1       F4-2 E      1.441  empeora                              11  0.348  0.348  0.000  0.000  0.132  0.000  0.000
+  abel         F4-2 D2       nan  empeora (regla 6.8, win/loss/loss)   29  0.119  0.117  0.001  0.000  0.073  0.002  0.003
+  prolog       F4-2 D2       nan  empeora (regla 6.8, tie/loss/loss)   21  0.046  0.009  0.037  0.000  0.040  0.015  0.052
+  water-abs    F4-2 D2       nan  empeora (regla 6.8, loss/loss/loss)   42  0.021  0.010  0.010  0.000  0.022  0.023  0.033
+
+=== (5b) Correlaciones de Spearman con log R(V2/V1) sobre las 20 instancias resueltas por ambos y con dis > 0
+  EXPLORATORIO: n pequeño, varios rasgos, sin corrección por comparaciones múltiples; los árboles difieren.
+  dis          ρ = -0.451
+  xx           ρ = -0.389
+  xy           ρ = -0.570
+  xn           ρ = +0.338
+  bshare_mean  ρ = -0.483
+  bshare_p90   ρ = -0.395
+  y1           ρ = +0.122
+  y2sb         ρ = -0.355
+  mucol        ρ = -0.472
+  n            ρ = -0.443
+
+  Medias de rasgos por clase (todas las instancias con dis > 0):
+  empate    n= 1  dis 0.101  x´ 0.093  y 0.008  none 0.0000  bsh 0.055  ycaja V1 0.181 → V2 0.190
+  empeora   n= 9  dis 0.169  x´ 0.111  y 0.031  none 0.0178  bsh 0.088  ycaja V1 0.097 → V2 0.120
+  mejora    n=17  dis 0.358  x´ 0.187  y 0.170  none 0.0013  bsh 0.286  ycaja V1 0.122 → V2 0.292
+  sin       n= 1  dis 0.004  x´ 0.004  y 0.000  none 0.0000  bsh 0.007  ycaja V1 0.217 → V2 0.217
+
+=== (5c) Escala de ruido entre árboles: dispersión de V1 entre semillas s_V1 = media |log(c_s/c_s')| frente a |log R(V2/V1)|
+  (instancias resueltas por V1 y V2 en las 3 semillas y con árboles distintos; descriptivo)
+  instancia    conjunto   log R   s_V1 |logR|/s_V1  semillas V2 peor/mejor   dis
+  ex2_1_8      F4-1     -1.239  0.092       13.50  0/3                    0.765
+  ex5_3_2      F4-2 E   -0.784  0.192        4.09  0/3                    0.693
+  ex2_1_9      F4-1     -0.404  0.024       16.99  0/3                    0.558
+  himmel16     F4-1     -0.402  0.295        1.36  0/3                    0.194
+  dualc1       F4-2 E   -0.303  0.089        3.40  0/3                    0.392
+  ex2_1_7      F4-1     -0.288  0.035        8.18  0/3                    0.694
+  ex2_1_10     F4-2 E   -0.128  0.051        2.49  0/2                    0.795
+  ramsey       F4-2 E   -0.124  0.416        0.30  0/2                    0.054
+  haverly      F4-2 E   -0.083  0.108        0.76  1/2                    0.150
+  ex7_2_9      F4-2 E   -0.035  0.322        0.11  0/2                    0.001
+  ex7_2_8      F4-2 E   -0.015  0.114        0.13  1/1                    0.003
+  ex8_5_1bis   F4-1     -0.010  0.026        0.39  0/1                    0.000
+  ex2_1_3      F4-2 E   -0.006  0.222        0.02  0/1                    0.136
+  meanvar      F4-2 E   -0.001  0.031        0.02  1/2                    0.554
+  ex2_1_6      F4-2 E   +0.018  0.032        0.56  2/1                    0.304
+  ex5_2_4      F4-2 E   +0.033  0.165        0.20  2/1                    0.418
+  ex8_1_7      F4-2 E   +0.043  0.079        0.55  3/0                    0.026
+  ex7_2_4      F4-2 E   +0.047  0.177        0.26  2/0                    0.002
+  launch       F4-2 E   +0.152  0.186        0.82  2/1                    0.236
+  ship-1       F4-2 E   +0.365  0.453        0.81  2/1                    0.348
+  instancias con log R > 0 (empeora): 6; de ellas con |log R| > s_V1: 0
+  instancias con log R < 0 (mejora):  14; de ellas con |log R| > s_V1: 7
+
+=== (4c) Cuota de y por franja de profundidad, V1 vs V2 (corridas con registro; árboles distintos)
+  Por instancia con dis > 0: cuota media de las 3 semillas; se cuentan las instancias con más y en V2, por franja.
+  d0-10    instancias 28: V2 más y en 17, menos en 3, igual en 8; Δ mediana +0.010
+  d11-20   instancias 24: V2 más y en 14, menos en 4, igual en 6; Δ mediana +0.005
+  d21-30   instancias 20: V2 más y en 14, menos en 2, igual en 4; Δ mediana +0.013
+  d31-40   instancias 14: V2 más y en 7, menos en 4, igual en 3; Δ mediana +0.001
+  d41-60   instancias 10: V2 más y en 3, menos en 4, igual en 3; Δ mediana +0.000
+  d61-inf  instancias  8: V2 más y en 3, menos en 4, igual en 1; Δ mediana -0.001
+
+=== (4d) Misma caja (árboles de V1), dentro de cada instancia: cuota x->y y x->x' en profundidad < 20 frente a ≥ 20
+  (instancias con dis > 0 y ≥ 100 decisiones LP en cada lado)
+  instancias 18: x->y mayor en profundidad en 11, menor en 6; x->x' mayor en profundidad en 10, menor en 7
+  mediana x->y: 0.029 (< 20) → 0.031 (≥ 20); x->x': 0.063 → 0.128
+
+=== (5d) Δ lejana-cercana de la variable bisecada con μ ≠ 0 (árboles de V1) frente a log R(V2/V1), por instancia
+  instancias resueltas por ambos, dis > 0 y ≥ 30 bisecciones muestreadas con μ ≠ 0: 16; Spearman(Δ, log R) = -0.282  (EXPLORATORIO)
+  ex8_5_1bis Δ +0.10 / logR -0.01, ex7_2_9 Δ +0.12 / logR -0.04, ex8_1_7 Δ +0.15 / logR +0.04, ex7_2_4 Δ +0.18 / logR +0.05, ex7_2_8 Δ +0.19 / logR -0.02, himmel16 Δ +0.23 / logR -0.40, ex2_1_3 Δ +0.23 / logR -0.01, meanvar Δ +0.33 / logR -0.00, ex2_1_6 Δ +0.34 / logR +0.02, ex5_2_4 Δ +0.39 / logR +0.03, ex2_1_9 Δ +0.47 / logR -0.40, ex2_1_8 Δ +0.53 / logR -1.24, dualc1 Δ +0.56 / logR -0.30, ship-1 Δ +0.58 / logR +0.37, ex2_1_7 Δ +0.68 / logR -0.29, ex2_1_10 Δ +0.87 / logR -0.13

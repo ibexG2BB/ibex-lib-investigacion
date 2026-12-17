@@ -178,51 +178,57 @@ python3 scripts/analizar.py                      # resultados/auditoria.csv, res
 `resultados/ibex_both_bug.jsonl` guarda el árbitro con el error y `ibex_xtaylor.jsonl` la
 verificación con X-Taylor.
 
-## Correr en un computador propio (BARON, Couenne, Gurobi con licencia académica)
+## Correr en un computador propio (solvers vía AMPL; probado para WSL Ubuntu)
 
-Los resultados de IbexOpt (árbitro), SCIP y MAiNGO ya están en `resultados/`; solo hay
-que correr los resolvedores nuevos y subir sus archivos. Desde una terminal (sirve la
-terminal integrada de VS Code), en la raíz del repositorio:
+Los resultados de IbexOpt (árbitro), SCIP y MAiNGO ya están en `resultados/`; solo hay que
+correr los resolvedores nuevos y subir sus archivos. Los solvers se usan como drivers de AMPL
+(`ampl-<solver>` en los scripts), llamados desde Pyomo con archivos `.nl`.
+
+1. Entorno (terminal de VS Code conectada a WSL, en la raíz del repositorio):
 
 ```bash
+sudo apt install -y python3-venv
 git fetch origin research/lucas/ml-initial && git checkout research/lucas/ml-initial && git pull
-cd experiments/auditoria/redes
-python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
-pip install numpy scipy pyomo gurobipy
+cd experiments/auditoria/redes && python3 -m venv .venv && source .venv/bin/activate
+pip install amplpy numpy scipy pyomo
 ```
 
-Requisitos fuera de pip: los ejecutables `baron` y `couenne` en el `PATH` (comprobar con
-`baron` y `couenne -v`) y la licencia académica de Gurobi instalada (`gurobi_cl --license`).
-Couenne se puede obtener, por ejemplo, con `pip install amplpy` y
-`python -m amplpy.modules install coin` (agregar al `PATH` la carpeta que da
-`python -m amplpy.modules path`).
-
-Prueba rápida (cada línea debe imprimir un JSON con `status`, `obj` y `x`):
+2. Solvers y licencia de AMPL (el UUID de la licencia está en portal.ampl.com; no se sube al repositorio):
 
 ```bash
-python scripts/resolver.py instancias/styb_L2_ctr.npz baron red 30
-python scripts/resolver.py instancias/styb_L2_ctr.npz couenne red 30
-python scripts/resolver.py instancias/styb_L4_min.npz gurobi red 30
+python -m amplpy.modules install coin baron gurobi scip
+python -m amplpy.modules activate <UUID-de-tu-licencia>
 ```
 
-Corridas (reanudables; reintentan errores y límites de licencia):
+   `coin` trae Couenne (además de Ipopt, Bonmin y CBC).
+
+3. Prueba rápida (cada línea debe imprimir un JSON con `status`, `obj` y `x`):
 
 ```bash
-S=baron:red,baron:full,couenne:red,couenne:full,gurobi:red,gurobi:full
+python scripts/resolver.py instancias/styb_L2_ctr.npz ampl-couenne red 30
+python scripts/resolver.py instancias/styb_L2_ctr.npz ampl-baron red 30
+python scripts/resolver.py instancias/styb_L4_min.npz ampl-gurobi red 30
+```
+
+4. Corridas (reanudables; reintentan errores y límites de licencia):
+
+```bash
+S=ampl-baron:red,ampl-baron:full,ampl-couenne:red,ampl-couenne:full,ampl-gurobi:red,ampl-gurobi:full
 python scripts/correr.py --dir instancias --salida resultados/corridas_local.jsonl --tlim 30 --jobs 2 --solvers $S
 python scripts/correr.py --dir instancias_escala --salida resultados/corridas_escala_local.jsonl --tlim 60 --jobs 2 --solvers $S
 ```
 
-Análisis y subida:
+5. Subida (el análisis lo hace `analizar.py` con `corridas.jsonl,corridas_local.jsonl`):
 
 ```bash
-python scripts/analizar.py instancias corridas.jsonl,corridas_local.jsonl _local
-python scripts/analizar.py instancias_escala corridas_escala.jsonl,corridas_escala_local.jsonl _escala_local
-git add resultados/*local* && git commit -m "Auditoría x redes: BARON, Couenne y Gurobi académico (corrida local)" && git push
+git add resultados/*local* && git commit -m "Auditoría x redes: solvers vía AMPL (corrida local)" && git push
 ```
 
-Notas: con la versión demo de BARON (≤ 10 variables, 10 restricciones, 50 operaciones no
-lineales) la mayoría de las instancias quedará como `limite_licencia`. Los tiempos de este
-computador no son comparables con los del servidor; para comparar velocidad, usar solo las
-corridas hechas en la misma máquina. `--jobs` = número de corridas en paralelo
-(no más que núcleos físicos menos uno).
+Notas:
+* Si un solver no está instalado, la corrida queda como `error_sin_ejecutable`; si la licencia
+  no lo cubre o el modelo excede la versión demo, como `limite_licencia` o con el mensaje del driver.
+* Sin AMPL también sirven `baron` (ejecutable propio de BARON, formato `.bar`), `couenne` y
+  `gurobi` (gurobipy, lee `gurobi.lic`). En WSL, una licencia de Gurobi instalada en Windows no
+  se ve: hay que instalarla dentro de WSL.
+* `tanh` se escribe 1 − 2/(exp(2a)+1) para todos los drivers de AMPL.
+* Los tiempos de este computador no son comparables con los del servidor.

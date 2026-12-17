@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Resuelve una instancia .npz con un resolvedor y escribe una línea JSON.
 
-    resolver.py inst.npz {scip,maingo,gurobi,baron,couenne} {red,full} TLIM [--escribir ARCHIVO]
+    resolver.py inst.npz {scip,maingo,gurobi,baron,couenne,ampl-<solver>} {red,full} TLIM [--escribir ARCHIVO]
+
+ampl-<solver> (p. ej. ampl-baron, ampl-couenne, ampl-gurobi, ampl-scip): usa el driver de AMPL
+instalado con `python -m amplpy.modules install <solver>`, vía Pyomo y archivos .nl.
 
 red : espacio reducido (la red como expresión anidada; sin variables auxiliares).
 full: espacio completo (una variable z por neurona y una igualdad z = tanh(a)).
@@ -83,7 +86,7 @@ elif solver == "gurobi":
     if m.SolCount:
         res["obj"] = m.ObjVal; res["x"] = [v.X for v in x]
     res["nodes"] = m.NodeCount; res["time"] = m.Runtime
-elif solver in ("baron", "couenne"):
+elif solver in ("baron", "couenne") or solver.startswith("ampl-"):
     # Vía Pyomo; los ejecutables 'baron' y 'couenne' deben estar en el PATH.
     # tanh se escribe 1 - 2/(exp(2a)+1) (Couenne no tiene tanh; para BARON se usa la misma forma).
     import os, tempfile
@@ -114,7 +117,30 @@ elif solver in ("baron", "couenne"):
         f = sys.argv[sys.argv.index("--escribir") + 1]
         m.write(f, format="bar" if solver == "baron" else "nl"); print(json.dumps(dict(res, status="escrito", archivo=f))); sys.exit(0)
     os.chdir(tempfile.mkdtemp(prefix=f"{solver}_"))
-    if solver == "baron":
+    if solver.startswith("ampl-"):
+        nombre = solver[5:]
+        try:
+            from amplpy import modules
+            modules.load()                      # agrega al PATH los solvers instalados con amplpy
+        except Exception:
+            pass
+        if nombre == "couenne":
+            with open("couenne.opt", "w") as fh:
+                fh.write(f"time_limit {tlim}\nallowable_gap 1e-9\nallowable_fraction_gap 1e-9\n")
+        OPC = {  # opciones de los drivers AMPL; tolerancias de factibilidad por defecto
+            "baron": dict(maxtime=tlim, epsa=1e-9, epsr=1e-9),
+            "gurobi": {"lim:time": tlim, "mip:gap": 1e-9, "mip:gapabs": 1e-9, "threads": 1},
+            "scip": {"lim:time": tlim, "lim:gap": 1e-9, "lim:absgap": 1e-9},
+            "couenne": {},
+        }
+        import shutil
+        exe = shutil.which(nombre)
+        if exe is None:
+            print(json.dumps(dict(res, status="error_sin_ejecutable", msg=f"'{nombre}' no está en el PATH (python -m amplpy.modules install {nombre})")))
+            sys.exit(0)
+        opt = pyo.SolverFactory("asl", executable=exe)
+        opt.options.update(OPC.get(nombre, {}))
+    elif solver == "baron":
         opt = pyo.SolverFactory("baron")
         opt.options.update(dict(MaxTime=tlim, EpsA=1e-9, EpsR=1e-9))   # AbsConFeasTol/RelConFeasTol por defecto (1e-6)
     else:

@@ -178,7 +178,7 @@ python3 scripts/analizar.py                      # resultados/auditoria.csv, res
 `resultados/ibex_both_bug.jsonl` guarda el árbitro con el error y `ibex_xtaylor.jsonl` la
 verificación con X-Taylor.
 
-## Correr en un computador propio (solvers vía AMPL; probado para WSL Ubuntu)
+## Correr en un computador propio (solvers vía AMPL; instrucciones para WSL Ubuntu, aún sin probar ahí)
 
 Los resultados de IbexOpt (árbitro), SCIP y MAiNGO ya están en `resultados/`; solo hay que
 correr los resolvedores nuevos y subir sus archivos. Los solvers se usan como drivers de AMPL

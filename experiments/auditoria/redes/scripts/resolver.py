@@ -144,6 +144,8 @@ elif solver in ("baron", "couenne") or solver.startswith("ampl-"):
         opt = pyo.SolverFactory("asl", executable=exe)
         opt.options.solver = exe        # sin esto Pyomo falla con TypeError (options.solver = None)
         opt.options.update(OPC.get(nombre, {}))
+        if os.environ.get("AUD_VERBOSE"):              # AUD_VERBOSE=1: muestra el registro del driver
+            opt.options.update({"gurobi": {"tech:outlev": 1}, "baron": {"outlev": 1}}.get(nombre, {}))
     elif solver == "baron":
         opt = pyo.SolverFactory("baron")
         opt.options.update(dict(MaxTime=tlim, EpsA=1e-9, EpsR=1e-9))   # AbsConFeasTol/RelConFeasTol por defecto (1e-6)
@@ -154,7 +156,7 @@ elif solver in ("baron", "couenne") or solver.startswith("ampl-"):
     import time as _t
     t0 = _t.perf_counter()
     try:
-        r = opt.solve(m, load_solutions=False, tee=False)
+        r = opt.solve(m, load_solutions=False, tee=bool(os.environ.get("AUD_VERBOSE")))
     except Exception as e:  # noqa: BLE001
         print(json.dumps(dict(res, status="error_" + type(e).__name__, msg=str(e)[:200]))); sys.exit(0)
     tc = str(r.solver.termination_condition)

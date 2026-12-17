@@ -1,0 +1,32 @@
+F5-1 plan de muestreo (solo registros existentes; ninguna sonda ejecutada)
+
+población V1≠V2 (caminos 1 y 4, rc_ok): 278546 cajas; árbol V1 108101, árbol V2 170445
+  excluidas por duplicadas (prefijo común entre corridas): 952 (árbol V1 447, árbol V2 505)
+  transiciones fuera de X/Y/N: 1 (ex7_2_4 V1 s3 fila 96: y->x)
+  elección registrada ≠ ganador del brazo (camino 1): 0
+marco: 277593 cajas; X 211693, Y 64410, N 1490
+  marcadas numéricamente (ρ_max > (R+2)·u·S, estimación): 2894 (1.04%); sin ρ: 0
+  N en árbol V2 con SSR = elección de V1 (Δ ≡ 0): 14 de 155
+
+muestra principal: 2218 cajas; X 1429, Y 709, N 80; árbol V1 1120, árbol V2 1098
+  con UB finita y G>0: 2113; sin UB: 105; con UB y G≤0: 0
+  marcadas numéricamente: 84; anidadas: 864; reejecución nivel 1: 232; nivel 2: 125
+  conjunto principal X (≥ 20 cajas X con UB y G>0): árbol V1 ['abel', 'dualc1', 'ex2_1_10', 'ex2_1_6', 'ex2_1_7', 'ex2_1_8', 'ex2_1_9', 'ex5_2_4', 'ex7_2_3', 'ex8_4_1', 'harker', 'himmel16', 'meanvar', 'prolog', 'qp2', 'sambal', 'ship-1', 'water-abs']
+                                                         árbol V2 ['abel', 'dualc1', 'ex2_1_10', 'ex2_1_6', 'ex2_1_7', 'ex2_1_8', 'ex2_1_9', 'ex5_2_4', 'ex7_2_3', 'ex8_4_1', 'harker', 'himmel16', 'meanvar', 'prolog', 'qp2', 'sambal', 'ship-1']
+  instancias del conjunto principal: 18; familias: 14 (abel, dualc1, ex2_1, ex5_2, ex7_2, ex8_4, harker, himmel16, meanvar, prolog, qp, sambal, ship, water)
+  cajas del análisis principal (X, UB, conjunto principal): 1329
+piloto técnico: 50 cajas (ex2_1_6 V1: 10, ex2_1_6 V2: 10, harker V1: 10, harker V2: 10, launch V1: 5, launch V2: 5)
+
+Representatividad (diferencia de medias estandarizada muestra − marco, por árbol y estrato; solo informe):
+  árbol V1 estrato X (n=721): depth -0.01, rel_pos +0.03, v1_margin +0.02, v2_margin -0.05, ub_ok +0.00, num_flag +0.00
+  árbol V1 estrato Y (n=359): depth -0.04, rel_pos +0.00, v1_margin +0.02, v2_margin +0.01, ub_ok +0.01, num_flag -0.12
+  árbol V1 estrato N (n=40): depth +0.07, rel_pos -0.03, v1_margin -0.16, v2_margin +0.00, ub_ok +0.00, num_flag +0.00
+  árbol V2 estrato X (n=708): depth -0.00, rel_pos -0.01, v1_margin -0.01, v2_margin +0.01, ub_ok +0.01, num_flag +0.02
+  árbol V2 estrato Y (n=350): depth -0.02, rel_pos +0.02, v1_margin -0.02, v2_margin +0.04, ub_ok -0.04, num_flag +0.05
+  árbol V2 estrato N (n=40): depth -0.11, rel_pos +0.07, v1_margin -0.04, v2_margin +0.00, ub_ok +0.00, num_flag +0.02
+
+Presupuesto con el plan congelado (CPU, mismo modelo de costo que f51_design_counts.py):
+  muestra principal: reproducción hasta la fila de parada 3.91 h (148 corridas); nivel 1 0.12 h; nivel 2 1.24 h; total 5.27 h
+  piloto: reproducción 0.09 h (6 corridas); niveles 1 y 2 0.03 h
+  reproducción más cara (h): qp2 0.67, harker 0.64, abel 0.64, ex8_4_1 0.63, prolog 0.61, water-abs 0.50
+instancias muestreadas por F5-1: 28; reserva para F5-2 (sin ninguna corrida de V2 ni V2-N): 153 (con cribado previo solo de V1: F2b 107, F4-2a 42; sin ningún contacto: 7)

@@ -1,0 +1,77 @@
+F5-1 (diseño): población de cajas con V1 ≠ V2 en los árboles con registro de F4-1 y F4-2 (bearing excluido)
+Decisiones con LP óptimo y costos reducidos leídos (rc_ok): camino 1 (LSmear decide) y camino 4 (SSR porque el brazo
+no tiene ganador; en árboles de V2 son los x→none / y→none). Conteos sumados sobre las semillas.
+
+instancia    árbol fuente sem   dec LP   V1≠V2   x→x´    x→y x→none y→none  con UB sem>0 ms/celda
+abel         V1    F42      3   104382   12437  12297    140      0      0   12437     3     3.94
+abel         V2    F42      3    89664   26551  26475     76      0      0   26551     3     3.94
+dualc1       V1    F42      3     1597     626    306    320      0      0     626     3     7.15
+dualc1       V2    F42      3     1178     671    475    196      0      0     671     3     7.15
+ex2_1_10     V1    F42      3       78      62     21     41      0      0      62     3     5.04
+ex2_1_10     V2    F42      3       69      60     39     21      0      0      60     3     5.04
+ex2_1_3      V1    F42      3      146      21     11     10      0      0      21     3     0.88
+ex2_1_3      V2    F42      3      146      22     17      5      0      0      22     3     0.88
+ex2_1_6      V1    F42      3      826     251    128    123      0      0     251     3     1.12
+ex2_1_6      V2    F42      3      850     399    313     86      0      0     399     3     1.12
+ex2_1_7      V1    DEV      3     3695    2563   1722    841      0      0    2563     3     2.89
+ex2_1_7      V2    DEV      3     2774    2367   2016    351      0      0    2367     3     2.89
+ex2_1_8      V1    DEV      3     2546    1947   1328    619      0      0    1947     3     3.81
+ex2_1_8      V2    DEV      3      737     712    600    112      0      0     712     3     3.81
+ex2_1_9      V1    DEV      3     7635    4258   3657    601      0      0    4258     3     0.90
+ex2_1_9      V2    DEV      3     5096    3980   3483    497      0      0    3980     3     0.90
+ex5_2_4      V1    F42      3       82      34     29      5      0      0      32     3     1.16
+ex5_2_4      V2    F42      3       85      34     31      3      0      0      32     3     1.16
+ex5_3_2      V1    F42      3       95      66      4     62      0      0      18     3     6.98
+ex5_3_2      V2    F42      3       44      32      6     26      0      0       8     3     6.98
+ex7_2_3      V1    DEV      3    51646    6491   5040    188   1263      0    6491     3     0.29
+ex7_2_3      V2    DEV      3     9341    1196    994    202      0      0    1196     3     0.29
+ex7_2_4      V1    F42      3     3201       6      1      4      0      0       6     2     1.19
+ex7_2_4      V2    F42      3     3342       7      4      3      0      0       7     2     1.19
+ex7_2_8      V1    F42      3     2562       7      4      3      0      0       7     2     1.16
+ex7_2_8      V2    F42      3     2525      10      7      3      0      0      10     2     1.16
+ex7_2_9      V1    F42      3     5932       9      9      0      0      0       9     2     0.95
+ex7_2_9      V2    F42      3     5783      10      8      2      0      0      10     2     0.95
+ex8_1_7      V1    F42      3      525      14      5      9      0      0      14     3     0.72
+ex8_1_7      V2    F42      3      549      18      5     13      0      0      18     3     0.72
+ex8_4_1      V1    F42      3   113731   11513  10587    926      0      0   11513     3     3.74
+ex8_4_1      V2    F42      3    99186   59813  52475   7338      0      0   59813     3     3.74
+ex8_5_1bis   V1    DEV      3     5741       1      0      1      0      0       1     1     0.94
+ex8_5_1bis   V2    DEV      3     5682       1      0      1      0      0       1     1     0.94
+harker       V1    F42      3   163398   52892  29212  23680      0      0   52892     3     2.52
+harker       V2    F42      3   162147   61574  47119  14455      0      0   61574     3     2.52
+haverly      V1    F42      3      111      17      4     13      0      0      17     3     1.92
+haverly      V2    F42      3      102      13      1     12      0      0      13     3     1.92
+himmel16     V1    DEV      3     5717    1116    882    234      0      0    1101     3     2.51
+himmel16     V2    DEV      3     3820     955    769    186      0      0     940     3     2.51
+launch       V1    F42      3      296      72      0      0     49     23       0     3    11.04
+launch       V2    F42      3      349     129      0      0    129      0       0     3    11.04
+meanvar      V1    F42      3     1360     753    473    280      0      0     753     3     1.10
+meanvar      V2    F42      3     1360     806    566    240      0      0     806     3     1.10
+prolog       V1    F42      3    64225    2938    583   2355      0      0    2938     3     5.68
+prolog       V2    F42      3    69277    3522   1172   2350      0      0    3522     3     5.68
+qp2          V1    F42      3    13917    9314   3945   5369      0      0    9314     3    29.51
+qp2          V2    F42      3    14938    7310   5014   2296      0      0    7310     3    29.51
+ramsey       V1    F42      3      119       7      7      0      0      0       0     2     9.72
+ramsey       V2    F42      3      106       5      5      0      0      0       0     2     9.72
+sambal       V1    DEV      3    33200     118    118      0      0      0     118     3     2.77
+sambal       V2    DEV      3    32464      81     81      0      0      0      81     3     2.77
+ship-1       V1    F42      3      113      37     37      0      0      0      37     3     0.74
+ship-1       V2    F42      3      125      47     45      2      0      0      47     3     0.74
+water-abs    V1    F42      3    25928     531    272    259      0      0     456     3    13.65
+water-abs    V2    F42      3    27682     120     18     73     14     15     106     3    13.65
+
+instancias con algún desacuerdo: 28 (árbol V1: 28, árbol V2: 28)
+instancias con ≥ 30 cajas V1≠V2 en el árbol de V1: 20; en el árbol de V2: 20
+total de cajas V1≠V2: árbol V1 108101, árbol V2 170445
+
+=== Presupuesto estimado (cuotas por instancia y árbol: x→x´ 40, x→y 20, V2 sin ganador 20; censo si hay menos;
+    nivel 1: 2 decisiones × 2 hijas × 8 repeticiones +10 % reejecución; nivel 2: 2 decisiones × 4 repeticiones × 16 bisecciones; costo por contracción ≈ ms/celda de V1 + 1 ms de fork; reproducción ≤ 1,5 × tiempo cronometrado)
+  cajas: 2282 (x→x´ 1473, x→y 729, sin ganador 80; árboles de V1 1137, de V2 1145)
+  CPU: reproducción 4.86 h; nivel 1 0.13 h; nivel 2 1.21 h; total 6.21 h
+  instancias más caras (total CPU, h): qp2 1.16, water-abs 0.94, prolog 0.83, abel 0.81, ex8_4_1 0.80, harker 0.79
+  árbol V1: instancias con ≥ 20 cajas x→x´: 18 (abel, dualc1, ex2_1_10, ex2_1_6, ex2_1_7, ex2_1_8, ex2_1_9, ex5_2_4, ex7_2_3, ex8_4_1, harker, himmel16, meanvar, prolog, qp2, sambal, ship-1, water-abs);
+            con ≥ 10 cajas x→y: 18 (abel, dualc1, ex2_1_10, ex2_1_3, ex2_1_6, ex2_1_7, ex2_1_8, ex2_1_9, ex5_3_2, ex7_2_3, ex8_4_1, harker, haverly, himmel16, meanvar, prolog, qp2, water-abs);
+            con ≥ 10 cajas sin ganador de V2: ex7_2_3, launch
+  árbol V2: instancias con ≥ 20 cajas x→x´: 17 (abel, dualc1, ex2_1_10, ex2_1_6, ex2_1_7, ex2_1_8, ex2_1_9, ex5_2_4, ex7_2_3, ex8_4_1, harker, himmel16, meanvar, prolog, qp2, sambal, ship-1);
+            con ≥ 10 cajas x→y: 18 (abel, dualc1, ex2_1_10, ex2_1_6, ex2_1_7, ex2_1_8, ex2_1_9, ex5_3_2, ex7_2_3, ex8_1_7, ex8_4_1, harker, haverly, himmel16, meanvar, prolog, qp2, water-abs);
+            con ≥ 10 cajas sin ganador de V2: launch, water-abs

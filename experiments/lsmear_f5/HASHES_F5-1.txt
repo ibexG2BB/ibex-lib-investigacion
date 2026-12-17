@@ -1,0 +1,7 @@
+# F5-1: hashes de los documentos y scripts congelados (sha256), 2026-12-17T18:42Z
+# Los hashes del plan están en results/f51_plan/plan_hashes.txt (copiados en PREREG_F5-1.md §14)
+4a0793c0e53a0c2b4428810d0afabd90fe889899c0d6db7bbdcc03ed761ad998  PREREG_F5-1.md
+fd724ef3b074ef75a3d9c2561ff0a764e0072cc582930ca5d1cc0dc0c2721cce  DISENO_F5-1.md
+de6f3c88dfdb1a00c04ef7a79b4743cb5306d5ee9f68f87640eedd87e9badfc8  f51_plan.py
+c77ea225c3b95fed9249f8a20ab2c70d221997f9a5d18bd5d9897d11b295f0f4  f51_design_counts.py
+47adac0b41bb739a5a1208a14b747f932da389762940368b7e5d1f4e5616de50  results/f51_plan/plan_hashes.txt

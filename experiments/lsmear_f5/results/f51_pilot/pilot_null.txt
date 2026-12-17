@@ -1,0 +1,10 @@
+1. 20 random relabellings (seeds 1..20)
+  [ok] no FAVORABLE / DESFAVORABLE under the null  ({'EQUIVALENTE': 9, 'INCONCLUSO': 11})
+2. exclusion and loss rules on the pilot tables (labels permuted, seed 20261217)
+  [ok] 1 of 20 primary boxes excluded (5 %) -> analysis continues with 19  (stopped=False)
+  [ok] 3 of 20 excluded (15 %) -> STOP
+  [ok] a whole run (harker, V2) excluded -> STOP (whole (instance, tree) lost)  ([('harker', 'V2')])
+  [ok] fewer instances than required (2 < 3) -> STOP
+  [ok] a box with a failed copy (I8) is excluded, not replaced  ({'I8 failure': 1})
+
+0 failures

@@ -14,6 +14,7 @@
 #include "ibex_LPSolver.h"
 
 #include <cstdio>
+#include <set>
 #include <string>
 #include <vector>
 
@@ -90,6 +91,13 @@ public:
 	/** \brief Number of recorded decisions. */
 	long nb_decisions() const;
 
+	/**
+	 * \brief (Experimental, F5-1) Also write the per-variable rows (.var.csv and .v2nvar.csv) of
+	 * decision number d, in addition to the systematic sample. Only changes which rows are
+	 * written: the values written, the other files and the search are unchanged.
+	 */
+	void force_var_rows(long d);
+
 private:
 	LSmearDualLog(const LSmearDualLog&); // forbidden
 
@@ -104,9 +112,12 @@ private:
 	char* buf_v2nvar;
 	long var_every, var_first, raw_every, raw_first;
 	long dec;
+	std::set<long> forced_var; // (F5-1) decisions whose per-variable rows are always written
 };
 
 inline long LSmearDualLog::nb_decisions() const { return dec; }
+
+inline void LSmearDualLog::force_var_rows(long d) { forced_var.insert(d); }
 
 } // namespace ibex
 

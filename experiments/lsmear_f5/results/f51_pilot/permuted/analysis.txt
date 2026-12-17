@@ -1,0 +1,9 @@
+# F5-1 analysis of lsmear_f5/data/f51_pilot (plan plan_pilot.csv) -- LABELS PERMUTED (seed 20261217): null by construction
+primary set: 4 (instance, tree), 2 instances, 20 boxes; lost 0 (0.0%); whole pairs lost []; instances left 2
+primary boxes analysed: 20
+P-A: theta=-0.0275 CI95=[-0.0962,+0.0200] CI90=[-0.0850,+0.0150] p_boot=0.5347 p_flip=1.0000 -> INCONCLUSO (no significativo)
+P-B: theta=-0.0036 CI95=[-0.0242,+0.0092] CI90=[-0.0199,+0.0069] p_boot=0.9809 p_flip=1.0000 -> EQUIVALENTE
+AA-L1: theta=+0.0000 p_boot=1.0000 p_flip=1.0000 reject=False
+AA-L2: theta=-0.0003 p_boot=0.9983 p_flip=1.0000 reject=False
+GLOBAL (stratum X): EQUIVALENTE
+attribution: (descriptivo: el veredicto no es FAVORABLE ni DESFAVORABLE); M1 holds=True; M2(d16) beta1=0.02052759578983757

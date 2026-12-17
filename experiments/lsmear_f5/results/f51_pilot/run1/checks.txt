@@ -1,0 +1,90 @@
+# F5-1 integrity checks: lsmear_f5/data/f51_pilot
+runs: 6, plan boxes: 50
+probe rows: box 50, l1 1960, l2 588
+  RESULT ex2_1_6__V1__s1: status=STOPPED boxes=10/10 mismatch=0 coincide=0 l1=400 l2=120 failures=0
+  RESULT ex2_1_6__V2__s1: status=STOPPED boxes=10/10 mismatch=0 coincide=0 l1=400 l2=120 failures=0
+  RESULT harker__V1__s1: status=STOPPED boxes=10/10 mismatch=0 coincide=0 l1=400 l2=120 failures=0
+  RESULT harker__V2__s1: status=STOPPED boxes=10/10 mismatch=0 coincide=0 l1=400 l2=120 failures=0
+  RESULT launch__V1__s1: status=STOPPED boxes=5/5 mismatch=0 coincide=1 l1=160 l2=48 failures=0
+  RESULT launch__V2__s1: status=STOPPED boxes=5/5 mismatch=0 coincide=0 l1=200 l2=60 failures=0
+
+## I1: logs of the replay vs logs of the F4 run (byte prefix up to the stop row)
+  ex2_1_6__V1__s1: e1 rows 295 (stop_row+1 = 295); OK
+  ex2_1_6__V2__s1: e1 rows 284 (stop_row+1 = 284); OK
+  harker__V1__s1: e1 rows 18347 (stop_row+1 = 18347); OK
+  harker__V2__s1: e1 rows 22265 (stop_row+1 = 22265); OK
+  launch__V1__s1: e1 rows 80 (stop_row+1 = 80); OK
+  launch__V2__s1: e1 rows 108 (stop_row+1 = 108); OK
+  forced rows ex2_1_6__V1__s1 .var.csv: 10/10 plan decisions present
+  forced rows ex2_1_6__V1__s1 .v2nvar.csv: 10/10 plan decisions present
+  forced rows ex2_1_6__V2__s1 .var.csv: 10/10 plan decisions present
+  forced rows ex2_1_6__V2__s1 .v2nvar.csv: 10/10 plan decisions present
+  forced rows harker__V1__s1 .var.csv: 10/10 plan decisions present
+  forced rows harker__V1__s1 .v2nvar.csv: 10/10 plan decisions present
+  forced rows harker__V2__s1 .var.csv: 10/10 plan decisions present
+  forced rows harker__V2__s1 .v2nvar.csv: 10/10 plan decisions present
+  forced rows launch__V1__s1 .var.csv: 5/5 plan decisions present
+  forced rows launch__V1__s1 .v2nvar.csv: 5/5 plan decisions present
+  forced rows launch__V2__s1 .var.csv: 5/5 plan decisions present
+  forced rows launch__V2__s1 .v2nvar.csv: 5/5 plan decisions present
+I1: PASS
+
+## I2: new binary, probes off, logging on, seed 1, logged F4 runs that ended without the time limit
+  RESULT identical except time: 41/41
+  (extra) E1 and dual logs identical byte for byte to F4: 41/41
+I2: PASS
+
+## I5: validation of every plan row (node, chosen variable, path, decision; v1_win and v2_win offline)
+  boxes reached 50/50; online+offline OK 50; excluded 0 (not reached: 0)
+I5: 0 boxes excluded
+
+## I8: fork / pipe failures, unsplittable choice
+  boxes with failures 0, with an unsplittable choice 0; failed L1 copies 0, failed L2 copies 0
+I8: 0 boxes excluded
+
+## I3: rep 0, choice of the tree itself: children vs the E1 row of the search
+  parent y.lb and frozen ymax of the probe = those of the search (E1 y_lb, L_ymax): 50/50 and 50/50
+  left child: 49/49 identical (status and lb_ctc bit for bit); failure rate 0.0000 (stop if > 0.01)
+  right child (reported only): 47/49 identical
+  split of the own choice identical to the search's split: 98/98
+  (level 2, sequential L then R, reported only) initial left child = E1: 49/49; initial right child = E1: 47/49
+I3: PASS
+
+## I4: det1/det2 boxes: repetitions 0 and 1 run again by a new repetition process
+  level 1: 392/392 replayed probes identical (rep 0: 196, rep 1: 196)
+  level 2: 196/196 replayed rollouts identical (all fields except CPU)
+I4: PASS
+
+## I6: logs of the search with probes vs without probes
+  ex2_1_6__V1__s1: identical (6 logs; RESULT status/rows/decisions)
+  ex2_1_6__V2__s1: identical (6 logs; RESULT status/rows/decisions)
+  harker__V1__s1: identical (6 logs; RESULT status/rows/decisions)
+  harker__V2__s1: identical (6 logs; RESULT status/rows/decisions)
+  launch__V1__s1: identical (6 logs; RESULT status/rows/decisions)
+  launch__V2__s1: identical (6 logs; RESULT status/rows/decisions)
+I6: PASS
+
+## I7: SmearSumRelative computed in a copy vs the logged choice (stratum N, trees of V2)
+  V2 trees: 5/5 identical
+  V1 trees (no logged reference): SSR computed and splittable in 5/5; e1 = e2 (no probe, Delta = 0 by definition) in 1/10 N boxes
+I7: PASS
+
+## Technical checks of the probes
+  boxes probed: 49 (X 20, Y 20, N 9); with UB 40, without UB 9
+  level 1 status counts: ALIVE 1119, CTC_EMPTY 449
+  alive children with lb >= lb of P: 1119/1119
+  without UB: PRUNED_YMAX 0 (must be 0) of 288 children
+  repetitions: (box, choice, side) with an lb that varies across reps: 27/154
+  rep 1 identical to rep 0 in 131/154 (box, choice, side)
+  level 2: rollouts 392; minimum LB non-decreasing over the checkpoints: 392/392
+  level 2: 16 bisections done or subtree closed: 392/392; closed 218 (k_close [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16]); eps/unsplittable terminal cells in 0 rollouts; NoBisectable 0
+  level 2: number of bisections at each checkpoint = k (or the closing step): 392/392
+  level 2: first continuation of the left child bisects the same variable as the probed choice: 14/290 (technical: the bisector of the tree is active)
+
+## Time
+  ex2_1_6__V1__s1: wall with probes nan s, without 0.5 s, boxes 10
+  ex2_1_6__V2__s1: wall with probes nan s, without 0.5 s, boxes 10
+  harker__V1__s1: wall with probes nan s, without 69.2 s, boxes 10
+  harker__V2__s1: wall with probes nan s, without 71.5 s, boxes 10
+  launch__V1__s1: wall with probes nan s, without 1.6 s, boxes 5
+  launch__V2__s1: wall with probes nan s, without 1.9 s, boxes 5

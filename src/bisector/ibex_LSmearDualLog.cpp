@@ -315,7 +315,7 @@ void LSmearDualLog::record(const LPSolver& lp, int goal_var, const std::vector<i
 	fprintf(fdec, ",%d,%d,%d,%.17g,%d\n", robust, n_lin, win_lin, v1y_rel, (int) atb[goal_var]);
 
 	/*------------- per-variable rows (systematic sample) -------------*/
-	if (dec < var_first || (var_every>0 && dec % var_every == 0)) {
+	if (dec < var_first || (var_every>0 && dec % var_every == 0) || forced_var.count(dec)) {
 		for (int j=0; j<n; j++) {
 			fprintf(fvar, "%ld,%d,%d,%.17g,%.17g,%.17g,%.17g,%d,%d,%.17g,%.17g,%.17g,%d",
 					dec, j, (int) elig[j], box[j].lb(), box[j].ub(), box[j].diam(), x[j], cstat[j], rstat[j],
@@ -449,7 +449,7 @@ void LSmearDualLog::record(const LPSolver& lp, int goal_var, const std::vector<i
 				n_above, n_x_above, n_x_linr, n_x_linr_above, max_linr_ratio, max_x_ratio, y_ratio, n2_win_linr,
 				rho_max, rho_linr_max);
 
-		if (dec < var_first || (var_every>0 && dec % var_every == 0)) {
+		if (dec < var_first || (var_every>0 && dec % var_every == 0) || forced_var.count(dec)) {
 			for (int j=0; j<n; j++)
 				fprintf(fv2nvar, "%ld,%d,%d,%.17g,%.17g,%.17g,%.17g,%.17g,%d,%.17g\n",
 						dec, j, (int) elig[j], box[j].diam(), V2[j], S[j], eps[j],

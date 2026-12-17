@@ -1,0 +1,28 @@
+# F5-1-A: hashes (sha256) del paso 1, 2026-12-17. Comprobar desde experiments/lsmear_f5/ con: grep -v '^#' HASHES_F5-1-A.txt | sha256sum -c
+# Fuera de git (no comprobables con -c):
+#   5b2a141b770ddbb9143cd1725e5131cad392d1def12077cfda5526c256567e5e  binario f51_run (g++ 13.3.0, -O3 -DNDEBUG -std=c++11)
+#   b4f65dd6a726d155710834ef1488ee8befe59b8c4091d0db03bd9a226a650ff9  libibex.a (Release, LP_LIB=soplex, INTERVAL_LIB=gaol)
+#   c75a78c0e6925bac35d8dfb0cb931a1093df4eee329526a37e28137cc926897c  git diff 147d626 -- src lp_lib_wrapper | sha256sum (antes del commit)
+#   db9eebe15e69823f0621894e26b4da5ee334f5a631d8d46865ca0355670be1db  git diff 5b05025 -- src | sha256sum (antes del commit)
+#   fd2d74049f9aaf58194b08a209805f659b58d338cf3105d67406fa157612ff29  export/f51_pilot_data_5b05025be.tar
+#   8ad8be62a72b1233405fc127180a692ae5d336ef2e8b3cf331dfb4b5638a514f  export/f51_build_5b05025be.tar.gz
+#   8e2f9b2415d5cc268478f97b469195f4d07b071f42b8a4005c5e6bc7dc7946af  export/MANIFEST.txt
+311997c0763ec562b23b9c738623d13d70163fc9207bcce14f58da10f1ac1ae5  f51_run.cpp
+46197ab0eb0c9f2df936d0b0294135b874de13618373149b05d98ad0f7a54e08  f51_analyze.py
+d8f62416908201183a871cbeed5d120fbf86614ab2ca2a8bb37cfd157be9f2e1  f51_drive.py
+008fe65cf3f73a9ea817bdbcde6a938a9c6890f7002eff5944a153153be7663d  f51_checks.py
+cf0528a8f9d4d3d395f484aaaa43f048ae8124c6a803797bea92f0d24fa9eb89  f51_analyze_tests.py
+dc0fa39bfaa9da976869841177b59fb2e3b52ce770202cbc63db9fc66d19f37a  f51_pilot_null.py
+89c74c38cada3ff14f8b417d405fbbb8fb03af4e5a969d987a7404c32a94e6ef  Makefile
+77853eabf482fc62d1f88d8afcc9a2945707f744e9b89701df62074ad685d100  ../../src/bisector/ibex_LSmearDualLog.cpp
+dd7b7453dd7276849bf4e9a3450ea9dc77dc9e617894a0efa4779226a331f2dd  ../../src/bisector/ibex_LSmearDualLog.h
+51169915d20627fef4c4b5653f3759e2c71f984cce882a3ffc6274b3986db6e9  ENMIENDA_F5-1-A.md
+63abf4379700f5aa603a029972b47afc9e0d3d17fd2122cb594510ce45b50bd4  F5-1_PILOTO.md
+c8f6b166b62bd3e8ab19b1d517e40a40ffd0a7399dc1eb360930cba3c7fdf293  results/f51_pilot/analyze_tests.txt
+2cf03be3af32b0ef48e5dc141aca3e5bde7a1665401c8ee5618f8e9a367b3ff9  results/f51_pilot/checks.txt
+421db6fe5ba3217f91bb5d7a6f791dcc24df2cb457e2c136fdc3ee0505fe852c  results/f51_pilot/permuted/analysis.json
+54ac790afb62fdb4e5fb29e87d50ae63524e17331f7b598b5b63d683742d5889  results/f51_pilot/permuted/analysis.txt
+4a1c1843f6415f49b129b17b2bfd3acafa560fefc7cd96b18c5cdfd65db6b5da  results/f51_pilot/pilot_null.txt
+0438aea0190a51ba7bcd0002ef5403f8bf3bc5dfb03c27aee7a76e14b5b4eb55  results/f51_pilot/run1/checks.txt
+67205d6cf5013b7c9fc76eccf7e8237adbfea38490230eb996e484746af0301d  results/f51_pilot/run1/checks_old_parser.txt
+c90910802e63f8e928f411bc549f813ad463180fe874cd2c11d4a3f36c98ab92  results/f51_pilot/run2/checks.txt

@@ -139,6 +139,7 @@ elif solver in ("baron", "couenne") or solver.startswith("ampl-"):
             print(json.dumps(dict(res, status="error_sin_ejecutable", msg=f"'{nombre}' no está en el PATH (python -m amplpy.modules install {nombre})")))
             sys.exit(0)
         opt = pyo.SolverFactory("asl", executable=exe)
+        opt.options.solver = exe        # sin esto Pyomo falla con TypeError (options.solver = None)
         opt.options.update(OPC.get(nombre, {}))
     elif solver == "baron":
         opt = pyo.SolverFactory("baron")

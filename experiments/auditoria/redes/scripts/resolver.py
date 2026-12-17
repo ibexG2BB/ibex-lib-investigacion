@@ -158,6 +158,8 @@ elif solver in ("baron", "couenne") or solver.startswith("ampl-"):
     res["status"] = {"optimal": "optimal", "globallyOptimal": "optimal", "maxTimeLimit": "timelimit",
                      "licensingProblems": "limite_licencia"}.get(tc, tc)
     msg = str(getattr(r.solver, "message", "") or "")
+    if "time limit" in msg.lower() or "maxtime" in msg.lower():   # BARON vía AMPL informa maxIterations
+        res["status"] = "timelimit"
     if "demo" in msg.lower() or "licen" in msg.lower():
         res["status"] = "limite_licencia"; res["msg"] = msg[:200]
     try:

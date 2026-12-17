@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Resuelve una instancia .npz con un resolvedor y escribe una línea JSON.
 
-    resolver.py inst.npz {scip,maingo,gurobi} {red,full} TLIM
+    resolver.py inst.npz {scip,maingo,gurobi,baron,couenne} {red,full} TLIM [--escribir ARCHIVO]
 
 red : espacio reducido (la red como expresión anidada; sin variables auxiliares).
 full: espacio completo (una variable z por neurona y una igualdad z = tanh(a)).
@@ -83,6 +83,64 @@ elif solver == "gurobi":
     if m.SolCount:
         res["obj"] = m.ObjVal; res["x"] = [v.X for v in x]
     res["nodes"] = m.NodeCount; res["time"] = m.Runtime
+elif solver in ("baron", "couenne"):
+    # Vía Pyomo; los ejecutables 'baron' y 'couenne' deben estar en el PATH.
+    # tanh se escribe 1 - 2/(exp(2a)+1) (Couenne no tiene tanh; para BARON se usa la misma forma).
+    import os, tempfile
+    import pyomo.environ as pyo
+    m = pyo.ConcreteModel()
+    m.x = pyo.Var(range(d), bounds=(-1, 1))
+    h = [m.x[i] for i in range(d)]
+    nz = [Ws[k].shape[1] for k in range(L)]
+    if form == "full":
+        m.z = pyo.Var([(k, j) for k in range(L) for j in range(nz[k])], bounds=(-1, 1))
+        m.def_z = pyo.ConstraintList()
+    for k in range(L):
+        nh = []
+        for j in range(nz[k]):
+            a = sum(float(Ws[k][i, j]) * h[i] for i in range(len(h))) + float(Bs[k][j])
+            t = 1 - 2 / (pyo.exp(2 * a) + 1)
+            if form == "full":
+                m.def_z.add(m.z[k, j] == t); nh.append(m.z[k, j])
+            else:
+                nh.append(t)
+        h = nh
+    out = sum(float(Ws[L][i, 0]) * h[i] for i in range(len(h))) + float(Bs[L][0])
+    if tipo == "min":
+        m.obj = pyo.Objective(expr=out)
+    else:
+        m.c = pyo.Constraint(expr=out <= q); m.obj = pyo.Objective(expr=sum(m.x[i] for i in range(d)))
+    if "--escribir" in sys.argv:  # solo escribe el modelo (prueba sin el solver)
+        f = sys.argv[sys.argv.index("--escribir") + 1]
+        m.write(f, format="bar" if solver == "baron" else "nl"); print(json.dumps(dict(res, status="escrito", archivo=f))); sys.exit(0)
+    os.chdir(tempfile.mkdtemp(prefix=f"{solver}_"))
+    if solver == "baron":
+        opt = pyo.SolverFactory("baron")
+        opt.options.update(dict(MaxTime=tlim, EpsA=1e-9, EpsR=1e-9))   # AbsConFeasTol/RelConFeasTol por defecto (1e-6)
+    else:
+        with open("couenne.opt", "w") as fh:   # Couenne lee couenne.opt del directorio actual
+            fh.write(f"time_limit {tlim}\nallowable_gap 1e-9\nallowable_fraction_gap 1e-9\n")
+        opt = pyo.SolverFactory("couenne")
+    try:
+        r = opt.solve(m, load_solutions=False, tee=False)
+    except Exception as e:  # noqa: BLE001
+        print(json.dumps(dict(res, status="error_" + type(e).__name__, msg=str(e)[:200]))); sys.exit(0)
+    tc = str(r.solver.termination_condition)
+    res["status"] = {"optimal": "optimal", "globallyOptimal": "optimal", "maxTimeLimit": "timelimit",
+                     "licensingProblems": "limite_licencia"}.get(tc, tc)
+    msg = str(getattr(r.solver, "message", "") or "")
+    if "demo" in msg.lower() or "licen" in msg.lower():
+        res["status"] = "limite_licencia"; res["msg"] = msg[:200]
+    try:
+        lb = r.problem.lower_bound
+        if lb is not None and abs(float(lb)) < 1e20:
+            res["dual"] = float(lb)
+    except Exception:
+        pass
+    if len(r.solution) > 0:
+        m.solutions.load_from(r)
+        res["obj"] = pyo.value(m.obj); res["x"] = [pyo.value(m.x[i]) for i in range(d)]
+    res["time"] = getattr(r.solver, "wallclock_time", None) or getattr(r.solver, "time", None)
 else:
     import maingopy as mg
 

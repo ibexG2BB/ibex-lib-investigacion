@@ -26,7 +26,15 @@ def nn(D, x):
 
 
 def main():
-    R = [json.loads(l) for l in open(os.path.join(AQUI, "resultados", SRC))]
+    # SRC puede ser una lista separada por comas (p. ej. corridas.jsonl,corridas_local.jsonl).
+    # Si una corrida aparece repetida, gana la última que tenga solución.
+    vistos = {}
+    for f in SRC.split(","):
+        for l in open(os.path.join(AQUI, "resultados", f)):
+            r = json.loads(l); k = (r["instancia"], r["solver"], r["form"])
+            if k not in vistos or "obj" in r or "obj" not in vistos[k]:
+                vistos[k] = r
+    R = list(vistos.values())
     meta = {r["instancia"]: r for r in csv.DictReader(open(os.path.join(AQUI, DIR, "redes.csv")))}
     ref = {r["instancia"]: r for r in R if r["solver"] == "ibex"}
     filas = []
@@ -48,7 +56,7 @@ def main():
         w = csv.DictWriter(fh, fieldnames=list(filas[0])); w.writeheader(); w.writerows(filas)
     print(f"Ibex: {sum(r['status']=='complete' for r in ref.values())}/{len(ref)} completas")
     print(f"{'resolvedor':12s} {'n':>4s} {'declara':>7s} {'bajo>1e-6':>9s} {'max bajo':>9s} {'viol>1e-6':>9s} {'max viol':>9s} {'fuera':>9s} {'t med':>6s}")
-    for s in ["scip", "maingo", "gurobi"]:
+    for s in ["scip", "maingo", "gurobi", "baron", "couenne"]:
         for fo in ["red", "full"]:
             F = [x for x in filas if x["solver"] == s and x["form"] == fo]
             if not F:
@@ -61,7 +69,7 @@ def main():
     print(f"{'grupo':22s} {'n':>3s} {'viol>tol':>8s} {'med viol':>9s} {'max viol':>9s} {'bajo>tol':>8s} {'max bajo':>9s} {'max mal':>9s}")
     for tipo in ["ctr", "min"]:
         for fam in [("rand",), ("styb", "trid")]:
-            for s in ["scip", "maingo", "gurobi"]:
+            for s in ["scip", "maingo", "gurobi", "baron", "couenne"]:
                 for fo in ["red", "full"]:
                     F = [x for x in filas if x["solver"] == s and x["form"] == fo and x["tipo"] == tipo
                          and x["fam"] in fam and x["declara_opt"]]
@@ -73,7 +81,7 @@ def main():
                     print(f"{tipo+' '+'/'.join(fam)+' '+s+'/'+fo:22s} {len(F):3d} {vv} {(b>TOL).sum():8d} {b.max():9.1e} {mal}")
     from scipy.stats import spearmanr
     print("\nViolación real vs cota de amplificación (ctr, declaran óptimo):")
-    for s in ["scip", "maingo", "gurobi"]:
+    for s in ["scip", "maingo", "gurobi", "baron", "couenne"]:
         for fo in ["red", "full"]:
             F = [x for x in filas if x["solver"] == s and x["form"] == fo and x["tipo"] == "ctr" and x["declara_opt"]]
             if len(F) > 5:

@@ -177,3 +177,52 @@ python3 scripts/analizar.py                      # resultados/auditoria.csv, res
 
 `resultados/ibex_both_bug.jsonl` guarda el árbitro con el error y `ibex_xtaylor.jsonl` la
 verificación con X-Taylor.
+
+## Correr en un computador propio (BARON, Couenne, Gurobi con licencia académica)
+
+Los resultados de IbexOpt (árbitro), SCIP y MAiNGO ya están en `resultados/`; solo hay
+que correr los resolvedores nuevos y subir sus archivos. Desde una terminal (sirve la
+terminal integrada de VS Code), en la raíz del repositorio:
+
+```bash
+git fetch origin research/lucas/ml-initial && git checkout research/lucas/ml-initial && git pull
+cd experiments/auditoria/redes
+python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
+pip install numpy scipy pyomo gurobipy
+```
+
+Requisitos fuera de pip: los ejecutables `baron` y `couenne` en el `PATH` (comprobar con
+`baron` y `couenne -v`) y la licencia académica de Gurobi instalada (`gurobi_cl --license`).
+Couenne se puede obtener, por ejemplo, con `pip install amplpy` y
+`python -m amplpy.modules install coin` (agregar al `PATH` la carpeta que da
+`python -m amplpy.modules path`).
+
+Prueba rápida (cada línea debe imprimir un JSON con `status`, `obj` y `x`):
+
+```bash
+python scripts/resolver.py instancias/styb_L2_ctr.npz baron red 30
+python scripts/resolver.py instancias/styb_L2_ctr.npz couenne red 30
+python scripts/resolver.py instancias/styb_L4_min.npz gurobi red 30
+```
+
+Corridas (reanudables; reintentan errores y límites de licencia):
+
+```bash
+S=baron:red,baron:full,couenne:red,couenne:full,gurobi:red,gurobi:full
+python scripts/correr.py --dir instancias --salida resultados/corridas_local.jsonl --tlim 30 --jobs 2 --solvers $S
+python scripts/correr.py --dir instancias_escala --salida resultados/corridas_escala_local.jsonl --tlim 60 --jobs 2 --solvers $S
+```
+
+Análisis y subida:
+
+```bash
+python scripts/analizar.py instancias corridas.jsonl,corridas_local.jsonl _local
+python scripts/analizar.py instancias_escala corridas_escala.jsonl,corridas_escala_local.jsonl _escala_local
+git add resultados/*local* && git commit -m "Auditoría x redes: BARON, Couenne y Gurobi académico (corrida local)" && git push
+```
+
+Notas: con la versión demo de BARON (≤ 10 variables, 10 restricciones, 50 operaciones no
+lineales) la mayoría de las instancias quedará como `limite_licencia`. Los tiempos de este
+computador no son comparables con los del servidor; para comparar velocidad, usar solo las
+corridas hechas en la misma máquina. `--jobs` = número de corridas en paralelo
+(no más que núcleos físicos menos uno).

@@ -24,7 +24,7 @@ def una(tarea, tlim):
             r = dict(solver="ibex", form="red", status=j["status"], obj=j["loup"], dual=j["uplo"],
                      nodes=j["nodes"], time=j["time"])
         else:
-            p = subprocess.run([os.environ["PY"], os.path.join(AQUI, "scripts", "resolver.py"), inst, solver, form,
+            p = subprocess.run([os.environ.get("PY", sys.executable), os.path.join(AQUI, "scripts", "resolver.py"), inst, solver, form,
                                 str(tlim)], capture_output=True, text=True, timeout=tlim + 120)
             r = json.loads(p.stdout.strip().splitlines()[-1])
     except Exception as e:  # noqa: BLE001
@@ -35,16 +35,19 @@ def una(tarea, tlim):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--tlim", type=float, default=30); ap.add_argument("--jobs", type=int, default=3)
-    ap.add_argument("--dir", default="instancias"); ap.add_argument("--salida", default=SAL)
+    ap.add_argument("--dir", default="instancias")
+    ap.add_argument("--solvers", default="ibex:red,scip:red,scip:full,maingo:red,maingo:full,gurobi:red,gurobi:full",
+                    help="lista solver:form separada por comas, p. ej. baron:red,baron:full,couenne:red,couenne:full"); ap.add_argument("--salida", default=SAL)
     a = ap.parse_args()
     SAL_ = a.salida
     hechos = set()
     if os.path.exists(SAL_):
         for l in open(SAL_):
-            r = json.loads(l); hechos.add((r["instancia"], r["solver"], r["form"]))
+            r = json.loads(l)
+            if r["status"] not in ("limite_licencia",) and not r["status"].startswith("error"):
+                hechos.add((r["instancia"], r["solver"], r["form"]))   # se reintentan errores y límites de licencia
     tareas = [(i, s, f) for i in sorted(glob.glob(os.path.join(AQUI, a.dir, "*.npz")))
-              for s, f in [("ibex", "red"), ("scip", "red"), ("scip", "full"), ("maingo", "red"), ("maingo", "full"),
-                                   ("gurobi", "red"), ("gurobi", "full")]
+              for s, f in (t.split(":") for t in a.solvers.split(","))
               if (os.path.basename(i)[:-4], s, f) not in hechos]
     print(len(tareas), "corridas pendientes", file=sys.stderr)
     with ThreadPoolExecutor(a.jobs) as ex, open(SAL_, "a") as fh:

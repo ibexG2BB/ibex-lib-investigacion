@@ -15,9 +15,9 @@ DIR = sys.argv[1] if len(sys.argv) > 1 else "instancias"
 SRC = sys.argv[2] if len(sys.argv) > 2 else "auditoria.csv"
 import json
 X = {}
-for f in ["corridas.jsonl", "corridas_escala.jsonl"]:
-    p = os.path.join(AQUI, "resultados", f)
-    if os.path.exists(p):
+import glob
+for p in sorted(glob.glob(os.path.join(AQUI, "resultados", "corridas*.jsonl"))):
+    if True:  # todos los archivos corridas*.jsonl (servidor y locales)
         for r in map(json.loads, open(p)):
             if "x" in r:
                 X[(r["instancia"], r["solver"], r["form"])] = r["x"]
@@ -48,7 +48,7 @@ for r in A:
         lam = np.nan; amp = abs(float(r["mal"])) / 1e-6
     filas.append(dict(r, lam=lam, amp=amp))
 print(f"{'resolvedor':13s} {'tipo':4s} {'n':>3s} {'A med':>7s} {'A p90':>7s} {'A max':>7s} {'lam med':>8s} {'lam max':>8s}")
-for s in ["scip", "maingo", "gurobi"]:
+for s in ["scip", "maingo", "gurobi", "baron", "couenne"]:
     for fo in ["red", "full"]:
         for t in ["ctr", "min"]:
             F = [f for f in filas if f["solver"] == s and f["form"] == fo and f["tipo"] == t]

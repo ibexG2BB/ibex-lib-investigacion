@@ -1,0 +1,39 @@
+Ibex: 48/64 completas
+resolvedor      n declara bajo>1e-6  max bajo viol>1e-6  max viol     fuera  t med
+scip/red       64       8         1  1.29e-06         0  9.95e-07  1.00e-08  60.00
+scip/full      64      13         5  1.01e-04         6  9.06e-05  1.00e-08  60.00
+maingo/red     64      51        15  1.53e-05        16  2.39e-06  0.00e+00   2.16
+maingo/full    64       6         1  2.71e-04        20  2.53e-04  0.00e+00  60.00
+gurobi/red     48      40        15  5.28e-05         9  9.87e-05  0.00e+00   1.24
+gurobi/full    64      53        32  8.41e-05        20  2.13e-04  2.88e-07   1.73
+
+Por tipo (solo corridas que declaran óptimo global):
+grupo                    n viol>tol  med viol  max viol bajo>tol  max bajo   max mal
+ctr rand scip/red        8        0  -2.1e-02   3.1e-07        1   1.3e-06 
+ctr rand scip/full      10        3  -5.4e-03   3.3e-06        2   1.4e-05 
+ctr rand maingo/red     16        7   9.6e-07   1.2e-06        7   1.5e-05 
+ctr rand maingo/full     6        1  -1.7e-01   7.4e-06        1   3.3e-06 
+ctr rand gurobi/red     12        0   2.1e-07   7.9e-07        3   3.5e-06 
+ctr rand gurobi/full    14        5   4.5e-07   5.0e-06        5   5.3e-06 
+ctr styb/trid scip/full   2        2   5.9e-05   8.0e-05        2   1.0e-04 
+ctr styb/trid maingo/red  15        9   1.3e-06   2.4e-06        8   3.2e-06 
+ctr styb/trid gurobi/red  10        7   2.4e-05   7.6e-05        7   5.3e-05 
+ctr styb/trid gurobi/full  15       14   2.9e-05   2.1e-04       14   5.0e-05 
+min rand scip/full       1                                     1   2.8e-06   2.9e-06
+min rand maingo/red      9                                     0   3.5e-08   6.0e-08
+min rand gurobi/red     10                                     0   8.8e-07   9.7e-07
+min rand gurobi/full    12                                     5   1.4e-06   1.5e-06
+min styb/trid maingo/red  11                                     0   9.8e-07   1.0e-06
+min styb/trid gurobi/red   8                                     5   1.4e-05   5.1e-05
+min styb/trid gurobi/full  12                                     8   8.4e-05   9.4e-05
+
+Violación real vs cota de amplificación (ctr, declaran óptimo):
+  scip/red  n= 8 Spearman rho=-0.10 (p=0.823)
+  scip/full n=12 Spearman rho=+0.26 (p=0.417)
+  maingo/red  n=31 Spearman rho=+0.16 (p=0.386)
+  maingo/full n= 6 Spearman rho=-0.14 (p=0.787)
+  gurobi/red  n=22 Spearman rho=+0.61 (p=0.003)
+  gurobi/full n=29 Spearman rho=+0.75 (p=0.000)
+
+Ibex árbitro: los peores casos (declara óptimo, error sobre tolerancia):
+  styb_d4_w16_L3_ctr     gurobi/full obj=-3.06380096 ibex=[-3.06375705,-3.06375701] bajo=4.4e-05 viol=2.1e-04

@@ -1,0 +1,21 @@
+<section id="problema">
+<p class="eyebrow">1 · El problema</p>
+<h2>Un problema de una variable que se resuelve a mano</h2>
+<div class="row" style="align-items:stretch;">
+<div class="col" style="max-width:640px;">
+<p class="formula">min −x<br>s.a. x² ≤ 10⁻¹²<br>x ∈ [−1, 1]</p>
+<p>x² ≤ 10⁻¹² obliga a |x| ≤ 10⁻⁶, así que el óptimo es <b>f* = −10⁻⁶</b>, en x = 10⁻⁶.</p>
+</div>
+<div class="col">
+<h3>Lo que responde cada resolvedor (configuración por omisión)</h3>
+<table>
+<tr><th>Resolvedor</th><th>Declara</th><th class="num">Valor</th></tr>
+<tr><td>SCIP 10.0</td><td>óptimo (brecha 0)</td><td class="num">−3,2·10⁻⁵</td></tr>
+<tr class="hi"><td>MAiNGO 0.10.3</td><td>óptimo global</td><td class="num">−9,7·10⁻⁴</td></tr>
+<tr><td>IbexOpt</td><td>certificado</td><td class="num">[−1,1; −1,0]·10⁻⁶</td></tr>
+</table>
+<p class="small">SCIP declara un valor 31 veces el óptimo real y MAiNGO, 970 veces.</p>
+</div>
+</div>
+<aside>Corrido hoy, con la configuración por omisión de cada resolvedor. Los dos resolvedores no rigurosos declaran haber demostrado el óptimo global, pero el punto que entregan no cumple la restricción.</aside>
+</section>

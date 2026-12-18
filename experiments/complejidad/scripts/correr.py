@@ -145,7 +145,10 @@ def main():
             cmd.append("--kkt")
         t0 = time.time()
         try:
-            p = subprocess.run(cmd, capture_output=True, text=True, timeout=a.timeout * 2 + 60)
+            # cwd propio del proceso: Ipopt escribe ipopt.out en el directorio
+            # actual y varios brazos en paralelo se pisarían el archivo
+            cmd[1] = os.path.abspath(cmd[1])
+            p = subprocess.run(cmd, capture_output=True, text=True, timeout=a.timeout * 2 + 60, cwd=tmpdir)
             fila.update(parsear_json(p.stdout) if a.formato == "json" else parsear(p.stdout + p.stderr))
         except subprocess.TimeoutExpired:
             fila["estado"] = "colgada"

@@ -1,0 +1,792 @@
+# F5-1 integrity checks: lsmear_f5/data/f51_main
+runs: 148, plan boxes: 2218
+probe rows: box 2218, l1 72704, l2 18212
+  RESULT abel__V1__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=688 l2=172 failures=0
+  RESULT abel__V1__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=664 l2=160 failures=0
+  RESULT abel__V1__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=616 l2=160 failures=0
+  RESULT abel__V2__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=696 l2=172 failures=0
+  RESULT abel__V2__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=656 l2=164 failures=0
+  RESULT abel__V2__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=616 l2=156 failures=0
+  RESULT dualc1__V1__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=680 l2=172 failures=0
+  RESULT dualc1__V1__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=664 l2=160 failures=0
+  RESULT dualc1__V1__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=624 l2=160 failures=0
+  RESULT dualc1__V2__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=688 l2=172 failures=0
+  RESULT dualc1__V2__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=656 l2=168 failures=0
+  RESULT dualc1__V2__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=624 l2=152 failures=0
+  RESULT ex2_1_10__V1__s1: status=STOPPED boxes=7/7 mismatch=0 coincide=0 l1=224 l2=64 failures=0
+  RESULT ex2_1_10__V1__s2: status=SUCCESS boxes=16/16 mismatch=0 coincide=0 l1=536 l2=128 failures=0
+  RESULT ex2_1_10__V1__s3: status=SUCCESS boxes=18/18 mismatch=0 coincide=0 l1=592 l2=148 failures=0
+  RESULT ex2_1_10__V2__s1: status=SUCCESS boxes=21/21 mismatch=0 coincide=0 l1=688 l2=172 failures=0
+  RESULT ex2_1_10__V2__s2: status=SUCCESS boxes=17/17 mismatch=0 coincide=0 l1=552 l2=136 failures=0
+  RESULT ex2_1_10__V2__s3: status=SUCCESS boxes=19/19 mismatch=0 coincide=0 l1=632 l2=160 failures=0
+  RESULT ex2_1_3__V1__s1: status=STOPPED boxes=7/7 mismatch=0 coincide=0 l1=232 l2=60 failures=0
+  RESULT ex2_1_3__V1__s2: status=STOPPED boxes=11/11 mismatch=0 coincide=0 l1=368 l2=88 failures=0
+  RESULT ex2_1_3__V1__s3: status=STOPPED boxes=3/3 mismatch=0 coincide=0 l1=96 l2=28 failures=0
+  RESULT ex2_1_3__V2__s1: status=STOPPED boxes=4/4 mismatch=0 coincide=0 l1=136 l2=32 failures=0
+  RESULT ex2_1_3__V2__s2: status=STOPPED boxes=6/6 mismatch=0 coincide=0 l1=200 l2=48 failures=0
+  RESULT ex2_1_3__V2__s3: status=STOPPED boxes=4/4 mismatch=0 coincide=0 l1=128 l2=36 failures=0
+  RESULT ex2_1_6__V1__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=696 l2=168 failures=0
+  RESULT ex2_1_6__V1__s2: status=SUCCESS boxes=20/20 mismatch=0 coincide=0 l1=656 l2=168 failures=0
+  RESULT ex2_1_6__V1__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=616 l2=156 failures=0
+  RESULT ex2_1_6__V2__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=704 l2=168 failures=0
+  RESULT ex2_1_6__V2__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=648 l2=168 failures=0
+  RESULT ex2_1_6__V2__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=616 l2=156 failures=0
+  RESULT ex2_1_7__V1__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=696 l2=176 failures=0
+  RESULT ex2_1_7__V1__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=648 l2=160 failures=0
+  RESULT ex2_1_7__V1__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=624 l2=156 failures=0
+  RESULT ex2_1_7__V2__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=672 l2=172 failures=0
+  RESULT ex2_1_7__V2__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=664 l2=164 failures=0
+  RESULT ex2_1_7__V2__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=632 l2=156 failures=0
+  RESULT ex2_1_8__V1__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=696 l2=172 failures=0
+  RESULT ex2_1_8__V1__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=648 l2=164 failures=0
+  RESULT ex2_1_8__V1__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=624 l2=156 failures=0
+  RESULT ex2_1_8__V2__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=704 l2=180 failures=0
+  RESULT ex2_1_8__V2__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=640 l2=160 failures=0
+  RESULT ex2_1_8__V2__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=624 l2=152 failures=0
+  RESULT ex2_1_9__V1__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=696 l2=168 failures=0
+  RESULT ex2_1_9__V1__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=648 l2=172 failures=0
+  RESULT ex2_1_9__V1__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=624 l2=152 failures=0
+  RESULT ex2_1_9__V2__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=696 l2=172 failures=0
+  RESULT ex2_1_9__V2__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=656 l2=164 failures=0
+  RESULT ex2_1_9__V2__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=616 l2=156 failures=0
+  RESULT ex5_2_4__V1__s1: status=SUCCESS boxes=11/11 mismatch=0 coincide=0 l1=360 l2=96 failures=0
+  RESULT ex5_2_4__V1__s3: status=STOPPED boxes=12/12 mismatch=0 coincide=0 l1=400 l2=96 failures=0
+  RESULT ex5_2_4__V2__s1: status=STOPPED boxes=11/11 mismatch=0 coincide=0 l1=360 l2=88 failures=0
+  RESULT ex5_2_4__V2__s3: status=SUCCESS boxes=9/9 mismatch=0 coincide=0 l1=296 l2=76 failures=0
+  RESULT ex5_3_2__V1__s1: status=STOPPED boxes=8/8 mismatch=0 coincide=0 l1=256 l2=68 failures=0
+  RESULT ex5_3_2__V1__s2: status=STOPPED boxes=8/8 mismatch=0 coincide=0 l1=264 l2=68 failures=0
+  RESULT ex5_3_2__V1__s3: status=STOPPED boxes=8/8 mismatch=0 coincide=0 l1=272 l2=64 failures=0
+  RESULT ex5_3_2__V2__s1: status=SUCCESS boxes=8/8 mismatch=0 coincide=0 l1=272 l2=64 failures=0
+  RESULT ex5_3_2__V2__s2: status=STOPPED boxes=8/8 mismatch=0 coincide=0 l1=264 l2=68 failures=0
+  RESULT ex5_3_2__V2__s3: status=SUCCESS boxes=7/7 mismatch=0 coincide=0 l1=224 l2=60 failures=0
+  RESULT ex7_2_3__V1__s1: status=STOPPED boxes=28/28 mismatch=0 coincide=0 l1=920 l2=228 failures=0
+  RESULT ex7_2_3__V1__s2: status=STOPPED boxes=27/27 mismatch=0 coincide=0 l1=888 l2=220 failures=0
+  RESULT ex7_2_3__V1__s3: status=STOPPED boxes=25/25 mismatch=0 coincide=0 l1=816 l2=208 failures=0
+  RESULT ex7_2_3__V2__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=680 l2=168 failures=0
+  RESULT ex7_2_3__V2__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=664 l2=172 failures=0
+  RESULT ex7_2_3__V2__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=624 l2=152 failures=0
+  RESULT ex7_2_4__V1__s2: status=STOPPED boxes=4/4 mismatch=0 coincide=0 l1=136 l2=36 failures=0
+  RESULT ex7_2_4__V1__s3: status=STOPPED boxes=1/1 mismatch=0 coincide=0 l1=32 l2=8 failures=0
+  RESULT ex7_2_4__V2__s2: status=STOPPED boxes=1/1 mismatch=0 coincide=0 l1=32 l2=8 failures=0
+  RESULT ex7_2_4__V2__s3: status=STOPPED boxes=4/4 mismatch=0 coincide=0 l1=136 l2=36 failures=0
+  RESULT ex7_2_8__V1__s1: status=STOPPED boxes=5/5 mismatch=0 coincide=0 l1=168 l2=44 failures=0
+  RESULT ex7_2_8__V1__s3: status=STOPPED boxes=2/2 mismatch=0 coincide=0 l1=64 l2=16 failures=0
+  RESULT ex7_2_8__V2__s1: status=STOPPED boxes=5/5 mismatch=0 coincide=0 l1=168 l2=40 failures=0
+  RESULT ex7_2_8__V2__s3: status=STOPPED boxes=3/3 mismatch=0 coincide=0 l1=96 l2=28 failures=0
+  RESULT ex7_2_9__V1__s1: status=STOPPED boxes=4/4 mismatch=0 coincide=0 l1=128 l2=36 failures=0
+  RESULT ex7_2_9__V1__s2: status=STOPPED boxes=5/5 mismatch=0 coincide=0 l1=168 l2=40 failures=0
+  RESULT ex7_2_9__V2__s1: status=STOPPED boxes=1/1 mismatch=0 coincide=0 l1=32 l2=12 failures=0
+  RESULT ex7_2_9__V2__s2: status=STOPPED boxes=7/7 mismatch=0 coincide=0 l1=232 l2=56 failures=0
+  RESULT ex8_1_7__V1__s1: status=STOPPED boxes=6/6 mismatch=0 coincide=0 l1=200 l2=48 failures=0
+  RESULT ex8_1_7__V1__s3: status=STOPPED boxes=2/2 mismatch=0 coincide=0 l1=64 l2=20 failures=0
+  RESULT ex8_1_7__V2__s1: status=STOPPED boxes=5/5 mismatch=0 coincide=0 l1=168 l2=44 failures=0
+  RESULT ex8_1_7__V2__s3: status=STOPPED boxes=5/5 mismatch=0 coincide=0 l1=160 l2=40 failures=0
+  RESULT ex8_4_1__V1__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=680 l2=168 failures=0
+  RESULT ex8_4_1__V1__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=656 l2=164 failures=0
+  RESULT ex8_4_1__V1__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=632 l2=160 failures=0
+  RESULT ex8_4_1__V2__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=672 l2=172 failures=0
+  RESULT ex8_4_1__V2__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=672 l2=160 failures=0
+  RESULT ex8_4_1__V2__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=624 l2=160 failures=0
+  RESULT ex8_5_1bis__V1__s2: status=STOPPED boxes=1/1 mismatch=0 coincide=0 l1=40 l2=12 failures=0
+  RESULT harker__V1__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=688 l2=172 failures=0
+  RESULT harker__V1__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=664 l2=164 failures=0
+  RESULT harker__V1__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=616 l2=156 failures=0
+  RESULT harker__V2__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=672 l2=168 failures=0
+  RESULT harker__V2__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=656 l2=168 failures=0
+  RESULT harker__V2__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=640 l2=156 failures=0
+  RESULT haverly__V1__s1: status=STOPPED boxes=6/6 mismatch=0 coincide=0 l1=200 l2=52 failures=0
+  RESULT haverly__V1__s2: status=SUCCESS boxes=8/8 mismatch=0 coincide=0 l1=256 l2=64 failures=0
+  RESULT haverly__V1__s3: status=STOPPED boxes=3/3 mismatch=0 coincide=0 l1=104 l2=24 failures=0
+  RESULT haverly__V2__s1: status=STOPPED boxes=3/3 mismatch=0 coincide=0 l1=96 l2=28 failures=0
+  RESULT haverly__V2__s2: status=SUCCESS boxes=3/3 mismatch=0 coincide=0 l1=96 l2=24 failures=0
+  RESULT haverly__V2__s3: status=STOPPED boxes=4/4 mismatch=0 coincide=0 l1=136 l2=32 failures=0
+  RESULT himmel16__V1__s1: status=STOPPED boxes=30/30 mismatch=0 coincide=0 l1=984 l2=244 failures=0
+  RESULT himmel16__V1__s2: status=STOPPED boxes=30/30 mismatch=0 coincide=0 l1=984 l2=248 failures=0
+  RESULT himmel16__V2__s1: status=STOPPED boxes=30/30 mismatch=0 coincide=0 l1=984 l2=244 failures=0
+  RESULT himmel16__V2__s2: status=STOPPED boxes=30/30 mismatch=0 coincide=0 l1=984 l2=248 failures=0
+  RESULT launch__V1__s1: status=STOPPED boxes=7/7 mismatch=0 coincide=1 l1=200 l2=48 failures=0
+  RESULT launch__V1__s2: status=STOPPED boxes=7/7 mismatch=0 coincide=1 l1=200 l2=52 failures=0
+  RESULT launch__V1__s3: status=SUCCESS boxes=6/6 mismatch=0 coincide=0 l1=192 l2=48 failures=0
+  RESULT launch__V2__s1: status=STOPPED boxes=7/7 mismatch=0 coincide=1 l1=200 l2=52 failures=0
+  RESULT launch__V2__s2: status=STOPPED boxes=7/7 mismatch=0 coincide=0 l1=224 l2=56 failures=0
+  RESULT launch__V2__s3: status=SUCCESS boxes=6/6 mismatch=0 coincide=1 l1=168 l2=40 failures=0
+  RESULT meanvar__V1__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=688 l2=176 failures=0
+  RESULT meanvar__V1__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=656 l2=160 failures=0
+  RESULT meanvar__V1__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=624 l2=156 failures=0
+  RESULT meanvar__V2__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=688 l2=168 failures=0
+  RESULT meanvar__V2__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=664 l2=168 failures=0
+  RESULT meanvar__V2__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=616 l2=156 failures=0
+  RESULT prolog__V1__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=696 l2=172 failures=0
+  RESULT prolog__V1__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=648 l2=164 failures=0
+  RESULT prolog__V1__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=624 l2=156 failures=0
+  RESULT prolog__V2__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=688 l2=176 failures=0
+  RESULT prolog__V2__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=648 l2=164 failures=0
+  RESULT prolog__V2__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=632 l2=152 failures=0
+  RESULT qp2__V1__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=688 l2=172 failures=0
+  RESULT qp2__V1__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=640 l2=160 failures=0
+  RESULT qp2__V1__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=640 l2=160 failures=0
+  RESULT qp2__V2__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=672 l2=168 failures=0
+  RESULT qp2__V2__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=656 l2=168 failures=0
+  RESULT qp2__V2__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=640 l2=156 failures=0
+  RESULT ramsey__V1__s1: status=SUCCESS boxes=4/4 mismatch=0 coincide=0 l1=128 l2=36 failures=0
+  RESULT ramsey__V1__s3: status=STOPPED boxes=3/3 mismatch=0 coincide=0 l1=104 l2=24 failures=0
+  RESULT ramsey__V2__s1: status=SUCCESS boxes=3/3 mismatch=0 coincide=0 l1=104 l2=28 failures=0
+  RESULT sambal__V1__s1: status=STOPPED boxes=14/14 mismatch=0 coincide=0 l1=456 l2=112 failures=0
+  RESULT sambal__V1__s2: status=STOPPED boxes=13/13 mismatch=0 coincide=0 l1=432 l2=108 failures=0
+  RESULT sambal__V1__s3: status=STOPPED boxes=13/13 mismatch=0 coincide=0 l1=424 l2=108 failures=0
+  RESULT sambal__V2__s1: status=STOPPED boxes=14/14 mismatch=0 coincide=0 l1=456 l2=112 failures=0
+  RESULT sambal__V2__s2: status=STOPPED boxes=13/13 mismatch=0 coincide=0 l1=424 l2=112 failures=0
+  RESULT sambal__V2__s3: status=STOPPED boxes=13/13 mismatch=0 coincide=0 l1=432 l2=104 failures=0
+  RESULT ship-1__V1__s1: status=STOPPED boxes=13/13 mismatch=0 coincide=0 l1=424 l2=104 failures=0
+  RESULT ship-1__V1__s2: status=STOPPED boxes=6/6 mismatch=0 coincide=0 l1=200 l2=52 failures=0
+  RESULT ship-1__V1__s3: status=STOPPED boxes=18/18 mismatch=0 coincide=0 l1=592 l2=148 failures=0
+  RESULT ship-1__V2__s1: status=STOPPED boxes=12/12 mismatch=0 coincide=0 l1=408 l2=104 failures=0
+  RESULT ship-1__V2__s2: status=STOPPED boxes=17/17 mismatch=0 coincide=0 l1=552 l2=136 failures=0
+  RESULT ship-1__V2__s3: status=STOPPED boxes=13/13 mismatch=0 coincide=0 l1=424 l2=108 failures=0
+  RESULT water-abs__V1__s1: status=STOPPED boxes=21/21 mismatch=0 coincide=0 l1=696 l2=172 failures=0
+  RESULT water-abs__V1__s2: status=STOPPED boxes=20/20 mismatch=0 coincide=0 l1=648 l2=168 failures=0
+  RESULT water-abs__V1__s3: status=STOPPED boxes=19/19 mismatch=0 coincide=0 l1=624 l2=152 failures=0
+  RESULT water-abs__V2__s1: status=STOPPED boxes=17/17 mismatch=0 coincide=0 l1=560 l2=136 failures=0
+  RESULT water-abs__V2__s2: status=STOPPED boxes=15/15 mismatch=0 coincide=0 l1=504 l2=120 failures=0
+  RESULT water-abs__V2__s3: status=STOPPED boxes=26/26 mismatch=0 coincide=0 l1=840 l2=220 failures=0
+
+## I1: logs of the replay vs logs of the F4 run (byte prefix up to the stop row)
+  abel__V1__s1: e1 rows 34187 (stop_row+1 = 34187); OK
+  abel__V1__s2: e1 rows 33174 (stop_row+1 = 33174); OK
+  abel__V1__s3: e1 rows 35476 (stop_row+1 = 35476); OK
+  abel__V2__s1: e1 rows 27449 (stop_row+1 = 27449); OK
+  abel__V2__s2: e1 rows 28177 (stop_row+1 = 28177); OK
+  abel__V2__s3: e1 rows 26080 (stop_row+1 = 26080); OK
+  dualc1__V1__s1: e1 rows 444 (stop_row+1 = 444); OK
+  dualc1__V1__s2: e1 rows 434 (stop_row+1 = 434); OK
+  dualc1__V1__s3: e1 rows 521 (stop_row+1 = 521); OK
+  dualc1__V2__s1: e1 rows 326 (stop_row+1 = 326); OK
+  dualc1__V2__s2: e1 rows 305 (stop_row+1 = 305); OK
+  dualc1__V2__s3: e1 rows 273 (stop_row+1 = 273); OK
+  ex2_1_10__V1__s1: e1 rows 22 (stop_row+1 = 22); OK
+  ex2_1_10__V1__s2: e1 rows 25 (stop_row+1 = 25); OK
+  ex2_1_10__V1__s3: e1 rows 27 (stop_row+1 = 27); OK
+  ex2_1_10__V2__s1: e1 rows 26 (stop_row+1 = 26); OK
+  ex2_1_10__V2__s2: e1 rows 20 (stop_row+1 = 20); OK
+  ex2_1_10__V2__s3: e1 rows 23 (stop_row+1 = 23); OK
+  ex2_1_3__V1__s1: e1 rows 46 (stop_row+1 = 46); OK
+  ex2_1_3__V1__s2: e1 rows 63 (stop_row+1 = 63); OK
+  ex2_1_3__V1__s3: e1 rows 31 (stop_row+1 = 31); OK
+  ex2_1_3__V2__s1: e1 rows 44 (stop_row+1 = 44); OK
+  ex2_1_3__V2__s2: e1 rows 63 (stop_row+1 = 63); OK
+  ex2_1_3__V2__s3: e1 rows 29 (stop_row+1 = 29); OK
+  ex2_1_6__V1__s1: e1 rows 313 (stop_row+1 = 313); OK
+  ex2_1_6__V1__s2: e1 rows 309 (stop_row+1 = 309); OK
+  ex2_1_6__V1__s3: e1 rows 315 (stop_row+1 = 315); OK
+  ex2_1_6__V2__s1: e1 rows 323 (stop_row+1 = 323); OK
+  ex2_1_6__V2__s2: e1 rows 313 (stop_row+1 = 313); OK
+  ex2_1_6__V2__s3: e1 rows 292 (stop_row+1 = 292); OK
+  ex2_1_7__V1__s1: e1 rows 1224 (stop_row+1 = 1224); OK
+  ex2_1_7__V1__s2: e1 rows 1148 (stop_row+1 = 1148); OK
+  ex2_1_7__V1__s3: e1 rows 1224 (stop_row+1 = 1224); OK
+  ex2_1_7__V2__s1: e1 rows 985 (stop_row+1 = 985); OK
+  ex2_1_7__V2__s2: e1 rows 854 (stop_row+1 = 854); OK
+  ex2_1_7__V2__s3: e1 rows 790 (stop_row+1 = 790); OK
+  ex2_1_8__V1__s1: e1 rows 903 (stop_row+1 = 903); OK
+  ex2_1_8__V1__s2: e1 rows 751 (stop_row+1 = 751); OK
+  ex2_1_8__V1__s3: e1 rows 782 (stop_row+1 = 782); OK
+  ex2_1_8__V2__s1: e1 rows 242 (stop_row+1 = 242); OK
+  ex2_1_8__V2__s2: e1 rows 223 (stop_row+1 = 223); OK
+  ex2_1_8__V2__s3: e1 rows 252 (stop_row+1 = 252); OK
+  ex2_1_9__V1__s1: e1 rows 2365 (stop_row+1 = 2365); OK
+  ex2_1_9__V1__s2: e1 rows 2438 (stop_row+1 = 2438); OK
+  ex2_1_9__V1__s3: e1 rows 2520 (stop_row+1 = 2520); OK
+  ex2_1_9__V2__s1: e1 rows 1672 (stop_row+1 = 1672); OK
+  ex2_1_9__V2__s2: e1 rows 1663 (stop_row+1 = 1663); OK
+  ex2_1_9__V2__s3: e1 rows 1669 (stop_row+1 = 1669); OK
+  ex5_2_4__V1__s1: e1 rows 25 (stop_row+1 = 25); OK
+  ex5_2_4__V1__s3: e1 rows 30 (stop_row+1 = 30); OK
+  ex5_2_4__V2__s1: e1 rows 30 (stop_row+1 = 30); OK
+  ex5_2_4__V2__s3: e1 rows 23 (stop_row+1 = 23); OK
+  ex5_3_2__V1__s1: e1 rows 22 (stop_row+1 = 22); OK
+  ex5_3_2__V1__s2: e1 rows 33 (stop_row+1 = 33); OK
+  ex5_3_2__V1__s3: e1 rows 30 (stop_row+1 = 30); OK
+  ex5_3_2__V2__s1: e1 rows 13 (stop_row+1 = 13); OK
+  ex5_3_2__V2__s2: e1 rows 16 (stop_row+1 = 16); OK
+  ex5_3_2__V2__s3: e1 rows 12 (stop_row+1 = 12); OK
+  ex7_2_3__V1__s1: e1 rows 90198 (stop_row+1 = 90198); OK
+  ex7_2_3__V1__s2: e1 rows 108515 (stop_row+1 = 108515); OK
+  ex7_2_3__V1__s3: e1 rows 95271 (stop_row+1 = 95271); OK
+  ex7_2_3__V2__s1: e1 rows 15732 (stop_row+1 = 15732); OK
+  ex7_2_3__V2__s2: e1 rows 14998 (stop_row+1 = 14998); OK
+  ex7_2_3__V2__s3: e1 rows 10774 (stop_row+1 = 10774); OK
+  ex7_2_4__V1__s2: e1 rows 168 (stop_row+1 = 168); OK
+  ex7_2_4__V1__s3: e1 rows 96 (stop_row+1 = 96); OK
+  ex7_2_4__V2__s2: e1 rows 29 (stop_row+1 = 29); OK
+  ex7_2_4__V2__s3: e1 rows 289 (stop_row+1 = 289); OK
+  ex7_2_8__V1__s1: e1 rows 442 (stop_row+1 = 442); OK
+  ex7_2_8__V1__s3: e1 rows 408 (stop_row+1 = 408); OK
+  ex7_2_8__V2__s1: e1 rows 51 (stop_row+1 = 51); OK
+  ex7_2_8__V2__s3: e1 rows 742 (stop_row+1 = 742); OK
+  ex7_2_9__V1__s1: e1 rows 2493 (stop_row+1 = 2493); OK
+  ex7_2_9__V1__s2: e1 rows 1264 (stop_row+1 = 1264); OK
+  ex7_2_9__V2__s1: e1 rows 1459 (stop_row+1 = 1459); OK
+  ex7_2_9__V2__s2: e1 rows 1268 (stop_row+1 = 1268); OK
+  ex8_1_7__V1__s1: e1 rows 23 (stop_row+1 = 23); OK
+  ex8_1_7__V1__s3: e1 rows 11 (stop_row+1 = 11); OK
+  ex8_1_7__V2__s1: e1 rows 22 (stop_row+1 = 22); OK
+  ex8_1_7__V2__s3: e1 rows 16 (stop_row+1 = 16); OK
+  ex8_4_1__V1__s1: e1 rows 36261 (stop_row+1 = 36261); OK
+  ex8_4_1__V1__s2: e1 rows 34475 (stop_row+1 = 34475); OK
+  ex8_4_1__V1__s3: e1 rows 35922 (stop_row+1 = 35922); OK
+  ex8_4_1__V2__s1: e1 rows 32968 (stop_row+1 = 32968); OK
+  ex8_4_1__V2__s2: e1 rows 32393 (stop_row+1 = 32393); OK
+  ex8_4_1__V2__s3: e1 rows 31418 (stop_row+1 = 31418); OK
+  ex8_5_1bis__V1__s2: e1 rows 704 (stop_row+1 = 704); OK
+  harker__V1__s1: e1 rows 52173 (stop_row+1 = 52173); OK
+  harker__V1__s2: e1 rows 53287 (stop_row+1 = 53287); OK
+  harker__V1__s3: e1 rows 51504 (stop_row+1 = 51504); OK
+  harker__V2__s1: e1 rows 44122 (stop_row+1 = 44122); OK
+  harker__V2__s2: e1 rows 53079 (stop_row+1 = 53079); OK
+  harker__V2__s3: e1 rows 57246 (stop_row+1 = 57246); OK
+  haverly__V1__s1: e1 rows 36 (stop_row+1 = 36); OK
+  haverly__V1__s2: e1 rows 40 (stop_row+1 = 40); OK
+  haverly__V1__s3: e1 rows 32 (stop_row+1 = 32); OK
+  haverly__V2__s1: e1 rows 33 (stop_row+1 = 33); OK
+  haverly__V2__s2: e1 rows 33 (stop_row+1 = 33); OK
+  haverly__V2__s3: e1 rows 34 (stop_row+1 = 34); OK
+  himmel16__V1__s1: e1 rows 1363 (stop_row+1 = 1363); OK
+  himmel16__V1__s2: e1 rows 2155 (stop_row+1 = 2155); OK
+  himmel16__V2__s1: e1 rows 906 (stop_row+1 = 906); OK
+  himmel16__V2__s2: e1 rows 1410 (stop_row+1 = 1410); OK
+  launch__V1__s1: e1 rows 82 (stop_row+1 = 82); OK
+  launch__V1__s2: e1 rows 112 (stop_row+1 = 112); OK
+  launch__V1__s3: e1 rows 94 (stop_row+1 = 94); OK
+  launch__V2__s1: e1 rows 122 (stop_row+1 = 122); OK
+  launch__V2__s2: e1 rows 134 (stop_row+1 = 134); OK
+  launch__V2__s3: e1 rows 86 (stop_row+1 = 86); OK
+  meanvar__V1__s1: e1 rows 417 (stop_row+1 = 417); OK
+  meanvar__V1__s2: e1 rows 395 (stop_row+1 = 395); OK
+  meanvar__V1__s3: e1 rows 440 (stop_row+1 = 440); OK
+  meanvar__V2__s1: e1 rows 417 (stop_row+1 = 417); OK
+  meanvar__V2__s2: e1 rows 443 (stop_row+1 = 443); OK
+  meanvar__V2__s3: e1 rows 478 (stop_row+1 = 478); OK
+  prolog__V1__s1: e1 rows 21418 (stop_row+1 = 21418); OK
+  prolog__V1__s2: e1 rows 20181 (stop_row+1 = 20181); OK
+  prolog__V1__s3: e1 rows 20809 (stop_row+1 = 20809); OK
+  prolog__V2__s1: e1 rows 22957 (stop_row+1 = 22957); OK
+  prolog__V2__s2: e1 rows 23226 (stop_row+1 = 23226); OK
+  prolog__V2__s3: e1 rows 19728 (stop_row+1 = 19728); OK
+  qp2__V1__s1: e1 rows 4727 (stop_row+1 = 4727); OK
+  qp2__V1__s2: e1 rows 4466 (stop_row+1 = 4466); OK
+  qp2__V1__s3: e1 rows 4391 (stop_row+1 = 4391); OK
+  qp2__V2__s1: e1 rows 4634 (stop_row+1 = 4634); OK
+  qp2__V2__s2: e1 rows 4833 (stop_row+1 = 4833); OK
+  qp2__V2__s3: e1 rows 4644 (stop_row+1 = 4644); OK
+  ramsey__V1__s1: e1 rows 56 (stop_row+1 = 56); OK
+  ramsey__V1__s3: e1 rows 25 (stop_row+1 = 25); OK
+  ramsey__V2__s1: e1 rows 51 (stop_row+1 = 51); OK
+  sambal__V1__s1: e1 rows 1157 (stop_row+1 = 1157); OK
+  sambal__V1__s2: e1 rows 1157 (stop_row+1 = 1157); OK
+  sambal__V1__s3: e1 rows 4846 (stop_row+1 = 4846); OK
+  sambal__V2__s1: e1 rows 2029 (stop_row+1 = 2029); OK
+  sambal__V2__s2: e1 rows 2029 (stop_row+1 = 2029); OK
+  sambal__V2__s3: e1 rows 10715 (stop_row+1 = 10715); OK
+  ship-1__V1__s1: e1 rows 135 (stop_row+1 = 135); OK
+  ship-1__V1__s2: e1 rows 27 (stop_row+1 = 27); OK
+  ship-1__V1__s3: e1 rows 212 (stop_row+1 = 212); OK
+  ship-1__V2__s1: e1 rows 271 (stop_row+1 = 271); OK
+  ship-1__V2__s2: e1 rows 184 (stop_row+1 = 184); OK
+  ship-1__V2__s3: e1 rows 188 (stop_row+1 = 188); OK
+  water-abs__V1__s1: e1 rows 8972 (stop_row+1 = 8972); OK
+  water-abs__V1__s2: e1 rows 3582 (stop_row+1 = 3582); OK
+  water-abs__V1__s3: e1 rows 10064 (stop_row+1 = 10064); OK
+  water-abs__V2__s1: e1 rows 3441 (stop_row+1 = 3441); OK
+  water-abs__V2__s2: e1 rows 9771 (stop_row+1 = 9771); OK
+  water-abs__V2__s3: e1 rows 8811 (stop_row+1 = 8811); OK
+  forced rows abel__V1__s1 .var.csv: 21/21 plan decisions present
+  forced rows abel__V1__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows abel__V1__s2 .var.csv: 20/20 plan decisions present
+  forced rows abel__V1__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows abel__V1__s3 .var.csv: 19/19 plan decisions present
+  forced rows abel__V1__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows abel__V2__s1 .var.csv: 21/21 plan decisions present
+  forced rows abel__V2__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows abel__V2__s2 .var.csv: 20/20 plan decisions present
+  forced rows abel__V2__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows abel__V2__s3 .var.csv: 19/19 plan decisions present
+  forced rows abel__V2__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows dualc1__V1__s1 .var.csv: 21/21 plan decisions present
+  forced rows dualc1__V1__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows dualc1__V1__s2 .var.csv: 20/20 plan decisions present
+  forced rows dualc1__V1__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows dualc1__V1__s3 .var.csv: 19/19 plan decisions present
+  forced rows dualc1__V1__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows dualc1__V2__s1 .var.csv: 21/21 plan decisions present
+  forced rows dualc1__V2__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows dualc1__V2__s2 .var.csv: 20/20 plan decisions present
+  forced rows dualc1__V2__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows dualc1__V2__s3 .var.csv: 19/19 plan decisions present
+  forced rows dualc1__V2__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows ex2_1_10__V1__s1 .var.csv: 7/7 plan decisions present
+  forced rows ex2_1_10__V1__s1 .v2nvar.csv: 7/7 plan decisions present
+  forced rows ex2_1_10__V1__s2 .var.csv: 16/16 plan decisions present
+  forced rows ex2_1_10__V1__s2 .v2nvar.csv: 16/16 plan decisions present
+  forced rows ex2_1_10__V1__s3 .var.csv: 18/18 plan decisions present
+  forced rows ex2_1_10__V1__s3 .v2nvar.csv: 18/18 plan decisions present
+  forced rows ex2_1_10__V2__s1 .var.csv: 21/21 plan decisions present
+  forced rows ex2_1_10__V2__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows ex2_1_10__V2__s2 .var.csv: 17/17 plan decisions present
+  forced rows ex2_1_10__V2__s2 .v2nvar.csv: 17/17 plan decisions present
+  forced rows ex2_1_10__V2__s3 .var.csv: 19/19 plan decisions present
+  forced rows ex2_1_10__V2__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows ex2_1_3__V1__s1 .var.csv: 7/7 plan decisions present
+  forced rows ex2_1_3__V1__s1 .v2nvar.csv: 7/7 plan decisions present
+  forced rows ex2_1_3__V1__s2 .var.csv: 11/11 plan decisions present
+  forced rows ex2_1_3__V1__s2 .v2nvar.csv: 11/11 plan decisions present
+  forced rows ex2_1_3__V1__s3 .var.csv: 3/3 plan decisions present
+  forced rows ex2_1_3__V1__s3 .v2nvar.csv: 3/3 plan decisions present
+  forced rows ex2_1_3__V2__s1 .var.csv: 4/4 plan decisions present
+  forced rows ex2_1_3__V2__s1 .v2nvar.csv: 4/4 plan decisions present
+  forced rows ex2_1_3__V2__s2 .var.csv: 6/6 plan decisions present
+  forced rows ex2_1_3__V2__s2 .v2nvar.csv: 6/6 plan decisions present
+  forced rows ex2_1_3__V2__s3 .var.csv: 4/4 plan decisions present
+  forced rows ex2_1_3__V2__s3 .v2nvar.csv: 4/4 plan decisions present
+  forced rows ex2_1_6__V1__s1 .var.csv: 21/21 plan decisions present
+  forced rows ex2_1_6__V1__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows ex2_1_6__V1__s2 .var.csv: 20/20 plan decisions present
+  forced rows ex2_1_6__V1__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows ex2_1_6__V1__s3 .var.csv: 19/19 plan decisions present
+  forced rows ex2_1_6__V1__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows ex2_1_6__V2__s1 .var.csv: 21/21 plan decisions present
+  forced rows ex2_1_6__V2__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows ex2_1_6__V2__s2 .var.csv: 20/20 plan decisions present
+  forced rows ex2_1_6__V2__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows ex2_1_6__V2__s3 .var.csv: 19/19 plan decisions present
+  forced rows ex2_1_6__V2__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows ex2_1_7__V1__s1 .var.csv: 21/21 plan decisions present
+  forced rows ex2_1_7__V1__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows ex2_1_7__V1__s2 .var.csv: 20/20 plan decisions present
+  forced rows ex2_1_7__V1__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows ex2_1_7__V1__s3 .var.csv: 19/19 plan decisions present
+  forced rows ex2_1_7__V1__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows ex2_1_7__V2__s1 .var.csv: 21/21 plan decisions present
+  forced rows ex2_1_7__V2__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows ex2_1_7__V2__s2 .var.csv: 20/20 plan decisions present
+  forced rows ex2_1_7__V2__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows ex2_1_7__V2__s3 .var.csv: 19/19 plan decisions present
+  forced rows ex2_1_7__V2__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows ex2_1_8__V1__s1 .var.csv: 21/21 plan decisions present
+  forced rows ex2_1_8__V1__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows ex2_1_8__V1__s2 .var.csv: 20/20 plan decisions present
+  forced rows ex2_1_8__V1__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows ex2_1_8__V1__s3 .var.csv: 19/19 plan decisions present
+  forced rows ex2_1_8__V1__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows ex2_1_8__V2__s1 .var.csv: 21/21 plan decisions present
+  forced rows ex2_1_8__V2__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows ex2_1_8__V2__s2 .var.csv: 20/20 plan decisions present
+  forced rows ex2_1_8__V2__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows ex2_1_8__V2__s3 .var.csv: 19/19 plan decisions present
+  forced rows ex2_1_8__V2__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows ex2_1_9__V1__s1 .var.csv: 21/21 plan decisions present
+  forced rows ex2_1_9__V1__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows ex2_1_9__V1__s2 .var.csv: 20/20 plan decisions present
+  forced rows ex2_1_9__V1__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows ex2_1_9__V1__s3 .var.csv: 19/19 plan decisions present
+  forced rows ex2_1_9__V1__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows ex2_1_9__V2__s1 .var.csv: 21/21 plan decisions present
+  forced rows ex2_1_9__V2__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows ex2_1_9__V2__s2 .var.csv: 20/20 plan decisions present
+  forced rows ex2_1_9__V2__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows ex2_1_9__V2__s3 .var.csv: 19/19 plan decisions present
+  forced rows ex2_1_9__V2__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows ex5_2_4__V1__s1 .var.csv: 11/11 plan decisions present
+  forced rows ex5_2_4__V1__s1 .v2nvar.csv: 11/11 plan decisions present
+  forced rows ex5_2_4__V1__s3 .var.csv: 12/12 plan decisions present
+  forced rows ex5_2_4__V1__s3 .v2nvar.csv: 12/12 plan decisions present
+  forced rows ex5_2_4__V2__s1 .var.csv: 11/11 plan decisions present
+  forced rows ex5_2_4__V2__s1 .v2nvar.csv: 11/11 plan decisions present
+  forced rows ex5_2_4__V2__s3 .var.csv: 9/9 plan decisions present
+  forced rows ex5_2_4__V2__s3 .v2nvar.csv: 9/9 plan decisions present
+  forced rows ex5_3_2__V1__s1 .var.csv: 8/8 plan decisions present
+  forced rows ex5_3_2__V1__s1 .v2nvar.csv: 8/8 plan decisions present
+  forced rows ex5_3_2__V1__s2 .var.csv: 8/8 plan decisions present
+  forced rows ex5_3_2__V1__s2 .v2nvar.csv: 8/8 plan decisions present
+  forced rows ex5_3_2__V1__s3 .var.csv: 8/8 plan decisions present
+  forced rows ex5_3_2__V1__s3 .v2nvar.csv: 8/8 plan decisions present
+  forced rows ex5_3_2__V2__s1 .var.csv: 8/8 plan decisions present
+  forced rows ex5_3_2__V2__s1 .v2nvar.csv: 8/8 plan decisions present
+  forced rows ex5_3_2__V2__s2 .var.csv: 8/8 plan decisions present
+  forced rows ex5_3_2__V2__s2 .v2nvar.csv: 8/8 plan decisions present
+  forced rows ex5_3_2__V2__s3 .var.csv: 7/7 plan decisions present
+  forced rows ex5_3_2__V2__s3 .v2nvar.csv: 7/7 plan decisions present
+  forced rows ex7_2_3__V1__s1 .var.csv: 28/28 plan decisions present
+  forced rows ex7_2_3__V1__s1 .v2nvar.csv: 28/28 plan decisions present
+  forced rows ex7_2_3__V1__s2 .var.csv: 27/27 plan decisions present
+  forced rows ex7_2_3__V1__s2 .v2nvar.csv: 27/27 plan decisions present
+  forced rows ex7_2_3__V1__s3 .var.csv: 25/25 plan decisions present
+  forced rows ex7_2_3__V1__s3 .v2nvar.csv: 25/25 plan decisions present
+  forced rows ex7_2_3__V2__s1 .var.csv: 21/21 plan decisions present
+  forced rows ex7_2_3__V2__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows ex7_2_3__V2__s2 .var.csv: 20/20 plan decisions present
+  forced rows ex7_2_3__V2__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows ex7_2_3__V2__s3 .var.csv: 19/19 plan decisions present
+  forced rows ex7_2_3__V2__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows ex7_2_4__V1__s2 .var.csv: 4/4 plan decisions present
+  forced rows ex7_2_4__V1__s2 .v2nvar.csv: 4/4 plan decisions present
+  forced rows ex7_2_4__V1__s3 .var.csv: 1/1 plan decisions present
+  forced rows ex7_2_4__V1__s3 .v2nvar.csv: 1/1 plan decisions present
+  forced rows ex7_2_4__V2__s2 .var.csv: 1/1 plan decisions present
+  forced rows ex7_2_4__V2__s2 .v2nvar.csv: 1/1 plan decisions present
+  forced rows ex7_2_4__V2__s3 .var.csv: 4/4 plan decisions present
+  forced rows ex7_2_4__V2__s3 .v2nvar.csv: 4/4 plan decisions present
+  forced rows ex7_2_8__V1__s1 .var.csv: 5/5 plan decisions present
+  forced rows ex7_2_8__V1__s1 .v2nvar.csv: 5/5 plan decisions present
+  forced rows ex7_2_8__V1__s3 .var.csv: 2/2 plan decisions present
+  forced rows ex7_2_8__V1__s3 .v2nvar.csv: 2/2 plan decisions present
+  forced rows ex7_2_8__V2__s1 .var.csv: 5/5 plan decisions present
+  forced rows ex7_2_8__V2__s1 .v2nvar.csv: 5/5 plan decisions present
+  forced rows ex7_2_8__V2__s3 .var.csv: 3/3 plan decisions present
+  forced rows ex7_2_8__V2__s3 .v2nvar.csv: 3/3 plan decisions present
+  forced rows ex7_2_9__V1__s1 .var.csv: 4/4 plan decisions present
+  forced rows ex7_2_9__V1__s1 .v2nvar.csv: 4/4 plan decisions present
+  forced rows ex7_2_9__V1__s2 .var.csv: 5/5 plan decisions present
+  forced rows ex7_2_9__V1__s2 .v2nvar.csv: 5/5 plan decisions present
+  forced rows ex7_2_9__V2__s1 .var.csv: 1/1 plan decisions present
+  forced rows ex7_2_9__V2__s1 .v2nvar.csv: 1/1 plan decisions present
+  forced rows ex7_2_9__V2__s2 .var.csv: 7/7 plan decisions present
+  forced rows ex7_2_9__V2__s2 .v2nvar.csv: 7/7 plan decisions present
+  forced rows ex8_1_7__V1__s1 .var.csv: 6/6 plan decisions present
+  forced rows ex8_1_7__V1__s1 .v2nvar.csv: 6/6 plan decisions present
+  forced rows ex8_1_7__V1__s3 .var.csv: 2/2 plan decisions present
+  forced rows ex8_1_7__V1__s3 .v2nvar.csv: 2/2 plan decisions present
+  forced rows ex8_1_7__V2__s1 .var.csv: 5/5 plan decisions present
+  forced rows ex8_1_7__V2__s1 .v2nvar.csv: 5/5 plan decisions present
+  forced rows ex8_1_7__V2__s3 .var.csv: 5/5 plan decisions present
+  forced rows ex8_1_7__V2__s3 .v2nvar.csv: 5/5 plan decisions present
+  forced rows ex8_4_1__V1__s1 .var.csv: 21/21 plan decisions present
+  forced rows ex8_4_1__V1__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows ex8_4_1__V1__s2 .var.csv: 20/20 plan decisions present
+  forced rows ex8_4_1__V1__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows ex8_4_1__V1__s3 .var.csv: 19/19 plan decisions present
+  forced rows ex8_4_1__V1__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows ex8_4_1__V2__s1 .var.csv: 21/21 plan decisions present
+  forced rows ex8_4_1__V2__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows ex8_4_1__V2__s2 .var.csv: 20/20 plan decisions present
+  forced rows ex8_4_1__V2__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows ex8_4_1__V2__s3 .var.csv: 19/19 plan decisions present
+  forced rows ex8_4_1__V2__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows ex8_5_1bis__V1__s2 .var.csv: 1/1 plan decisions present
+  forced rows ex8_5_1bis__V1__s2 .v2nvar.csv: 1/1 plan decisions present
+  forced rows harker__V1__s1 .var.csv: 21/21 plan decisions present
+  forced rows harker__V1__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows harker__V1__s2 .var.csv: 20/20 plan decisions present
+  forced rows harker__V1__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows harker__V1__s3 .var.csv: 19/19 plan decisions present
+  forced rows harker__V1__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows harker__V2__s1 .var.csv: 21/21 plan decisions present
+  forced rows harker__V2__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows harker__V2__s2 .var.csv: 20/20 plan decisions present
+  forced rows harker__V2__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows harker__V2__s3 .var.csv: 19/19 plan decisions present
+  forced rows harker__V2__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows haverly__V1__s1 .var.csv: 6/6 plan decisions present
+  forced rows haverly__V1__s1 .v2nvar.csv: 6/6 plan decisions present
+  forced rows haverly__V1__s2 .var.csv: 8/8 plan decisions present
+  forced rows haverly__V1__s2 .v2nvar.csv: 8/8 plan decisions present
+  forced rows haverly__V1__s3 .var.csv: 3/3 plan decisions present
+  forced rows haverly__V1__s3 .v2nvar.csv: 3/3 plan decisions present
+  forced rows haverly__V2__s1 .var.csv: 3/3 plan decisions present
+  forced rows haverly__V2__s1 .v2nvar.csv: 3/3 plan decisions present
+  forced rows haverly__V2__s2 .var.csv: 3/3 plan decisions present
+  forced rows haverly__V2__s2 .v2nvar.csv: 3/3 plan decisions present
+  forced rows haverly__V2__s3 .var.csv: 4/4 plan decisions present
+  forced rows haverly__V2__s3 .v2nvar.csv: 4/4 plan decisions present
+  forced rows himmel16__V1__s1 .var.csv: 30/30 plan decisions present
+  forced rows himmel16__V1__s1 .v2nvar.csv: 30/30 plan decisions present
+  forced rows himmel16__V1__s2 .var.csv: 30/30 plan decisions present
+  forced rows himmel16__V1__s2 .v2nvar.csv: 30/30 plan decisions present
+  forced rows himmel16__V2__s1 .var.csv: 30/30 plan decisions present
+  forced rows himmel16__V2__s1 .v2nvar.csv: 30/30 plan decisions present
+  forced rows himmel16__V2__s2 .var.csv: 30/30 plan decisions present
+  forced rows himmel16__V2__s2 .v2nvar.csv: 30/30 plan decisions present
+  forced rows launch__V1__s1 .var.csv: 7/7 plan decisions present
+  forced rows launch__V1__s1 .v2nvar.csv: 7/7 plan decisions present
+  forced rows launch__V1__s2 .var.csv: 7/7 plan decisions present
+  forced rows launch__V1__s2 .v2nvar.csv: 7/7 plan decisions present
+  forced rows launch__V1__s3 .var.csv: 6/6 plan decisions present
+  forced rows launch__V1__s3 .v2nvar.csv: 6/6 plan decisions present
+  forced rows launch__V2__s1 .var.csv: 7/7 plan decisions present
+  forced rows launch__V2__s1 .v2nvar.csv: 7/7 plan decisions present
+  forced rows launch__V2__s2 .var.csv: 7/7 plan decisions present
+  forced rows launch__V2__s2 .v2nvar.csv: 7/7 plan decisions present
+  forced rows launch__V2__s3 .var.csv: 6/6 plan decisions present
+  forced rows launch__V2__s3 .v2nvar.csv: 6/6 plan decisions present
+  forced rows meanvar__V1__s1 .var.csv: 21/21 plan decisions present
+  forced rows meanvar__V1__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows meanvar__V1__s2 .var.csv: 20/20 plan decisions present
+  forced rows meanvar__V1__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows meanvar__V1__s3 .var.csv: 19/19 plan decisions present
+  forced rows meanvar__V1__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows meanvar__V2__s1 .var.csv: 21/21 plan decisions present
+  forced rows meanvar__V2__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows meanvar__V2__s2 .var.csv: 20/20 plan decisions present
+  forced rows meanvar__V2__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows meanvar__V2__s3 .var.csv: 19/19 plan decisions present
+  forced rows meanvar__V2__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows prolog__V1__s1 .var.csv: 21/21 plan decisions present
+  forced rows prolog__V1__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows prolog__V1__s2 .var.csv: 20/20 plan decisions present
+  forced rows prolog__V1__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows prolog__V1__s3 .var.csv: 19/19 plan decisions present
+  forced rows prolog__V1__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows prolog__V2__s1 .var.csv: 21/21 plan decisions present
+  forced rows prolog__V2__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows prolog__V2__s2 .var.csv: 20/20 plan decisions present
+  forced rows prolog__V2__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows prolog__V2__s3 .var.csv: 19/19 plan decisions present
+  forced rows prolog__V2__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows qp2__V1__s1 .var.csv: 21/21 plan decisions present
+  forced rows qp2__V1__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows qp2__V1__s2 .var.csv: 20/20 plan decisions present
+  forced rows qp2__V1__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows qp2__V1__s3 .var.csv: 19/19 plan decisions present
+  forced rows qp2__V1__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows qp2__V2__s1 .var.csv: 21/21 plan decisions present
+  forced rows qp2__V2__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows qp2__V2__s2 .var.csv: 20/20 plan decisions present
+  forced rows qp2__V2__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows qp2__V2__s3 .var.csv: 19/19 plan decisions present
+  forced rows qp2__V2__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows ramsey__V1__s1 .var.csv: 4/4 plan decisions present
+  forced rows ramsey__V1__s1 .v2nvar.csv: 4/4 plan decisions present
+  forced rows ramsey__V1__s3 .var.csv: 3/3 plan decisions present
+  forced rows ramsey__V1__s3 .v2nvar.csv: 3/3 plan decisions present
+  forced rows ramsey__V2__s1 .var.csv: 3/3 plan decisions present
+  forced rows ramsey__V2__s1 .v2nvar.csv: 3/3 plan decisions present
+  forced rows sambal__V1__s1 .var.csv: 14/14 plan decisions present
+  forced rows sambal__V1__s1 .v2nvar.csv: 14/14 plan decisions present
+  forced rows sambal__V1__s2 .var.csv: 13/13 plan decisions present
+  forced rows sambal__V1__s2 .v2nvar.csv: 13/13 plan decisions present
+  forced rows sambal__V1__s3 .var.csv: 13/13 plan decisions present
+  forced rows sambal__V1__s3 .v2nvar.csv: 13/13 plan decisions present
+  forced rows sambal__V2__s1 .var.csv: 14/14 plan decisions present
+  forced rows sambal__V2__s1 .v2nvar.csv: 14/14 plan decisions present
+  forced rows sambal__V2__s2 .var.csv: 13/13 plan decisions present
+  forced rows sambal__V2__s2 .v2nvar.csv: 13/13 plan decisions present
+  forced rows sambal__V2__s3 .var.csv: 13/13 plan decisions present
+  forced rows sambal__V2__s3 .v2nvar.csv: 13/13 plan decisions present
+  forced rows ship-1__V1__s1 .var.csv: 13/13 plan decisions present
+  forced rows ship-1__V1__s1 .v2nvar.csv: 13/13 plan decisions present
+  forced rows ship-1__V1__s2 .var.csv: 6/6 plan decisions present
+  forced rows ship-1__V1__s2 .v2nvar.csv: 6/6 plan decisions present
+  forced rows ship-1__V1__s3 .var.csv: 18/18 plan decisions present
+  forced rows ship-1__V1__s3 .v2nvar.csv: 18/18 plan decisions present
+  forced rows ship-1__V2__s1 .var.csv: 12/12 plan decisions present
+  forced rows ship-1__V2__s1 .v2nvar.csv: 12/12 plan decisions present
+  forced rows ship-1__V2__s2 .var.csv: 17/17 plan decisions present
+  forced rows ship-1__V2__s2 .v2nvar.csv: 17/17 plan decisions present
+  forced rows ship-1__V2__s3 .var.csv: 13/13 plan decisions present
+  forced rows ship-1__V2__s3 .v2nvar.csv: 13/13 plan decisions present
+  forced rows water-abs__V1__s1 .var.csv: 21/21 plan decisions present
+  forced rows water-abs__V1__s1 .v2nvar.csv: 21/21 plan decisions present
+  forced rows water-abs__V1__s2 .var.csv: 20/20 plan decisions present
+  forced rows water-abs__V1__s2 .v2nvar.csv: 20/20 plan decisions present
+  forced rows water-abs__V1__s3 .var.csv: 19/19 plan decisions present
+  forced rows water-abs__V1__s3 .v2nvar.csv: 19/19 plan decisions present
+  forced rows water-abs__V2__s1 .var.csv: 17/17 plan decisions present
+  forced rows water-abs__V2__s1 .v2nvar.csv: 17/17 plan decisions present
+  forced rows water-abs__V2__s2 .var.csv: 15/15 plan decisions present
+  forced rows water-abs__V2__s2 .v2nvar.csv: 15/15 plan decisions present
+  forced rows water-abs__V2__s3 .var.csv: 26/26 plan decisions present
+  forced rows water-abs__V2__s3 .v2nvar.csv: 26/26 plan decisions present
+I1: PASS
+
+## I2: new binary, probes off, logging on, seed 1, logged F4 runs that ended without the time limit
+I2: not run in this directory
+
+## I5: validation of every plan row (node, chosen variable, path, decision; v1_win and v2_win offline)
+  boxes reached 2218/2218; online+offline OK 2218; excluded 0 (not reached: 0)
+I5: 0 boxes excluded
+
+## I8: fork / pipe failures, unsplittable choice
+  boxes with failures 0, with an unsplittable choice 0; failed L1 copies 0, failed L2 copies 0
+I8: 0 boxes excluded
+
+## I3: rep 0, choice of the tree itself: children vs the E1 row of the search
+  parent y.lb and frozen ymax of the probe = those of the search (E1 y_lb, L_ymax): 2218/2218 and 2218/2218
+  left child: 2214/2214 identical (status and lb_ctc bit for bit); failure rate 0.0000 (stop if > 0.01)
+  right child (reported only): 1825/2214 identical
+  split of the own choice identical to the search's split: 4428/4428
+  (level 2, sequential L then R, reported only) initial left child = E1: 2214/2214; initial right child = E1: 1907/2214
+I3: PASS
+
+## I4: det1/det2 boxes: repetitions 0 and 1 run again by a new repetition process
+  level 1: 1856/1856 replayed probes identical (rep 0: 928, rep 1: 928)
+  level 2: 500/500 replayed rollouts identical (all fields except CPU)
+I4: PASS
+
+## I6: logs of the search with probes vs without probes
+I6: not run in this directory (no runs without probes; I6 is a test of the pilot)
+
+## I7: SmearSumRelative computed in a copy vs the logged choice (stratum N, trees of V2)
+  V2 trees: 40/40 identical
+  V1 trees (no logged reference): SSR computed and splittable in 40/40; e1 = e2 (no probe, Delta = 0 by definition) in 4/80 N boxes
+I7: PASS
+
+## Technical checks of the probes
+  boxes probed: 2214 (X 1429, Y 709, N 76); with UB 2113, without UB 101
+  level 1 status counts: ALIVE 44331, CTC_EMPTY 26381, PRUNED_YMAX 136
+  alive children with lb >= lb of P: 44331/44331
+  without UB: PRUNED_YMAX 0 (must be 0) of 3232 children
+  repetitions: (box, choice, side) with an lb that varies across reps: 1991/6146
+  rep 1 identical to rep 0 in 4254/6146 (box, choice, side)
+  level 2: rollouts 17712; minimum LB non-decreasing over the checkpoints: 17712/17712
+  level 2: 16 bisections done or subtree closed: 17712/17712; closed 11142 (k_close [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]); eps/unsplittable terminal cells in 0 rollouts; NoBisectable 0
+  level 2: number of bisections at each checkpoint = k (or the closing step): 17712/17712
+  level 2: first continuation of the left child bisects the same variable as the probed choice: 545/11733 (technical: the bisector of the tree is active)
+
+## Time
+  abel__V1__s1: wall with probes 392.1 s, without nan s, boxes 21
+  abel__V1__s2: wall with probes 375.5 s, without nan s, boxes 20
+  abel__V1__s3: wall with probes 386.0 s, without nan s, boxes 19
+  abel__V2__s1: wall with probes 381.5 s, without nan s, boxes 21
+  abel__V2__s2: wall with probes 341.1 s, without nan s, boxes 20
+  abel__V2__s3: wall with probes 369.6 s, without nan s, boxes 19
+  dualc1__V1__s1: wall with probes 202.8 s, without nan s, boxes 21
+  dualc1__V1__s2: wall with probes 199.7 s, without nan s, boxes 20
+  dualc1__V1__s3: wall with probes 183.8 s, without nan s, boxes 19
+  dualc1__V2__s1: wall with probes 213.3 s, without nan s, boxes 21
+  dualc1__V2__s2: wall with probes 197.8 s, without nan s, boxes 20
+  dualc1__V2__s3: wall with probes 178.7 s, without nan s, boxes 19
+  ex2_1_10__V1__s1: wall with probes 65.7 s, without nan s, boxes 7
+  ex2_1_10__V1__s2: wall with probes 128.4 s, without nan s, boxes 16
+  ex2_1_10__V1__s3: wall with probes 150.3 s, without nan s, boxes 18
+  ex2_1_10__V2__s1: wall with probes 165.6 s, without nan s, boxes 21
+  ex2_1_10__V2__s2: wall with probes 145.5 s, without nan s, boxes 17
+  ex2_1_10__V2__s3: wall with probes 153.5 s, without nan s, boxes 19
+  ex2_1_3__V1__s1: wall with probes 55.5 s, without nan s, boxes 7
+  ex2_1_3__V1__s2: wall with probes 78.0 s, without nan s, boxes 11
+  ex2_1_3__V1__s3: wall with probes 24.8 s, without nan s, boxes 3
+  ex2_1_3__V2__s1: wall with probes 35.5 s, without nan s, boxes 4
+  ex2_1_3__V2__s2: wall with probes 52.9 s, without nan s, boxes 6
+  ex2_1_3__V2__s3: wall with probes 27.9 s, without nan s, boxes 4
+  ex2_1_6__V1__s1: wall with probes 151.7 s, without nan s, boxes 21
+  ex2_1_6__V1__s2: wall with probes 154.2 s, without nan s, boxes 20
+  ex2_1_6__V1__s3: wall with probes 148.5 s, without nan s, boxes 19
+  ex2_1_6__V2__s1: wall with probes 168.0 s, without nan s, boxes 21
+  ex2_1_6__V2__s2: wall with probes 154.3 s, without nan s, boxes 20
+  ex2_1_6__V2__s3: wall with probes 134.7 s, without nan s, boxes 19
+  ex2_1_7__V1__s1: wall with probes 169.9 s, without nan s, boxes 21
+  ex2_1_7__V1__s2: wall with probes 148.4 s, without nan s, boxes 20
+  ex2_1_7__V1__s3: wall with probes 156.4 s, without nan s, boxes 19
+  ex2_1_7__V2__s1: wall with probes 163.8 s, without nan s, boxes 21
+  ex2_1_7__V2__s2: wall with probes 158.8 s, without nan s, boxes 20
+  ex2_1_7__V2__s3: wall with probes 162.9 s, without nan s, boxes 19
+  ex2_1_8__V1__s1: wall with probes 184.3 s, without nan s, boxes 21
+  ex2_1_8__V1__s2: wall with probes 161.3 s, without nan s, boxes 20
+  ex2_1_8__V1__s3: wall with probes 162.7 s, without nan s, boxes 19
+  ex2_1_8__V2__s1: wall with probes 181.1 s, without nan s, boxes 21
+  ex2_1_8__V2__s2: wall with probes 161.2 s, without nan s, boxes 20
+  ex2_1_8__V2__s3: wall with probes 161.5 s, without nan s, boxes 19
+  ex2_1_9__V1__s1: wall with probes 151.1 s, without nan s, boxes 21
+  ex2_1_9__V1__s2: wall with probes 143.7 s, without nan s, boxes 20
+  ex2_1_9__V1__s3: wall with probes 141.3 s, without nan s, boxes 19
+  ex2_1_9__V2__s1: wall with probes 174.4 s, without nan s, boxes 21
+  ex2_1_9__V2__s2: wall with probes 154.9 s, without nan s, boxes 20
+  ex2_1_9__V2__s3: wall with probes 163.3 s, without nan s, boxes 19
+  ex5_2_4__V1__s1: wall with probes 84.9 s, without nan s, boxes 11
+  ex5_2_4__V1__s3: wall with probes 87.6 s, without nan s, boxes 12
+  ex5_2_4__V2__s1: wall with probes 75.4 s, without nan s, boxes 11
+  ex5_2_4__V2__s3: wall with probes 59.7 s, without nan s, boxes 9
+  ex5_3_2__V1__s1: wall with probes 72.9 s, without nan s, boxes 8
+  ex5_3_2__V1__s2: wall with probes 65.6 s, without nan s, boxes 8
+  ex5_3_2__V1__s3: wall with probes 76.0 s, without nan s, boxes 8
+  ex5_3_2__V2__s1: wall with probes 68.6 s, without nan s, boxes 8
+  ex5_3_2__V2__s2: wall with probes 76.2 s, without nan s, boxes 8
+  ex5_3_2__V2__s3: wall with probes 61.5 s, without nan s, boxes 7
+  ex7_2_3__V1__s1: wall with probes 247.6 s, without nan s, boxes 28
+  ex7_2_3__V1__s2: wall with probes 248.9 s, without nan s, boxes 27
+  ex7_2_3__V1__s3: wall with probes 233.8 s, without nan s, boxes 25
+  ex7_2_3__V2__s1: wall with probes 170.1 s, without nan s, boxes 21
+  ex7_2_3__V2__s2: wall with probes 155.7 s, without nan s, boxes 20
+  ex7_2_3__V2__s3: wall with probes 154.0 s, without nan s, boxes 19
+  ex7_2_4__V1__s2: wall with probes 33.9 s, without nan s, boxes 4
+  ex7_2_4__V1__s3: wall with probes 8.3 s, without nan s, boxes 1
+  ex7_2_4__V2__s2: wall with probes 5.6 s, without nan s, boxes 1
+  ex7_2_4__V2__s3: wall with probes 32.8 s, without nan s, boxes 4
+  ex7_2_8__V1__s1: wall with probes 37.5 s, without nan s, boxes 5
+  ex7_2_8__V1__s3: wall with probes 17.1 s, without nan s, boxes 2
+  ex7_2_8__V2__s1: wall with probes 35.3 s, without nan s, boxes 5
+  ex7_2_8__V2__s3: wall with probes 24.7 s, without nan s, boxes 3
+  ex7_2_9__V1__s1: wall with probes 34.4 s, without nan s, boxes 4
+  ex7_2_9__V1__s2: wall with probes 41.4 s, without nan s, boxes 5
+  ex7_2_9__V2__s1: wall with probes 13.6 s, without nan s, boxes 1
+  ex7_2_9__V2__s2: wall with probes 58.6 s, without nan s, boxes 7
+  ex8_1_7__V1__s1: wall with probes 49.6 s, without nan s, boxes 6
+  ex8_1_7__V1__s3: wall with probes 17.9 s, without nan s, boxes 2
+  ex8_1_7__V2__s1: wall with probes 39.1 s, without nan s, boxes 5
+  ex8_1_7__V2__s3: wall with probes 36.7 s, without nan s, boxes 5
+  ex8_4_1__V1__s1: wall with probes 392.0 s, without nan s, boxes 21
+  ex8_4_1__V1__s2: wall with probes 383.8 s, without nan s, boxes 20
+  ex8_4_1__V1__s3: wall with probes 381.2 s, without nan s, boxes 19
+  ex8_4_1__V2__s1: wall with probes 369.0 s, without nan s, boxes 21
+  ex8_4_1__V2__s2: wall with probes 366.9 s, without nan s, boxes 20
+  ex8_4_1__V2__s3: wall with probes 354.9 s, without nan s, boxes 19
+  ex8_5_1bis__V1__s2: wall with probes 11.4 s, without nan s, boxes 1
+  harker__V1__s1: wall with probes 383.9 s, without nan s, boxes 21
+  harker__V1__s2: wall with probes 389.2 s, without nan s, boxes 20
+  harker__V1__s3: wall with probes 393.2 s, without nan s, boxes 19
+  harker__V2__s1: wall with probes 356.2 s, without nan s, boxes 21
+  harker__V2__s2: wall with probes 388.6 s, without nan s, boxes 20
+  harker__V2__s3: wall with probes 409.2 s, without nan s, boxes 19
+  haverly__V1__s1: wall with probes 57.5 s, without nan s, boxes 6
+  haverly__V1__s2: wall with probes 67.1 s, without nan s, boxes 8
+  haverly__V1__s3: wall with probes 22.1 s, without nan s, boxes 3
+  haverly__V2__s1: wall with probes 25.7 s, without nan s, boxes 3
+  haverly__V2__s2: wall with probes 30.7 s, without nan s, boxes 3
+  haverly__V2__s3: wall with probes 43.4 s, without nan s, boxes 4
+  himmel16__V1__s1: wall with probes 296.9 s, without nan s, boxes 30
+  himmel16__V1__s2: wall with probes 290.5 s, without nan s, boxes 30
+  himmel16__V2__s1: wall with probes 291.7 s, without nan s, boxes 30
+  himmel16__V2__s2: wall with probes 294.4 s, without nan s, boxes 30
+  launch__V1__s1: wall with probes 65.3 s, without nan s, boxes 7
+  launch__V1__s2: wall with probes 60.5 s, without nan s, boxes 7
+  launch__V1__s3: wall with probes 62.3 s, without nan s, boxes 6
+  launch__V2__s1: wall with probes 55.9 s, without nan s, boxes 7
+  launch__V2__s2: wall with probes 67.4 s, without nan s, boxes 7
+  launch__V2__s3: wall with probes 48.6 s, without nan s, boxes 6
+  meanvar__V1__s1: wall with probes 165.3 s, without nan s, boxes 21
+  meanvar__V1__s2: wall with probes 163.3 s, without nan s, boxes 20
+  meanvar__V1__s3: wall with probes 153.5 s, without nan s, boxes 19
+  meanvar__V2__s1: wall with probes 167.0 s, without nan s, boxes 21
+  meanvar__V2__s2: wall with probes 140.2 s, without nan s, boxes 20
+  meanvar__V2__s3: wall with probes 162.7 s, without nan s, boxes 19
+  prolog__V1__s1: wall with probes 379.3 s, without nan s, boxes 21
+  prolog__V1__s2: wall with probes 345.5 s, without nan s, boxes 20
+  prolog__V1__s3: wall with probes 353.7 s, without nan s, boxes 19
+  prolog__V2__s1: wall with probes 386.0 s, without nan s, boxes 21
+  prolog__V2__s2: wall with probes 378.4 s, without nan s, boxes 20
+  prolog__V2__s3: wall with probes 337.7 s, without nan s, boxes 19
+  qp2__V1__s1: wall with probes 505.9 s, without nan s, boxes 21
+  qp2__V1__s2: wall with probes 532.0 s, without nan s, boxes 20
+  qp2__V1__s3: wall with probes 567.9 s, without nan s, boxes 19
+  qp2__V2__s1: wall with probes 583.5 s, without nan s, boxes 21
+  qp2__V2__s2: wall with probes 552.7 s, without nan s, boxes 20
+  qp2__V2__s3: wall with probes 548.4 s, without nan s, boxes 19
+  ramsey__V1__s1: wall with probes 41.6 s, without nan s, boxes 4
+  ramsey__V1__s3: wall with probes 37.6 s, without nan s, boxes 3
+  ramsey__V2__s1: wall with probes 41.1 s, without nan s, boxes 3
+  sambal__V1__s1: wall with probes 134.4 s, without nan s, boxes 14
+  sambal__V1__s2: wall with probes 126.6 s, without nan s, boxes 13
+  sambal__V1__s3: wall with probes 132.9 s, without nan s, boxes 13
+  sambal__V2__s1: wall with probes 147.3 s, without nan s, boxes 14
+  sambal__V2__s2: wall with probes 124.2 s, without nan s, boxes 13
+  sambal__V2__s3: wall with probes 187.4 s, without nan s, boxes 13
+  ship-1__V1__s1: wall with probes 117.6 s, without nan s, boxes 13
+  ship-1__V1__s2: wall with probes 61.7 s, without nan s, boxes 6
+  ship-1__V1__s3: wall with probes 190.6 s, without nan s, boxes 18
+  ship-1__V2__s1: wall with probes 108.8 s, without nan s, boxes 12
+  ship-1__V2__s2: wall with probes 140.3 s, without nan s, boxes 17
+  ship-1__V2__s3: wall with probes 112.6 s, without nan s, boxes 13
+  water-abs__V1__s1: wall with probes 448.5 s, without nan s, boxes 21
+  water-abs__V1__s2: wall with probes 298.6 s, without nan s, boxes 20
+  water-abs__V1__s3: wall with probes 456.7 s, without nan s, boxes 19
+  water-abs__V2__s1: wall with probes 255.1 s, without nan s, boxes 17
+  water-abs__V2__s2: wall with probes 388.8 s, without nan s, boxes 15
+  water-abs__V2__s3: wall with probes 474.6 s, without nan s, boxes 26

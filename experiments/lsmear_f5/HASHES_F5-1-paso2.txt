@@ -1,0 +1,21 @@
+# F5-1 paso 2: hashes (sha256), 2026-12-19. Comprobar desde experiments/lsmear_f5/ con: grep -v '^#' HASHES_F5-1-paso2.txt | sha256sum -c
+# Sondas ejecutadas sobre el commit 1f08a9362 de exp/lsmear-f5.
+# f51_checks.py cambió en el paso 2 (cambios aditivos documentados en F5-1_DECISIONES_PASO2.md §4): su hash de
+# HASHES_F5-1-A.txt (008fe65c...) queda sustituido por el de abajo. Lo demás de HASHES_F5-1-A.txt y HASHES_F5-1.txt no cambia.
+# Fuera de git (no comprobables con -c):
+#   5b2a141b770ddbb9143cd1725e5131cad392d1def12077cfda5526c256567e5e  binario f51_run (el del piloto definitivo)
+#   b4f65dd6a726d155710834ef1488ee8befe59b8c4091d0db03bd9a226a650ff9  libibex.a
+#   990bfefd3f284a2893fac1de00f33fb5100295f8bdeda66db27938413e2193d0  export/f51_main_data_1f08a9362.tar (498739200 bytes)
+#   e8011420dc8e1f4b7d5ea469ae425043380c39da2ffec11046cbeea56f4d5b78  export/MANIFEST.txt (con la sección del paso 2)
+87dd7c39fe0ed53fd09b0d4c89a0d799a1039553542747a241dd6350c57bd583  f51_checks.py
+47ae2370257949fcc0a136f86402673cdf8a62cde97b7297d75749cd46a5f7dc  f51_b4_descr.py
+cf77d2c2eb6f24789de38f5b61593b6634ce8a166dea7c879ab4e1afe41e4c7c  f51_report_tables.py
+3e73c16101724dd2e69a6bf694ffc11add008a9cee0d5b0cd438242ccd247fdf  F5-1_DECISIONES_PASO2.md
+0a6ba41e0cb072fdd119a1db67dd297856acefa8b8866975ae042463b9132606  F5-1_INFORME.md
+8bc25a5c2a916260c2097083c5e5518a7b96538a4c762b3a2bfa777ae6b1bca0  results/f51_main/checks.txt
+aa79a5ea15202aa774af9257c5a52f704736d608ad87941ae91daa584705fbb6  results/f51_main/exclusions.csv
+69710299e1a7826c77062af50841ab426d80fc47e8524940479be42cc35a3741  results/f51_main/analysis.json
+99b469ca50c0458e33bd102c3a4348c19eb656e4f48a73539586cf2a941044bb  results/f51_main/analysis.txt
+5236b27fbad453ac97192818a7ce1782036870eb0fa36bbd50b0811f10f5f690  results/f51_main/tables.md
+94d616aa260095c008edf3ff6aa7d390b37d097edf972a0dfb72dc1ff978ea42  results/f51_main/b4_descr.txt
+3aa74ad20a02efd9d94b6e2ee2458cf12d6840c17e5928629e048c48df1f4162  results/f51_main/b4_descr.json

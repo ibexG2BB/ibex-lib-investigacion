@@ -1,0 +1,174 @@
+# F5-1, análisis descriptivo E-B4 (EXPLORATORIO; no cambia métricas ni veredicto)
+excluidas: {}; cajas con e1 = e2 (sin sondear, fuera de este análisis): 4
+
+## Nivel 1 (repeticiones 0-7): ambas hijas eliminadas
+  [X principal (estrato X, conjunto I, UB y G > 0)] cajas 1329, parejas (caja, repetición) 10632
+    conteo: solo_e1 333, solo_e2 1208, ambas 1820, ninguna 7271
+    proporción de parejas: solo_e1 0.0313, solo_e2 0.1136, ambas 0.1712, ninguna 0.6839
+    proporción con igual peso por instancia: solo_e1 0.0290, solo_e2 0.1193, ambas 0.1644, ninguna 0.6873
+    cajas con al menos una pareja: solo_e1 100, solo_e2 293, ambas 341, ninguna 1009
+    árbol V1 (5360 parejas): solo_e1 0.0282, solo_e2 0.1041, ambas 0.1677, ninguna 0.7000
+    árbol V2 (5272 parejas): solo_e1 0.0345, solo_e2 0.1233, ambas 0.1747, ninguna 0.6675
+    instancias con solo_e1 > solo_e2: 1, <: 15, =: 2
+      abel: solo_e1 1, solo_e2 129, ambas 56, ninguna 454
+      dualc1: solo_e1 1, solo_e2 75, ambas 49, ninguna 515
+      ex2_1_10: solo_e1 0, solo_e2 64, ambas 71, ninguna 345
+      ex2_1_6: solo_e1 22, solo_e2 34, ambas 126, ninguna 458
+      ex2_1_7: solo_e1 2, solo_e2 108, ambas 120, ninguna 410
+      ex2_1_8: solo_e1 1, solo_e2 164, ambas 92, ninguna 383
+      ex2_1_9: solo_e1 4, solo_e2 80, ambas 138, ninguna 418
+      ex5_2_4: solo_e1 0, solo_e2 155, ambas 60, ninguna 105
+      ex7_2_3: solo_e1 168, solo_e2 10, ambas 105, ninguna 357
+      ex8_4_1: solo_e1 1, solo_e2 2, ambas 47, ninguna 590
+      harker: solo_e1 4, solo_e2 35, ambas 101, ninguna 500
+      himmel16: solo_e1 17, solo_e2 48, ambas 179, ninguna 388
+      meanvar: solo_e1 15, solo_e2 61, ambas 218, ninguna 346
+      prolog: solo_e1 89, solo_e2 102, ambas 284, ninguna 165
+      qp2: solo_e1 8, solo_e2 86, ambas 154, ninguna 392
+      sambal: solo_e1 0, solo_e2 0, ambas 8, ninguna 632
+      ship-1: solo_e1 0, solo_e2 55, ambas 12, ninguna 549
+      water-abs: solo_e1 0, solo_e2 0, ambas 0, ninguna 264
+  [Y con UB y G > 0] cajas 673, parejas (caja, repetición) 5384
+    conteo: solo_e1 266, solo_e2 31, ambas 646, ninguna 4441
+    proporción de parejas: solo_e1 0.0494, solo_e2 0.0058, ambas 0.1200, ninguna 0.8249
+    proporción con igual peso por instancia: solo_e1 0.0342, solo_e2 0.0040, ambas 0.0817, ninguna 0.8801
+    cajas con al menos una pareja: solo_e1 102, solo_e2 20, ambas 145, ninguna 615
+    árbol V1 (2736 parejas): solo_e1 0.0512, solo_e2 0.0048, ambas 0.1148, ninguna 0.8293
+    árbol V2 (2648 parejas): solo_e1 0.0476, solo_e2 0.0068, ambas 0.1254, ninguna 0.8202
+    instancias con solo_e1 > solo_e2: 13, <: 1, =: 11
+      abel: solo_e1 0, solo_e2 0, ambas 0, ninguna 320
+      dualc1: solo_e1 3, solo_e2 0, ambas 27, ninguna 290
+      ex2_1_10: solo_e1 17, solo_e2 0, ambas 52, ninguna 235
+      ex2_1_3: solo_e1 2, solo_e2 0, ambas 4, ninguna 114
+      ex2_1_6: solo_e1 31, solo_e2 0, ambas 105, ninguna 184
+      ex2_1_7: solo_e1 26, solo_e2 3, ambas 59, ninguna 232
+      ex2_1_8: solo_e1 17, solo_e2 2, ambas 57, ninguna 244
+      ex2_1_9: solo_e1 4, solo_e2 1, ambas 4, ninguna 311
+      ex5_2_4: solo_e1 0, solo_e2 0, ambas 0, ninguna 16
+      ex5_3_2: solo_e1 0, solo_e2 0, ambas 0, ninguna 88
+      ex7_2_3: solo_e1 16, solo_e2 0, ambas 18, ninguna 286
+      ex7_2_4: solo_e1 0, solo_e2 0, ambas 0, ninguna 48
+      ex7_2_8: solo_e1 0, solo_e2 0, ambas 0, ninguna 48
+      ex7_2_9: solo_e1 0, solo_e2 0, ambas 0, ninguna 16
+      ex8_1_7: solo_e1 0, solo_e2 0, ambas 0, ninguna 104
+      ex8_4_1: solo_e1 19, solo_e2 0, ambas 55, ninguna 246
+      ex8_5_1bis: solo_e1 0, solo_e2 0, ambas 0, ninguna 8
+      harker: solo_e1 29, solo_e2 0, ambas 26, ninguna 265
+      haverly: solo_e1 0, solo_e2 0, ambas 0, ninguna 184
+      himmel16: solo_e1 0, solo_e2 0, ambas 41, ninguna 271
+      meanvar: solo_e1 53, solo_e2 0, ambas 18, ninguna 249
+      prolog: solo_e1 29, solo_e2 20, ambas 172, ninguna 99
+      qp2: solo_e1 18, solo_e2 0, ambas 1, ninguna 301
+      ship-1: solo_e1 0, solo_e2 0, ambas 0, ninguna 16
+      water-abs: solo_e1 2, solo_e2 5, ambas 7, ninguna 266
+  [N] cajas 76, parejas (caja, repetición) 608
+    conteo: solo_e1 1, solo_e2 4, ambas 0, ninguna 603
+    proporción de parejas: solo_e1 0.0016, solo_e2 0.0066, ambas 0.0000, ninguna 0.9918
+    proporción con igual peso por instancia: solo_e1 0.0021, solo_e2 0.0083, ambas 0.0000, ninguna 0.9896
+    cajas con al menos una pareja: solo_e1 1, solo_e2 1, ambas 0, ninguna 76
+    árbol V1 (304 parejas): solo_e1 0.0000, solo_e2 0.0000, ambas 0.0000, ninguna 1.0000
+    árbol V2 (304 parejas): solo_e1 0.0033, solo_e2 0.0132, ambas 0.0000, ninguna 0.9836
+    instancias con solo_e1 > solo_e2: 0, <: 1, =: 2
+      ex7_2_3: solo_e1 0, solo_e2 0, ambas 0, ninguna 160
+      launch: solo_e1 0, solo_e2 0, ambas 0, ninguna 288
+      water-abs: solo_e1 1, solo_e2 4, ambas 0, ninguna 155
+  [sin UB] cajas 101, parejas (caja, repetición) 808
+    conteo: solo_e1 0, solo_e2 0, ambas 0, ninguna 808
+    proporción de parejas: solo_e1 0.0000, solo_e2 0.0000, ambas 0.0000, ninguna 1.0000
+    proporción con igual peso por instancia: solo_e1 0.0000, solo_e2 0.0000, ambas 0.0000, ninguna 1.0000
+    cajas con al menos una pareja: solo_e1 0, solo_e2 0, ambas 0, ninguna 101
+    árbol V1 (432 parejas): solo_e1 0.0000, solo_e2 0.0000, ambas 0.0000, ninguna 1.0000
+    árbol V2 (376 parejas): solo_e1 0.0000, solo_e2 0.0000, ambas 0.0000, ninguna 1.0000
+    instancias con solo_e1 > solo_e2: 0, <: 0, =: 6
+      ex5_2_4: solo_e1 0, solo_e2 0, ambas 0, ninguna 8
+      ex5_3_2: solo_e1 0, solo_e2 0, ambas 0, ninguna 288
+      himmel16: solo_e1 0, solo_e2 0, ambas 0, ninguna 16
+      launch: solo_e1 0, solo_e2 0, ambas 0, ninguna 288
+      ramsey: solo_e1 0, solo_e2 0, ambas 0, ninguna 80
+      water-abs: solo_e1 0, solo_e2 0, ambas 0, ninguna 128
+
+## Nivel 2 (repeticiones 0-3): subárbol cerrado en <= 16
+  [X principal (estrato X, conjunto I, UB y G > 0)] cajas 1329, parejas (caja, repetición) 5316
+    conteo: solo_e1 43, solo_e2 49, ambas 3713, ninguna 1511
+    proporción de parejas: solo_e1 0.0081, solo_e2 0.0092, ambas 0.6985, ninguna 0.2842
+    proporción con igual peso por instancia: solo_e1 0.0080, solo_e2 0.0085, ambas 0.6820, ninguna 0.3016
+    cajas con al menos una pareja: solo_e1 28, solo_e2 29, ambas 942, ninguna 390
+    árbol V1 (2680 parejas): solo_e1 0.0041, solo_e2 0.0127, ambas 0.6347, ninguna 0.3485
+    árbol V2 (2636 parejas): solo_e1 0.0121, solo_e2 0.0057, ambas 0.7633, ninguna 0.2189
+    instancias con solo_e1 > solo_e2: 4, <: 7, =: 7
+      abel: solo_e1 1, solo_e2 4, ambas 260, ninguna 55
+      dualc1: solo_e1 2, solo_e2 7, ambas 224, ninguna 87
+      ex2_1_10: solo_e1 4, solo_e2 2, ambas 218, ninguna 16
+      ex2_1_6: solo_e1 0, solo_e2 0, ambas 272, ninguna 48
+      ex2_1_7: solo_e1 2, solo_e2 10, ambas 286, ninguna 22
+      ex2_1_8: solo_e1 3, solo_e2 2, ambas 295, ninguna 20
+      ex2_1_9: solo_e1 0, solo_e2 1, ambas 287, ninguna 32
+      ex5_2_4: solo_e1 0, solo_e2 0, ambas 148, ninguna 12
+      ex7_2_3: solo_e1 18, solo_e2 3, ambas 174, ninguna 125
+      ex8_4_1: solo_e1 0, solo_e2 3, ambas 96, ninguna 221
+      harker: solo_e1 4, solo_e2 4, ambas 235, ninguna 77
+      himmel16: solo_e1 3, solo_e2 2, ambas 234, ninguna 77
+      meanvar: solo_e1 0, solo_e2 2, ambas 303, ninguna 15
+      prolog: solo_e1 5, solo_e2 5, ambas 299, ninguna 11
+      qp2: solo_e1 0, solo_e2 0, ambas 180, ninguna 140
+      sambal: solo_e1 0, solo_e2 0, ambas 12, ninguna 308
+      ship-1: solo_e1 1, solo_e2 4, ambas 190, ninguna 113
+      water-abs: solo_e1 0, solo_e2 0, ambas 0, ninguna 132
+  [Y con UB y G > 0] cajas 673, parejas (caja, repetición) 2692
+    conteo: solo_e1 35, solo_e2 22, ambas 1576, ninguna 1059
+    proporción de parejas: solo_e1 0.0130, solo_e2 0.0082, ambas 0.5854, ninguna 0.3934
+    proporción con igual peso por instancia: solo_e1 0.0087, solo_e2 0.0055, ambas 0.4366, ninguna 0.5492
+    cajas con al menos una pareja: solo_e1 26, solo_e2 16, ambas 403, ninguna 274
+    árbol V1 (1368 parejas): solo_e1 0.0168, solo_e2 0.0080, ambas 0.5468, ninguna 0.4284
+    árbol V2 (1324 parejas): solo_e1 0.0091, solo_e2 0.0083, ambas 0.6254, ninguna 0.3573
+    instancias con solo_e1 > solo_e2: 8, <: 2, =: 15
+      abel: solo_e1 0, solo_e2 0, ambas 36, ninguna 124
+      dualc1: solo_e1 0, solo_e2 0, ambas 68, ninguna 92
+      ex2_1_10: solo_e1 8, solo_e2 1, ambas 131, ninguna 12
+      ex2_1_3: solo_e1 0, solo_e2 0, ambas 4, ninguna 56
+      ex2_1_6: solo_e1 0, solo_e2 0, ambas 160, ninguna 0
+      ex2_1_7: solo_e1 4, solo_e2 0, ambas 128, ninguna 28
+      ex2_1_8: solo_e1 2, solo_e2 1, ambas 145, ninguna 12
+      ex2_1_9: solo_e1 6, solo_e2 5, ambas 86, ninguna 63
+      ex5_2_4: solo_e1 0, solo_e2 0, ambas 4, ninguna 4
+      ex5_3_2: solo_e1 0, solo_e2 0, ambas 0, ninguna 44
+      ex7_2_3: solo_e1 6, solo_e2 4, ambas 118, ninguna 32
+      ex7_2_4: solo_e1 0, solo_e2 0, ambas 0, ninguna 24
+      ex7_2_8: solo_e1 0, solo_e2 0, ambas 0, ninguna 24
+      ex7_2_9: solo_e1 0, solo_e2 0, ambas 0, ninguna 8
+      ex8_1_7: solo_e1 0, solo_e2 0, ambas 0, ninguna 52
+      ex8_4_1: solo_e1 0, solo_e2 0, ambas 100, ninguna 60
+      ex8_5_1bis: solo_e1 0, solo_e2 0, ambas 0, ninguna 4
+      harker: solo_e1 0, solo_e2 1, ambas 103, ninguna 56
+      haverly: solo_e1 0, solo_e2 0, ambas 0, ninguna 92
+      himmel16: solo_e1 1, solo_e2 0, ambas 48, ninguna 107
+      meanvar: solo_e1 1, solo_e2 0, ambas 128, ninguna 31
+      prolog: solo_e1 5, solo_e2 4, ambas 149, ninguna 2
+      qp2: solo_e1 0, solo_e2 0, ambas 152, ninguna 8
+      ship-1: solo_e1 0, solo_e2 0, ambas 4, ninguna 4
+      water-abs: solo_e1 2, solo_e2 6, ambas 12, ninguna 120
+  [N] cajas 76, parejas (caja, repetición) 304
+    conteo: solo_e1 12, solo_e2 4, ambas 72, ninguna 216
+    proporción de parejas: solo_e1 0.0395, solo_e2 0.0132, ambas 0.2368, ninguna 0.7105
+    proporción con igual peso por instancia: solo_e1 0.0476, solo_e2 0.0185, ambas 0.3045, ninguna 0.6294
+    cajas con al menos una pareja: solo_e1 3, solo_e2 1, ambas 18, ninguna 54
+    árbol V1 (152 parejas): solo_e1 0.0789, solo_e2 0.0263, ambas 0.2895, ninguna 0.6053
+    árbol V2 (152 parejas): solo_e1 0.0000, solo_e2 0.0000, ambas 0.1842, ninguna 0.8158
+    instancias con solo_e1 > solo_e2: 1, <: 0, =: 2
+      ex7_2_3: solo_e1 12, solo_e2 4, ambas 44, ninguna 20
+      launch: solo_e1 0, solo_e2 0, ambas 0, ninguna 144
+      water-abs: solo_e1 0, solo_e2 0, ambas 28, ninguna 52
+  [sin UB] cajas 101, parejas (caja, repetición) 404
+    conteo: solo_e1 0, solo_e2 0, ambas 0, ninguna 404
+    proporción de parejas: solo_e1 0.0000, solo_e2 0.0000, ambas 0.0000, ninguna 1.0000
+    proporción con igual peso por instancia: solo_e1 0.0000, solo_e2 0.0000, ambas 0.0000, ninguna 1.0000
+    cajas con al menos una pareja: solo_e1 0, solo_e2 0, ambas 0, ninguna 101
+    árbol V1 (216 parejas): solo_e1 0.0000, solo_e2 0.0000, ambas 0.0000, ninguna 1.0000
+    árbol V2 (188 parejas): solo_e1 0.0000, solo_e2 0.0000, ambas 0.0000, ninguna 1.0000
+    instancias con solo_e1 > solo_e2: 0, <: 0, =: 6
+      ex5_2_4: solo_e1 0, solo_e2 0, ambas 0, ninguna 4
+      ex5_3_2: solo_e1 0, solo_e2 0, ambas 0, ninguna 144
+      himmel16: solo_e1 0, solo_e2 0, ambas 0, ninguna 8
+      launch: solo_e1 0, solo_e2 0, ambas 0, ninguna 144
+      ramsey: solo_e1 0, solo_e2 0, ambas 0, ninguna 40
+      water-abs: solo_e1 0, solo_e2 0, ambas 0, ninguna 64

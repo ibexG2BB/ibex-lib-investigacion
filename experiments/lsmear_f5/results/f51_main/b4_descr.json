@@ -1,0 +1,1033 @@
+{
+ "permuted": null,
+ "excluidas": {},
+ "coinciden_e1_e2_sin_sonda": 4,
+ "nivel1": [
+  {
+   "conjunto": "X principal (estrato X, conjunto I, UB y G > 0)",
+   "cajas": 1329,
+   "parejas": 10632,
+   "conteo": {
+    "solo_e1": 333,
+    "solo_e2": 1208,
+    "ambas": 1820,
+    "ninguna": 7271
+   },
+   "proporcion": {
+    "solo_e1": 0.03132054176072235,
+    "solo_e2": 0.11361926260346125,
+    "ambas": 0.17118133935289692,
+    "ninguna": 0.6838788562829194
+   },
+   "cajas_con_al_menos_una": {
+    "solo_e1": 100,
+    "solo_e2": 293,
+    "ambas": 341,
+    "ninguna": 1009
+   },
+   "proporcion_igual_peso_por_instancia": {
+    "solo_e1": 0.02901181573056573,
+    "solo_e2": 0.11931375966463685,
+    "ambas": 0.1643637171186513,
+    "ninguna": 0.6873107074861461
+   },
+   "por_arbol": {
+    "V1": {
+     "parejas": 5360,
+     "solo_e1": 0.028171641791044776,
+     "solo_e2": 0.1041044776119403,
+     "ambas": 0.16772388059701493,
+     "ninguna": 0.7
+    },
+    "V2": {
+     "parejas": 5272,
+     "solo_e1": 0.03452200303490137,
+     "solo_e2": 0.1232928679817906,
+     "ambas": 0.17469650986342944,
+     "ninguna": 0.6674886191198786
+    }
+   },
+   "por_instancia": {
+    "abel": {
+     "solo_e1": 1,
+     "solo_e2": 129,
+     "ambas": 56,
+     "ninguna": 454
+    },
+    "dualc1": {
+     "solo_e1": 1,
+     "solo_e2": 75,
+     "ambas": 49,
+     "ninguna": 515
+    },
+    "ex2_1_10": {
+     "solo_e1": 0,
+     "solo_e2": 64,
+     "ambas": 71,
+     "ninguna": 345
+    },
+    "ex2_1_6": {
+     "solo_e1": 22,
+     "solo_e2": 34,
+     "ambas": 126,
+     "ninguna": 458
+    },
+    "ex2_1_7": {
+     "solo_e1": 2,
+     "solo_e2": 108,
+     "ambas": 120,
+     "ninguna": 410
+    },
+    "ex2_1_8": {
+     "solo_e1": 1,
+     "solo_e2": 164,
+     "ambas": 92,
+     "ninguna": 383
+    },
+    "ex2_1_9": {
+     "solo_e1": 4,
+     "solo_e2": 80,
+     "ambas": 138,
+     "ninguna": 418
+    },
+    "ex5_2_4": {
+     "solo_e1": 0,
+     "solo_e2": 155,
+     "ambas": 60,
+     "ninguna": 105
+    },
+    "ex7_2_3": {
+     "solo_e1": 168,
+     "solo_e2": 10,
+     "ambas": 105,
+     "ninguna": 357
+    },
+    "ex8_4_1": {
+     "solo_e1": 1,
+     "solo_e2": 2,
+     "ambas": 47,
+     "ninguna": 590
+    },
+    "harker": {
+     "solo_e1": 4,
+     "solo_e2": 35,
+     "ambas": 101,
+     "ninguna": 500
+    },
+    "himmel16": {
+     "solo_e1": 17,
+     "solo_e2": 48,
+     "ambas": 179,
+     "ninguna": 388
+    },
+    "meanvar": {
+     "solo_e1": 15,
+     "solo_e2": 61,
+     "ambas": 218,
+     "ninguna": 346
+    },
+    "prolog": {
+     "solo_e1": 89,
+     "solo_e2": 102,
+     "ambas": 284,
+     "ninguna": 165
+    },
+    "qp2": {
+     "solo_e1": 8,
+     "solo_e2": 86,
+     "ambas": 154,
+     "ninguna": 392
+    },
+    "sambal": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 8,
+     "ninguna": 632
+    },
+    "ship-1": {
+     "solo_e1": 0,
+     "solo_e2": 55,
+     "ambas": 12,
+     "ninguna": 549
+    },
+    "water-abs": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 264
+    }
+   },
+   "instancias_solo_e1_mayor": 1,
+   "instancias_solo_e1_menor": 15,
+   "instancias_solo_e1_igual": 2
+  },
+  {
+   "conjunto": "Y con UB y G > 0",
+   "cajas": 673,
+   "parejas": 5384,
+   "conteo": {
+    "solo_e1": 266,
+    "solo_e2": 31,
+    "ambas": 646,
+    "ninguna": 4441
+   },
+   "proporcion": {
+    "solo_e1": 0.04940564635958395,
+    "solo_e2": 0.005757800891530461,
+    "ambas": 0.1199851411589896,
+    "ninguna": 0.8248514115898959
+   },
+   "cajas_con_al_menos_una": {
+    "solo_e1": 102,
+    "solo_e2": 20,
+    "ambas": 145,
+    "ninguna": 615
+   },
+   "proporcion_igual_peso_por_instancia": {
+    "solo_e1": 0.034166666666666665,
+    "solo_e2": 0.003988095238095238,
+    "ambas": 0.0817440476190476,
+    "ninguna": 0.8801011904761906
+   },
+   "por_arbol": {
+    "V1": {
+     "parejas": 2736,
+     "solo_e1": 0.05116959064327485,
+     "solo_e2": 0.004751461988304093,
+     "ambas": 0.11476608187134503,
+     "ninguna": 0.8293128654970761
+    },
+    "V2": {
+     "parejas": 2648,
+     "solo_e1": 0.04758308157099698,
+     "solo_e2": 0.006797583081570997,
+     "ambas": 0.12537764350453173,
+     "ninguna": 0.8202416918429003
+    }
+   },
+   "por_instancia": {
+    "abel": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 320
+    },
+    "dualc1": {
+     "solo_e1": 3,
+     "solo_e2": 0,
+     "ambas": 27,
+     "ninguna": 290
+    },
+    "ex2_1_10": {
+     "solo_e1": 17,
+     "solo_e2": 0,
+     "ambas": 52,
+     "ninguna": 235
+    },
+    "ex2_1_3": {
+     "solo_e1": 2,
+     "solo_e2": 0,
+     "ambas": 4,
+     "ninguna": 114
+    },
+    "ex2_1_6": {
+     "solo_e1": 31,
+     "solo_e2": 0,
+     "ambas": 105,
+     "ninguna": 184
+    },
+    "ex2_1_7": {
+     "solo_e1": 26,
+     "solo_e2": 3,
+     "ambas": 59,
+     "ninguna": 232
+    },
+    "ex2_1_8": {
+     "solo_e1": 17,
+     "solo_e2": 2,
+     "ambas": 57,
+     "ninguna": 244
+    },
+    "ex2_1_9": {
+     "solo_e1": 4,
+     "solo_e2": 1,
+     "ambas": 4,
+     "ninguna": 311
+    },
+    "ex5_2_4": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 16
+    },
+    "ex5_3_2": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 88
+    },
+    "ex7_2_3": {
+     "solo_e1": 16,
+     "solo_e2": 0,
+     "ambas": 18,
+     "ninguna": 286
+    },
+    "ex7_2_4": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 48
+    },
+    "ex7_2_8": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 48
+    },
+    "ex7_2_9": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 16
+    },
+    "ex8_1_7": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 104
+    },
+    "ex8_4_1": {
+     "solo_e1": 19,
+     "solo_e2": 0,
+     "ambas": 55,
+     "ninguna": 246
+    },
+    "ex8_5_1bis": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 8
+    },
+    "harker": {
+     "solo_e1": 29,
+     "solo_e2": 0,
+     "ambas": 26,
+     "ninguna": 265
+    },
+    "haverly": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 184
+    },
+    "himmel16": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 41,
+     "ninguna": 271
+    },
+    "meanvar": {
+     "solo_e1": 53,
+     "solo_e2": 0,
+     "ambas": 18,
+     "ninguna": 249
+    },
+    "prolog": {
+     "solo_e1": 29,
+     "solo_e2": 20,
+     "ambas": 172,
+     "ninguna": 99
+    },
+    "qp2": {
+     "solo_e1": 18,
+     "solo_e2": 0,
+     "ambas": 1,
+     "ninguna": 301
+    },
+    "ship-1": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 16
+    },
+    "water-abs": {
+     "solo_e1": 2,
+     "solo_e2": 5,
+     "ambas": 7,
+     "ninguna": 266
+    }
+   },
+   "instancias_solo_e1_mayor": 13,
+   "instancias_solo_e1_menor": 1,
+   "instancias_solo_e1_igual": 11
+  },
+  {
+   "conjunto": "N",
+   "cajas": 76,
+   "parejas": 608,
+   "conteo": {
+    "solo_e1": 1,
+    "solo_e2": 4,
+    "ambas": 0,
+    "ninguna": 603
+   },
+   "proporcion": {
+    "solo_e1": 0.001644736842105263,
+    "solo_e2": 0.006578947368421052,
+    "ambas": 0.0,
+    "ninguna": 0.9917763157894737
+   },
+   "cajas_con_al_menos_una": {
+    "solo_e1": 1,
+    "solo_e2": 1,
+    "ambas": 0,
+    "ninguna": 76
+   },
+   "proporcion_igual_peso_por_instancia": {
+    "solo_e1": 0.0020833333333333333,
+    "solo_e2": 0.008333333333333333,
+    "ambas": 0.0,
+    "ninguna": 0.9895833333333334
+   },
+   "por_arbol": {
+    "V1": {
+     "parejas": 304,
+     "solo_e1": 0.0,
+     "solo_e2": 0.0,
+     "ambas": 0.0,
+     "ninguna": 1.0
+    },
+    "V2": {
+     "parejas": 304,
+     "solo_e1": 0.003289473684210526,
+     "solo_e2": 0.013157894736842105,
+     "ambas": 0.0,
+     "ninguna": 0.9835526315789473
+    }
+   },
+   "por_instancia": {
+    "ex7_2_3": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 160
+    },
+    "launch": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 288
+    },
+    "water-abs": {
+     "solo_e1": 1,
+     "solo_e2": 4,
+     "ambas": 0,
+     "ninguna": 155
+    }
+   },
+   "instancias_solo_e1_mayor": 0,
+   "instancias_solo_e1_menor": 1,
+   "instancias_solo_e1_igual": 2
+  },
+  {
+   "conjunto": "sin UB",
+   "cajas": 101,
+   "parejas": 808,
+   "conteo": {
+    "solo_e1": 0,
+    "solo_e2": 0,
+    "ambas": 0,
+    "ninguna": 808
+   },
+   "proporcion": {
+    "solo_e1": 0.0,
+    "solo_e2": 0.0,
+    "ambas": 0.0,
+    "ninguna": 1.0
+   },
+   "cajas_con_al_menos_una": {
+    "solo_e1": 0,
+    "solo_e2": 0,
+    "ambas": 0,
+    "ninguna": 101
+   },
+   "proporcion_igual_peso_por_instancia": {
+    "solo_e1": 0.0,
+    "solo_e2": 0.0,
+    "ambas": 0.0,
+    "ninguna": 1.0
+   },
+   "por_arbol": {
+    "V1": {
+     "parejas": 432,
+     "solo_e1": 0.0,
+     "solo_e2": 0.0,
+     "ambas": 0.0,
+     "ninguna": 1.0
+    },
+    "V2": {
+     "parejas": 376,
+     "solo_e1": 0.0,
+     "solo_e2": 0.0,
+     "ambas": 0.0,
+     "ninguna": 1.0
+    }
+   },
+   "por_instancia": {
+    "ex5_2_4": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 8
+    },
+    "ex5_3_2": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 288
+    },
+    "himmel16": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 16
+    },
+    "launch": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 288
+    },
+    "ramsey": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 80
+    },
+    "water-abs": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 128
+    }
+   },
+   "instancias_solo_e1_mayor": 0,
+   "instancias_solo_e1_menor": 0,
+   "instancias_solo_e1_igual": 6
+  }
+ ],
+ "nivel2": [
+  {
+   "conjunto": "X principal (estrato X, conjunto I, UB y G > 0)",
+   "cajas": 1329,
+   "parejas": 5316,
+   "conteo": {
+    "solo_e1": 43,
+    "solo_e2": 49,
+    "ambas": 3713,
+    "ninguna": 1511
+   },
+   "proporcion": {
+    "solo_e1": 0.008088788562829194,
+    "solo_e2": 0.009217456734386757,
+    "ambas": 0.6984574868322047,
+    "ninguna": 0.2842362678705794
+   },
+   "cajas_con_al_menos_una": {
+    "solo_e1": 28,
+    "solo_e2": 29,
+    "ambas": 942,
+    "ninguna": 390
+   },
+   "proporcion_igual_peso_por_instancia": {
+    "solo_e1": 0.007957728187991345,
+    "solo_e2": 0.00851059610197037,
+    "ambas": 0.6819624978524833,
+    "ninguna": 0.30156917785755505
+   },
+   "por_arbol": {
+    "V1": {
+     "parejas": 2680,
+     "solo_e1": 0.004104477611940298,
+     "solo_e2": 0.012686567164179104,
+     "ambas": 0.6347014925373134,
+     "ninguna": 0.3485074626865672
+    },
+    "V2": {
+     "parejas": 2636,
+     "solo_e1": 0.012139605462822459,
+     "solo_e2": 0.005690440060698027,
+     "ambas": 0.7632776934749621,
+     "ninguna": 0.21889226100151746
+    }
+   },
+   "por_instancia": {
+    "abel": {
+     "solo_e1": 1,
+     "solo_e2": 4,
+     "ambas": 260,
+     "ninguna": 55
+    },
+    "dualc1": {
+     "solo_e1": 2,
+     "solo_e2": 7,
+     "ambas": 224,
+     "ninguna": 87
+    },
+    "ex2_1_10": {
+     "solo_e1": 4,
+     "solo_e2": 2,
+     "ambas": 218,
+     "ninguna": 16
+    },
+    "ex2_1_6": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 272,
+     "ninguna": 48
+    },
+    "ex2_1_7": {
+     "solo_e1": 2,
+     "solo_e2": 10,
+     "ambas": 286,
+     "ninguna": 22
+    },
+    "ex2_1_8": {
+     "solo_e1": 3,
+     "solo_e2": 2,
+     "ambas": 295,
+     "ninguna": 20
+    },
+    "ex2_1_9": {
+     "solo_e1": 0,
+     "solo_e2": 1,
+     "ambas": 287,
+     "ninguna": 32
+    },
+    "ex5_2_4": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 148,
+     "ninguna": 12
+    },
+    "ex7_2_3": {
+     "solo_e1": 18,
+     "solo_e2": 3,
+     "ambas": 174,
+     "ninguna": 125
+    },
+    "ex8_4_1": {
+     "solo_e1": 0,
+     "solo_e2": 3,
+     "ambas": 96,
+     "ninguna": 221
+    },
+    "harker": {
+     "solo_e1": 4,
+     "solo_e2": 4,
+     "ambas": 235,
+     "ninguna": 77
+    },
+    "himmel16": {
+     "solo_e1": 3,
+     "solo_e2": 2,
+     "ambas": 234,
+     "ninguna": 77
+    },
+    "meanvar": {
+     "solo_e1": 0,
+     "solo_e2": 2,
+     "ambas": 303,
+     "ninguna": 15
+    },
+    "prolog": {
+     "solo_e1": 5,
+     "solo_e2": 5,
+     "ambas": 299,
+     "ninguna": 11
+    },
+    "qp2": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 180,
+     "ninguna": 140
+    },
+    "sambal": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 12,
+     "ninguna": 308
+    },
+    "ship-1": {
+     "solo_e1": 1,
+     "solo_e2": 4,
+     "ambas": 190,
+     "ninguna": 113
+    },
+    "water-abs": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 132
+    }
+   },
+   "instancias_solo_e1_mayor": 4,
+   "instancias_solo_e1_menor": 7,
+   "instancias_solo_e1_igual": 7
+  },
+  {
+   "conjunto": "Y con UB y G > 0",
+   "cajas": 673,
+   "parejas": 2692,
+   "conteo": {
+    "solo_e1": 35,
+    "solo_e2": 22,
+    "ambas": 1576,
+    "ninguna": 1059
+   },
+   "proporcion": {
+    "solo_e1": 0.01300148588410104,
+    "solo_e2": 0.008172362555720654,
+    "ambas": 0.5854383358098069,
+    "ninguna": 0.39338781575037146
+   },
+   "cajas_con_al_menos_una": {
+    "solo_e1": 26,
+    "solo_e2": 16,
+    "ambas": 403,
+    "ninguna": 274
+   },
+   "proporcion_igual_peso_por_instancia": {
+    "solo_e1": 0.008662698412698414,
+    "solo_e2": 0.005476190476190476,
+    "ambas": 0.4366269841269841,
+    "ninguna": 0.549234126984127
+   },
+   "por_arbol": {
+    "V1": {
+     "parejas": 1368,
+     "solo_e1": 0.016812865497076022,
+     "solo_e2": 0.00804093567251462,
+     "ambas": 0.5467836257309941,
+     "ninguna": 0.4283625730994152
+    },
+    "V2": {
+     "parejas": 1324,
+     "solo_e1": 0.00906344410876133,
+     "solo_e2": 0.008308157099697885,
+     "ambas": 0.6253776435045317,
+     "ninguna": 0.35725075528700906
+    }
+   },
+   "por_instancia": {
+    "abel": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 36,
+     "ninguna": 124
+    },
+    "dualc1": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 68,
+     "ninguna": 92
+    },
+    "ex2_1_10": {
+     "solo_e1": 8,
+     "solo_e2": 1,
+     "ambas": 131,
+     "ninguna": 12
+    },
+    "ex2_1_3": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 4,
+     "ninguna": 56
+    },
+    "ex2_1_6": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 160,
+     "ninguna": 0
+    },
+    "ex2_1_7": {
+     "solo_e1": 4,
+     "solo_e2": 0,
+     "ambas": 128,
+     "ninguna": 28
+    },
+    "ex2_1_8": {
+     "solo_e1": 2,
+     "solo_e2": 1,
+     "ambas": 145,
+     "ninguna": 12
+    },
+    "ex2_1_9": {
+     "solo_e1": 6,
+     "solo_e2": 5,
+     "ambas": 86,
+     "ninguna": 63
+    },
+    "ex5_2_4": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 4,
+     "ninguna": 4
+    },
+    "ex5_3_2": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 44
+    },
+    "ex7_2_3": {
+     "solo_e1": 6,
+     "solo_e2": 4,
+     "ambas": 118,
+     "ninguna": 32
+    },
+    "ex7_2_4": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 24
+    },
+    "ex7_2_8": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 24
+    },
+    "ex7_2_9": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 8
+    },
+    "ex8_1_7": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 52
+    },
+    "ex8_4_1": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 100,
+     "ninguna": 60
+    },
+    "ex8_5_1bis": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 4
+    },
+    "harker": {
+     "solo_e1": 0,
+     "solo_e2": 1,
+     "ambas": 103,
+     "ninguna": 56
+    },
+    "haverly": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 92
+    },
+    "himmel16": {
+     "solo_e1": 1,
+     "solo_e2": 0,
+     "ambas": 48,
+     "ninguna": 107
+    },
+    "meanvar": {
+     "solo_e1": 1,
+     "solo_e2": 0,
+     "ambas": 128,
+     "ninguna": 31
+    },
+    "prolog": {
+     "solo_e1": 5,
+     "solo_e2": 4,
+     "ambas": 149,
+     "ninguna": 2
+    },
+    "qp2": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 152,
+     "ninguna": 8
+    },
+    "ship-1": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 4,
+     "ninguna": 4
+    },
+    "water-abs": {
+     "solo_e1": 2,
+     "solo_e2": 6,
+     "ambas": 12,
+     "ninguna": 120
+    }
+   },
+   "instancias_solo_e1_mayor": 8,
+   "instancias_solo_e1_menor": 2,
+   "instancias_solo_e1_igual": 15
+  },
+  {
+   "conjunto": "N",
+   "cajas": 76,
+   "parejas": 304,
+   "conteo": {
+    "solo_e1": 12,
+    "solo_e2": 4,
+    "ambas": 72,
+    "ninguna": 216
+   },
+   "proporcion": {
+    "solo_e1": 0.039473684210526314,
+    "solo_e2": 0.013157894736842105,
+    "ambas": 0.23684210526315788,
+    "ninguna": 0.7105263157894737
+   },
+   "cajas_con_al_menos_una": {
+    "solo_e1": 3,
+    "solo_e2": 1,
+    "ambas": 18,
+    "ninguna": 54
+   },
+   "proporcion_igual_peso_por_instancia": {
+    "solo_e1": 0.047619047619047616,
+    "solo_e2": 0.018518518518518517,
+    "ambas": 0.3044973544973545,
+    "ninguna": 0.6293650793650793
+   },
+   "por_arbol": {
+    "V1": {
+     "parejas": 152,
+     "solo_e1": 0.07894736842105263,
+     "solo_e2": 0.02631578947368421,
+     "ambas": 0.2894736842105263,
+     "ninguna": 0.6052631578947368
+    },
+    "V2": {
+     "parejas": 152,
+     "solo_e1": 0.0,
+     "solo_e2": 0.0,
+     "ambas": 0.18421052631578946,
+     "ninguna": 0.8157894736842105
+    }
+   },
+   "por_instancia": {
+    "ex7_2_3": {
+     "solo_e1": 12,
+     "solo_e2": 4,
+     "ambas": 44,
+     "ninguna": 20
+    },
+    "launch": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 144
+    },
+    "water-abs": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 28,
+     "ninguna": 52
+    }
+   },
+   "instancias_solo_e1_mayor": 1,
+   "instancias_solo_e1_menor": 0,
+   "instancias_solo_e1_igual": 2
+  },
+  {
+   "conjunto": "sin UB",
+   "cajas": 101,
+   "parejas": 404,
+   "conteo": {
+    "solo_e1": 0,
+    "solo_e2": 0,
+    "ambas": 0,
+    "ninguna": 404
+   },
+   "proporcion": {
+    "solo_e1": 0.0,
+    "solo_e2": 0.0,
+    "ambas": 0.0,
+    "ninguna": 1.0
+   },
+   "cajas_con_al_menos_una": {
+    "solo_e1": 0,
+    "solo_e2": 0,
+    "ambas": 0,
+    "ninguna": 101
+   },
+   "proporcion_igual_peso_por_instancia": {
+    "solo_e1": 0.0,
+    "solo_e2": 0.0,
+    "ambas": 0.0,
+    "ninguna": 1.0
+   },
+   "por_arbol": {
+    "V1": {
+     "parejas": 216,
+     "solo_e1": 0.0,
+     "solo_e2": 0.0,
+     "ambas": 0.0,
+     "ninguna": 1.0
+    },
+    "V2": {
+     "parejas": 188,
+     "solo_e1": 0.0,
+     "solo_e2": 0.0,
+     "ambas": 0.0,
+     "ninguna": 1.0
+    }
+   },
+   "por_instancia": {
+    "ex5_2_4": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 4
+    },
+    "ex5_3_2": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 144
+    },
+    "himmel16": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 8
+    },
+    "launch": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 144
+    },
+    "ramsey": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 40
+    },
+    "water-abs": {
+     "solo_e1": 0,
+     "solo_e2": 0,
+     "ambas": 0,
+     "ninguna": 64
+    }
+   },
+   "instancias_solo_e1_mayor": 0,
+   "instancias_solo_e1_menor": 0,
+   "instancias_solo_e1_igual": 6
+  }
+ ]
+}

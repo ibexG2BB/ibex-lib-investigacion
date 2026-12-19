@@ -1,0 +1,9 @@
+# F5-1 analysis of lsmear_f5/data/f51_main (plan plan_main.csv)
+primary set: 35 (instance, tree), 18 instances, 1329 boxes; lost 0 (0.0%); whole pairs lost []; instances left 18
+primary boxes analysed: 1329
+P-A: theta=-0.1136 CI95=[-0.1860,-0.0412] CI90=[-0.1727,-0.0525] p_boot=0.0020 p_flip=0.0052 -> DESFAVORABLE (|theta| >= SESOI)
+P-B: theta=+0.0018 CI95=[-0.0048,+0.0101] CI90=[-0.0038,+0.0084] p_boot=0.6873 p_flip=0.6749 -> EQUIVALENTE
+AA-L1: theta=+0.0002 p_boot=0.9993 p_flip=0.9614 reject=False
+AA-L2: theta=-0.0023 p_boot=0.1840 p_flip=0.0100 reject=False
+GLOBAL (stratum X): EQUIVALENTE (desventaja inmediata que no persiste)
+attribution: (descriptivo: el veredicto no es FAVORABLE ni DESFAVORABLE); M1 holds=True; M2(d16) beta1=0.0008764197063103997

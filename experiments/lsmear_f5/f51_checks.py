@@ -254,7 +254,8 @@ def main(outdir, plan_csv, resdir, psub="probe", nsub="noprobe"):
     # ------------------------------------------------------------------ I6
     say("\n## I6: logs of the search with probes vs without probes")
     i6_bad = []
-    for r in runs.itertuples(index=False):
+    # I6 is a test of the pilot (PREREG section 12): a directory without the no-probe runs skips it
+    for r in (runs.itertuples(index=False) if os.path.isdir(f"{outdir}/{nsub}") else []):
         hp = [sha(rd(f"{outdir}/{psub}/{r.name}{ext}.gz")) for ext in (".e1.csv",) + DUAL]
         hn = [sha(rd(f"{outdir}/{nsub}/{r.name}{ext}.gz")) for ext in (".e1.csv",) + DUAL]
         kvp, kvn = result_kv(f"{outdir}/{psub}/{r.name}.out"), result_kv(f"{outdir}/{nsub}/{r.name}.out")
@@ -263,7 +264,10 @@ def main(outdir, plan_csv, resdir, psub="probe", nsub="noprobe"):
         say(f"  {r.name}: {'identical' if ok else 'DIFFERENT'} (6 logs; RESULT status/rows/decisions)")
         if not ok:
             i6_bad.append(r.name)
-    say(f"I6: {'PASS' if not i6_bad else 'FAIL ' + str(i6_bad)}")
+    if not os.path.isdir(f"{outdir}/{nsub}"):
+        say("I6: not run in this directory (no runs without probes; I6 is a test of the pilot)")
+    else:
+        say(f"I6: {'PASS' if not i6_bad else 'FAIL ' + str(i6_bad)}")
 
     # ------------------------------------------------------------------ I7
     say("\n## I7: SmearSumRelative computed in a copy vs the logged choice (stratum N, trees of V2)")
@@ -328,6 +332,15 @@ def main(outdir, plan_csv, resdir, psub="probe", nsub="noprobe"):
         say(f"  {r.name}: wall with probes {w[psub]:.1f} s, without {w[nsub]:.1f} s, boxes {r.boxes}")
     with open(f"{resdir}/checks.txt", "w") as fh:
         fh.write("\n".join(rep) + "\n")
+    # boxes excluded by the integrity tests, for f51_analyze.py --exclusions (never replaced): every box of a run that
+    # fails I1, boxes that fail I5 (online or offline) and boxes with an I8 failure
+    exc = [(b_, "I1 run excluded") for n_ in i1_fail for b_ in box.box_id[
+        (box.inst + "__" + box.tree + "__s" + box.seed.astype(str)) == n_]]
+    seen = set(b_ for b_, _ in exc)
+    exc += [(b_, "I5 validation") for b_ in i5_bad.box_id if b_ not in seen]
+    seen |= set(i5_bad.box_id)
+    exc += [(b_, "I8 failure") for b_ in i8.box_id if b_ not in seen]
+    pd.DataFrame(exc, columns=["box_id", "reason"]).to_csv(f"{resdir}/exclusions.csv", index=False)
 
 
 if __name__ == "__main__":

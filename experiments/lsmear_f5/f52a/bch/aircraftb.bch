@@ -1,0 +1,17 @@
+/* aircraftb.nl: converted from AMPL .nl by experiments/lsmear_f5/f52a/nl2bch (IBEX AmplInterface fb9eb5b37 + F5-2a [P1]-[P4], System::minibex(false) + [P5] log->ln). */
+variables
+x[5] in ([-#408f400000000000,#408f400000000000] ; [-#408f400000000000,#408f400000000000] ; [-#408f400000000000,#408f400000000000] ; [-#408f400000000000,#408f400000000000] ; [-#408f400000000000,#408f400000000000]);
+
+function _f_0(x[5])
+  _tmp_0_ = x(1);
+  _tmp_1_ = x(5);
+  _tmp_2_ = x(4);
+  _tmp_3_ = x(3);
+  _tmp_4_ = x(2);
+  return ((((((((((-#3fe74395810624de*(_tmp_4_*_tmp_3_))+(#4020c7ae147ae148*(_tmp_3_*_tmp_2_)))-(#4085633333333334*(_tmp_2_*_tmp_1_)))+(#404fc00000000000*(_tmp_2_*_tmp_4_)))+((((-#400f76c8b4395811*_tmp_0_)+(#3fbb645a1cac0832*_tmp_4_))+(#3fc020c49ba5e354*_tmp_3_))+(-#4023fae147ae147b*_tmp_1_)))+-#401254fdf3b645a2)^2+((((#3fc624dd2f1a9fbf*(_tmp_0_*_tmp_1_))+(#3fee5e353f7ced92*(_tmp_0_*_tmp_3_)))+((-#3fef95810624dd30*_tmp_4_)+(-#4036f33333333334*_tmp_2_)))+#3ff6b22d0e560419)^2)+(((((-#3fe6e978d4fdf3b7*(_tmp_0_*_tmp_4_))-(#3ff93f7ced916873*(_tmp_0_*_tmp_2_)))+(#3ff21cac083126ea*(_tmp_2_*_tmp_4_)))+(((#3f60624dd2f1a9fc*_tmp_0_)+(-#3fce147ae147ae15*_tmp_3_))+(#4016ae147ae147af*_tmp_1_)))+-#3fb793dd97f62b6c)^2)+(((-(_tmp_0_*_tmp_1_))+(_tmp_4_-_tmp_2_))+#3f813404ea4a8c16)^2)+(((_tmp_0_*_tmp_2_)+((-_tmp_3_)+(-#3fc916872b020c4a*_tmp_1_)))+-#3f4743e963dc486c)^2);
+end
+
+minimize
+ _f_0(x);
+
+

@@ -1,0 +1,18 @@
+/* hs21mod.nl: converted from AMPL .nl by experiments/lsmear_f5/f52a/nl2bch (IBEX AmplInterface fb9eb5b37 + F5-2a [P1]-[P4], System::minibex(false) + [P5] log->ln). */
+variables
+x[7] in ([#4000000000000000,#4049000000000000] ; [-#4049000000000000,#4049000000000000] ; [-oo,#4049000000000000] ; [#4000000000000000,+oo] ; [-oo,+oo] ; [-oo,#0] ; [#0,+oo]);
+
+function _f_0(x[7])
+  return ((((((((#3f847ae147ae147b*x(1)^2)+(#3f847ae147ae147b*x(3)^2))+(#3f847ae147ae147b*x(5)^2))+(#3f847ae147ae147b*x(6)^2))+x(2)^2)+x(4)^2)+x(7)^2)+-#4059000000000000);
+end
+
+function _f_2(x[7])
+  return (((#4024000000000000*x(1))-x(2))-#4024000000000000);
+end
+
+minimize
+ _f_0(x);
+
+constraints
+ _f_2(x)[0]>=0;
+end

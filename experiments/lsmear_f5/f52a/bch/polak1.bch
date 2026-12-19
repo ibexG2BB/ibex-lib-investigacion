@@ -1,0 +1,22 @@
+/* polak1.nl: converted from AMPL .nl by experiments/lsmear_f5/f52a/nl2bch (IBEX AmplInterface fb9eb5b37 + F5-2a [P1]-[P4], System::minibex(false) + [P5] log->ln). */
+variables
+x[3] in ([-oo,+oo] ; [-oo,+oo] ; [-oo,+oo]);
+
+function _f_0(x[3])
+  return x(3);
+end
+
+function _f_3(x[3])
+  _tmp_0_ = x(3);
+  _tmp_1_ = x(1);
+  _tmp_2_ = x(2);
+  return ((exp(((_tmp_2_+-#3ff0000000000000)^2+(#3f50624dd2f1a9fc*_tmp_1_^2)))-_tmp_0_);(exp(((_tmp_2_+#3ff0000000000000)^2+(#3f50624dd2f1a9fc*_tmp_1_^2)))-_tmp_0_));
+end
+
+minimize
+ _f_0(x);
+
+constraints
+ _f_3(x)[0]<=0;
+ _f_3(x)[1]<=0;
+end

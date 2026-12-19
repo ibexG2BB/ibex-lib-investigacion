@@ -1,0 +1,5 @@
+# F5-2a G2: originales de GLOBALLib
+benchs/optim/others/dualc1.bch
+benchs/optim/medium/ex2_1_7.bch
+benchs/optim/medium/ex2_1_8.bch
+benchs/optim/medium/launch.bch

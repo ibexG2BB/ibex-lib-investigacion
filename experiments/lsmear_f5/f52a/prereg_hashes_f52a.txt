@@ -1,0 +1,30 @@
+b75b4870fa60c59ac742a13f727355cb0e6f60c880bebbd574fae563d094d72a  PREREG_F5-2a.md
+e20b2576f9591a6d85043038aac5d9cb58d5d852ab80036bf6b40acde379e95a  build.sh
+5de28b7511585bbcb3cc7543452c72bf13c08f0acaf8bf07cab0b716b2e6e5a3  nl2bch.cpp
+63a160335c84eb3a4db4f8d0b497f3ad2de62be3a3607237721a93341532cdbd  nlcheck.cpp
+dbe959b82c054929810eeb48ae8a1250bd14e0ba78641b23b94a4f2110b1ffe1  bchsig.cpp
+8460246a1f24aef51731c9021c61db06251afa6158c19ad2ba2cb0ce8231883f  ibex_AmplInterface.cpp
+49755712a32a3a36a715f7268be6f4d17df03f7d9ab9e307d5e769b0dfcd192a  ibex_AmplInterface.h
+8a8d59ef5d183274e21a9cb556334cb016bc7bde7fba4d6332756bdc57f6691e  AmplInterface_cpp.diff
+d4ab4cb958cc7d57a050053453b1b6df10a9cebee809e7bf162067bac2ff8ac0  AmplInterface_h.diff
+d553117b7ddda1fc5ed0e499327dcbe64e3abd67c1ca0b6b669a8968d38e2726  f52a_lib.py
+c16fc988fa20832cae69bdaebcf9f229a74e86b7854d20e13dbfa25387766109  f52a_optests.py
+# escrito 2026-12-19T05:23:46Z, antes de convertir, validar o cribar COCONUT (los .diff con etiquetas fijas, independientes de rutas y fechas)
+# --- Enmienda A1 (2026-12-19T05:26:06Z): antes de cualquier corrida de optimización
+e1bd543c55f716e66246552c3cbfe0c71aa563f3e3d7b7c6cf539e62563bebf9  PREREG_F5-2a.md
+2e3c312d9f3b6249d48ecd37542ca8f1a89a91ce8581c2acdc518eb5269c5de6  nl2bch.cpp
+1fefcc071b2a97b0e9784d462aa2719d98c7360e94dcbb67552d88226f9798eb  nlcheck.cpp
+6c369f4c2de28d2b9fa275777d35ebc2bb1ab5c7d988ce068bf325757363c0c1  f52a_optests.py
+e20b2576f9591a6d85043038aac5d9cb58d5d852ab80036bf6b40acde379e95a  build.sh
+# --- Enmienda A2 (2026-12-19T05:30:32Z): antes de cualquier corrida de optimización
+3dd5b32d449431a2369e4b4ba4b4dd8364cbd6cb260d307c89004a0baccb9f74  PREREG_F5-2a.md
+bde421be97205014a600a9cdc35c675e2b2d64240ef363ecc597e0caa63cc0c7  nlcheck.cpp
+22b295b105fcfa07fc4bffe16509cf4f3bb795771c538ce4da9e1dfcbdc40565  f52a_validate.py
+# --- Corridas y selección (2026-12-19T05:35:37Z): escritos y probados con un cribado sintético en una copia (scratchpad), ANTES de G2 y del cribado; ninguna corrida de optimización hecha
+b69cae5f1eff42b4b69ad1b9ea4b1e596864c8a7b3db4d57743085926cd09a59  run_f52a_screen.sh
+afb70a0af23ad39bad27efa8dc02d00fa716010ece784a39555873f686de3fb6  f52a_g2.py
+71ae5cea70676d497232a9b88859a724e560b8fef6623239b58bfb283496b3a0  f52a_select.py
+2cc7c8b77bc2939783d288f054369454397ef71779e298e5f41579beb1011bbd  lists/screen_candidates.txt
+5d3228e73840410c746dd56734fc76c53c438589bdc21104c80c83af9c589e14  lists/g2_converted.txt
+fe43986b4245a69456ae9b8e7a67c3370440a8717550260a26d5a442ab10ca79  lists/g2_original.txt
+c6cb3b83c37daa63b69da7aa56cf50f6efddfd2b8ae8ffca0983d510bfa6f701  ../results/f52a/validation.csv

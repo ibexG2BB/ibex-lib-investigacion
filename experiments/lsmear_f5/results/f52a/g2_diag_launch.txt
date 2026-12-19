@@ -1,0 +1,3 @@
+C1: v2*v21 + lineal [(1, -1.0), (2, 20.0), (8, -1.0), (11, -1.0), (15, -1.0), (18, -1.0), (21, -1.0)] = ['20']; v2 en (0.25, 0.3), v21 en (2.5, 4.0); máximo del cuerpo en la caja = 4.25 -> INFACTIBLE
+C2: v9*v21 + lineal [(8, -1.0), (9, 20.0), (15, -1.0), (18, -1.0), (21, -1.0)] = ['20']; v9 en (0.24, 0.29), v21 en (2.5, 4.0); máximo del cuerpo en la caja = 4.025 -> INFACTIBLE
+C3: v16*v21 + lineal [(15, -1.0), (16, 20.0), (21, -1.0)] = ['20']; v16 en (0.16, 0.21), v21 en (2.5, 4.0); máximo del cuerpo en la caja = 2.225 -> INFACTIBLE

@@ -1,0 +1,38 @@
+/* makela3.nl: converted from AMPL .nl by experiments/lsmear_f5/f52a/nl2bch (IBEX AmplInterface fb9eb5b37 + F5-2a [P1]-[P4], System::minibex(false) + [P5] log->ln). */
+variables
+x[21] in ([-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo]);
+
+function _f_0(x[21])
+  return x(21);
+end
+
+function _f_21(x[21])
+  _tmp_0_ = x(21);
+  return ((x(1)^2-_tmp_0_);(x(2)^2-_tmp_0_);(x(3)^2-_tmp_0_);(x(4)^2-_tmp_0_);(x(5)^2-_tmp_0_);(x(6)^2-_tmp_0_);(x(7)^2-_tmp_0_);(x(8)^2-_tmp_0_);(x(9)^2-_tmp_0_);(x(10)^2-_tmp_0_);(x(11)^2-_tmp_0_);(x(12)^2-_tmp_0_);(x(13)^2-_tmp_0_);(x(14)^2-_tmp_0_);(x(15)^2-_tmp_0_);(x(16)^2-_tmp_0_);(x(17)^2-_tmp_0_);(x(18)^2-_tmp_0_);(x(19)^2-_tmp_0_);(x(20)^2-_tmp_0_));
+end
+
+minimize
+ _f_0(x);
+
+constraints
+ _f_21(x)[0]<=0;
+ _f_21(x)[1]<=0;
+ _f_21(x)[2]<=0;
+ _f_21(x)[3]<=0;
+ _f_21(x)[4]<=0;
+ _f_21(x)[5]<=0;
+ _f_21(x)[6]<=0;
+ _f_21(x)[7]<=0;
+ _f_21(x)[8]<=0;
+ _f_21(x)[9]<=0;
+ _f_21(x)[10]<=0;
+ _f_21(x)[11]<=0;
+ _f_21(x)[12]<=0;
+ _f_21(x)[13]<=0;
+ _f_21(x)[14]<=0;
+ _f_21(x)[15]<=0;
+ _f_21(x)[16]<=0;
+ _f_21(x)[17]<=0;
+ _f_21(x)[18]<=0;
+ _f_21(x)[19]<=0;
+end

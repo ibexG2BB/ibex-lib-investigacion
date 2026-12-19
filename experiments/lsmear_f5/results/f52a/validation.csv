@@ -1,0 +1,99 @@
+inst,group,family,family_hs,contact,n_var,n_con,n_eq,n_range,n_defvar,objtype,nl2bch_exit,nlcheck_exit,max_disc,min_valid,domain_mismatch,asl_err_ibex_ok,validated,dup,dup_with,use
+3pk,3pk,3pk,3pk,,30,0,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+3pk-borne,3pk,3pk,3pk,,30,0,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+aircraftb,aircraftb,aircraftb,aircraftb,,5,0,0,0,10,0,0,0,5.72585e-16,300,0,0,True,,,candidata al cribado
+avgasa,avgasa,avgas,avgas,,8,10,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+avgasb,avgasb,avgas,avgas,,8,10,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+avion2,avion2,avion2,avion2,,49,15,15,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+batch,batch,batch,batch,,46,69,12,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+brownal,brownal,brownal,brownal,,10,0,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+catena,catena,catena,catena,,32,11,11,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+concon,concon,concon,concon,,15,11,11,0,0,0,0,0,0,299,4,0,False,,,excluida: V-c: domain_mismatch 4
+core1,core1,core1,core1,,65,50,41,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+cresc4,cresc4,cresc4,cresc4,,6,8,0,0,0,0,0,0,0,293,0,7,False,,,excluida: V-c: asl_err_ibex_ok 7
+dipigri,dipigri,dipigri,dipigri,,7,4,0,0,0,0,0,0,3.39425e-16,300,0,0,True,,,candidata al cribado
+disc2,disc2,disc,disc,,28,23,17,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+discs,discs,disc,disc,,33,66,18,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+dixchlng,dixchlng,dixchlng,dixchlng,,10,5,5,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+dnieper,dnieper,dnieper,dnieper,,57,24,24,0,0,0,0,0,1.42109e-14,300,0,0,True,,,candidata al cribado
+dualc1,dualc1,dualc,dualc,dualc1 (F4-2 E),9,13,1,0,0,0,0,0,2.06032e-16,300,0,0,True,posible,dualc1,validación (compartida con GLOBALLib)
+dualc2,dualc2,dualc,dualc,dualc1 (F4-2 E),7,9,1,0,0,0,0,0,1.51688e-16,300,0,0,True,,,candidata al cribado
+dualc5,dualc5,dualc,dualc,dualc1 (F4-2 E),8,1,1,0,0,0,0,0,2.31302e-16,300,0,0,True,,,candidata al cribado
+dualc8,dualc8,dualc,dualc,dualc1 (F4-2 E),8,15,1,0,0,0,0,0,2.54409e-16,300,0,0,True,,,candidata al cribado
+eigencco,eigencco,eig,eig,,30,15,15,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+eigmaxc,eigmaxc,eig,eig,,22,22,22,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+eigminc,eigminc,eig,eig,,22,22,22,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+ex2_1_7,ex2_1_7,ex2_1_7,ex2_1_7,,20,10,0,0,0,0,0,0,0,300,0,0,True,,,validación (compartida con GLOBALLib)
+ex2_1_8,ex2_1_8,ex2_1_8,ex2_1_8,,24,10,10,0,0,0,0,0,0,300,0,0,True,,,validación (compartida con GLOBALLib)
+fccu,fccu,fccu,fccu,,19,8,8,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+genhs28,hs28,hs28,hs,,10,8,8,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+haifas,haifas,haifas,haifas,,7,9,0,0,0,0,0,0,1.42475e-11,300,0,0,True,,,candidata al cribado
+haldmads,haldmads,haldmads,haldmads,,6,42,0,0,0,0,0,0,2.22045e-16,300,0,0,True,posible,wall,excluida: duplicado posible de wall
+himmelbk,himmelbk,himmel,himmel,"himmel16 (desarrollo A, F3/F4-1 H)",24,14,14,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs056,hs056,hs056,hs,,7,4,4,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs070,hs070,hs070,hs,,4,1,0,0,20,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs087,hs087,hs087,hs,,9,4,4,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs088,hs088,hs088,hs,,2,1,0,0,30,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs089,hs089,hs089,hs,,3,1,0,0,30,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs090,hs090,hs090,hs,,4,1,0,0,30,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs091,hs091,hs091,hs,,5,1,0,0,30,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs092,hs092,hs092,hs,,6,1,0,0,30,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs093,hs093,hs093,hs,,6,2,0,0,0,0,0,0,3.82027e-16,300,0,0,True,,,candidata al cribado
+hs095,hs095,hs095,hs,,6,4,0,0,0,0,0,0,3.5187e-16,300,0,0,True,,,excluida: duplicado posible de hs097 (dentro de COCONUT)
+hs096,hs096,hs096,hs,,6,4,0,0,0,0,0,0,2.05628e-16,300,0,0,True,,,excluida: duplicado posible de hs097 (dentro de COCONUT)
+hs097,hs097,hs097,hs,,6,4,0,0,0,0,0,0,3.5187e-16,300,0,0,True,,,candidata al cribado
+hs098,hs098,hs098,hs,,6,4,0,0,0,0,0,0,1.23366e-16,300,0,0,True,,,excluida: duplicado posible de hs097 (dentro de COCONUT)
+hs099,hs099,hs099,hs,,19,14,14,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs100,hs100,hs100,hs,,7,4,0,0,0,0,0,0,3.39425e-16,300,0,0,True,,,excluida: duplicado confirmado de dipigri (dentro de COCONUT)
+hs100lnp,hs100,hs100,hs,,7,2,2,0,0,0,0,0,3.73834e-16,300,0,0,True,,,excluida: duplicado posible de dipigri (dentro de COCONUT)
+hs100mod,hs100,hs100,hs,,7,4,0,0,0,0,0,0,3.39425e-16,300,0,0,True,,,excluida: duplicado posible de dipigri (dentro de COCONUT)
+hs101,hs101,hs101,hs,,7,6,0,0,0,0,0,0,2.89339e-16,300,0,0,True,,,candidata al cribado
+hs102,hs102,hs102,hs,,7,6,0,0,0,0,0,0,3.50246e-16,300,0,0,True,,,candidata al cribado
+hs103,hs103,hs103,hs,,7,6,0,0,0,0,0,0,2.89339e-16,300,0,0,True,,,candidata al cribado
+hs104,hs104,hs104,hs,,8,6,0,0,0,0,0,0,1.77636e-15,300,0,0,True,posible,ex7_2_4,excluida: duplicado posible de ex7_2_4
+hs106,hs106,hs106,hs,,8,6,0,0,0,0,0,0,0,300,0,0,True,posible,"ex3_1_1,ex5_4_2,ex5_4_2bis,ex7_2_3,ex7_2_3bis","excluida: duplicado posible de ex3_1_1,ex5_4_2,ex5_4_2bis,ex7_2_3,ex7_2_3bis"
+hs107,hs107,hs107,hs,,9,6,6,0,6,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs108,hs108,hs108,hs,,9,13,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs109,hs109,hs109,hs,,9,10,6,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs110,hs110,hs110,hs,,10,0,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs111,hs111,hs111,hs,,10,3,3,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs112,hs112,hs112,hs,,10,3,3,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs113,hs113,hs113,hs,,10,8,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs114,hs114,hs114,hs,,10,11,3,0,2,0,0,0,3.07538e-16,300,0,0,True,,,candidata al cribado
+hs116,hs116,hs116,hs,,13,15,0,0,0,0,0,0,1.13687e-13,300,0,0,True,,,candidata al cribado
+hs117,hs117,hs117,hs,,15,5,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs118,hs118,hs118,hs,,15,17,0,12,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+hs119,hs119,hs119,hs,,16,8,8,0,0,0,0,0,2.82433e-16,300,0,0,True,,,candidata al cribado
+hs21mod,hs21,hs21,hs,,7,1,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+launch,launch,launch,launch,,25,29,9,1,0,0,0,0,0,300,0,0,True,,,validación (compartida con GLOBALLib)
+loadbal,loadbal,loadbal,loadbal,,31,31,11,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+lotschd,lotschd,lotschd,lotschd,,12,7,7,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+makela3,makela3,makela,makela,,21,20,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+makela4,makela4,makela,makela,,21,40,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+matrix2,matrix2,matrix2,matrix2,,6,2,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+mconcon,concon,concon,concon,,15,11,11,0,0,0,0,0,0,299,4,0,False,,,excluida: V-c: domain_mismatch 4
+mistake,mistake,mistake,mistake,,9,13,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+model_opti,model_opti,model_opti,model_opti,,5,3,2,0,12,1,3,,,,,,False,,,excluida: excluida por nl2bch: la ASL no puede leer el archivo (fg_read devuelve 1)
+modele_opti,model_opti,model_opti,model_opti,,5,3,2,0,12,1,0,0,7.77288e-13,300,0,0,True,,,candidata al cribado
+odfits,odfits,odfits,odfits,,10,6,6,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+optcntrl,optcntrl,optcntrl,optcntrl,,28,20,19,0,0,0,0,0,1.08794e-15,300,0,0,True,,,candidata al cribado
+optmass,optmass,optmass,optmass,,66,55,44,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+optprloc,optprloc,optprloc,optprloc,,30,29,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+orthregb,orthregb,orthreg,orthreg,,27,6,6,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+orthrege,orthrege,orthreg,orthreg,,36,20,20,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+pentagon,pentagon,pentagon,pentagon,,6,12,0,0,0,0,0,0,0,299,0,0,True,,,candidata al cribado
+polak1,polak1,polak,polak,,3,2,0,0,0,0,0,0,0,300,0,0,True,,,excluida: duplicado posible de polak5 (dentro de COCONUT)
+polak2,polak2,polak,polak,,11,2,0,0,0,0,0,0,0,295,0,0,True,,,candidata al cribado
+polak3,polak3,polak,polak,,12,10,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+polak4,polak4,polak,polak,,3,3,0,0,0,0,0,0,0,300,0,0,True,,,excluida: duplicado posible de polak5 (dentro de COCONUT)
+polak5,polak5,polak,polak,,3,2,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+polak6,polak6,polak,polak,,5,4,0,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+portfl1,portfl1,portfl1,portfl1,,12,1,1,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+prodpl0,prodpl0,prodpl,prodpl,,60,29,20,0,0,0,0,0,0,300,0,0,True,,,excluida: duplicado posible de prodpl1 (dentro de COCONUT)
+prodpl1,prodpl1,prodpl,prodpl,,60,29,20,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+rk23,rk23,rk23,rk23,,17,11,11,0,0,0,0,0,4.4409e-16,300,0,0,True,,,candidata al cribado
+robot,robot,robot,robot,,7,2,2,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado
+s365mod,s365,s365,hs,,7,5,0,0,2,0,0,0,0,300,0,0,True,,,candidata al cribado
+ssnlbeam,ssnlbeam,ssnlbeam,ssnlbeam,,31,20,20,0,0,0,3,,,,,,False,,,excluida: excluida por nl2bch: la ASL no puede leer el archivo (fg_read devuelve 1)
+synthes1,synthes1,synthes1,synthes1,,6,6,0,0,0,0,0,0,0,255,0,0,True,,,candidata al cribado
+zigzag,zigzag,zigzag,zigzag,,58,60,40,0,0,0,0,0,0,300,0,0,True,,,candidata al cribado

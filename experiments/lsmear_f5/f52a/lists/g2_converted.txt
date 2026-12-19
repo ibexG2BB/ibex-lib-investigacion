@@ -1,0 +1,5 @@
+# F5-2a G2: convertidas
+experiments/lsmear_f5/f52a/bch/dualc1.bch
+experiments/lsmear_f5/f52a/bch/ex2_1_7.bch
+experiments/lsmear_f5/f52a/bch/ex2_1_8.bch
+experiments/lsmear_f5/f52a/bch/launch.bch

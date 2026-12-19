@@ -1,0 +1,54 @@
+# F5-2: recuento del pool en la reserva de F5-1 (solo información de V1; ninguna corrida de V2)
+reserva: 153 instancias
+en grupos de reformulación de instancias ya corridas con V2/V2-N (se excluyen): 26: abelbis, abelbis-1, abelter-1, alkylbis, chem-1, chembis, ex2_1_9bis, ex3_1_1, ex5_2_2_case1, ex6_1_3, ex7_2_3bis, ex7_3_5, ex8_4_1bis, ex8_4_4, ex8_4_4-1, ex8_5_1, ex8_5_1-1, ex8_5_2, ex8_5_3-1, ex8_5_5-1, m4wd, ramseybis, ship, water, water1, water1-abs
+restantes: 127 instancias, 108 grupos, 50 familias
+
+## regla de F4-2 (LP >= 50 %)
+clases (instancias): LP bajo 69, trivial 37, dificil 14, resuelta 6, otro 1
+
+resuelta: 4 grupos, 4 familias (familias nuevas, sin ningún contacto con V2: 3)
+   inst  family  fam_dev  fam_contact     screen  cells     time      lp  nvar  nctr
+ex8_5_6   ex8_5     True         True F4-2a 60 s   5352 5.184803 0.98103     6     4
+ hhfair  hhfair    False        False F4-2a 60 s   1692 8.560826 0.97476    27    25
+process process    False        False F4-2a 60 s    154 0.280803 1.00000    10     7
+  srcpm   srcpm    False        False F4-2a 60 s    364 3.183633 1.00000    38    20
+
+dificil: 10 grupos, 6 familias (familias nuevas, sin ningún contacto con V2: 2)
+     inst    family  fam_dev  fam_contact     screen  cells      time       lp  nvar  nctr
+   chakra    chakra    False        False F4-2a 60 s   2538 59.989041 0.981087    60    41
+  ex5_2_5     ex5_2    False         True F4-2a 60 s  13074 59.998974 0.998929    32    19
+  ex6_2_5     ex6_2     True         True F4-2a 60 s  55434 59.999634 1.000000     9     3
+  ex6_2_7     ex6_2     True         True F4-2a 60 s  47124 59.997925 0.999618     9     3
+  ex8_4_2     ex8_4     True         True F4-2a 60 s  12130 59.997424 0.929266    24    10
+  ex8_4_5     ex8_4     True         True F4-2a 60 s  14312 59.997582 0.989949    15    11
+  ex8_4_6     ex8_4     True         True F4-2a 60 s  26798 59.999965 0.679427    14     8
+  ex8_4_8     ex8_4     True         True F4-2a 60 s   4426 59.988228 0.949390    42    30
+polygon25 polygon25    False        False F4-2a 60 s   1824 59.027006 0.998904    48   324
+      qp1        qp    False         True F4-2a 60 s   1064 59.960715 1.000000    50     2
+
+## variante LP >= 20 % (decidida tras ver V1)
+clases (instancias): LP bajo 59, trivial 40, dificil 18, resuelta 9, otro 1
+
+resuelta: 7 grupos, 7 familias (familias nuevas, sin ningún contacto con V2: 5)
+   inst  family  fam_dev  fam_contact     screen  cells      time       lp  nvar  nctr
+ex2_1_1   ex2_1     True         True   F2b 30 s    166  0.067288 0.433735     5     1
+ex5_4_4   ex5_4    False        False F4-2a 60 s   6774 53.835237 0.400059    27    19
+ex8_5_6   ex8_5     True         True F4-2a 60 s   5352  5.184803 0.981030     6     4
+ hhfair  hhfair    False        False F4-2a 60 s   1692  8.560826 0.974760    27    25
+  immun   immun    False        False F4-2a 60 s    392  0.880335 0.382653    21     7
+process process    False        False F4-2a 60 s    154  0.280803 1.000000    10     7
+  srcpm   srcpm    False        False F4-2a 60 s    364  3.183633 1.000000    38    20
+
+dificil: 11 grupos, 7 familias (familias nuevas, sin ningún contacto con V2: 3)
+     inst    family  fam_dev  fam_contact     screen  cells      time       lp  nvar  nctr
+   chakra    chakra    False        False F4-2a 60 s   2538 59.989041 0.981087    60    41
+  chenery   chenery    False        False F4-2a 60 s   6100 59.998137 0.375082    43    38
+  ex5_2_5     ex5_2    False         True F4-2a 60 s  13074 59.998974 0.998929    32    19
+  ex6_2_5     ex6_2     True         True F4-2a 60 s  55434 59.999634 1.000000     9     3
+  ex6_2_7     ex6_2     True         True F4-2a 60 s  47124 59.997925 0.999618     9     3
+  ex8_4_2     ex8_4     True         True F4-2a 60 s  12130 59.997424 0.929266    24    10
+  ex8_4_5     ex8_4     True         True F4-2a 60 s  14312 59.997582 0.989949    15    11
+  ex8_4_6     ex8_4     True         True F4-2a 60 s  26798 59.999965 0.679427    14     8
+  ex8_4_8     ex8_4     True         True F4-2a 60 s   4426 59.988228 0.949390    42    30
+polygon25 polygon25    False        False F4-2a 60 s   1824 59.027006 0.998904    48   324
+      qp1        qp    False         True F4-2a 60 s   1064 59.960715 1.000000    50     2

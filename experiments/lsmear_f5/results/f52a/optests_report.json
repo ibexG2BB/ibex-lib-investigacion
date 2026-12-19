@@ -1,0 +1,289 @@
+{
+ "positive": {
+  "arith": {
+   "nl2bch_exit": 0,
+   "conv": {
+    "nl": "arith.nl",
+    "n_var": 3,
+    "n_con": 4,
+    "n_obj": 1,
+    "nlc": 4,
+    "nlo": 1,
+    "objtype": 0,
+    "n_int": 0,
+    "n_cc": 0,
+    "n_lcon": 0,
+    "nfunc": 0,
+    "n_defvar": 0,
+    "n_eq": 1,
+    "n_le": 2,
+    "n_ge": 1,
+    "n_range": 0,
+    "n_free": 0,
+    "max_abs_bound": 5,
+    "status": "CONVERTIDA",
+    "ibex_nb_var": 3,
+    "ibex_nb_ctr": 4
+   },
+   "nlcheck_exit": 0,
+   "nlcheck": {
+    "structural_ok": 1,
+    "max_disc": 0,
+    "min_valid": 300,
+    "domain_mismatch": 0,
+    "asl_err_ibex_ok": 0,
+    "n_functions": 5,
+    "ibex_nb_ctr": 4
+   },
+   "pyomo_vs_ibex": {
+    "values_compared": 1500,
+    "not_comparable": 0,
+    "max_disc": 1.7603049743612877e-16
+   }
+  },
+  "transc": {
+   "nl2bch_exit": 0,
+   "conv": {
+    "nl": "transc.nl",
+    "n_var": 3,
+    "n_con": 4,
+    "n_obj": 1,
+    "nlc": 4,
+    "nlo": 1,
+    "objtype": 0,
+    "n_int": 0,
+    "n_cc": 0,
+    "n_lcon": 0,
+    "nfunc": 0,
+    "n_defvar": 0,
+    "n_eq": 0,
+    "n_le": 2,
+    "n_ge": 2,
+    "n_range": 0,
+    "n_free": 0,
+    "max_abs_bound": 2,
+    "status": "CONVERTIDA",
+    "ibex_nb_var": 3,
+    "ibex_nb_ctr": 4
+   },
+   "nlcheck_exit": 0,
+   "nlcheck": {
+    "structural_ok": 1,
+    "max_disc": 4.4409e-16,
+    "min_valid": 300,
+    "domain_mismatch": 0,
+    "asl_err_ibex_ok": 0,
+    "n_functions": 5,
+    "ibex_nb_ctr": 4
+   },
+   "pyomo_vs_ibex": {
+    "values_compared": 1500,
+    "not_comparable": 0,
+    "max_disc": 2.7755575615628914e-17
+   }
+  },
+  "pow": {
+   "nl2bch_exit": 0,
+   "conv": {
+    "nl": "pow.nl",
+    "n_var": 3,
+    "n_con": 2,
+    "n_obj": 1,
+    "nlc": 2,
+    "nlo": 1,
+    "objtype": 0,
+    "n_int": 0,
+    "n_cc": 0,
+    "n_lcon": 0,
+    "nfunc": 0,
+    "n_defvar": 0,
+    "n_eq": 0,
+    "n_le": 1,
+    "n_ge": 1,
+    "n_range": 0,
+    "n_free": 0,
+    "max_abs_bound": 2.5,
+    "status": "CONVERTIDA",
+    "ibex_nb_var": 3,
+    "ibex_nb_ctr": 2
+   },
+   "nlcheck_exit": 0,
+   "nlcheck": {
+    "structural_ok": 1,
+    "max_disc": 1.6482e-16,
+    "min_valid": 300,
+    "domain_mismatch": 0,
+    "asl_err_ibex_ok": 0,
+    "n_functions": 3,
+    "ibex_nb_ctr": 2
+   },
+   "pyomo_vs_ibex": {
+    "values_compared": 900,
+    "not_comparable": 0,
+    "max_disc": 1.5897112199193326e-16
+   }
+  },
+  "range_max": {
+   "nl2bch_exit": 0,
+   "conv": {
+    "nl": "range_max.nl",
+    "n_var": 4,
+    "n_con": 4,
+    "n_obj": 1,
+    "nlc": 2,
+    "nlo": 0,
+    "objtype": 1,
+    "n_int": 0,
+    "n_cc": 0,
+    "n_lcon": 0,
+    "nfunc": 0,
+    "n_defvar": 0,
+    "n_eq": 1,
+    "n_le": 1,
+    "n_ge": 0,
+    "n_range": 2,
+    "n_free": 0,
+    "max_abs_bound": 4,
+    "status": "CONVERTIDA",
+    "ibex_nb_var": 4,
+    "ibex_nb_ctr": 6
+   },
+   "nlcheck_exit": 0,
+   "nlcheck": {
+    "structural_ok": 1,
+    "max_disc": 8.88179e-16,
+    "min_valid": 300,
+    "domain_mismatch": 0,
+    "asl_err_ibex_ok": 0,
+    "n_functions": 7,
+    "ibex_nb_ctr": 6
+   },
+   "pyomo_vs_ibex": {
+    "values_compared": 2100,
+    "not_comparable": 0,
+    "max_disc": 6.059580230050555e-16
+   }
+  },
+  "defvar": {
+   "nl2bch_exit": 0,
+   "conv": {
+    "nl": "defvar.nl",
+    "n_var": 3,
+    "n_con": 3,
+    "n_obj": 1,
+    "nlc": 3,
+    "nlo": 1,
+    "objtype": 0,
+    "n_int": 0,
+    "n_cc": 0,
+    "n_lcon": 0,
+    "nfunc": 0,
+    "n_defvar": 6,
+    "n_eq": 0,
+    "n_le": 1,
+    "n_ge": 1,
+    "n_range": 1,
+    "n_free": 0,
+    "max_abs_bound": 3,
+    "status": "CONVERTIDA",
+    "ibex_nb_var": 3,
+    "ibex_nb_ctr": 4
+   },
+   "nlcheck_exit": 0,
+   "nlcheck": {
+    "structural_ok": 1,
+    "max_disc": 0,
+    "min_valid": 300,
+    "domain_mismatch": 0,
+    "asl_err_ibex_ok": 0,
+    "n_functions": 5,
+    "ibex_nb_ctr": 4
+   },
+   "pyomo_vs_ibex": {
+    "values_compared": 1500,
+    "not_comparable": 0,
+    "max_disc": 0.0
+   }
+  },
+  "unconstr": {
+   "nl2bch_exit": 0,
+   "conv": {
+    "nl": "unconstr.nl",
+    "n_var": 2,
+    "n_con": 0,
+    "n_obj": 1,
+    "nlc": 0,
+    "nlo": 1,
+    "objtype": 0,
+    "n_int": 0,
+    "n_cc": 0,
+    "n_lcon": 0,
+    "nfunc": 0,
+    "n_defvar": 0,
+    "n_eq": 0,
+    "n_le": 0,
+    "n_ge": 0,
+    "n_range": 0,
+    "n_free": 0,
+    "max_abs_bound": 4,
+    "status": "CONVERTIDA",
+    "ibex_nb_var": 2,
+    "ibex_nb_ctr": 0
+   },
+   "nlcheck_exit": 0,
+   "nlcheck": {
+    "structural_ok": 1,
+    "max_disc": 0,
+    "min_valid": 300,
+    "domain_mismatch": 0,
+    "asl_err_ibex_ok": 0,
+    "n_functions": 1,
+    "ibex_nb_ctr": 0
+   },
+   "pyomo_vs_ibex": {
+    "values_compared": 300,
+    "not_comparable": 0,
+    "max_disc": 0.0
+   }
+  }
+ },
+ "negative": {
+  "integer": {
+   "nl2bch_exit": 3,
+   "bch_written": false,
+   "expected": "exit 3 (EXCLUIDA)",
+   "ok": true,
+   "conv": {
+    "nl": "integer.nl",
+    "n_var": 2,
+    "n_con": 1,
+    "n_obj": 1,
+    "nlc": 0,
+    "nlo": 1,
+    "objtype": 0,
+    "n_int": 1,
+    "n_cc": 0,
+    "n_lcon": 0,
+    "nfunc": 0,
+    "n_defvar": 0,
+    "n_eq": 0,
+    "n_le": 0,
+    "n_ge": 1,
+    "n_range": 0,
+    "n_free": 0,
+    "max_abs_bound": 3,
+    "status": "EXCLUIDA",
+    "motivo": "variables enteras o binarias"
+   },
+   "stderr": ""
+  },
+  "ifthen": {
+   "nl2bch_exit": 255,
+   "bch_written": false,
+   "expected": "fallo del lector (sin .bch v\u00e1lido)",
+   "ok": true,
+   "conv": null,
+   "stderr": "error: Error AmplInterface: unknown operator or not implemented"
+  }
+ }
+}

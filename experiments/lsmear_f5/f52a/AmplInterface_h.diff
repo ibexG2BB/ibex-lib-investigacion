@@ -1,0 +1,54 @@
+--- fb9eb5b37/ibex_AmplInterface.h
++++ f52a/ibex_AmplInterface.h
+@@ -15,20 +15,8 @@
+ #include "ibex_SystemFactory.h"
+ #include "ibex_Expr.h"
+ 
+-#ifdef __GNUC__
+-#include <ciso646> // just to initialize _LIBCPP_VERSION
+-#ifdef _LIBCPP_VERSION
++// F5-2a [P1]: std::unordered_map (C++11) instead of the tr1 variant, for IBEX 2.8.8 / gcc 13.
+ #include <unordered_map>
+-#else
+-#include <tr1/unordered_map>
+-#endif
+-#else
+-#if (_MSC_VER >= 1600)
+-#include <unordered_map>
+-#else
+-#include <unordered_map>
+-#endif // (_MSC_VER >= 1600)
+-#endif
+ 
+ 
+ struct ASL;
+@@ -45,25 +33,15 @@
+ 
+ 
+ 
+-#ifdef __GNUC__
+-#include <ciso646> // just to initialize _LIBCPP_VERSION
+-#ifdef _LIBCPP_VERSION
+ 	std::unordered_map<int, const ExprNode*> var_data;
+-#else
+-	std::tr1::unordered_map<int, const ExprNode*> var_data;
+-#endif
+-#else
+-#if (_MSC_VER >= 1600)
+-	std::unordered_map<int, const ExprNode*> var_data;
+-#else
+-	std::tr1::unordered_map<int, const ExprNode*> var_data;
+-#endif // (_MSC_VER >= 1600)
+-#endif
+-
+ 
+ 	bool readnl();
+ 	bool readASLfg();
+ 	const ExprNode& nl2expr(expr *e);
++	// F5-2a [P4]: common expression (defined variable) number k >= n_var, shared by nl2expr and the linear parts
++	const ExprNode& defvar(int k);
++	// F5-2a [P4]: variable or defined variable referenced by a linear part
++	const ExprNode& linvar(int index);
+ 
+ 
+ public:

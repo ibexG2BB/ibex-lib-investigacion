@@ -1,0 +1,29 @@
+/* hs093.nl: converted from AMPL .nl by experiments/lsmear_f5/f52a/nl2bch (IBEX AmplInterface fb9eb5b37 + F5-2a [P1]-[P4], System::minibex(false) + [P5] log->ln). */
+variables
+x[6] in ([#0,#4197d78400000000] ; [#0,#4197d78400000000] ; [#0,#4197d78400000000] ; [#0,#4197d78400000000] ; [#0,#4197d78400000000] ; [#0,#4197d78400000000]);
+
+function _f_0(x[6])
+  _tmp_0_ = x(3);
+  _tmp_1_ = x(2);
+  _tmp_2_ = x(4);
+  _tmp_3_ = x(1);
+  return ((((#3f94e3bcd35a8588*((_tmp_3_*_tmp_2_)*((_tmp_3_+_tmp_1_)+_tmp_0_)))+(#3f932617c1bda512*((_tmp_1_*_tmp_0_)*((_tmp_3_+(#3ff91eb851eb851f*_tmp_1_))+_tmp_2_))))+(#3faf141205bc01a4*(((_tmp_3_*_tmp_2_)*x(5)^2)*((_tmp_3_+_tmp_1_)+_tmp_0_))))+(#3fa65fd8adab9f56*(((_tmp_1_*_tmp_0_)*x(6)^2)*((_tmp_3_+(#3ff91eb851eb851f*_tmp_1_))+_tmp_2_))));
+end
+
+function _f_3(x[6])
+  _tmp_0_ = x(6);
+  _tmp_1_ = x(5);
+  _tmp_2_ = x(4);
+  _tmp_3_ = x(3);
+  _tmp_4_ = x(2);
+  _tmp_5_ = x(1);
+  return (((#3f50624dd2f1a9fc*(((((_tmp_5_*_tmp_4_)*_tmp_3_)*_tmp_2_)*_tmp_1_)*_tmp_0_))-#40008f5c28f5c290);(((#3f430164840e171a*(((_tmp_4_*_tmp_3_)*_tmp_0_^2)*((_tmp_5_+(#3ff91eb851eb851f*_tmp_4_))+_tmp_2_)))+(#3f4450efdc9c4daa*(((_tmp_5_*_tmp_2_)*_tmp_1_^2)*((_tmp_5_+_tmp_4_)+_tmp_3_))))-#3ff0000000000000));
+end
+
+minimize
+ _f_0(x);
+
+constraints
+ _f_3(x)[0]>=0;
+ _f_3(x)[1]<=0;
+end

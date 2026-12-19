@@ -1,0 +1,6 @@
+G2: FALLA
+# F5-2a G2 (PREREG §5): V1, semilla 1, 60 s; [uplo, loup] del convertido frente al original
+dualc1: ok (los intervalos se cortan); convertido SUCCESS [6150.09875090253, 6156.2488496534316] 1128 celdas 1.468668 s; original SUCCESS [6149.7726479856329, 6155.9224206336176] 994 celdas 7.531692 s
+ex2_1_7: ok (los intervalos se cortan); convertido SUCCESS [-4154.5646983529213, -4150.4101336545691] 2460 celdas 5.993617 s; original SUCCESS [-4154.5646983529213, -4150.4101336545691] 2460 celdas 6.067093 s
+ex2_1_8: ok (los intervalos se cortan); convertido SUCCESS [15623.37660507095, 15638.99998167602] 1614 celdas 4.858720 s; original SUCCESS [15623.376605070944, 15638.999981676014] 1850 celdas 5.204405 s
+launch: FALLA (INFEASIBLE en una sola); convertido INFEASIBLE [-inf, inf] 0 celdas 0.000003 s; original SUCCESS [2255.5420420482483, 2257.797584090296] 174 celdas 1.707369 s

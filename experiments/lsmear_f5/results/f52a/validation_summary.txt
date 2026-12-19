@@ -1,0 +1,44 @@
+# F5-2a: validación de la conversión de COCONUT (PREREG_F5-2a.md §4 y §6; enmienda A1)
+
+archivos .nl: 98
+convertidos por nl2bch: 96
+VALIDADOS (V-a, V-b, V-c): 93
+
+uso:
+  candidata al cribado: 77
+  excluida: 17
+  validación (compartida con GLOBALLib): 4
+
+excluidas y motivo:
+  concon: excluida: V-c: domain_mismatch 4
+  cresc4: excluida: V-c: asl_err_ibex_ok 7
+  haldmads: excluida: duplicado posible de wall
+  hs095: excluida: duplicado posible de hs097 (dentro de COCONUT)
+  hs096: excluida: duplicado posible de hs097 (dentro de COCONUT)
+  hs098: excluida: duplicado posible de hs097 (dentro de COCONUT)
+  hs100: excluida: duplicado confirmado de dipigri (dentro de COCONUT)
+  hs100lnp: excluida: duplicado posible de dipigri (dentro de COCONUT)
+  hs100mod: excluida: duplicado posible de dipigri (dentro de COCONUT)
+  hs104: excluida: duplicado posible de ex7_2_4
+  hs106: excluida: duplicado posible de ex3_1_1,ex5_4_2,ex5_4_2bis,ex7_2_3,ex7_2_3bis
+  mconcon: excluida: V-c: domain_mismatch 4
+  model_opti: excluida: excluida por nl2bch: la ASL no puede leer el archivo (fg_read devuelve 1)
+  polak1: excluida: duplicado posible de polak5 (dentro de COCONUT)
+  polak4: excluida: duplicado posible de polak5 (dentro de COCONUT)
+  prodpl0: excluida: duplicado posible de prodpl1 (dentro de COCONUT)
+  ssnlbeam: excluida: excluida por nl2bch: la ASL no puede leer el archivo (fg_read devuelve 1)
+
+compartidas con GLOBALLib (solo validación):
+  dualc1: validada=True max_disc=2.06032e-16 min_valid=300
+  ex2_1_7: validada=True max_disc=0 min_valid=300
+  ex2_1_8: validada=True max_disc=0 min_valid=300
+  launch: validada=True max_disc=0 min_valid=300
+
+validadas: max_disc máximo 1.42e-11; min_valid mínimo 255
+con rangos: 2; con variables definidas: 11; maximización: 1; sin restricciones: 5
+
+firmas iguales dentro de COCONUT (se conserva un representante: primero el nombre sin variante, luego sha256):
+  ['dipigri', 'hs100', 'hs100lnp', 'hs100mod']
+  ['hs095', 'hs096', 'hs097', 'hs098']
+  ['polak1', 'polak4', 'polak5']
+  ['prodpl0', 'prodpl1']

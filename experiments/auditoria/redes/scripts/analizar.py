@@ -13,6 +13,7 @@ import numpy as np
 
 AQUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOL = 1e-6
+SOLVERS = ["scip", "maingo", "gurobi", "ampl-gurobi", "ampl-baron", "ampl-couenne"]
 DIR = sys.argv[1] if len(sys.argv) > 1 else "instancias"
 SRC = sys.argv[2] if len(sys.argv) > 2 else "corridas.jsonl"
 SUF = sys.argv[3] if len(sys.argv) > 3 else ""
@@ -56,20 +57,20 @@ def main():
         w = csv.DictWriter(fh, fieldnames=list(filas[0])); w.writeheader(); w.writerows(filas)
     print(f"Ibex: {sum(r['status']=='complete' for r in ref.values())}/{len(ref)} completas")
     print(f"{'resolvedor':12s} {'n':>4s} {'declara':>7s} {'bajo>1e-6':>9s} {'max bajo':>9s} {'viol>1e-6':>9s} {'max viol':>9s} {'fuera':>9s} {'t med':>6s}")
-    for s in ["scip", "maingo", "gurobi", "baron", "couenne"]:
+    for s in SOLVERS:
         for fo in ["red", "full"]:
             F = [x for x in filas if x["solver"] == s and x["form"] == fo]
             if not F:
                 continue
             Dd = [x for x in F if x["declara_opt"]]
             v = [x["viol"] for x in F if x["tipo"] == "ctr"]
-            print(f"{s+'/'+fo:12s} {len(F):4d} {len(Dd):7d} {sum(x['bajo']>TOL for x in Dd):9d} {max(x['bajo'] for x in F):9.2e} "
+            print(f"{s+'/'+fo:18s} {len(F):4d} {len(Dd):7d} {sum(x['bajo']>TOL for x in Dd):9d} {max(x['bajo'] for x in F):9.2e} "
                   f"{sum(t>TOL for t in v):9d} {max(v) if v else 0:9.2e} {max(x['fuera'] for x in F):9.2e} {np.median([x['time'] or 0 for x in F]):6.2f}")
     print("\nPor tipo (solo corridas que declaran óptimo global):")
     print(f"{'grupo':22s} {'n':>3s} {'viol>tol':>8s} {'med viol':>9s} {'max viol':>9s} {'bajo>tol':>8s} {'max bajo':>9s} {'max mal':>9s}")
     for tipo in ["ctr", "min"]:
         for fam in [("rand",), ("styb", "trid")]:
-            for s in ["scip", "maingo", "gurobi", "baron", "couenne"]:
+            for s in SOLVERS:
                 for fo in ["red", "full"]:
                     F = [x for x in filas if x["solver"] == s and x["form"] == fo and x["tipo"] == tipo
                          and x["fam"] in fam and x["declara_opt"]]
@@ -78,10 +79,10 @@ def main():
                     v = np.array([x["viol"] for x in F]); b = np.array([x["bajo"] for x in F]); mm = np.array([x["mal"] for x in F])
                     vv = f"{(v>TOL).sum():8d} {np.median(v):9.1e} {v.max():9.1e}" if tipo == "ctr" else f"{'':8s} {'':9s} {'':9s}"
                     mal = f"{np.nanmax(np.abs(mm)):9.1e}" if tipo == "min" else ""
-                    print(f"{tipo+' '+'/'.join(fam)+' '+s+'/'+fo:22s} {len(F):3d} {vv} {(b>TOL).sum():8d} {b.max():9.1e} {mal}")
+                    print(f"{tipo+' '+'/'.join(fam)+' '+s+'/'+fo:30s} {len(F):3d} {vv} {(b>TOL).sum():8d} {b.max():9.1e} {mal}")
     from scipy.stats import spearmanr
     print("\nViolación real vs cota de amplificación (ctr, declaran óptimo):")
-    for s in ["scip", "maingo", "gurobi", "baron", "couenne"]:
+    for s in SOLVERS:
         for fo in ["red", "full"]:
             F = [x for x in filas if x["solver"] == s and x["form"] == fo and x["tipo"] == "ctr" and x["declara_opt"]]
             if len(F) > 5:

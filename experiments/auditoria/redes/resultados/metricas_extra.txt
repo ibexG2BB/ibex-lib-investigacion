@@ -1,0 +1,34 @@
+
+===== piloto =====
+solver/form         B1 dual inválida  B2 pérdida>tol máx pérdida  B3 fuera >tol    A4 ctr: <=0 | ≤½t | ½t–t | >t
+scip/red                        0/63            0/52     6.5e-07          12/63             12 |  13 |  15 |   0
+scip/full                       0/74            2/51     2.0e-06          37/74             11 |   9 |   4 |  16
+maingo/red                     18/79            0/51     2.0e-11          20/79             11 |   1 |  17 |  11
+maingo/full                     0/33            0/51     2.0e-09          19/33             11 |   0 |   0 |  29
+gurobi/red                      0/76            5/52     6.2e-06          19/76             14 |  15 |   2 |   7
+gurobi/full                     0/80            5/51     6.2e-06          25/80             11 |  15 |   3 |  11
+ampl-gurobi/red                  0/0            8/52     1.3e-05          28/80             12 |  12 |   4 |  12
+ampl-gurobi/full                 0/0            8/51     1.5e-05          33/80             11 |  13 |   3 |  13
+ampl-baron/red                   0/0            0/51     2.5e-12          10/58             11 |  12 |  17 |   0
+ampl-baron/full                  0/0            2/51     3.0e-01           7/38             11 |  17 |   4 |   8
+ampl-couenne/red                 0/0            0/53     1.2e-09          17/36             13 |  11 |   1 |  15
+ampl-couenne/full                0/0            3/53     9.8e-02          20/68             13 |   9 |   1 |  17
+A5 saturación vs lambda (ctr, n=347): Spearman rho=+0.07 (p=2.1e-01); saturación mediana 0.16
+   mayores lambda: rand_L4_s4_r2_ctr/ampl-baron λ=6454 sat=0.69, rand_L4_s4_r2_ctr/ampl-gurobi λ=6453 sat=0.69, rand_L4_s4_r2_ctr/gurobi λ=6453 sat=0.69, rand_L4_s4_r2_ctr/gurobi λ=6452 sat=0.69, rand_L4_s4_r2_ctr/ampl-gurobi λ=6450 sat=0.69
+
+===== escala =====
+solver/form         B1 dual inválida  B2 pérdida>tol máx pérdida  B3 fuera >tol    A4 ctr: <=0 | ≤½t | ½t–t | >t
+scip/red                         0/8            1/38     2.2e-01            1/8              6 |  23 |   3 |   0
+scip/full                       1/13            5/38     4.4e-01           6/13              6 |  20 |   0 |   6
+maingo/red                      7/51            1/40     1.4e-06          16/51              8 |   1 |   7 |  16
+maingo/full                      0/6           11/41     8.6e-01            1/6              9 |   3 |   0 |  20
+gurobi/red                      2/40            7/31     3.7e-05          15/40              7 |   3 |   5 |   9
+gurobi/full                     0/53           12/40     1.6e-01          32/53              8 |   2 |   2 |  20
+ampl-gurobi/red                  0/0           12/41     1.1e+00          27/49              9 |   3 |   1 |  19
+ampl-gurobi/full                 0/0           11/43     3.1e-01          26/50             11 |   4 |   3 |  14
+ampl-baron/red                   0/0            3/38     2.3e-01            1/8              6 |  20 |   6 |   0
+ampl-baron/full                  0/0            2/40     8.5e-02            0/7              8 |  10 |   4 |  10
+ampl-couenne/red                 0/0            3/41     6.7e-01            2/9              9 |  19 |   0 |   3
+ampl-couenne/full                0/0            7/39     2.0e-01           6/11              7 |  21 |   0 |   4
+A5 saturación vs lambda (ctr, n=317): Spearman rho=-0.65 (p=2.7e-39); saturación mediana 0.22
+   mayores lambda: rand_d4_w16_L2_s4_ctr/ampl-couenne λ=28 sat=0.53, rand_d4_w16_L3_s1_ctr/ampl-baron λ=15 sat=0.02, rand_d4_w16_L3_s1_ctr/ampl-couenne λ=15 sat=0.02, rand_d4_w16_L3_s1_ctr/scip λ=15 sat=0.02, rand_d4_w16_L3_s1_ctr/ampl-gurobi λ=15 sat=0.02

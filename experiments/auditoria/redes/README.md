@@ -192,6 +192,35 @@ Gurobi (gurobipy) corrieron en el servidor y los solvers vía AMPL en otro compu
 | BARON reducido / completo | 3 / 3 | 5 / 4 |
 | Couenne reducido / completo | 3 / 5 | 6 / 6 |
 
+### 8. Métricas adicionales (`scripts/metricas_extra.py`, sin corridas nuevas)
+
+IbexOpt da [lb, ub] con lb ≤ f* ≤ ub. **ub** es el valor de un punto con factibilidad verificada
+(lado confiable); **lb** depende de que no se haya podado mal (lado frágil). B1 y B2 usan solo ub.
+
+* **B1 — cota dual inválida** (declara óptimo y su cota dual > ub): la prueba de optimalidad del
+  solver es falsa, aunque lb estuviera mal.
+  * SCIP completo, `rand_d4_w16_L3_s4_ctr`: dual = −2,3577 > ub = −2,5109 (**0,153**).
+  * MAiNGO reducido: 25 casos, casi todos en `min` (sin restricciones), de 10⁻⁸ a 1,4·10⁻⁶. Su cota
+    inferior no es rigurosa a ese nivel (relajaciones en punto flotante, sin redondeo dirigido).
+  * Gurobi reducido: 2 casos de 3,6·10⁻⁹ (ruido numérico).
+* **Falso óptimo global (tipo C), verificado sin Ibex:** en `rand_d4_w16_L3_s4_ctr`, SCIP completo
+  declara óptimo −2,3577 y Couenne completo −1,9600; el punto x_SCIP-red + 10⁻⁶ cumple la
+  restricción con margen 4,7·10⁻⁷ (40 dígitos) y vale −2,5108846. Errores ≥ **0,153** y ≥ **0,551**
+  (6 % y 22 %). Ambos en espacio completo; en reducido SCIP encuentra el óptimo. En total, 8
+  corridas declaran óptimo con un valor > 10⁻⁶ peor que ub; solo estas 2 superan 10⁻⁴.
+* **B2 — pérdida real** f(x_rep) − ub en corridas que declaran óptimo con punto realmente
+  factible: Gurobi (ambas interfaces) pierde > 10⁻⁶ en 5–9 casos por configuración, hasta
+  8,1·10⁻⁵, todos en `min`. Es un error doble: declara un valor mejor que el posible y entrega
+  un punto peor que el óptimo. BARON, MAiNGO, SCIP reducido y Couenne reducido: ≤ 1,4·10⁻⁶.
+* **A4 — signo de la violación** (`ctr`): solo ~25 % de los puntos devueltos son realmente
+  factibles; el resto viola por arriba. En espacio reducido SCIP y BARON nunca pasan la tolerancia
+  y se acumulan bajo ella (BARON reducido, piloto: 17/40 entre ½ tol y tol): **aprovechan el
+  margen de forma sistemática**, no es ruido. En espacio completo, Gurobi y Couenne, muchas > tol.
+* **A5 — saturación:** no explica el condicionamiento. Spearman entre fracción de neuronas
+  saturadas y λ: +0,07 (n.s.) en el piloto y −0,65 en escala (signo opuesto al esperado). λ
+  depende del gradiente en el punto de la frontera, más ligado a los pesos que a la saturación.
+  Hipótesis descartada en esta forma.
+
 ## Lectura
 
 * **Corrección:** hay errores reales y medibles. El caso más fuerte es el de espacio

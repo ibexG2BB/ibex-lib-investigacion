@@ -272,6 +272,48 @@ A máx: la violación máxima en `ctr` en unidades de 10⁻⁶, en corridas que 
   forma exp que se les entrega, no solo del resolvedor. Una comparación justa entre resolvedores
   debe fijar la misma expresión o reportarla.
 
+### 10. Barrido de tolerancia de factibilidad δ (`scripts/barrido_tol.py`, `resultados/barrido_tol.txt`)
+
+δ = 10⁻⁶ es el valor por defecto de los tres resolvedores (corridas base). El piloto se probó con
+10⁻⁷, 10⁻⁸ y 10⁻⁹ (30 s) y escala con 10⁻⁹ (60 s). Variables: `AUD_FEASTOL` → SCIP
+`numerics/feastol`, Gurobi `FeasibilityTol`, MAiNGO `deltaIneq`/`deltaEq`. Las cifras son de
+corridas que declaran óptimo.
+
+| piloto | δ | declara óptimo | viol máx / δ | bajo máx |
+|---|---|---|---|---|
+| SCIP red | 10⁻⁶ → 10⁻⁹ | 63 → 49 | 1 → 3,9 | 6,4·10⁻³ → 5,8·10⁻⁶ |
+| SCIP full | 10⁻⁶ → 10⁻⁹ | 74 → 44 | 60 → 3,9 | 3,0·10⁻³ → 6,2·10⁻⁶ |
+| Gurobi red | 10⁻⁶ → 10⁻⁹ | 76 → 76 | 16 → 1,4 | 7,5·10⁻⁵ → 1,2·10⁻⁸ |
+| Gurobi full | 10⁻⁶ → 10⁻⁹ | 80 → 79 | 21 → 15 | 5,1·10⁻⁵ → 5,7·10⁻⁸ |
+| MAiNGO red | 10⁻⁶ → 10⁻⁹ | 79 → 80 | 2 → **963** | 6,2·10⁻³ → 6,8·10⁻⁷ |
+
+* **El error por condicionamiento (tipo A) es la tolerancia explotada.** "bajo" baja casi en
+  proporción a δ: 10⁻⁶ → 10⁻⁹ lo reduce unas 1000 veces en SCIP. Con δ más chico desaparece. El
+  costo es resolver menos: SCIP declara óptimo en 49 instancias en vez de 63 (red) y en 44 en vez
+  de 74 (full). El tiempo mediano de SCIP full sube de 0,4 a 9 s.
+* **La amplificación (tipo B) en espacio completo es estructural en Gurobi:** viol/δ se mantiene
+  en 15–21 en el piloto y en 110–213 en escala, para todo δ. Es un factor de la reformulación, no
+  de la tolerancia. En SCIP full baja de 60 a 4, pero con menos instancias resueltas.
+* **MAiNGO no respeta δ < 10⁻⁶.** La violación máxima se queda en ~10⁻⁶ aunque se pida 10⁻⁹. En
+  `styb_L3_ctr` es 9,6·10⁻⁷ con `deltaIneq` = 10⁻⁹, 10⁻¹⁰ y 10⁻¹² (verificado aparte). Su
+  tolerancia efectiva tiene un piso que no controla ese parámetro. La causa probable es la
+  tolerancia del resolvedor local del cálculo de cotas superiores, no confirmada.
+* **Bajar δ genera falsos óptimos nuevos (tipo C)**, verificados sin Ibex con
+  `scripts/verificar_punto.py`. Este script repara un punto devuelto hasta factibilidad estricta,
+  evaluado con mpmath a 40 dígitos.
+  * SCIP red, `rand_d6_w8_L3_s4_ctr`, δ = 10⁻⁹: declara óptimo −4,0492 (dual = primal). Un punto
+    con margen 4·10⁻⁶ vale −4,98417: error 0,935 (19 %). Con δ = 10⁻⁶ SCIP no terminaba (60 s).
+    Gurobi, MAiNGO, Couenne, BARON e Ibex coinciden en −4,98417.
+  * MAiNGO red, `rand_L4_s4_r2_ctr`, δ = 10⁻⁸ y 10⁻⁹: declara −1,456138 y −1,456080. El punto
+    (−1, −0,4562099132) es estrictamente factible (margen 2,5·10⁻¹³ a 40 dígitos) y vale
+    −1,4562099. La cota dual de MAiNGO es inválida en 7·10⁻⁵ y 1,3·10⁻⁴, y empeora al
+    bajar δ.
+  * El falso óptimo de SCIP full en `rand_d4_w16_L3_s4_ctr` (sección 9) se mantiene con δ = 10⁻⁹.
+* **Lectura:** pedir más precisión no hace más confiable al resolvedor. Cambia qué error aparece:
+  menos condicionamiento, a cambio de más casos sin resolver y, en SCIP y MAiNGO, falsos óptimos
+  que con δ por defecto no aparecían. SCIP avisa que sin GMP no puede bajar ciertas tolerancias
+  internas de 10⁻¹⁰.
+
 ## Lectura
 
 * **Corrección:** hay errores reales y medibles. El caso más fuerte es el de espacio
@@ -290,7 +332,7 @@ A máx: la violación máxima en `ctr` en unidades de 10⁻⁶, en corridas que 
 3. ~~Separar condicionamiento de amplificación~~: hecho (sección 5).
 4. BARON (versión demo: ≤ 10 variables, 10 restricciones, 50 operaciones no lineales; solo
    cabe el espacio reducido de redes chicas).
-5. Variar la tolerancia de factibilidad (10⁻⁶ → 10⁻⁹) para ver si el error escala con δ.
+5. ~~Variar la tolerancia de factibilidad~~: hecho (sección 10).
 6. Reportar el error de `Atanh` a los mantenedores (decisión del grupo).
 
 ## Reproducir

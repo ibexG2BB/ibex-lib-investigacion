@@ -20,11 +20,22 @@ L = int(D["L"]); tipo = str(D["tipo"]); q = float(D["q"])
 Ws = [D[f"W{k}"] for k in range(L + 1)]; Bs = [D[f"b{k}"] for k in range(L + 1)]
 d = Ws[0].shape[0]
 res = dict(solver=solver, form=form)
+# AUD_FEASTOL: tolerancia de factibilidad (barrido); AUD_SEMILLA: semilla aleatoria (estabilidad). Solo scip/gurobi/maingo.
+FEASTOL = float(os.environ["AUD_FEASTOL"]) if os.environ.get("AUD_FEASTOL") else None
+SEMILLA = int(os.environ["AUD_SEMILLA"]) if os.environ.get("AUD_SEMILLA") else None
+if FEASTOL is not None:
+    res["feastol"] = FEASTOL
+if SEMILLA is not None:
+    res["semilla"] = SEMILLA
 
 if solver == "scip":
     from pyscipopt import Model, exp
     m = Model(); m.hideOutput()
     m.setParam("limits/time", tlim); m.setParam("limits/gap", 1e-9); m.setParam("limits/absgap", 1e-9)
+    if FEASTOL is not None:
+        m.setParam("numerics/feastol", FEASTOL)
+    if SEMILLA is not None:
+        m.setParam("randomization/randomseedshift", SEMILLA)
     x = [m.addVar(f"x{i}", lb=-1, ub=1) for i in range(d)]
     h = x
     for k in range(L):
@@ -56,6 +67,10 @@ elif solver == "gurobi":
         res["tanh"] = "exp"
     m = gp.Model(); m.Params.OutputFlag = 0; m.Params.TimeLimit = tlim; m.Params.Threads = 1
     m.Params.MIPGap = 1e-9; m.Params.MIPGapAbs = 1e-9
+    if FEASTOL is not None:
+        m.Params.FeasibilityTol = FEASTOL
+    if SEMILLA is not None:
+        m.Params.Seed = SEMILLA
     x = [m.addVar(lb=-1, ub=1, name=f"x{i}") for i in range(d)]
     h = x
     for k in range(L):
@@ -241,7 +256,7 @@ else:
 
     p = P(); m = mg.MAiNGO(p)
     for k, val in [("outstreamVerbosity", 0), ("writeLog", 0), ("epsilonA", 1e-9), ("epsilonR", 1e-9),
-                   ("maxTime", tlim)]:
+                   ("maxTime", tlim)] + ([("deltaIneq", FEASTOL), ("deltaEq", FEASTOL)] if FEASTOL is not None else []):
         m.set_option(k, val)
     st = m.solve()
     res["status"] = str(st)

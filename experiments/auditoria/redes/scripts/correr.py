@@ -36,6 +36,7 @@ def una(tarea, tlim):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--tlim", type=float, default=30); ap.add_argument("--jobs", type=int, default=3)
     ap.add_argument("--dir", default="instancias")
+    ap.add_argument("--filtro", default="", help="solo instancias cuyo nombre contenga este texto (p. ej. _ctr)")
     ap.add_argument("--solvers", default="ibex:red,scip:red,scip:full,maingo:red,maingo:full,gurobi:red,gurobi:full",
                     help="lista solver:form separada por comas, p. ej. baron:red,baron:full,couenne:red,couenne:full"); ap.add_argument("--salida", default=SAL)
     a = ap.parse_args()
@@ -48,7 +49,7 @@ def main():
                 hechos.add((r["instancia"], r["solver"], r["form"]))   # se reintentan errores y límites de licencia
     tareas = [(i, s, f) for i in sorted(glob.glob(os.path.join(AQUI, a.dir, "*.npz")))
               for s, f in (t.split(":") for t in a.solvers.split(","))
-              if (os.path.basename(i)[:-4], s, f) not in hechos]
+              if (os.path.basename(i)[:-4], s, f) not in hechos and a.filtro in os.path.basename(i)]
     print(len(tareas), "corridas pendientes", file=sys.stderr)
     with ThreadPoolExecutor(a.jobs) as ex, open(SAL_, "a") as fh:
         for r in ex.map(lambda t: una(t, a.tlim), tareas):

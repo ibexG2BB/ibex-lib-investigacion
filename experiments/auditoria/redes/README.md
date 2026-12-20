@@ -314,6 +314,28 @@ corridas que declaran óptimo.
   que con δ por defecto no aparecían. SCIP avisa que sin GMP no puede bajar ciertas tolerancias
   internas de 10⁻¹⁰.
 
+### 11. Estabilidad entre semillas (`scripts/semillas.py`, `resultados/semillas.txt`)
+
+Escala, 32 instancias `ctr`, 60 s, δ por defecto. Semilla 0 = corrida base; semillas 1–3 con
+`AUD_SEMILLA` (SCIP `randomization/randomseedshift`, Gurobi `Seed`).
+
+| | declara óptimo (de 128) | veredicto cambia según semilla | óptimos contradictorios | falso óptimo (> 10⁻⁴ peor que ub) |
+|---|---|---|---|---|
+| SCIP red | 32 | 3 instancias | 0 | 0 |
+| SCIP full | 48 | 5 instancias | 1 | 3 corridas en 2 instancias |
+| Gurobi full | 116 | 0 | 0 | 0 |
+
+* **Contradicción interna, sin árbitro:** en `rand_d4_w16_L3_s4_ctr`, SCIP full declara "óptimo
+  global" −2,3577 con las semillas 0 y 1, y −2,5109 con la 3. Ambos no pueden ser óptimos.
+* **Segundo falso óptimo con δ por defecto:** SCIP full, semilla 3, `rand_d6_w8_L3_s4_ctr`,
+  declara −4,2525. Un punto verificado (sección 10) vale −4,98417: error 0,73 (15 %). Es la misma
+  instancia donde SCIP red falla con δ = 10⁻⁹. Con las otras semillas SCIP no termina en 60 s.
+* Los dos falsos óptimos de SCIP aparecen en redes aleatorias con ganancia s = 4 y 3 capas: pesos
+  grandes, funciones muy empinadas.
+* **Consecuencia metodológica:** con una sola semilla se habría visto 1 de 2 casos. La tasa de
+  falsos óptimos de SCIP en este conjunto es baja (3 de 80 declaraciones en full), pero no es
+  nula ni estable. Una auditoría debe correr varias semillas.
+
 ## Lectura
 
 * **Corrección:** hay errores reales y medibles. El caso más fuerte es el de espacio
@@ -330,10 +352,15 @@ corridas que declaran óptimo.
 1. ~~Repetir P1 con el parche~~: hecho, conclusiones iguales (ver `experiments/ml/p1_redes/README.md`).
 2. ~~Escalar a 4–6 entradas~~: hecho (sección 6). Falta un sustituto realista (proceso químico).
 3. ~~Separar condicionamiento de amplificación~~: hecho (sección 5).
-4. BARON (versión demo: ≤ 10 variables, 10 restricciones, 50 operaciones no lineales; solo
-   cabe el espacio reducido de redes chicas).
+4. ~~BARON~~: hecho vía AMPL en un computador propio (sección 7).
 5. ~~Variar la tolerancia de factibilidad~~: hecho (sección 10).
 6. Reportar el error de `Atanh` a los mantenedores (decisión del grupo).
+7. ~~Estabilidad entre semillas~~: hecho para SCIP y Gurobi (sección 11).
+8. Couenne: repetir con registro detallado su falso infactible y su falso óptimo (en el
+   computador propio). Repetir también BARON y Couenne con varias semillas.
+9. Llevar los falsos óptimos de SCIP (`rand_d4_w16_L3_s4_ctr`, `rand_d6_w8_L3_s4_ctr`) y el piso
+   de tolerancia y la cota inválida de MAiNGO a sus desarrolladores (decisión del grupo).
+10. Un caso de decisión: que el error cambie la decisión que se tomaría con el modelo.
 
 ## Reproducir
 

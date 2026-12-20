@@ -221,6 +221,57 @@ IbexOpt da [lb, ub] con lb ≤ f* ≤ ub. **ub** es el valor de un punto con fac
   depende del gradiente en el punto de la frontera, más ligado a los pesos que a la saturación.
   Hipótesis descartada en esta forma.
 
+### 9. Causas: el falso óptimo de SCIP y la forma de escribir `tanh`
+
+**Falso óptimo de SCIP** (`scripts/caso_scip.py`, `resultados/caso_scip.txt`;
+`rand_d4_w16_L3_s4_ctr`, espacio completo, 120 s). Con los parámetros por defecto, SCIP
+declara −2,3577 en el nodo raíz (1 nodo, dual = primal). El óptimo verificado es −2,5109.
+
+| variante | resultado |
+|---|---|
+| defecto; tolerancia de factibilidad 10⁻⁹; sin presolve; sin separación; semilla 1 | **falso óptimo −2,3577** |
+| permutación de variables; sin `nlhdlr convex`; sin `nlhdlr concave` | óptimo correcto −2,5109 |
+| sin heurísticas; sin propagación; sin OBBT; sin `pseudoobj`; semilla 2 | no cierra en 60–120 s (dual ≈ −4) |
+| corte explícito `sum x ≤ c`, c ∈ [−2,50, −2,3577] | óptimo correcto −2,5109 |
+
+Qué está establecido:
+* No es un problema de tolerancia: con 10⁻⁹ el error se repite.
+* Es un error de la **prueba de optimalidad**: la cota dual −2,3577 es inválida (B1).
+* El error requiere los manejadores de no linealidad `convex` y `concave`, que construyen las
+  relajaciones de las tanh. Al apagar cualquiera de ellos desaparece.
+* La raíz se cierra porque OBBT/`pseudoobj` aprietan cotas usando esas relajaciones. Sin ellos
+  no se cierra, ni bien ni mal.
+* Depende del camino de búsqueda: con otra permutación, o con un corte que excluya la
+  solución −2,3577, SCIP encuentra el óptimo.
+
+Hipótesis, sin aislar: tras hallar la solución −2,3577, alguna relajación de los manejadores
+`convex`/`concave` deja fuera la región del óptimo verdadero. La poda se hace al apretar cotas.
+No se identificó qué estimador falla. Haría falta depurar SCIP o reportarlo a sus
+desarrolladores con esta instancia. Lo de Couenne en el mismo caso debe reproducirse aparte,
+con su registro en el computador propio.
+
+**Control A2: tanh nativa vs `1 − 2/(exp(2a)+1)` en Gurobi** (`scripts/control_a2.py`,
+`resultados/control_a2.txt`; mismo resolvedor y opciones, `AUD_TANH=exp`). Las cifras son
+A máx: la violación máxima en `ctr` en unidades de 10⁻⁶, en corridas que declaran óptimo.
+
+| | piloto red | piloto full | escala red | escala full |
+|---|---|---|---|---|
+| gurobipy, tanh nativa | 16 | 21 | 76 | 213 |
+| gurobipy, forma exp | 38 | 50 | 76 | 307 |
+| Gurobi vía AMPL (forma exp; sección 7) | 50 | 50 | 265 | 192 |
+
+* Escribir tanh con exp **sube la amplificación** en 3 de 4 configuraciones, hasta ×2,4. Con el
+  mismo modelo, la expresión cambia la reformulación interna, y la tolerancia se cumple sobre
+  más variables auxiliares.
+* Gran parte de la diferencia entre Gurobi-AMPL y gurobipy se explica por la forma de tanh, no
+  por el driver. El piloto completo da 50 en ambos. En "red", el driver AMPL aplana a espacio
+  completo (sección 7), por eso se acerca a los valores de "full".
+* Con la forma exp hay más estados SUBOPTIMAL (13) en escala red (4 → 7). Un caso `min` queda
+  1,2·10⁻⁴ peor que ub (`styb_d4_w8_L3_min`); con tanh nativa, ninguno.
+* Consecuencia para la comparación: parte de la amplificación de Couenne (y de Gurobi-AMPL) viene de la
+  forma exp que se les entrega, no solo del resolvedor. Una comparación justa entre resolvedores
+  debe fijar la misma expresión o reportarla.
+
 ## Lectura
 
 * **Corrección:** hay errores reales y medibles. El caso más fuerte es el de espacio

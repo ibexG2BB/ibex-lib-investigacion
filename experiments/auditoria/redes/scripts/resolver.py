@@ -11,7 +11,7 @@ full: espacio completo (una variable z por neurona y una igualdad z = tanh(a)).
 Tolerancias por defecto de cada resolvedor (factibilidad 1e-6); brechas de
 optimalidad ajustadas a 1e-9 para que el error no se confunda con la brecha.
 """
-import json, sys
+import json, os, sys
 import numpy as np
 
 inst, solver, form, tlim = sys.argv[1], sys.argv[2], sys.argv[3], float(sys.argv[4])
@@ -51,6 +51,9 @@ if solver == "scip":
 elif solver == "gurobi":
     import gurobipy as gp
     from gurobipy import nlfunc
+    TANH_EXP = os.environ.get("AUD_TANH") == "exp"
+    if TANH_EXP:
+        res["tanh"] = "exp"
     m = gp.Model(); m.Params.OutputFlag = 0; m.Params.TimeLimit = tlim; m.Params.Threads = 1
     m.Params.MIPGap = 1e-9; m.Params.MIPGapAbs = 1e-9
     x = [m.addVar(lb=-1, ub=1, name=f"x{i}") for i in range(d)]
@@ -59,10 +62,12 @@ elif solver == "gurobi":
         nh = []
         for j in range(Ws[k].shape[1]):
             a = gp.quicksum(float(Ws[k][i, j]) * h[i] for i in range(len(h))) + float(Bs[k][j])
+            # AUD_TANH=exp: misma forma 1 - 2/(exp(2a)+1) que se entrega a los solvers AMPL (control A2)
+            t = 1 - 2 / (nlfunc.exp(2 * a) + 1) if TANH_EXP else nlfunc.tanh(a)
             if form == "full":
-                z = m.addVar(lb=-1, ub=1, name=f"z{k}_{j}"); m.addGenConstrNL(z, nlfunc.tanh(a)); nh.append(z)
+                z = m.addVar(lb=-1, ub=1, name=f"z{k}_{j}"); m.addGenConstrNL(z, t); nh.append(z)
             else:
-                nh.append(nlfunc.tanh(a))
+                nh.append(t)
         h = nh
     out = sum(float(Ws[L][i, 0]) * h[i] for i in range(len(h))) + float(Bs[L][0])
     if form == "red":

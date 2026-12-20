@@ -144,6 +144,54 @@ d ∈ {4, 6} entradas, w ∈ {8, 16}, L ∈ {2, 3}; `rand` (s ∈ {1, 4}) y `sty
   Al escalar, MAiNGO reducido es 2–3× más rápido que IbexOpt, y Gurobi es el más rápido
   en d = 6, pero con las violaciones de arriba. SCIP sufre por no tener `tanh` nativa.
 
+### 7. BARON, Couenne y Gurobi vía AMPL (corrida en un computador propio)
+
+BARON 25.12, Couenne y Gurobi 14 como drivers de AMPL (`ampl-<solver>`), con brecha 10⁻⁹,
+tolerancias de factibilidad por defecto; Gurobi forzado a óptimo global
+(`alg:optimalitytarget=0`) y funciones exactas (`pre:funcnonlinear=1`). `tanh` escrita como
+1 − 2/(exp(2a)+1). Piloto: 30 s; escala: 60 s; 2 corridas en paralelo. Resultados:
+`resultados/corridas_local.jsonl`, `corridas_escala_local.jsonl`; resúmenes `resumen_local.txt`,
+`resumen_escala_local.txt`, `mecanismos_escala_local.txt`.
+
+**Amplificación A = viol/10⁻⁶ (máximo en corridas que declaran óptimo):**
+
+| solver | piloto reducido | piloto completo | escala reducido | escala completo |
+|---|---|---|---|---|
+| BARON | 1,0 | 13 | 0,6 | 0 |
+| Couenne | 62 | 92 | 74 | 49 |
+| Gurobi vía AMPL | 50 | 50 | **265** | 192 |
+
+* **BARON** es el único de los nuevos que, en espacio reducido, respeta la tolerancia (A ≤ 1),
+  como SCIP y MAiNGO. Pero en escala declara óptimo solo 7–8/64 dentro de 60 s.
+* **Couenne y Gurobi vía AMPL amplifican también en espacio reducido**: reescriben la red con
+  variables auxiliares (el registro de Gurobi muestra que AMPL lleva el modelo de 2 a 132
+  variables). La amplificación crece con la cota Σ Π‖W‖ (Spearman ρ ≈ +0,65 en ambos).
+* **Gurobi** declara "Optimal solution found (tolerance 1e-09)" en las redes entrenadas `ctr`
+  de escala con la red violada en 13/14 casos, hasta 2,6·10⁻⁴; en `min`, el óptimo declarado
+  queda hasta 1,6·10⁻⁴ bajo el certificado.
+* **Condicionamiento:** en `rand_L4_s4_r2_ctr` BARON y Couenne también declaran un óptimo
+  ~4·10⁻³ bajo el certificado con violación < 10⁻⁶. La descomposición bajo ≈ λ·viol se
+  mantiene (mediana 0,96 en escala con todos los solvers).
+* **Error de tipo C (Couenne):** en `rand_d6_w16_L3_s4_ctr` Couenne declara el problema
+  **infactible** en ambas formulaciones; es holgadamente factible (20 % de la caja; el óptimo
+  (−1,…,−1) cumple con margen 0,61, verificado con 40 dígitos; IbexOpt certifica −6). Posible
+  causa: propagación de cotas de `exp` con pesos grandes (escala 4); sigue siendo un veredicto
+  falso sobre el modelo entregado. Además, Couenne terminó sin salida en `styb_d4_w16_L2_ctr`.
+* **Limitación:** Couenne no informa su objetivo en el mensaje final; en `min` reducido se usa el
+  valor recalculado en su punto (no se puede medir el declarado).
+
+**Velocidad en escala (terminadas de 32 / tiempo mediano, límite 60 s).** Ojo: IbexOpt, MAiNGO y
+Gurobi (gurobipy) corrieron en el servidor y los solvers vía AMPL en otro computador.
+
+| | d = 4 | d = 6 |
+|---|---|---|
+| IbexOpt | 29, 2,7 s | 19, 28 s |
+| MAiNGO reducido | 30, 1,2 s | 21, 9,3 s |
+| Gurobi (gurobipy) completo | 26, 1,8 s | 27, 1,3 s |
+| Gurobi vía AMPL reducido / completo | 24 / 24 | 25 / 26 |
+| BARON reducido / completo | 3 / 3 | 5 / 4 |
+| Couenne reducido / completo | 3 / 5 | 6 / 6 |
+
 ## Lectura
 
 * **Corrección:** hay errores reales y medibles. El caso más fuerte es el de espacio

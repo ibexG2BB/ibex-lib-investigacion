@@ -1,0 +1,576 @@
+name,probtype,nvars,ncons,objsense,size_bin,nl,op_class,ops,globallib_origin,name_dup,meta_dup,meta_weak_opt0,family_fine,family_coarse,family_used_fine,family_used_coarse,family_in_H,family_in_E,rel_same_problem,rel_shared_ref,solved_gap,candidate
+acopf_case1354pegase_qcqp,QCP,19236,21580,min,>500,True,compatible,,False,,,,acopf_case1354pegase,acopf,False,False,False,False,,,no,True
+acopf_case13659pegase_qcqp,QCP,199281,191097,min,>500,True,compatible,,False,,,,acopf_case13659pegase,acopf,False,False,False,False,,,no,True
+acopf_case6468rte_qcqp,QCP,88932,90966,min,>500,True,compatible,,False,,,,acopf_case6468rte,acopf,False,False,False,False,,,no,True
+acopf_case6515rte_qcqp,QCP,89575,93059,min,>500,True,compatible,,False,,,,acopf_case6515rte,acopf,False,False,False,False,,,no,True
+acopf_case9241pegase_qcqp,QCP,145389,155089,min,>500,True,compatible,,False,,,,acopf_case9241pegase,acopf,False,False,False,False,,,no,True
+acopf_caseactivsg25k_qcqp,QCQP,328043,365034,min,>500,True,compatible,,False,,,,acopf_caseactivsg,acopf,False,False,False,False,,,no,True
+acopf_caseactivsg70k_qcqp,QCQP,900023,1016476,min,>500,True,compatible,,False,,,,acopf_caseactivsg,acopf,False,False,False,False,,,desconocido,True
+alkyl,NLP,14,7,min,11-20,True,compatible,,True,benchs/optim,,,alkyl,alkyl,True,True,False,False,,,sí,False
+alkylation,NLP,10,11,max,6-10,True,compatible,div mul,False,,,,alkylation,alkylation,False,False,False,False,,,sí,True
+ann_compressor_exp,NLP,96,95,min,51-100,True,compatible,div exp,False,,,,ann_compressor,ann,False,False,False,False,,,sí,True
+ann_compressor_tanh,NLP,96,95,min,51-100,True,compatible,tanh,False,,,,ann_compressor,ann,False,False,False,False,,,desconocido,True
+ann_cumene_exp,NLP,794,790,min,>500,True,compatible,div exp,False,,,,ann_cumene,ann,False,False,False,False,,,sí,True
+ann_cumene_tanh,NLP,794,790,min,>500,True,compatible,tanh,False,,,,ann_cumene,ann,False,False,False,False,,,desconocido,True
+ann_fermentation_exp,NLP,12,9,min,11-20,True,compatible,div exp,False,,,,ann_fermentation,ann,False,False,False,False,,,sí,True
+ann_fermentation_tanh,NLP,12,9,min,11-20,True,compatible,tanh,False,,,,ann_fermentation,ann,False,False,False,False,,,desconocido,True
+ann_peaks_exp,NLP,100,98,min,51-100,True,compatible,div exp,False,,,,ann_peaks,ann,False,False,False,False,,,sí,True
+ann_peaks_tanh,NLP,100,98,min,51-100,True,compatible,tanh,False,,,,ann_peaks,ann,False,False,False,False,,,desconocido,True
+arki0002,NLP,2456,1976,min,>500,True,compatible,div exp,False,,,,arki,arki,False,False,False,False,,,desconocido,True
+arki0003,NLP,2283,2583,min,>500,True,compatible,,False,,,,arki,arki,False,False,False,False,,,sí,True
+arki0004,NLP,2090,2081,min,>500,True,compatible,div log sqr,False,,,,arki,arki,False,False,False,False,,,desconocido,True
+arki0005,NLP,2370,5152,min,>500,True,compatible,,False,,,,arki,arki,False,False,False,False,,,sí,True
+arki0006,NLP,2370,5152,min,>500,True,compatible,,False,,,,arki,arki,False,False,False,False,,,no,True
+arki0009,NLP,7714,6707,min,>500,True,dudoso,log mul vcpower,False,,,,arki,arki,False,False,False,False,,,no,True
+arki0010,NLP,4144,3427,min,>500,True,dudoso,log mul vcpower,False,,,,arki,arki,False,False,False,False,,,no,True
+arki0011,NLP,19314,17737,min,>500,True,dudoso,log mul vcpower,False,,,,arki,arki,False,False,False,False,,,desconocido,True
+arki0012,NLP,19314,17737,min,>500,True,dudoso,log mul vcpower,False,,,,arki,arki,False,False,False,False,,,desconocido,True
+arki0013,NLP,19314,17737,min,>500,True,dudoso,log mul vcpower,False,,,,arki,arki,False,False,False,False,,,desconocido,True
+arki0014,NLP,19305,17692,min,>500,True,dudoso,log mul vcpower,False,,,,arki,arki,False,False,False,False,,,desconocido,True
+arki0015,NLP,2093,1496,min,>500,True,dudoso,div exp mul vcpower,False,,,,arki,arki,False,False,False,False,,,no,True
+arki0016,NLP,5047,2946,min,>500,True,compatible,log mul,False,,,,arki,arki,False,False,False,False,,,desconocido,True
+arki0017,NLP,4332,2572,min,>500,True,compatible,log mul,False,,,,arki,arki,False,False,False,False,,,no,True
+arki0018,NLP,9804,9,min,>500,True,compatible,log mul,False,,,,arki,arki,False,False,False,False,,,desconocido,True
+arki0019,NLP,510,2,min,>500,True,compatible,div log mul,False,,,,arki,arki,False,False,False,False,,,sí,True
+arki0020,NLP,1262,2,min,>500,True,compatible,div log mul,False,,,,arki,arki,False,False,False,False,,,sí,True
+arki0021,NLP,3187,2,min,>500,True,compatible,div log mul,False,,,,arki,arki,False,False,False,False,,,no,True
+bayes2_20,QCP,86,77,min,51-100,True,compatible,,False,,,,bayes,bayes,False,False,False,False,,,desconocido,True
+bayes2_30,QCP,86,77,min,51-100,True,compatible,,False,,,,bayes,bayes,False,False,False,False,,,desconocido,True
+bayes2_50,QCP,86,77,min,51-100,True,compatible,,False,,,,bayes,bayes,False,False,False,False,,,sí,True
+btest14,NLP,135,93,min,101-500,True,compatible,exp,False,,,,btest,btest,False,False,False,False,,,no,True
+camcns,NLP,280,243,,101-500,True,dudoso,div vcpower,False,,,,camcns,camcns,False,False,False,False,,,sí,True
+camshape100,QCP,199,200,min,101-500,True,compatible,,False,,,,camshape,camshape,False,False,False,False,,,no,True
+camshape200,QCP,399,400,min,101-500,True,compatible,,False,,,,camshape,camshape,False,False,False,False,,,no,True
+camshape400,QCP,799,800,min,>500,True,compatible,,False,,,,camshape,camshape,False,False,False,False,,,no,True
+camshape800,QCP,1599,1600,min,>500,True,compatible,,False,,,,camshape,camshape,False,False,False,False,,,no,True
+catmix100,QCP,303,200,min,101-500,True,compatible,,False,,,,catmix,catmix,False,False,False,False,,,desconocido,True
+catmix200,QCP,603,400,min,>500,True,compatible,,False,,,,catmix,catmix,False,False,False,False,,,desconocido,True
+catmix400,QCP,1203,800,min,>500,True,compatible,,False,,,,catmix,catmix,False,False,False,False,,,desconocido,True
+catmix800,QCP,2403,1600,min,>500,True,compatible,,False,,,,catmix,catmix,False,False,False,False,,,desconocido,True
+cesam2cent,NLP,316,165,min,101-500,True,dudoso,exp centropy,False,,,,cesam2cent,cesam,False,False,False,False,,,desconocido,True
+cesam2log,NLP,316,165,min,101-500,True,compatible,exp log mul,False,,,,cesam2log,cesam,False,False,False,False,,,desconocido,True
+chain100,NLP,202,101,min,101-500,True,compatible,mul sqr sqrt,False,,,,chain,chain,False,False,False,False,,,desconocido,True
+chain200,NLP,402,201,min,101-500,True,compatible,mul sqr sqrt,False,,,,chain,chain,False,False,False,False,,,desconocido,True
+chain400,NLP,802,401,min,>500,True,compatible,mul sqr sqrt,False,,,,chain,chain,False,False,False,False,,,desconocido,True
+chain50,NLP,102,51,min,101-500,True,compatible,mul sqr sqrt,False,,,,chain,chain,False,False,False,False,,,desconocido,True
+chakra,NLP,62,41,min,51-100,True,compatible,,True,benchs/optim,,,chakra,chakra,True,True,False,True,,,sí,False
+chance,NLP,4,3,min,1-5,True,compatible,sqr sqrt,True,benchs/optim,,,chance,chance,True,True,False,False,,,sí,False
+chem,NLP,11,4,min,11-20,True,compatible,div log mul,True,benchs/optim,,,chem,chem,True,True,False,False,,,sí,False
+chenery,NLP,43,38,min,21-50,True,dudoso,div vcpower,True,benchs/optim,,,chenery,chenery,True,True,False,False,,,sí,False
+cont6-qq,QCQP,79998,40397,min,>500,True,compatible,,False,,,,cont6-qq,cont,False,False,False,False,,,desconocido,True
+demo7,QCQP,70,57,min,51-100,True,compatible,,False,,,,demo,demo,False,False,False,False,,,sí,True
+dispatch,QCQP,4,2,min,1-5,True,compatible,,False,,,,dispatch,dispatch,False,False,False,False,,,sí,True
+dtoc5,QCQP,99999,49999,min,>500,True,compatible,,False,,,,dtoc,dtoc,False,False,False,False,,,no,True
+eigena2,QCQP,2500,1275,min,>500,True,compatible,,False,,,,eigena,eigena,False,False,False,False,,,sí,True
+elec100,NLP,300,100,min,101-500,True,compatible,div sqr sqrt,False,,,,elec,elec,False,False,False,False,,,no,True
+elec200,NLP,600,200,min,>500,True,compatible,div sqr sqrt,False,,,,elec,elec,False,False,False,False,,,no,True
+elec25,NLP,75,25,min,51-100,True,compatible,div sqr sqrt,False,,,,elec,elec,False,False,False,False,,,no,True
+elec50,NLP,150,50,min,101-500,True,compatible,div sqr sqrt,False,,,,elec,elec,False,False,False,False,,,no,True
+emfl050_3_3,QCP,1611,1593,min,>500,True,compatible,,False,,,,emfl,emfl,False,False,False,False,,,sí,True
+emfl050_5_5,QCP,5675,5625,min,>500,True,compatible,,False,,,,emfl,emfl,False,False,False,False,,,sí,True
+emfl100_3_3,QCP,2961,2943,min,>500,True,compatible,,False,,,,emfl,emfl,False,False,False,False,,,sí,True
+emfl100_5_5,QCP,9425,9375,min,>500,True,compatible,,False,,,,emfl,emfl,False,False,False,False,,,sí,True
+eq6_1,NLP,16,60,min,11-20,True,compatible,sqr sqrt,False,,,,eq,eq,False,False,False,False,,,no,True
+etamac,NLP,97,70,min,51-100,True,dudoso,log mul vcpower,False,,,,etamac,etamac,False,False,False,False,,,no,True
+ex14_1_1,NLP,3,4,min,1-5,True,compatible,,True,benchs/optim,,,ex14_1,ex14,True,True,False,False,,,sí,False
+ex14_1_2,NLP,6,9,min,6-10,True,compatible,,True,benchs/optim,,,ex14_1,ex14,True,True,False,False,,,sí,False
+ex14_1_3,NLP,3,4,min,1-5,True,compatible,exp,True,benchs/optim,,,ex14_1,ex14,True,True,False,False,,,sí,False
+ex14_1_4,NLP,3,4,min,1-5,True,compatible,exp mul sin,True,benchs/optim,,,ex14_1,ex14,True,True,False,False,,,sí,False
+ex14_1_5,NLP,6,6,min,6-10,True,compatible,,True,benchs/optim,,,ex14_1,ex14,True,True,False,False,,,sí,False
+ex14_1_6,QCP,9,15,min,6-10,True,compatible,,True,benchs/optim,,,ex14_1,ex14,True,True,False,False,,,sí,False
+ex14_1_7,NLP,10,17,min,6-10,True,compatible,exp mul,True,benchs/optim,,,ex14_1,ex14,True,True,False,False,,,sí,False
+ex14_1_8,NLP,3,4,min,1-5,True,compatible,div exp mul,True,benchs/optim,,,ex14_1,ex14,True,True,False,False,,,sí,False
+ex14_1_9,NLP,2,2,min,1-5,True,compatible,div exp mul,True,benchs/optim,,,ex14_1,ex14,True,True,False,False,,,sí,False
+ex14_2_1,NLP,5,7,min,1-5,True,compatible,div log,True,benchs/optim,,,ex14_2,ex14,True,True,False,False,,,sí,False
+ex14_2_2,NLP,4,5,min,1-5,True,compatible,div log,True,benchs/optim,,,ex14_2,ex14,True,True,False,False,,,sí,False
+ex14_2_3,NLP,6,9,min,6-10,True,compatible,div log,True,benchs/optim,,,ex14_2,ex14,True,True,False,False,,,sí,False
+ex14_2_4,NLP,5,7,min,1-5,True,compatible,div mul sqr,True,benchs/optim,,,ex14_2,ex14,True,True,False,False,,,sí,False
+ex14_2_5,NLP,4,5,min,1-5,True,compatible,div mul sqr,True,benchs/optim,,,ex14_2,ex14,True,True,False,False,,,sí,False
+ex14_2_6,NLP,5,7,min,1-5,True,compatible,div log,True,benchs/optim,,,ex14_2,ex14,True,True,False,False,,,sí,False
+ex14_2_7,NLP,6,9,min,6-10,True,compatible,div log,True,benchs/optim,,,ex14_2,ex14,True,True,False,False,,,sí,False
+ex14_2_8,NLP,4,5,min,1-5,True,compatible,div log,True,benchs/optim,,,ex14_2,ex14,True,True,False,False,,,sí,False
+ex14_2_9,NLP,4,5,min,1-5,True,compatible,div log,True,benchs/optim,,,ex14_2,ex14,True,True,False,False,,,sí,False
+ex2_1_1,QP,5,1,min,1-5,True,compatible,,True,benchs/optim,,,ex2_1,ex2,True,True,False,False,,,sí,False
+ex2_1_10,QP,20,10,min,11-20,True,compatible,,True,benchs/optim,,,ex2_1,ex2,True,True,False,False,,,sí,False
+ex2_1_2,QP,6,2,min,6-10,True,compatible,,True,benchs/optim,,,ex2_1,ex2,True,True,False,False,,,sí,False
+ex2_1_3,QP,13,9,min,11-20,True,compatible,,True,benchs/optim,,,ex2_1,ex2,True,True,False,False,,,sí,False
+ex2_1_4,QP,6,5,min,6-10,True,compatible,,True,benchs/optim,,,ex2_1,ex2,True,True,False,False,,,sí,False
+ex2_1_5,QP,10,11,min,6-10,True,compatible,,True,benchs/optim,,,ex2_1,ex2,True,True,False,False,,,sí,False
+ex2_1_6,QP,10,5,min,6-10,True,compatible,,True,benchs/optim,,,ex2_1,ex2,True,True,False,False,,,sí,False
+ex2_1_7,QP,20,10,min,11-20,True,compatible,,True,benchs/optim,,,ex2_1,ex2,True,True,False,False,,,sí,False
+ex2_1_8,QP,24,10,min,21-50,True,compatible,,True,benchs/optim,,,ex2_1,ex2,True,True,False,False,,,sí,False
+ex2_1_9,QP,10,1,min,6-10,True,compatible,,True,benchs/optim,,,ex2_1,ex2,True,True,False,False,,,sí,False
+ex3_1_1,QCP,8,6,min,6-10,True,compatible,,True,benchs/optim,,,ex7_2,ex3,True,True,False,False,,,sí,False
+ex3_1_2,QCQP,5,6,min,1-5,True,compatible,,True,benchs/optim,,,ex3_1,ex3,True,True,False,False,,,sí,False
+ex3_1_3,QCQP,6,6,min,6-10,True,compatible,,True,benchs/optim,,,ex3_1,ex3,True,True,False,False,,,sí,False
+ex3_1_4,QCP,3,3,min,1-5,True,compatible,,True,benchs/optim,,,ex3_1,ex3,True,True,False,False,,,sí,False
+ex4_1_1,NLP,1,0,min,1-5,True,compatible,,True,,,,ex4_1,ex4,True,True,False,False,,,sí,False
+ex4_1_2,NLP,1,0,min,1-5,True,compatible,,True,,,,ex4_1,ex4,True,True,False,False,,,sí,False
+ex4_1_3,NLP,1,0,min,1-5,True,compatible,,True,,,,ex4_1,ex4,True,True,False,False,,,sí,False
+ex4_1_4,NLP,1,0,min,1-5,True,compatible,,True,,,"ex14_1_9,exinfinity2,exinfinity3,exp40,rosenbrock,schaffer,test_infinity2",ex4_1,ex4,True,True,False,False,,,sí,False
+ex4_1_5,NLP,2,0,min,1-5,True,compatible,,True,benchs/optim,,,ex4_1,ex4,True,True,False,False,,,sí,False
+ex4_1_6,NLP,1,0,min,1-5,True,compatible,,True,,,,ex4_1,ex4,True,True,False,False,,,sí,False
+ex4_1_7,NLP,1,0,min,1-5,True,compatible,,True,,,,ex4_1,ex4,True,True,False,False,,,sí,False
+ex4_1_8,NLP,2,1,min,1-5,True,compatible,,True,benchs/optim,,,ex4_1,ex4,True,True,False,False,,,sí,False
+ex4_1_9,NLP,2,2,min,1-5,True,compatible,,True,benchs/optim,,,ex4_1,ex4,True,True,False,False,,,sí,False
+ex5_2_2_case1,QCP,9,6,min,6-10,True,compatible,,True,benchs/optim,,,ex5_2,ex5,True,True,False,True,"ex5_2_2_case1,haverly","ex5_2_2_case1,ex5_2_2_case2,ex5_2_2_case3,haverly",sí,False
+ex5_2_2_case2,QCP,9,6,min,6-10,True,compatible,,True,benchs/optim,,,ex5_2,ex5,True,True,False,True,ex5_2_2_case2,"ex5_2_2_case1,ex5_2_2_case2,ex5_2_2_case3,haverly",sí,False
+ex5_2_2_case3,QCP,9,6,min,6-10,True,compatible,,True,benchs/optim,,,ex5_2,ex5,True,True,False,True,ex5_2_2_case3,"ex5_2_2_case1,ex5_2_2_case2,ex5_2_2_case3,haverly",sí,False
+ex5_2_4,QCQP,7,6,min,6-10,True,compatible,,True,benchs/optim,,,ex5_2,ex5,True,True,False,True,ex5_2_4,"ex5_2_4,ex5_2_5",sí,False
+ex5_2_5,QCQP,32,19,min,21-50,True,compatible,,True,benchs/optim,,,ex5_2,ex5,True,True,False,True,ex5_2_5,"ex5_2_4,ex5_2_5",sí,False
+ex5_3_2,QCP,22,16,min,21-50,True,compatible,,True,benchs/optim,,,ex5_3,ex5,True,True,False,False,,,sí,False
+ex5_3_3,QCQP,62,53,min,51-100,True,compatible,,True,benchs/optim,,,ex5_3,ex5,True,True,False,False,,,no,False
+ex5_4_2,QCP,8,6,min,6-10,True,compatible,,True,benchs/optim,,,ex5_4,ex5,True,True,False,False,,,sí,False
+ex5_4_3,NLP,16,13,min,11-20,True,dudoso,div mul vcpower,True,benchs/optim,,,ex5_4,ex5,True,True,False,False,,,sí,False
+ex5_4_4,NLP,27,19,min,21-50,True,dudoso,div mul vcpower,True,benchs/optim,,,ex5_4,ex5,True,True,False,False,,,sí,False
+ex6_1_1,NLP,8,6,min,6-10,True,compatible,log mul,True,benchs/optim,,,ex6_1,ex6,True,True,False,False,,,sí,False
+ex6_1_2,NLP,4,3,min,1-5,True,compatible,log mul,True,benchs/optim,,,ex6_1,ex6,True,True,False,False,,,sí,False
+ex6_1_3,NLP,12,9,min,11-20,True,compatible,log mul,True,benchs/optim,,,ex6_1,ex6,True,True,False,False,,,sí,False
+ex6_1_4,NLP,6,4,min,6-10,True,compatible,log mul,True,benchs/optim,,,ex6_1,ex6,True,True,False,False,,,sí,False
+ex6_2_10,NLP,6,3,min,6-10,True,compatible,div log mul,True,benchs/optim,,,ex6_2,ex6,True,True,False,True,,,sí,False
+ex6_2_11,NLP,3,1,min,1-5,True,compatible,div log mul,True,benchs/optim,,,ex6_2,ex6,True,True,False,True,,,no,False
+ex6_2_12,NLP,4,2,min,1-5,True,compatible,div log mul,True,benchs/optim,,,ex6_2,ex6,True,True,False,True,,,sí,False
+ex6_2_13,NLP,6,3,min,6-10,True,compatible,div log mul,True,benchs/optim,,,ex6_2,ex6,True,True,False,True,,,no,False
+ex6_2_14,NLP,4,2,min,1-5,True,compatible,div log mul,True,benchs/optim,,,ex6_2,ex6,True,True,False,True,,,sí,False
+ex6_2_5,NLP,9,3,min,6-10,True,compatible,div log mul,True,benchs/optim,,,ex6_2,ex6,True,True,False,True,,,no,False
+ex6_2_6,NLP,3,1,min,1-5,True,compatible,log mul,True,benchs/optim,,,ex6_2,ex6,True,True,False,True,,,no,False
+ex6_2_7,NLP,9,3,min,6-10,True,compatible,log mul,True,benchs/optim,,,ex6_2,ex6,True,True,False,True,,,no,False
+ex6_2_8,NLP,3,1,min,1-5,True,compatible,log mul,True,benchs/optim,,,ex6_2,ex6,True,True,False,True,,,sí,False
+ex6_2_9,NLP,4,2,min,1-5,True,compatible,div log mul,True,benchs/optim,,,ex6_2,ex6,True,True,False,True,,,sí,False
+ex7_2_1,NLP,7,14,min,6-10,True,compatible,,True,benchs/optim,,,ex7_2,ex7,True,True,False,False,,,sí,False
+ex7_2_2,NLP,6,5,min,6-10,True,compatible,,True,benchs/optim,,,ex7_2,ex7,True,True,False,False,,,sí,False
+ex7_2_3,NLP,8,6,min,6-10,True,compatible,,True,benchs/optim,,,ex7_2,ex7,True,True,False,False,,,sí,False
+ex7_2_4,NLP,8,4,min,6-10,True,compatible,,True,benchs/optim,,,ex7_2,ex7,True,True,False,False,,,sí,False
+ex7_3_1,NLP,4,7,min,1-5,True,compatible,,True,benchs/optim,,,ex7_3,ex7,True,True,False,False,,,sí,False
+ex7_3_2,NLP,4,7,min,1-5,True,compatible,,True,benchs/optim,,,ex7_3,ex7,True,True,False,False,,,sí,False
+ex7_3_3,QCP,5,8,min,1-5,True,compatible,,True,benchs/optim,,,ex7_3,ex7,True,True,False,False,,,sí,False
+ex7_3_4,NLP,12,17,min,11-20,True,compatible,,True,benchs/optim,,,ex7_3,ex7,True,True,False,False,,,sí,False
+ex7_3_5,NLP,13,15,min,11-20,True,compatible,,True,benchs/optim,,,ex7_3,ex7,True,True,False,False,,,no,False
+ex7_3_6,NLP,17,17,min,11-20,True,compatible,,True,benchs/optim,,,ex7_3,ex7,True,True,False,False,,,sí,False
+ex8_1_1,NLP,2,0,min,1-5,True,compatible,cos div mul sin sqr,True,benchs/optim,,,ex8_1,ex8,True,True,False,False,,,sí,False
+ex8_1_2,NLP,1,0,min,1-5,True,compatible,cos div power,True,benchs/optim,,,ex8_1,ex8,True,True,False,False,,,sí,False
+ex8_1_3,NLP,2,0,min,1-5,True,compatible,,True,benchs/optim,,,ex8_1,ex8,True,True,False,False,,,desconocido,False
+ex8_1_4,NLP,2,0,min,1-5,True,compatible,,True,benchs/optim,,,ex8_1,ex8,True,True,False,False,,,desconocido,False
+ex8_1_5,NLP,2,0,min,1-5,True,compatible,,True,benchs/optim,,,ex8_1,ex8,True,True,False,False,,,desconocido,False
+ex8_1_6,NLP,2,0,min,1-5,True,compatible,div sqr,True,benchs/optim,,,ex8_1,ex8,True,True,False,False,,,sí,False
+ex8_1_7,NLP,5,5,min,1-5,True,compatible,,True,benchs/optim,,,ex8_1,ex8,True,True,False,False,,,sí,False
+ex8_2_1b,NLP,57,33,min,51-100,True,compatible,exp,True,,,,ex8_2,ex8,True,True,False,False,,,sí,False
+ex8_2_4b,NLP,61,87,min,51-100,True,compatible,exp,True,,,,ex8_2,ex8,True,True,False,False,,,sí,False
+ex8_3_13,NLP,115,72,min,101-500,True,dudoso,div exp mul vcpower,True,,,,ex8_3,ex8,False,True,False,False,,,no,True
+ex8_3_2,QCP,110,76,min,101-500,True,compatible,,True,,,,ex8_3,ex8,False,True,False,False,,,no,True
+ex8_3_3,QCP,110,76,min,101-500,True,compatible,,True,,,,ex8_3,ex8,False,True,False,False,,,no,True
+ex8_3_4,QCP,110,76,min,101-500,True,compatible,,True,,,,ex8_3,ex8,False,True,False,False,,,no,True
+ex8_3_5,QCP,110,76,min,101-500,True,compatible,,True,,,,ex8_3,ex8,False,True,False,False,,,no,True
+ex8_3_7,NLP,126,92,min,101-500,True,compatible,,True,,,,ex8_3,ex8,False,True,False,False,,,no,True
+ex8_3_8,QCP,126,93,min,101-500,True,compatible,,True,,,,ex8_3,ex8,False,True,False,False,,,no,True
+ex8_3_9,QCP,78,45,min,51-100,True,compatible,,True,,,,ex8_3,ex8,False,True,False,False,,,no,True
+ex8_4_1,QCQP,22,10,min,21-50,True,compatible,,True,benchs/optim,,,ex8_4,ex8,True,True,False,True,,,sí,False
+ex8_4_2,NLP,24,10,min,21-50,True,compatible,,True,benchs/optim,,,ex8_4,ex8,True,True,False,True,,,no,False
+ex8_4_3,NLP,52,25,min,51-100,True,compatible,div,True,,,,ex8_4,ex8,True,True,False,True,,,sí,False
+ex8_4_4,NLP,17,12,min,11-20,True,compatible,cvpower div,True,benchs/optim,,,ex8_4,ex8,True,True,False,True,,,sí,False
+ex8_4_5,NLP,15,11,min,11-20,True,compatible,div mul,True,benchs/optim,,,ex8_4,ex8,True,True,False,True,,,sí,False
+ex8_4_6,NLP,14,8,min,11-20,True,compatible,exp mul,True,benchs/optim,,,ex8_4,ex8,True,True,False,True,,,no,False
+ex8_4_7,NLP,62,40,min,51-100,True,compatible,div exp mul,True,,,,ex8_4,ex8,True,True,False,True,,,no,False
+ex8_4_8_bnd,NLP,42,30,min,21-50,True,compatible,div exp log mul sqr,True,,,,ex8_4,ex8,True,True,False,True,,,sí,False
+ex8_5_1,NLP,6,4,min,6-10,True,compatible,div log mul,True,benchs/optim,,,ex8_5,ex8,True,True,False,True,,,no,False
+ex8_5_2,NLP,6,4,min,6-10,True,compatible,div log mul,True,benchs/optim,,,ex8_5,ex8,True,True,False,True,,,no,False
+ex8_5_3,NLP,5,4,min,1-5,True,compatible,div log mul,True,benchs/optim,,,ex8_5,ex8,True,True,False,True,,,sí,False
+ex8_5_4,NLP,5,4,min,1-5,True,compatible,div log mul,True,benchs/optim,,,ex8_5,ex8,True,True,False,True,,,no,False
+ex8_5_5,NLP,5,4,min,1-5,True,compatible,div log mul,True,benchs/optim,,,ex8_5,ex8,True,True,False,True,,,sí,False
+ex8_5_6,NLP,6,4,min,6-10,True,compatible,div log mul,True,benchs/optim,,,ex8_5,ex8,True,True,False,True,,,no,False
+ex8_6_1,NLP,75,45,min,51-100,True,compatible,div sqr,True,,,,ex8_6,ex8,True,True,False,False,,,desconocido,False
+ex8_6_2,NLP,30,0,min,21-50,True,dudoso,exp sqr vcpower,True,benchs/optim,,,ex8_6,ex8,True,True,False,False,,,no,False
+ex9_1_1,QCP,13,12,min,11-20,True,compatible,,True,benchs/optim,,,ex9_1,ex9,True,True,False,False,,,sí,False
+ex9_1_2,QCP,10,9,min,6-10,True,compatible,,True,benchs/optim,,,ex9_1,ex9,True,True,False,False,,,sí,False
+ex9_1_4,QCP,10,9,min,6-10,True,compatible,,True,benchs/optim,,,ex9_1,ex9,True,True,False,False,,,sí,False
+ex9_1_5,QCP,13,12,min,11-20,True,compatible,,True,benchs/optim,,,ex9_1,ex9,True,True,False,False,,,sí,False
+ex9_1_8,QCP,14,12,min,11-20,True,compatible,,True,benchs/optim,,,ex9_1,ex9,True,True,False,False,,,sí,False
+ex9_2_2,QCQP,10,11,min,6-10,True,compatible,,True,benchs/optim,,,ex9_2,ex9,True,True,False,False,,,sí,False
+ex9_2_3,QCP,16,15,min,11-20,True,compatible,,True,benchs/optim,,,ex9_2,ex9,True,True,False,False,,,sí,False
+ex9_2_4,QCQP,8,7,min,6-10,True,compatible,,True,benchs/optim,,,ex9_2,ex9,True,True,False,False,,,sí,False
+ex9_2_5,QCQP,8,7,min,6-10,True,compatible,,True,benchs/optim,,,ex9_2,ex9,True,True,False,False,,,sí,False
+ex9_2_6,QCQP,16,12,min,11-20,True,compatible,,True,benchs/optim,,,ex9_2,ex9,True,True,False,False,,,sí,False
+ex9_2_7,QCQP,10,9,min,6-10,True,compatible,,True,benchs/optim,,,ex9_2,ex9,True,True,False,False,,,sí,False
+ex9_2_8,QCQP,6,5,min,6-10,True,compatible,,True,benchs/optim,,,ex9_2,ex9,True,True,False,False,,,sí,False
+fct,NLP,11,9,min,11-20,False,incompatible,abs sin mod,False,,,,fct,fct,False,False,False,False,,,desconocido,False
+filter,NLP,2,1,min,1-5,True,dudoso,div log10 mul vcpower,False,,,,filter,filter,False,False,False,False,,,sí,True
+gancns,NLP,357,274,,101-500,True,dudoso,div log mul vcpower,False,,,,gancns,gancns,False,False,False,False,,,sí,True
+gasoil100,NLP,2603,2598,min,>500,True,compatible,,False,,,,gasoil,gasoil,False,False,False,False,,,no,True
+gasoil200,NLP,5203,5198,min,>500,True,compatible,,False,,,,gasoil,gasoil,False,False,False,False,,,no,True
+gasoil400,NLP,10403,10398,min,>500,True,compatible,,False,,,,gasoil,gasoil,False,False,False,False,,,no,True
+gasoil50,NLP,1303,1298,min,>500,True,compatible,,False,,,,gasoil,gasoil,False,False,False,False,,,desconocido,True
+gastransnlp,NLP,64,44,min,51-100,False,dudoso,signpower,False,,,,gastransnlp,gastransnlp,False,False,False,False,,,sí,False
+gilbert,QCQP,1000,1,min,>500,True,compatible,,False,,,,gilbert,gilbert,False,False,False,False,,,sí,True
+glider100,NLP,1315,1209,min,>500,True,compatible,exp mul sqr sqrt,False,,,,glider,glider,False,False,False,False,,,desconocido,True
+glider200,NLP,2615,2409,min,>500,True,compatible,exp mul sqr sqrt,False,,,,glider,glider,False,False,False,False,,,desconocido,True
+glider400,NLP,5215,4809,min,>500,True,compatible,exp mul sqr sqrt,False,,,,glider,glider,False,False,False,False,,,desconocido,True
+glider50,NLP,665,609,min,>500,True,compatible,exp mul sqr sqrt,False,,,,glider,glider,False,False,False,False,,,no,True
+gsg_0001,NLP,78,112,min,51-100,True,compatible,,False,,,,gsg,gsg,False,False,False,False,,,sí,True
+haverly,QCP,12,9,min,11-20,True,compatible,,True,benchs/optim,,,ex5_2,haverly,True,True,False,True,"ex5_2_2_case1,haverly","ex5_2_2_case1,ex5_2_2_case2,ex5_2_2_case3,haverly",sí,False
+hhfair,NLP,29,25,min,21-50,True,dudoso,sqr vcpower,True,benchs/optim,,,hhfair,hhfair,True,True,True,False,,,desconocido,False
+himmel11,QCQP,9,4,min,6-10,True,compatible,,True,benchs/optim,,,himmel11,himmel,True,True,False,True,,,sí,False
+himmel16,QCP,18,21,min,11-20,True,compatible,,True,benchs/optim,,,himmel16,himmel,True,True,False,True,,,sí,False
+house,QCP,8,8,min,6-10,True,compatible,,True,benchs/optim,,,house,house,True,True,False,False,,,sí,False
+hs62,NLP,3,1,min,1-5,True,compatible,div log,False,,,,hs62,hs,False,True,False,False,,,sí,True
+hvycrash,NLP,201,150,min,101-500,True,compatible,cos div mul,False,,,,hvycrash,hvycrash,False,False,False,False,,,desconocido,True
+hybriddynamic_fixedcc,QP,121,99,min,101-500,True,compatible,,False,,,,hybriddynamic,hybriddynamic,False,False,False,False,,,sí,True
+hybriddynamic_varcc,NLP,151,110,min,101-500,True,compatible,,False,,,,hybriddynamic,hybriddynamic,False,False,False,False,,,sí,True
+hydro,QCQP,31,24,min,21-50,True,compatible,,True,benchs/optim,,,hydro,hydro,True,True,False,False,,,sí,False
+infeas1,NLP,272,1614,max,101-500,True,compatible,exp log,False,,,,infeas,infeas,False,False,False,False,,,no,True
+inscribedsquare01,NLP,8,8,max,6-10,True,compatible,cos mul sin,False,,,,inscribedsquare,inscribedsquare,False,False,False,False,,,sí,True
+inscribedsquare02,NLP,8,8,max,6-10,True,compatible,cos mul sin,False,,,,inscribedsquare,inscribedsquare,False,False,False,False,,,sí,True
+inscribedsquare03,NLP,8,8,max,6-10,True,compatible,abs cos mul sin,False,,,,inscribedsquare,inscribedsquare,False,False,False,False,,,sí,True
+junkturn,QCQP,200008,140000,min,>500,True,compatible,,False,,,,junkturn,junkturn,False,False,False,False,,,desconocido,True
+kall_circles_c6a,QCP,18,54,min,11-20,True,compatible,,False,,,,kall_circles,kall,False,False,False,False,,,sí,True
+kall_circles_c6b,QCP,18,54,min,11-20,True,compatible,,False,,,,kall_circles,kall,False,False,False,False,,,sí,True
+kall_circles_c6c,QCP,20,63,min,11-20,True,compatible,,False,,,,kall_circles,kall,False,False,False,False,,,no,True
+kall_circles_c7a,QCP,20,69,min,11-20,True,compatible,,False,,,,kall_circles,kall,False,False,False,False,,,sí,True
+kall_circles_c8a,QCP,22,86,min,21-50,True,compatible,,False,,,,kall_circles,kall,False,False,False,False,,,sí,True
+kall_circlespolygons_c1p11,QCP,43,48,min,21-50,True,compatible,,False,,,,kall_circlespolygons,kall,False,False,False,False,,,sí,True
+kall_circlespolygons_c1p12,QCP,43,48,min,21-50,True,compatible,,False,,,,kall_circlespolygons,kall,False,False,False,False,,,sí,True
+kall_circlespolygons_c1p13,QCP,43,48,min,21-50,True,compatible,,False,,,,kall_circlespolygons,kall,False,False,False,False,,,sí,True
+kall_circlespolygons_c1p5a,QCP,158,174,min,101-500,True,compatible,,False,,,,kall_circlespolygons,kall,False,False,False,False,,,desconocido,True
+kall_circlespolygons_c1p5b,QCP,791,816,min,>500,True,compatible,,False,,,,kall_circlespolygons,kall,False,False,False,False,,,desconocido,True
+kall_circlespolygons_c1p6a,QCP,1110,1134,min,>500,True,compatible,,False,,,,kall_circlespolygons,kall,False,False,False,False,,,desconocido,True
+kall_circlesrectangles_c1r11,QCP,49,52,min,21-50,True,compatible,,False,,,,kall_circlesrectangles,kall,False,False,False,False,,,sí,True
+kall_circlesrectangles_c1r12,QCP,49,52,min,21-50,True,compatible,,False,,,,kall_circlesrectangles,kall,False,False,False,False,,,sí,True
+kall_circlesrectangles_c1r13,QCP,49,52,min,21-50,True,compatible,,False,,,,kall_circlesrectangles,kall,False,False,False,False,,,sí,True
+kall_circlesrectangles_c6r1,QCP,184,192,min,101-500,True,compatible,,False,,,,kall_circlesrectangles,kall,False,False,False,False,,,no,True
+kall_circlesrectangles_c6r29,QCP,390,388,min,101-500,True,compatible,,False,,,,kall_circlesrectangles,kall,False,False,False,False,,,desconocido,True
+kall_circlesrectangles_c6r39,QCP,634,619,min,>500,True,compatible,,False,,,,kall_circlesrectangles,kall,False,False,False,False,,,desconocido,True
+kall_congruentcircles_c31,QCP,10,16,min,6-10,True,compatible,,False,,,,kall_congruentcircles,kall,False,False,False,False,,,sí,True
+kall_congruentcircles_c32,QCP,10,16,min,6-10,True,compatible,,False,,,,kall_congruentcircles,kall,False,False,False,False,,,sí,True
+kall_congruentcircles_c41,QCP,12,24,min,11-20,True,compatible,,False,,,,kall_congruentcircles,kall,False,False,False,False,,,sí,True
+kall_congruentcircles_c42,QCP,12,24,min,11-20,True,compatible,,False,,,,kall_congruentcircles,kall,False,False,False,False,,,sí,True
+kall_congruentcircles_c51,QCP,14,34,min,11-20,True,compatible,,False,,,,kall_congruentcircles,kall,False,False,False,False,,,sí,True
+kall_congruentcircles_c52,QCP,14,34,min,11-20,True,compatible,,False,,,,kall_congruentcircles,kall,False,False,False,False,,,sí,True
+kall_congruentcircles_c61,QCP,16,46,min,11-20,True,compatible,,False,,,,kall_congruentcircles,kall,False,False,False,False,,,sí,True
+kall_congruentcircles_c62,QCP,16,46,min,11-20,True,compatible,,False,,,,kall_congruentcircles,kall,False,False,False,False,,,sí,True
+kall_congruentcircles_c63,QCP,16,46,min,11-20,True,compatible,,False,,,,kall_congruentcircles,kall,False,False,False,False,,,sí,True
+kall_congruentcircles_c71,QCP,18,60,min,11-20,True,compatible,,False,,,,kall_congruentcircles,kall,False,False,False,False,,,sí,True
+kall_congruentcircles_c72,QCP,18,60,min,11-20,True,compatible,,False,,,,kall_congruentcircles,kall,False,False,False,False,,,sí,True
+kall_diffcircles_10,QCP,24,71,min,21-50,True,compatible,,False,,,,kall_diffcircles,kall,False,False,False,False,,,sí,True
+kall_diffcircles_5a,QCP,14,24,min,11-20,True,compatible,,False,,,,kall_diffcircles,kall,False,False,False,False,,,sí,True
+kall_diffcircles_5b,QCP,14,24,min,11-20,True,compatible,,False,,,,kall_diffcircles,kall,False,False,False,False,,,sí,True
+kall_diffcircles_6,QCP,16,31,min,11-20,True,compatible,,False,,,,kall_diffcircles,kall,False,False,False,False,,,sí,True
+kall_diffcircles_7,QCP,18,40,min,11-20,True,compatible,,False,,,,kall_diffcircles,kall,False,False,False,False,,,sí,True
+kall_diffcircles_8,QCP,20,49,min,11-20,True,compatible,,False,,,,kall_diffcircles,kall,False,False,False,False,,,sí,True
+kall_diffcircles_9,QCP,22,60,min,21-50,True,compatible,,False,,,,kall_diffcircles,kall,False,False,False,False,,,sí,True
+kall_ellipsoids_tc02b,NLP,124,128,min,101-500,True,compatible,mul sqr sqrt,False,,,,kall_ellipsoids_tc,kall,False,False,False,False,,,no,True
+kall_ellipsoids_tc03c,NLP,193,196,min,101-500,True,compatible,mul sqr sqrt,False,,,,kall_ellipsoids_tc,kall,False,False,False,False,,,no,True
+kall_ellipsoids_tc05a,NLP,464,461,min,101-500,True,compatible,,False,,,,kall_ellipsoids_tc,kall,False,False,False,False,,,no,True
+kissing2,QCQP,772,10000,min,>500,True,compatible,,False,,,,kissing,kissing,False,False,False,False,,,sí,True
+knp3-12,QCP,37,78,max,21-50,True,compatible,,False,,,,knp,knp,False,False,False,False,,,no,True
+knp4-24,QCP,97,300,max,51-100,True,compatible,,False,,,,knp,knp,False,False,False,False,,,no,True
+knp5-40,QCP,201,820,max,101-500,True,compatible,,False,,,,knp,knp,False,False,False,False,,,no,True
+knp5-41,QCP,206,861,max,101-500,True,compatible,,False,,,,knp,knp,False,False,False,False,,,no,True
+knp5-42,QCP,211,903,max,101-500,True,compatible,,False,,,,knp,knp,False,False,False,False,,,no,True
+knp5-43,QCP,216,946,max,101-500,True,compatible,,False,,,,knp,knp,False,False,False,False,,,no,True
+knp5-44,QCP,221,990,max,101-500,True,compatible,,False,,,,knp,knp,False,False,False,False,,,no,True
+korcns,NLP,96,78,,51-100,True,dudoso,vcpower,False,,,,korcns,korcns,False,False,False,False,,,sí,True
+kriging_peaks-full010,NLP,26,24,min,21-50,True,compatible,exp mul sqrt,False,,,,kriging_peaks,kriging,False,False,False,False,,,sí,True
+kriging_peaks-full020,NLP,46,44,min,21-50,True,compatible,exp mul sqrt,False,,,,kriging_peaks,kriging,False,False,False,False,,,sí,True
+kriging_peaks-full030,NLP,66,64,min,51-100,True,compatible,exp mul sqrt,False,,,,kriging_peaks,kriging,False,False,False,False,,,sí,True
+kriging_peaks-full050,NLP,106,104,min,101-500,True,compatible,exp mul sqrt,False,,,,kriging_peaks,kriging,False,False,False,False,,,sí,True
+kriging_peaks-full100,NLP,206,204,min,101-500,True,compatible,exp mul sqrt,False,,,,kriging_peaks,kriging,False,False,False,False,,,sí,True
+kriging_peaks-full200,NLP,406,404,min,101-500,True,compatible,exp mul sqrt,False,,,,kriging_peaks,kriging,False,False,False,False,,,sí,True
+kriging_peaks-full500,NLP,1006,1004,min,>500,True,compatible,exp mul sqrt,False,,,,kriging_peaks,kriging,False,False,False,False,,,no,True
+kriging_peaks-red010,NLP,2,0,min,1-5,True,compatible,exp mul sqr sqrt,False,,,,kriging_peaks,kriging,False,False,False,False,,,sí,False
+kriging_peaks-red020,NLP,2,0,min,1-5,True,compatible,exp mul sqr sqrt,False,,,,kriging_peaks,kriging,False,False,False,False,,,sí,False
+kriging_peaks-red030,NLP,2,0,min,1-5,True,compatible,exp mul sqr sqrt,False,,,,kriging_peaks,kriging,False,False,False,False,,,sí,False
+kriging_peaks-red050,NLP,2,0,min,1-5,True,compatible,exp mul sqr sqrt,False,,,,kriging_peaks,kriging,False,False,False,False,,,sí,False
+kriging_peaks-red100,NLP,2,0,min,1-5,True,compatible,exp mul sqr sqrt,False,,,,kriging_peaks,kriging,False,False,False,False,,,sí,False
+kriging_peaks-red200,NLP,2,0,min,1-5,True,compatible,exp mul sqr sqrt,False,,,,kriging_peaks,kriging,False,False,False,False,,,sí,False
+kriging_peaks-red500,NLP,2,0,min,1-5,True,compatible,exp mul sqr sqrt,False,,,,kriging_peaks,kriging,False,False,False,False,,,sí,False
+lakes,NLP,90,78,min,51-100,True,compatible,,False,,,,lakes,lakes,False,False,False,False,,,sí,True
+launch,NLP,38,28,min,21-50,True,dudoso,div log mul vcpower,True,benchs/optim,,,launch,launch,True,True,False,False,,,sí,False
+least,NLP,3,0,min,1-5,True,compatible,exp mul sqr,True,benchs/optim,,,least,least,True,True,False,False,,,sí,False
+like,NLP,9,3,min,6-10,True,compatible,div exp log mul sqr,True,benchs/optim,,,like,like,True,True,False,False,,,no,False
+lnts100,NLP,506,400,min,>500,True,compatible,cos mul sin,False,,,,lnts,lnts,False,False,False,False,,,no,True
+lnts200,NLP,1006,800,min,>500,True,compatible,cos mul sin,False,,,,lnts,lnts,False,False,False,False,,,no,True
+lnts400,NLP,2006,1600,min,>500,True,compatible,cos mul sin,False,,,,lnts,lnts,False,False,False,False,,,no,True
+lnts50,NLP,256,200,min,101-500,True,compatible,cos mul sin,False,,,,lnts,lnts,False,False,False,False,,,no,True
+lukvle10,NLP,1000,998,min,>500,True,dudoso,sqr rpower,False,,,,lukvle,lukvle,False,False,False,False,,,no,True
+mathopt1,NLP,2,2,min,1-5,True,compatible,,False,,,"ex14_1_1,ex14_1_3,ex14_1_4,ex14_1_8,ex14_1_9,ex14_2_2,exinfinity2,exinfinity3,exp40,least,rosenbrock,schaffer,test_infinity2",mathopt,mathopt,False,False,False,False,,,sí,True
+mathopt2,NLP,2,4,min,1-5,True,compatible,,False,,,"ex14_1_1,ex14_1_3,ex14_1_4,ex14_1_8,ex14_1_9,ex14_2_2,exp40,rosenbrock,schaffer",mathopt,mathopt,False,False,False,False,,,sí,True
+mathopt3,NLP,6,7,min,6-10,True,compatible,cos mul sin sqr,False,,,"ex14_1_2,ex14_1_5,ex14_2_1,ex14_2_3,ex14_2_4,ex14_2_6,ex14_2_7,ex8_5_1bis,ex8_5_2_1,griewank,rastrigin",mathopt,mathopt,False,False,False,False,,,sí,True
+mathopt4,NLP,2,2,min,1-5,True,compatible,sin,False,,,"ex14_1_1,ex14_1_3,ex14_1_4,ex14_1_8,ex14_1_9,ex14_2_2,exinfinity2,exinfinity3,exp40,least,rosenbrock,schaffer,test_infinity2",mathopt,mathopt,False,False,False,False,,,sí,True
+mathopt5_1,NLP,1,0,min,1-5,True,compatible,exp power sin,False,,,,mathopt,mathopt,False,False,False,False,,,sí,False
+mathopt5_2,NLP,1,0,min,1-5,True,compatible,cos sqr,False,,,,mathopt,mathopt,False,False,False,False,,,sí,False
+mathopt5_3,NLP,1,0,min,1-5,True,compatible,cos mul sin sqr,False,,,,mathopt,mathopt,False,False,False,False,,,sí,False
+mathopt5_4,NLP,1,0,min,1-5,True,compatible,,False,,,"ex14_1_9,exinfinity2,exinfinity3,exp40,rosenbrock,schaffer,test_infinity2",mathopt,mathopt,False,False,False,False,,,sí,False
+mathopt5_5,NLP,1,0,min,1-5,True,compatible,sin,False,,,,mathopt,mathopt,False,False,False,False,,,sí,False
+mathopt5_6,NLP,1,0,min,1-5,True,compatible,abs mul sin sqr sqrt,False,,,,mathopt,mathopt,False,False,False,False,,,sí,False
+mathopt5_7,NLP,1,0,min,1-5,True,compatible,,False,,,,mathopt,mathopt,False,False,False,False,,,sí,False
+mathopt5_8,NLP,1,0,min,1-5,True,compatible,,False,,,,mathopt,mathopt,False,False,False,False,,,sí,False
+mathopt6,NLP,2,0,min,1-5,True,compatible,exp sin sqr,False,,,,mathopt,mathopt,False,False,False,False,,,sí,False
+maxmin,NLP,27,78,min,21-50,True,compatible,sqr sqrt,False,,,,maxmin,maxmin,False,False,False,False,,,no,True
+maxmineig2,QCP,200,111,min,101-500,True,compatible,,False,,,,maxmineig,maxmineig,False,False,False,False,,,sí,True
+methanol100,NLP,3005,2997,min,>500,True,compatible,div mul,False,,,,methanol,methanol,False,False,False,False,,,desconocido,True
+methanol200,NLP,6005,5997,min,>500,True,compatible,div mul,False,,,,methanol,methanol,False,False,False,False,,,desconocido,True
+methanol400,NLP,12005,11997,min,>500,True,compatible,div mul,False,,,,methanol,methanol,False,False,False,False,,,desconocido,True
+methanol50,NLP,1505,1497,min,>500,True,compatible,div mul,False,,,,methanol,methanol,False,False,False,False,,,desconocido,True
+mhw4d,NLP,5,3,min,1-5,True,compatible,,False,,"ex8_1_7,m4wd",,mhw,mhw,False,False,False,False,,,sí,False
+minlphi,NLP,64,79,min,51-100,True,compatible,div mul sqrt,False,,,,minlphi,minlphi,False,False,False,False,,,sí,True
+nemhaus,QP,5,5,min,1-5,True,compatible,,False,,,,nemhaus,nemhaus,False,False,False,False,,,sí,True
+ngone,QCQP,200,5048,min,101-500,True,compatible,,False,,,,ngone,ngone,False,False,False,False,,,no,True
+optcdeg2,QCQP,150002,100000,min,>500,True,compatible,,False,,,,optcdeg,optcdeg,False,False,False,False,,,no,True
+optmass,QCQP,30010,25005,min,>500,True,compatible,,False,COCONUT,,,optmass,optmass,True,True,False,False,optmass,optmass,sí,False
+orth_d3m6,NLP,25,62,min,21-50,True,compatible,,False,,,,orth,orth,False,False,False,False,,,sí,True
+orth_d3m6_pl,NLP,42,127,min,21-50,True,compatible,,False,,,,orth,orth,False,False,False,False,,,no,True
+orth_d4m6_pl,NLP,42,86,min,21-50,True,compatible,,False,,,,orth,orth,False,False,False,False,,,no,True
+otpop,NLP,103,76,min,101-500,True,compatible,,False,,,,otpop,otpop,False,False,False,False,,,sí,True
+parabol5_2_2,QCP,40401,40201,min,>500,True,compatible,,False,,,,parabol,parabol,False,False,False,False,,,desconocido,True
+parabol5_2_3,QCP,40401,40201,min,>500,True,compatible,,False,,,,parabol,parabol,False,False,False,False,,,desconocido,True
+parabol5_2_4,QCP,40401,40201,min,>500,True,compatible,,False,,,,parabol,parabol,False,False,False,False,,,no,True
+parabol_p,QCP,12097,11906,min,>500,True,compatible,,False,,,,parabol,parabol,False,False,False,False,,,desconocido,True
+pindyck,NLP,116,96,min,101-500,True,compatible,cvpower mul,False,,,,pindyck,pindyck,False,False,False,False,,,no,True
+pinene100,QCQP,5005,4995,min,>500,True,compatible,,False,,,,pinene,pinene,False,False,False,False,,,no,True
+pinene200,QCQP,10005,9995,min,>500,True,compatible,,False,,,,pinene,pinene,False,False,False,False,,,no,True
+pinene50,QCQP,2505,2495,min,>500,True,compatible,,False,,,,pinene,pinene,False,False,False,False,,,no,True
+pointpack02,QCP,5,3,max,1-5,True,compatible,,False,,,,pointpack,pointpack,False,False,False,False,,,sí,True
+pointpack04,QCP,9,10,max,6-10,True,compatible,,False,,,,pointpack,pointpack,False,False,False,False,,,sí,True
+pointpack06,QCP,13,21,max,11-20,True,compatible,,False,,,,pointpack,pointpack,False,False,False,False,,,sí,True
+pointpack08,QCP,17,36,max,11-20,True,compatible,,False,,,,pointpack,pointpack,False,False,False,False,,,sí,True
+pointpack10,QCP,21,55,max,21-50,True,compatible,,False,,,,pointpack,pointpack,False,False,False,False,,,no,True
+pointpack12,QCP,25,78,max,21-50,True,compatible,,False,,,,pointpack,pointpack,False,False,False,False,,,no,True
+pointpack14,QCP,29,105,max,21-50,True,compatible,,False,,,,pointpack,pointpack,False,False,False,False,,,no,True
+polygon100,NLP,200,5049,min,101-500,True,compatible,cos mul sin sqr,False,,,,polygon,polygon,True,True,True,False,,,no,False
+polygon25,NLP,50,324,min,21-50,True,compatible,cos mul sin sqr,True,benchs/optim,,,polygon25,polygon,True,True,True,False,,,no,False
+polygon50,NLP,100,1274,min,51-100,True,compatible,cos mul sin sqr,False,,,,polygon,polygon,True,True,True,False,,,no,False
+polygon75,NLP,150,2849,min,101-500,True,compatible,cos mul sin sqr,False,,,,polygon,polygon,True,True,True,False,,,no,False
+pooling_adhya1pq,QCP,33,49,min,21-50,True,compatible,,False,,,,pooling_adhya,pooling,False,False,False,False,,haverly,sí,True
+pooling_adhya1stp,QCP,46,71,min,21-50,True,compatible,,False,,,,pooling_adhya,pooling,False,False,False,False,,haverly,sí,True
+pooling_adhya1tp,QCP,33,49,min,21-50,True,compatible,,False,,,,pooling_adhya,pooling,False,False,False,False,,haverly,sí,True
+pooling_adhya2pq,QCP,33,57,min,21-50,True,compatible,,False,,,,pooling_adhya,pooling,False,False,False,False,,haverly,sí,True
+pooling_adhya2stp,QCP,46,79,min,21-50,True,compatible,,False,,,,pooling_adhya,pooling,False,False,False,False,,haverly,sí,True
+pooling_adhya2tp,QCP,33,57,min,21-50,True,compatible,,False,,,,pooling_adhya,pooling,False,False,False,False,,haverly,sí,True
+pooling_adhya3pq,QCP,52,74,min,51-100,True,compatible,,False,,,,pooling_adhya,pooling,False,False,False,False,,haverly,sí,True
+pooling_adhya3stp,QCP,72,109,min,51-100,True,compatible,,False,,,,pooling_adhya,pooling,False,False,False,False,,haverly,sí,True
+pooling_adhya3tp,QCP,52,74,min,51-100,True,compatible,,False,,,,pooling_adhya,pooling,False,False,False,False,,haverly,sí,True
+pooling_adhya4pq,QCP,58,77,min,51-100,True,compatible,,False,,,,pooling_adhya,pooling,False,False,False,False,,haverly,sí,True
+pooling_adhya4stp,QCP,76,119,min,51-100,True,compatible,,False,,,,pooling_adhya,pooling,False,False,False,False,,haverly,sí,True
+pooling_adhya4tp,QCP,58,77,min,51-100,True,compatible,,False,,,,pooling_adhya,pooling,False,False,False,False,,haverly,sí,True
+pooling_bental4pq,QCP,13,16,min,11-20,True,compatible,,False,,,,pooling_bental,pooling,True,False,False,False,ex5_2_4,"ex5_2_4,ex5_2_5",sí,False
+pooling_bental4stp,QCP,18,23,min,11-20,True,compatible,,False,,,,pooling_bental,pooling,True,False,False,False,ex5_2_4,"ex5_2_4,ex5_2_5",sí,False
+pooling_bental4tp,QCP,13,16,min,11-20,True,compatible,,False,,,,pooling_bental,pooling,True,False,False,False,ex5_2_4,"ex5_2_4,ex5_2_5",sí,False
+pooling_bental5pq,QCP,92,86,min,51-100,True,compatible,,False,,,,pooling_bental,pooling,True,False,False,False,ex5_2_5,"ex5_2_4,ex5_2_5",sí,False
+pooling_bental5stp,QCP,119,149,min,101-500,True,compatible,,False,,,,pooling_bental,pooling,True,False,False,False,ex5_2_5,"ex5_2_4,ex5_2_5",sí,False
+pooling_bental5tp,QCP,92,86,min,51-100,True,compatible,,False,,,,pooling_bental,pooling,True,False,False,False,ex5_2_5,"ex5_2_4,ex5_2_5",sí,False
+pooling_digabel16,QCP,171,117,min,101-500,True,compatible,,False,,,,pooling_digabel,pooling,False,False,False,False,,,no,True
+pooling_digabel18,QCP,208,412,min,101-500,True,compatible,,False,,,,pooling_digabel,pooling,False,False,False,False,,,no,True
+pooling_digabel19,QCP,212,171,min,101-500,True,compatible,,False,,,,pooling_digabel,pooling,False,False,False,False,,,no,True
+pooling_foulds2pq,QCP,36,34,min,21-50,True,compatible,,False,,,,pooling_foulds,pooling,False,False,False,False,,,sí,True
+pooling_foulds2stp,QCP,48,52,min,21-50,True,compatible,,False,,,,pooling_foulds,pooling,False,False,False,False,,,sí,True
+pooling_foulds2tp,QCP,36,34,min,21-50,True,compatible,,False,,,,pooling_foulds,pooling,False,False,False,False,,,sí,True
+pooling_foulds3pq,QCP,672,571,min,>500,True,compatible,,False,,,,pooling_foulds,pooling,False,False,False,False,,,sí,True
+pooling_foulds3stp,QCP,832,1091,min,>500,True,compatible,,False,,,,pooling_foulds,pooling,False,False,False,False,,,sí,True
+pooling_foulds3tp,QCP,672,571,min,>500,True,compatible,,False,,,,pooling_foulds,pooling,False,False,False,False,,,sí,True
+pooling_foulds4pq,QCP,672,571,min,>500,True,compatible,,False,,,,pooling_foulds,pooling,False,False,False,False,,,sí,True
+pooling_foulds4stp,QCP,832,1091,min,>500,True,compatible,,False,,,,pooling_foulds,pooling,False,False,False,False,,,sí,True
+pooling_foulds4tp,QCP,672,571,min,>500,True,compatible,,False,,,,pooling_foulds,pooling,False,False,False,False,,,sí,True
+pooling_foulds5pq,QCP,608,563,min,>500,True,compatible,,False,,,,pooling_foulds,pooling,False,False,False,False,,,sí,True
+pooling_foulds5stp,QCP,704,1079,min,>500,True,compatible,,False,,,,pooling_foulds,pooling,False,False,False,False,,,sí,True
+pooling_foulds5tp,QCP,608,563,min,>500,True,compatible,,False,,,,pooling_foulds,pooling,False,False,False,False,,,sí,True
+pooling_haverly1pq,QCP,10,13,min,6-10,True,compatible,,False,,,,pooling_haverly,pooling,True,False,False,False,"ex5_2_2_case1,haverly","ex5_2_2_case1,ex5_2_2_case2,ex5_2_2_case3,haverly",sí,False
+pooling_haverly1stp,QCP,14,18,min,11-20,True,compatible,,False,,,,pooling_haverly,pooling,True,False,False,False,"ex5_2_2_case1,haverly","ex5_2_2_case1,ex5_2_2_case2,ex5_2_2_case3,haverly",sí,False
+pooling_haverly1tp,QCP,10,13,min,6-10,True,compatible,,False,,,,pooling_haverly,pooling,True,False,False,False,"ex5_2_2_case1,haverly","ex5_2_2_case1,ex5_2_2_case2,ex5_2_2_case3,haverly",sí,False
+pooling_haverly2pq,QCP,10,13,min,6-10,True,compatible,,False,,,,pooling_haverly,pooling,True,False,False,False,ex5_2_2_case2,"ex5_2_2_case1,ex5_2_2_case2,ex5_2_2_case3,haverly",sí,False
+pooling_haverly2stp,QCP,14,18,min,11-20,True,compatible,,False,,,,pooling_haverly,pooling,True,False,False,False,ex5_2_2_case2,"ex5_2_2_case1,ex5_2_2_case2,ex5_2_2_case3,haverly",sí,False
+pooling_haverly2tp,QCP,10,13,min,6-10,True,compatible,,False,,,,pooling_haverly,pooling,True,False,False,False,ex5_2_2_case2,"ex5_2_2_case1,ex5_2_2_case2,ex5_2_2_case3,haverly",sí,False
+pooling_haverly3pq,QCP,10,13,min,6-10,True,compatible,,False,,,,pooling_haverly,pooling,True,False,False,False,ex5_2_2_case3,"ex5_2_2_case1,ex5_2_2_case2,ex5_2_2_case3,haverly",sí,False
+pooling_haverly3stp,QCP,14,18,min,11-20,True,compatible,,False,,,,pooling_haverly,pooling,True,False,False,False,ex5_2_2_case3,"ex5_2_2_case1,ex5_2_2_case2,ex5_2_2_case3,haverly",sí,False
+pooling_haverly3tp,QCP,10,13,min,6-10,True,compatible,,False,,,,pooling_haverly,pooling,True,False,False,False,ex5_2_2_case3,"ex5_2_2_case1,ex5_2_2_case2,ex5_2_2_case3,haverly",sí,False
+pooling_rt2pq,QCP,34,52,min,21-50,True,compatible,,False,,,,pooling_rt,pooling,False,False,False,False,,,sí,True
+pooling_rt2stp,QCP,46,72,min,21-50,True,compatible,,False,,,,pooling_rt,pooling,False,False,False,False,,,sí,True
+pooling_rt2tp,QCP,34,52,min,21-50,True,compatible,,False,,,,pooling_rt,pooling,False,False,False,False,,,sí,True
+pooling_sppa0pq,QCP,500,744,min,101-500,True,compatible,,False,,,,pooling_sppa,pooling,False,False,False,False,,,no,True
+pooling_sppa0stp,QCP,616,1083,min,>500,True,compatible,,False,,,,pooling_sppa,pooling,False,False,False,False,,,no,True
+pooling_sppa0tp,QCP,500,744,min,101-500,True,compatible,,False,,,,pooling_sppa,pooling,False,False,False,False,,,no,True
+pooling_sppa5pq,QCP,1245,1383,min,>500,True,compatible,,False,,,,pooling_sppa,pooling,False,False,False,False,,,no,True
+pooling_sppa5stp,QCP,1441,2361,min,>500,True,compatible,,False,,,,pooling_sppa,pooling,False,False,False,False,,,no,True
+pooling_sppa5tp,QCP,1245,1383,min,>500,True,compatible,,False,,,,pooling_sppa,pooling,False,False,False,False,,,no,True
+pooling_sppa9pq,QCP,2399,2407,min,>500,True,compatible,,False,,,,pooling_sppa,pooling,False,False,False,False,,,sí,True
+pooling_sppa9stp,QCP,2685,4409,min,>500,True,compatible,,False,,,,pooling_sppa,pooling,False,False,False,False,,,sí,True
+pooling_sppa9tp,QCP,2399,2407,min,>500,True,compatible,,False,,,,pooling_sppa,pooling,False,False,False,False,,,sí,True
+pooling_sppb0pq,QCP,1537,1957,min,>500,True,compatible,,False,,,,pooling_sppb,pooling,False,False,False,False,,,no,True
+pooling_sppb0stp,QCP,1826,3127,min,>500,True,compatible,,False,,,,pooling_sppb,pooling,False,False,False,False,,,no,True
+pooling_sppb0tp,QCP,1537,1957,min,>500,True,compatible,,False,,,,pooling_sppb,pooling,False,False,False,False,,,no,True
+pooling_sppb2pq,QCP,3739,3897,min,>500,True,compatible,,False,,,,pooling_sppb,pooling,False,False,False,False,,,no,True
+pooling_sppb2stp,QCP,4208,7007,min,>500,True,compatible,,False,,,,pooling_sppb,pooling,False,False,False,False,,,no,True
+pooling_sppb2tp,QCP,3739,3897,min,>500,True,compatible,,False,,,,pooling_sppb,pooling,False,False,False,False,,,no,True
+pooling_sppb5pq,QCP,8991,8751,min,>500,True,compatible,,False,,,,pooling_sppb,pooling,False,False,False,False,,,no,True
+pooling_sppb5stp,QCP,9753,16715,min,>500,True,compatible,,False,,,,pooling_sppb,pooling,False,False,False,False,,,no,True
+pooling_sppb5tp,QCP,8991,8751,min,>500,True,compatible,,False,,,,pooling_sppb,pooling,False,False,False,False,,,no,True
+pooling_sppc0pq,QCP,3637,4586,min,>500,True,compatible,,False,,,,pooling_sppc,pooling,False,False,False,False,,,no,True
+pooling_sppc0stp,QCP,4233,7442,min,>500,True,compatible,,False,,,,pooling_sppc,pooling,False,False,False,False,,,no,True
+pooling_sppc0tp,QCP,3637,4586,min,>500,True,compatible,,False,,,,pooling_sppc,pooling,False,False,False,False,,,no,True
+pooling_sppc1pq,QCP,5840,6530,min,>500,True,compatible,,False,,,,pooling_sppc,pooling,False,False,False,False,,,no,True
+pooling_sppc1stp,QCP,6613,11330,min,>500,True,compatible,,False,,,,pooling_sppc,pooling,False,False,False,False,,,no,True
+pooling_sppc1tp,QCP,5840,6530,min,>500,True,compatible,,False,,,,pooling_sppc,pooling,False,False,False,False,,,no,True
+pooling_sppc3pq,QCP,10567,10876,min,>500,True,compatible,,False,,,,pooling_sppc,pooling,False,False,False,False,,,no,True
+pooling_sppc3stp,QCP,11635,20022,min,>500,True,compatible,,False,,,,pooling_sppc,pooling,False,False,False,False,,,no,True
+pooling_sppc3tp,QCP,10567,10876,min,>500,True,compatible,,False,,,,pooling_sppc,pooling,False,False,False,False,,,no,True
+popdynm100,QCQP,5615,5592,min,>500,True,compatible,,False,,,,popdynm,popdynm,False,False,False,False,,,desconocido,True
+popdynm200,QCQP,11215,11192,min,>500,True,compatible,,False,,,,popdynm,popdynm,False,False,False,False,,,desconocido,True
+popdynm25,QCQP,1415,1392,min,>500,True,compatible,,False,,,,popdynm,popdynm,False,False,False,False,,,no,True
+popdynm50,QCQP,2815,2792,min,>500,True,compatible,,False,,,,popdynm,popdynm,False,False,False,False,,,desconocido,True
+powerflow0009p,NLP,60,139,min,51-100,True,compatible,cos mul sin sqr,False,,,,powerflow,powerflow,False,False,False,False,,,no,True
+powerflow0009r,QCQP,60,103,min,51-100,True,compatible,,False,,,,powerflow,powerflow,False,False,False,False,,,sí,True
+powerflow0014p,NLP,118,277,min,101-500,True,compatible,cos mul sin sqr,False,,,,powerflow,powerflow,False,False,False,False,,,no,True
+powerflow0014r,QCQP,118,197,min,101-500,True,compatible,,False,,,,powerflow,powerflow,False,False,False,False,,,no,True
+powerflow0030p,NLP,236,555,min,101-500,True,compatible,cos mul sin sqr,False,,,,powerflow,powerflow,False,False,False,False,,,desconocido,True
+powerflow0030r,QCQP,236,391,min,101-500,True,compatible,,False,,,,powerflow,powerflow,False,False,False,False,,,no,True
+powerflow0039p,NLP,282,657,min,101-500,True,compatible,cos mul sin sqr,False,,,,powerflow,powerflow,False,False,False,False,,,no,True
+powerflow0039r,QCQP,282,473,min,101-500,True,compatible,,False,,,,powerflow,powerflow,False,False,False,False,,,no,True
+powerflow0057p,NLP,440,1037,min,101-500,True,compatible,cos mul sin sqr,False,,,,powerflow,powerflow,False,False,False,False,,,desconocido,True
+powerflow0057r,QCQP,440,725,min,101-500,True,compatible,,False,,,,powerflow,powerflow,False,False,False,False,,,desconocido,True
+powerflow0118p,NLP,1060,2479,min,>500,True,compatible,cos mul sin sqr,False,,,,powerflow,powerflow,False,False,False,False,,,desconocido,True
+powerflow0118r,QCQP,1060,1763,min,>500,True,compatible,,False,,,,powerflow,powerflow,False,False,False,False,,,no,True
+powerflow0300p,NLP,2370,5557,min,>500,True,compatible,cos mul sin sqr,False,,,,powerflow,powerflow,False,False,False,False,,,desconocido,True
+powerflow0300r,QCQP,2370,3925,min,>500,True,compatible,,False,,,,powerflow,powerflow,False,False,False,False,,,desconocido,True
+powerflow2383wpp,NLP,16964,39701,min,>500,True,compatible,cos mul sin sqr,False,,,,powerflow2383wpp,powerflow,False,False,False,False,,,desconocido,True
+powerflow2383wpr,QCP,16964,28157,min,>500,True,compatible,,False,,,,powerflow2383wpr,powerflow,False,False,False,False,,,desconocido,True
+powerflow2736spp,NLP,19916,46821,min,>500,True,compatible,cos mul sin sqr,False,,,,powerflow2736spp,powerflow,False,False,False,False,,,no,True
+powerflow2736spr,QCP,19916,32845,min,>500,True,compatible,,False,,,,powerflow2736spr,powerflow,False,False,False,False,,,no,True
+pricing050,NLP,50,5,max,21-50,True,compatible,exp mul power sqr,False,,,,pricing,pricing,False,False,False,False,,,no,True
+prob06,QCP,2,2,min,1-5,True,compatible,,False,,,,prob,prob,False,False,False,False,,,sí,True
+prob07,NLP,15,36,min,11-20,True,compatible,,False,,,,prob,prob,False,False,False,False,,,sí,True
+prob09,NLP,3,1,min,1-5,True,compatible,,False,,,"ex14_1_9,exinfinity2,exinfinity3,least,rosenbrock,schaffer,test_infinity2",prob,prob,False,False,False,False,,,sí,True
+process,NLP,10,7,min,6-10,True,compatible,div mul,True,benchs/optim,,,process,process,True,True,False,True,,,sí,False
+prolog,QCQP,20,22,min,11-20,True,compatible,,True,benchs/optim,,,prolog,prolog,True,True,False,False,,,sí,False
+qp3,QP,100,52,min,51-100,True,compatible,,False,,,,qp,qp,True,True,False,True,,,sí,False
+quantum,NLP,2,0,min,1-5,False,incompatible,div mul sqr gamma rpower,False,,,,quantum,quantum,False,False,False,False,,,desconocido,False
+ramsey,NLP,33,22,min,21-50,True,compatible,log,True,benchs/optim,,,ramsey,ramsey,True,True,False,False,,,sí,False
+rbrock,NLP,2,0,min,1-5,True,compatible,,False,,,"ex14_1_9,exinfinity2,exinfinity3,exp40,least,rosenbrock,schaffer,test_infinity2",rbrock,rbrock,False,False,False,False,,,sí,False
+rocket100,NLP,607,502,min,>500,True,compatible,exp mul sqr,False,,,,rocket,rocket,False,False,False,False,,,no,True
+rocket200,NLP,1207,1002,min,>500,True,compatible,exp mul sqr,False,,,,rocket,rocket,False,False,False,False,,,no,True
+rocket400,NLP,2407,2002,min,>500,True,compatible,exp mul sqr,False,,,,rocket,rocket,False,False,False,False,,,no,True
+rocket50,NLP,307,252,min,101-500,True,compatible,exp mul sqr,False,,,,rocket,rocket,False,False,False,False,,,no,True
+shiporig,NLP,10,17,min,6-10,True,compatible,mul sqrt,False,,,,shiporig,shiporig,False,False,False,False,,,desconocido,True
+st_bpaf1a,QP,10,10,min,6-10,True,compatible,,True,,,,st_bpaf,st,False,False,False,False,,,sí,True
+st_bpaf1b,QP,10,10,min,6-10,True,compatible,,True,,,,st_bpaf,st,False,False,False,False,,,sí,True
+st_bpk1,QP,4,6,min,1-5,True,compatible,,True,,,,st_bpk,st,False,False,False,False,,,sí,True
+st_bpv1,QP,4,4,min,1-5,True,compatible,,True,,,,st_bpv,st,False,False,False,False,,,sí,True
+st_bpv2,QP,4,5,min,1-5,True,compatible,,True,,,,st_bpv,st,False,False,False,False,,,sí,True
+st_bsj2,QP,3,5,min,1-5,True,compatible,,False,,,,st_bsj,st,False,False,False,False,,,sí,True
+st_bsj3,QP,6,1,min,6-10,True,compatible,,False,,,,st_bsj,st,False,False,False,False,,,sí,True
+st_bsj4,QP,6,4,min,6-10,True,compatible,,False,,,,st_bsj,st,False,False,False,False,,,sí,True
+st_e01,QCP,2,1,min,1-5,True,compatible,,True,,,,st_e01,st,False,False,False,False,,,sí,True
+st_e02,QCP,3,3,min,1-5,True,compatible,,True,,,,st_e02,st,False,False,False,False,,,sí,True
+st_e03,NLP,10,7,min,6-10,True,compatible,,True,,process,,st_e03,st,False,False,False,False,,,sí,False
+st_e04,NLP,4,2,min,1-5,True,dudoso,div exp vcpower,True,,,,st_e04,st,False,False,False,False,,,sí,True
+st_e05,QCP,5,3,min,1-5,True,compatible,,True,,,,st_e05,st,False,False,False,False,,,sí,True
+st_e06,NLP,3,3,min,1-5,True,compatible,,True,,,"ex14_1_1,ex14_1_3,ex14_1_4,ex14_1_8,ex14_1_9,ex14_2_2,ex14_2_5,ex14_2_8,ex14_2_9,exinfinity2,exinfinity3,rosenbrock,schaffer,test_infinity2",st_e06,st,False,False,False,False,,,sí,True
+st_e07,QCP,10,7,min,6-10,True,compatible,,True,,ex5_2_2_case1,,st_e07,st,True,False,False,False,"ex5_2_2_case1,haverly","ex5_2_2_case1,ex5_2_2_case2,ex5_2_2_case3,haverly",sí,False
+st_e08,QCP,2,2,min,1-5,True,compatible,,True,,,,st_e08,st,False,False,False,False,,,sí,True
+st_e09,QCQP,2,1,min,1-5,True,compatible,,True,,,,st_e09,st,False,False,False,False,,,sí,True
+st_e11,NLP,3,2,min,1-5,True,compatible,,True,,,,st_e11,st,False,False,False,False,,,sí,True
+st_e12,NLP,4,3,min,1-5,True,compatible,,True,,,,st_e12,st,False,False,False,False,,,sí,True
+st_e16,NLP,12,9,min,11-20,True,dudoso,div mul vcpower,True,,,,st_e16,st,False,False,False,False,,,sí,True
+st_e18,QCP,2,4,min,1-5,True,compatible,,True,,,,st_e18,st,False,False,False,False,,,sí,True
+st_e19,NLP,2,2,min,1-5,True,compatible,,True,,,,st_e19,st,False,False,False,False,,,sí,True
+st_e21,NLP,6,6,min,6-10,True,compatible,,True,,,,st_e21,st,False,False,False,False,,,sí,True
+st_e22,QP,2,5,min,1-5,True,compatible,,True,,,,st_e22,st,False,False,False,False,,,sí,True
+st_e23,QP,2,2,min,1-5,True,compatible,,True,,,,st_e23,st,False,False,False,False,,,sí,True
+st_e24,QP,2,4,min,1-5,True,compatible,,True,,"ex8_1_3,exbaron",,st_e24,st,False,False,False,False,,,sí,False
+st_e25,QP,4,8,min,1-5,True,compatible,,True,,,,st_e25,st,False,False,False,False,,,sí,True
+st_e26,QP,2,4,min,1-5,True,compatible,,True,,,,st_e26,st,False,False,False,False,,,sí,True
+st_e28,QCQP,9,4,min,6-10,True,compatible,,True,,himmel11,,st_e28,st,False,False,False,False,,,sí,False
+st_e30,QCP,14,15,min,11-20,True,compatible,,True,,,,st_e30,st,False,False,False,False,,,sí,True
+st_e33,QCP,9,6,min,6-10,True,compatible,,True,,ex5_2_2_case1,,st_e33,st,False,False,False,False,,,sí,False
+st_e34,QCP,6,4,min,6-10,True,compatible,,True,,,,st_e34,st,False,False,False,False,,,sí,True
+st_e37,NLP,4,1,min,1-5,True,compatible,exp mul sqr,True,,,,st_e37,st,False,False,False,False,,,sí,True
+st_e41,NLP,4,2,min,1-5,True,compatible,,True,,,,st_e41,st,False,False,False,False,,,sí,True
+st_e42,QCP,7,2,min,6-10,True,compatible,,True,,,,st_e42,st,False,False,False,False,,,sí,True
+st_fp7a,QP,20,10,min,11-20,True,compatible,,False,,,,st_fp,st,False,False,False,False,,,sí,True
+st_fp7b,QP,20,10,min,11-20,True,compatible,,False,,,,st_fp,st,False,False,False,False,,,sí,True
+st_fp7c,QP,20,10,min,11-20,True,compatible,,False,,,,st_fp,st,False,False,False,False,,,sí,True
+st_fp7d,QP,20,10,min,11-20,True,compatible,,False,,,,st_fp,st,False,False,False,False,,,sí,True
+st_fp7e,QP,20,10,min,11-20,True,compatible,,False,,,,st_fp,st,False,False,False,False,,,sí,True
+st_fp8,QP,24,20,min,21-50,True,compatible,,False,,,,st_fp,st,False,False,False,False,,,sí,True
+st_glmp_fp1,QP,4,8,min,1-5,True,compatible,,False,,,,st_glmp_fp,st,False,False,False,False,,,sí,True
+st_glmp_fp2,QP,4,9,min,1-5,True,compatible,,False,,,,st_glmp_fp,st,False,False,False,False,,,sí,True
+st_glmp_fp3,QP,4,8,min,1-5,True,compatible,,False,,,,st_glmp_fp,st,False,False,False,False,,,sí,True
+st_glmp_kk90,QP,5,7,min,1-5,True,compatible,,False,,,,st_glmp_kk,st,False,False,False,False,,,sí,True
+st_glmp_kk92,QP,4,8,min,1-5,True,compatible,,False,,,,st_glmp_kk,st,False,False,False,False,,,sí,True
+st_glmp_kky,QP,7,13,min,6-10,True,compatible,,False,,,,st_glmp_kky,st,False,False,False,False,,,sí,True
+st_glmp_ss1,QP,5,11,min,1-5,True,compatible,,False,,,,st_glmp_ss,st,False,False,False,False,,,sí,True
+st_glmp_ss2,QP,5,8,min,1-5,True,compatible,,False,,,,st_glmp_ss,st,False,False,False,False,,,sí,True
+st_ht,QP,2,3,min,1-5,True,compatible,,False,,,,st_ht,st,False,False,False,False,,,sí,True
+st_iqpbk1,QP,8,7,min,6-10,True,compatible,,True,,,,st_iqpbk,st,False,False,False,False,,,sí,True
+st_iqpbk2,QP,8,7,min,6-10,True,compatible,,True,,,,st_iqpbk,st,False,False,False,False,,,sí,True
+st_jcbpaf2,QP,10,13,min,6-10,True,compatible,,True,,,,st_jcbpaf,st,False,False,False,False,,,sí,True
+st_m1,QP,20,11,min,11-20,True,compatible,,False,,,,st,st,False,False,False,False,,,sí,True
+st_m2,QP,30,21,min,21-50,True,compatible,,False,,,,st,st,False,False,False,False,,,sí,True
+st_pan1,QP,3,4,min,1-5,True,compatible,,False,,,,st_pan,st,False,False,False,False,,,sí,True
+st_ph1,QP,6,5,min,6-10,True,compatible,,False,,,,st_ph,st,False,False,False,False,,,sí,True
+st_ph10,QP,2,4,min,1-5,True,compatible,,False,,,,st_ph,st,False,False,False,False,,,sí,True
+st_ph11,QP,3,4,min,1-5,True,compatible,,False,,,,st_ph,st,False,False,False,False,,,sí,True
+st_ph12,QP,3,4,min,1-5,True,compatible,,False,,,,st_ph,st,False,False,False,False,,,sí,True
+st_ph13,QP,3,10,min,1-5,True,compatible,,False,,,,st_ph,st,False,False,False,False,,,sí,True
+st_ph14,QP,3,10,min,1-5,True,compatible,,False,,,,st_ph,st,False,False,False,False,,,sí,True
+st_ph15,QP,4,4,min,1-5,True,compatible,,False,,,,st_ph,st,False,False,False,False,,,sí,True
+st_ph2,QP,6,5,min,6-10,True,compatible,,False,,,,st_ph,st,False,False,False,False,,,sí,True
+st_ph20,QP,3,9,min,1-5,True,compatible,,False,,,,st_ph,st,False,False,False,False,,,sí,True
+st_ph3,QP,6,5,min,6-10,True,compatible,,False,,,,st_ph,st,False,False,False,False,,,sí,True
+st_phex,QP,2,5,min,1-5,True,compatible,,False,,,,st_phex,st,False,False,False,False,,,sí,True
+st_qpc-m0,QP,2,2,min,1-5,True,compatible,,True,,,,st_qpc,st,False,False,False,False,,,sí,True
+st_qpc-m1,QP,5,5,min,1-5,True,compatible,,True,,,,st_qpc,st,False,False,False,False,,,sí,True
+st_qpc-m3a,QP,10,10,min,6-10,True,compatible,,True,,,,st_qpc,st,False,False,False,False,,,sí,True
+st_qpc-m3b,QP,10,10,min,6-10,True,compatible,,True,,,,st_qpc,st,False,False,False,False,,,sí,True
+st_qpc-m3c,QP,10,10,min,6-10,True,compatible,,True,,,,st_qpc,st,False,False,False,False,,,sí,True
+st_qpc-m4,QP,10,10,min,6-10,True,compatible,,True,,,,st_qpc,st,False,False,False,False,,,sí,True
+st_qpk1,QP,2,4,min,1-5,True,compatible,,True,,,,st_qpk,st,False,False,False,False,,,sí,True
+st_qpk2,QP,6,12,min,6-10,True,compatible,,True,,,,st_qpk,st,False,False,False,False,,,sí,True
+st_qpk3,QP,11,22,min,11-20,True,compatible,,True,,,,st_qpk,st,False,False,False,False,,,sí,True
+st_robot,QCP,8,8,min,6-10,True,compatible,,True,,,ex8_5_1bis,st_robot,st,False,False,False,False,,,sí,True
+st_rv1,QP,10,5,min,6-10,True,compatible,,False,,,,st_rv,st,False,False,False,False,,,sí,True
+st_rv2,QP,20,10,min,11-20,True,compatible,,False,,,,st_rv,st,False,False,False,False,,,sí,True
+st_rv3,QP,20,20,min,11-20,True,compatible,,False,,,,st_rv,st,False,False,False,False,,,sí,True
+st_rv7,QP,30,20,min,21-50,True,compatible,,False,,,,st_rv,st,False,False,False,False,,,sí,True
+st_rv8,QP,40,20,min,21-50,True,compatible,,False,,,,st_rv,st,False,False,False,False,,,sí,True
+st_rv9,QP,50,20,min,21-50,True,compatible,,False,,,,st_rv,st,False,False,False,False,,,sí,True
+st_z,QP,3,5,min,1-5,True,compatible,,False,,,"ex14_1_1,ex14_1_3,ex14_1_4,ex14_1_8,ex14_2_2,ex14_2_5,ex14_2_8,ex14_2_9",st,st,False,False,False,False,,,sí,True
+steenbrf,NLP,468,108,min,101-500,True,compatible,,False,,,,steenbrf,steenbrf,False,False,False,False,,,sí,True
+t1000,NLP,1002,28,min,>500,True,compatible,sin sqr,False,,,,t,t,False,False,False,False,,,sí,True
+torsion100,QCP,5308,4,min,>500,True,compatible,,False,,,,torsion,torsion,False,False,False,False,,,sí,True
+torsion25,QCP,1408,4,min,>500,True,compatible,,False,,,,torsion,torsion,False,False,False,False,,,sí,True
+torsion50,QCP,2708,4,min,>500,True,compatible,,False,,,,torsion,torsion,False,False,False,False,,,sí,True
+torsion75,QCP,4008,4,min,>500,True,compatible,,False,,,,torsion,torsion,False,False,False,False,,,sí,True
+trainf,QCQP,40000,20002,min,>500,True,compatible,,False,,,,trainf,trainf,False,False,False,False,,,desconocido,True
+tricp,QCP,169,190,min,101-500,True,compatible,,False,,,,tricp,tricp,False,False,False,False,,,sí,True
+trig,NLP,1,1,min,1-5,True,compatible,cos sin,False,,,,trig,trig,False,False,False,False,,,sí,True
+trigx,NLP,2,2,min,1-5,True,compatible,cos sin,False,,,,trigx,trigx,False,False,False,False,,,sí,True
+truck,NLP,5007,4009,min,>500,True,compatible,cos mul sin,False,,,,truck,truck,False,False,False,False,,,no,True
+wallfix,NLP,6,6,min,6-10,True,compatible,,False,,,,wallfix,wallfix,False,False,False,False,,,sí,True
+wastewater02m1,QCP,19,14,min,11-20,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,sí,True
+wastewater02m2,QCP,41,44,min,21-50,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,sí,True
+wastewater04m1,QCP,23,21,min,21-50,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,sí,True
+wastewater04m2,QCP,55,65,min,51-100,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,sí,True
+wastewater05m1,QCP,46,40,min,21-50,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,sí,True
+wastewater05m2,QCP,133,151,min,101-500,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,sí,True
+wastewater11m1,QCP,118,42,min,101-500,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,sí,True
+wastewater11m2,QCP,303,251,min,101-500,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,no,True
+wastewater12m1,QCP,196,57,min,101-500,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,sí,True
+wastewater12m2,QCP,516,407,min,>500,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,no,True
+wastewater13m1,QCP,382,83,min,101-500,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,sí,True
+wastewater13m2,QCP,1039,782,min,>500,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,no,True
+wastewater14m1,QCP,74,46,min,51-100,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,no,True
+wastewater14m2,QCP,208,204,min,101-500,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,no,True
+wastewater15m1,QCP,46,40,min,21-50,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,sí,True
+wastewater15m2,QCP,133,151,min,101-500,True,compatible,,False,,,,wastewater,wastewater,False,False,False,False,,,sí,True
+water,NLP,41,25,min,21-50,True,dudoso,abs div mul vcpower,True,benchs/optim,,,water,water,True,True,False,False,,,no,False
+waterund01,QCP,40,38,min,21-50,True,compatible,,False,,,,waterund,waterund,False,False,False,False,,,no,True
+waterund08,QCP,90,95,min,51-100,True,compatible,,False,,,,waterund,waterund,False,False,False,False,,,sí,True
+waterund11,QCP,64,64,min,51-100,True,compatible,,False,,,,waterund,waterund,False,False,False,False,,,sí,True
+waterund14,QCP,125,135,min,101-500,True,compatible,,False,,,,waterund,waterund,False,False,False,False,,,no,True
+waterund17,QCP,74,66,min,51-100,True,compatible,,False,,,,waterund,waterund,False,False,False,False,,,no,True
+waterund18,QCP,60,64,min,51-100,True,compatible,,False,,,,waterund,waterund,False,False,False,False,,,no,True
+waterund22,QCP,146,135,min,101-500,True,compatible,,False,,,,waterund,waterund,False,False,False,False,,,no,True
+waterund25,QCP,121,87,min,101-500,True,compatible,,False,,,,waterund,waterund,False,False,False,False,,,no,True
+waterund27,QCP,432,208,min,101-500,True,compatible,,False,,,,waterund,waterund,False,False,False,False,,,no,True
+waterund28,QCP,760,540,min,>500,True,compatible,,False,,,,waterund,waterund,False,False,False,False,,,no,True
+waterund32,QCP,660,380,min,>500,True,compatible,,False,,,,waterund,waterund,False,False,False,False,,,no,True
+waterund36,QCP,324,239,min,101-500,True,compatible,,False,,,,waterund,waterund,False,False,False,False,,,no,True
+worst,NLP,34,29,min,21-50,False,incompatible,div exp log mul sqr errorf,False,,,,worst,worst,False,False,False,False,,,desconocido,False

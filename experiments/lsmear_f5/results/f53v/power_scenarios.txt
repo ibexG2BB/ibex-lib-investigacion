@@ -1,0 +1,93 @@
+# F5-3v: familias nuevas esperadas de MINLPLib y potencia de F5-2 (modelo; nada se ha cribado)
+
+## 1. Base empírica: familias de los cribados abiertos con V1 (F4-2a pool + COCONUT), por nvars mínimo
+  95 familias, 27 con R (28%). Tasa contraída = (R + 4·0.284) / (n + 4)
+  1-5    : n= 11  R= 1  solo D= 1  P(R) contraída=0.14  P(solo D)=0.13
+  6-10   : n= 37  R=16  solo D= 9  P(R) contraída=0.42  P(solo D)=0.24
+  11-20  : n= 11  R= 3  solo D= 5  P(R) contraída=0.28  P(solo D)=0.40
+  21-50  : n= 27  R= 6  solo D= 7  P(R) contraída=0.23  P(solo D)=0.26
+  51-100 : n=  8  R= 1  solo D= 2  P(R) contraída=0.18  P(solo D)=0.25
+  > 100 variables: sin datos (ninguna instancia cribada antes tenía más de 100); se asume por escenario.
+  Escenarios de elegibilidad (multiplicador de la tasa, P(R) si > 100 variables, validación, dudosas, relacionadas):
+    optimista: {'mult': 1.5, 'big': 0.05, 'val': 1.0, 'doubt': 1.0, 'related': 1.0}
+    central  : {'mult': 1.0, 'big': 0.02, 'val': 0.95, 'doubt': 0.5, 'related': 1.0}
+    pesimista: {'mult': 0.5, 'big': 0.0, 'val': 0.85, 'doubt': 0.0, 'related': 0.0}
+    estrés   : {'flat': 0.08, 'big': 0.0, 'val': 0.85, 'doubt': 0.0, 'related': 0.0}
+
+## 2. Familias candidatas de MINLPLib (metadatos): 139 principales, 74 agrupadas; con alguna instancia ≤ 100 variables: 84 principales
+  st_*: 43 familias principales (de ellas st_e<n>: 22); con la regla agrupada son una sola («st»).
+
+## 3. Familias nuevas con R esperadas, reserva y K (4000 simulaciones del cribado por escenario)
+  k_R = familias principales nuevas con R; H = floor(k_R/3 + 0,5) de ellas a la reserva (regla principal);
+  E_R = familias nuevas en E-R tras reagrupar con la regla de análisis; K_conj = K actual + E_R
+  (K actual: 15 con la regla principal, 9 con hs unidas). Media [percentiles 10-90].
+  principal         optimista: k_R  30.1 [25-36]  E_R  20.1 [17-24]  K_conj  35.1 [32-39]  P(K_conj ≥ 20) 1.00  P(K_conj ≥ 30) 0.98
+  hs y st_e unidas  optimista: k_R  30.1 [25-36]  E_R  16.8 [13-20]  K_conj  25.8 [22-29]  P(K_conj ≥ 20) 0.99  P(K_conj ≥ 30) 0.09
+  agrupada          optimista: k_R  30.1 [25-36]  E_R  10.9 [8-14]  K_conj  19.9 [17-23]  P(K_conj ≥ 20) 0.56  P(K_conj ≥ 30) 0.00
+                    optimista: familias nuevas solo-D en E, tras la reserva  19.8 [16-23]
+  principal         central  : k_R  17.9 [13-23]  E_R  11.9 [9-15]  K_conj  26.9 [24-30]  P(K_conj ≥ 20) 1.00  P(K_conj ≥ 30) 0.17
+  hs y st_e unidas  central  : k_R  17.9 [13-23]  E_R  10.2 [7-13]  K_conj  19.2 [16-22]  P(K_conj ≥ 20) 0.44  P(K_conj ≥ 30) 0.00
+  agrupada          central  : k_R  17.9 [13-23]  E_R   6.8 [4-9]  K_conj  15.8 [13-18]  P(K_conj ≥ 20) 0.03  P(K_conj ≥ 30) 0.00
+                    central  : familias nuevas solo-D en E, tras la reserva  16.6 [13-21]
+  principal         pesimista: k_R   7.3 [4-11]  E_R   4.9 [3-7]  K_conj  19.9 [18-22]  P(K_conj ≥ 20) 0.61  P(K_conj ≥ 30) 0.00
+  hs y st_e unidas  pesimista: k_R   7.3 [4-11]  E_R   4.4 [3-7]  K_conj  13.4 [12-16]  P(K_conj ≥ 20) 0.00  P(K_conj ≥ 30) 0.00
+  agrupada          pesimista: k_R   7.3 [4-11]  E_R   3.3 [2-5]  K_conj  12.3 [11-14]  P(K_conj ≥ 20) 0.00  P(K_conj ≥ 30) 0.00
+                    pesimista: familias nuevas solo-D en E, tras la reserva  12.6 [9-16]
+  principal         estrés   : k_R   5.3 [3-8]  E_R   3.5 [2-5]  K_conj  18.5 [17-20]  P(K_conj ≥ 20) 0.28  P(K_conj ≥ 30) 0.00
+  hs y st_e unidas  estrés   : k_R   5.3 [3-8]  E_R   3.2 [1-5]  K_conj  12.2 [10-14]  P(K_conj ≥ 20) 0.00  P(K_conj ≥ 30) 0.00
+  agrupada          estrés   : k_R   5.3 [3-8]  E_R   2.5 [1-4]  K_conj  11.5 [10-13]  P(K_conj ≥ 20) 0.00  P(K_conj ≥ 30) 0.00
+                    estrés   : familias nuevas solo-D en E, tras la reserva  12.9 [9-17]
+
+## 4. Potencia P(NI) [P(SUP)] {semiancho mediano del IC95 en log}; varianza central; promedio sobre K
+  A = F5-2 ahora con la población actual. B = ampliar primero y evaluación conjunta (K actual + E_R).
+  C = A ahora + evaluación independiente posterior solo con MINLPLib (columna «C sola» = E_R familias).
+  θ = 0:
+    principal         A: 0.31 [0.03] {0.128}
+      optimista: B 0.64 [0.03] {0.081}   C sola 0.40 [0.02]
+      central  : B 0.52 [0.02] {0.093}   C sola 0.24 [0.02]
+      pesimista: B 0.40 [0.03] {0.110}   C sola 0.10 [0.02]
+      estrés   : B 0.37 [0.03] {0.114}   C sola 0.07 [0.02]
+    hs y st_e unidas  A: 0.17 [0.02] {0.173}
+      optimista: B 0.50 [0.02] {0.095}   C sola 0.34 [0.02]
+      central  : B 0.39 [0.02] {0.112}   C sola 0.21 [0.03]
+      pesimista: B 0.29 [0.03] {0.137}   C sola 0.09 [0.02]
+      estrés   : B 0.26 [0.03] {0.144}   C sola 0.07 [0.02]
+    agrupada          A: 0.17 [0.02] {0.173}
+      optimista: B 0.40 [0.02] {0.110}   C sola 0.22 [0.03]
+      central  : B 0.33 [0.03] {0.125}   C sola 0.14 [0.03]
+      pesimista: B 0.26 [0.03] {0.144}   C sola 0.07 [0.02]
+      estrés   : B 0.24 [0.03] {0.150}   C sola 0.05 [0.02]
+  θ = -3,4 %:
+    principal         A: 0.50 [0.07] {0.128}
+      optimista: B 0.88 [0.13] {0.081}   C sola 0.64 [0.09]
+      central  : B 0.77 [0.11] {0.093}   C sola 0.41 [0.07]
+      pesimista: B 0.64 [0.09] {0.110}   C sola 0.16 [0.05]
+      estrés   : B 0.61 [0.08] {0.114}   C sola 0.11 [0.04]
+    hs y st_e unidas  A: 0.32 [0.06] {0.172}
+      optimista: B 0.76 [0.11] {0.095}   C sola 0.55 [0.08]
+      central  : B 0.63 [0.09] {0.111}   C sola 0.35 [0.06]
+      pesimista: B 0.46 [0.07] {0.136}   C sola 0.14 [0.04]
+      estrés   : B 0.42 [0.07] {0.144}   C sola 0.10 [0.03]
+    agrupada          A: 0.32 [0.06] {0.172}
+      optimista: B 0.64 [0.09] {0.109}   C sola 0.37 [0.07]
+      central  : B 0.54 [0.08] {0.124}   C sola 0.23 [0.05]
+      pesimista: B 0.42 [0.07] {0.144}   C sola 0.10 [0.04]
+      estrés   : B 0.40 [0.06] {0.149}   C sola 0.07 [0.03]
+
+  Sensibilidad a la varianza (regla principal, elegibilidad central): P(NI) A / B
+    varianza optimista θ = 0      : A 0.42  B 0.66
+    varianza optimista θ = -3,4 % : A 0.65  B 0.89
+    varianza central   θ = 0      : A 0.31  B 0.52
+    varianza central   θ = -3,4 % : A 0.50  B 0.77
+    varianza pesimista θ = 0      : A 0.19  B 0.33
+    varianza pesimista θ = -3,4 % : A 0.33  B 0.54
+
+## 5. Referencia: P(NI) con varianza central en función de K (15 familias actuales + nuevas de tamaño 1)
+  K = 15: θ = 0: 0.31   θ = -3,4 %: 0.50   semiancho 0.128
+  K = 20: θ = 0: 0.40   θ = -3,4 %: 0.65   semiancho 0.109
+  K = 25: θ = 0: 0.50   θ = -3,4 %: 0.75   semiancho 0.096
+  K = 30: θ = 0: 0.56   θ = -3,4 %: 0.82   semiancho 0.087
+  K = 35: θ = 0: 0.65   θ = -3,4 %: 0.88   semiancho 0.081
+  K = 40: θ = 0: 0.70   θ = -3,4 %: 0.92   semiancho 0.075
+  K = 50: θ = 0: 0.80   θ = -3,4 %: 0.96   semiancho 0.067
+  K = 60: θ = 0: 0.88   θ = -3,4 %: 0.98   semiancho 0.061

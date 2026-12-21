@@ -1,0 +1,132 @@
+# F5-3v: viabilidad de MINLPLib (solo metadatos; ningún modelo descargado ni ejecutado)
+
+CSV sha256 8df52de79f503bca9add58ad68105b27878c2ddbd80019e1a68292308b310d0c; 1633 instancias; ver provenance.txt
+
+## 1. Tipo de problema (columna probtype; continuas = sin variables discretas)
+  todas: MBNLP 423, MBQCP 275, NLP 239, QCP 217, MINLP 108, BQP 83, QP 74, MIQCP 48, MBQP 47, QCQP 45, IQP 14, IQCP 11, IQCQP 10, MBQCQP 9, BQCP 9, INLP 6, MIQP 5, BQCQP 5, MIQCQP 4, BNLP 1
+  continuas: 575 (NLP 239, QCP 217, QP 74, QCQP 45)
+  con variables discretas (IbexOpt no las admite): 1058
+
+## 2. Embudo de candidatas (metadatos)
+   575  instancias continuas (sin variables binarias, enteras, semicontinuas ni SOS)   [192 familias principales, 108 agrupadas]
+   571  con archivo .nl publicado   [188 familias principales, 104 agrupadas]
+   571  sin operadores incompatibles (erf, gamma, mod)   [188 familias principales, 104 agrupadas]
+   539  con restricciones (sin ellas LSmear no usa la LP: 5/5 en el cribado F5-2a)   [186 familias principales, 102 agrupadas]
+   428  no duplicadas por nombre de benchs/optim ni de COCONUT   [152 familias principales, 77 agrupadas]
+   422  sin posible duplicado por metadatos (tamaño ±1/±2 y óptimo dentro del intervalo [uplo, loup])   [146 familias principales, 76 agrupadas]
+   419  fuera de las familias de la reserva H de F5-2 (para no contaminarla)   [145 familias principales, 75 agrupadas]
+   397  en familias nuevas (regla principal): ni en benchs/optim ni en COCONUT, ni reformulación probable (referencia de origen u óptimo compartidos)   [139 familias principales, 74 agrupadas]
+
+## 3. Compatibilidad con IBEX por operadores (continuas)
+  compatible: 547
+  dudoso: 25: arki0009 (log mul vcpower), arki0010 (log mul vcpower), arki0011 (log mul vcpower), arki0012 (log mul vcpower), arki0013 (log mul vcpower), arki0014 (log mul vcpower), arki0015 (div exp mul vcpower), camcns (div vcpower), cesam2cent (exp centropy), chenery (div vcpower), etamac (log mul vcpower), ex5_4_3 (div mul vcpower), ex5_4_4 (div mul vcpower), ex8_3_13 (div exp mul vcpower), ex8_6_2 (exp sqr vcpower), filter (div log10 mul vcpower), gancns (div log mul vcpower), gastransnlp (signpower), hhfair (sqr vcpower), korcns (vcpower), launch (div log mul vcpower), lukvle10 (sqr rpower), st_e04 (div exp vcpower), st_e16 (div mul vcpower), water (abs div mul vcpower)
+  incompatible: 3: fct (abs sin mod), quantum (div mul sqr gamma rpower), worst (div exp log mul sqr errorf)
+  frecuencia de operadores en las continuas: abs 4, cos 29, cvpower 2, div 71, exp 52, log 51, log10 1, min 0, mul 123, power 3, sin 34, sqr 63, sqrt 34, tanh 4, errorf 1, gamma 1, mod 1, vcpower 22, rpower 2, signpower 1, centropy 1
+  sin .nl publicado: fct, gastransnlp, quantum, worst
+  sin restricciones (ncons = 0): 33
+
+## 4. Solapamiento con GLOBALLib y COCONUT (continuas)
+  mismo nombre que benchs/optim (GLOBALLib en IBEX): 119
+  mismo nombre que COCONUT (98 archivos): 1: optmass
+  origen GLOBALLib probable (nombre en benchs/optim o sourceids Floudas / BARON book): 184
+  posible duplicado o reformulación por metadatos (sin coincidencia de nombre): 6: mhw4d~ex8_1_7,m4wd, st_e03~process, st_e07~ex5_2_2_case1, st_e24~ex8_1_3,exbaron, st_e28~himmel11, st_e33~ex5_2_2_case1
+  coincidencia débil (óptimo ≈ 0 y mismo tamaño; no se excluye): 11: ex4_1_4~ex14_1_9,exinfinity2,exinfinity3,exp40,rosenbrock,schaffer,test_infinity2, mathopt1~ex14_1_1,ex14_1_3,ex14_1_4,ex14_1_8,ex14_1_9,ex14_2_2,exinfinity2,exinfinity3,exp40,least,rosenbrock,schaffer,test_infinity2, mathopt2~ex14_1_1,ex14_1_3,ex14_1_4,ex14_1_8,ex14_1_9,ex14_2_2,exp40,rosenbrock,schaffer, mathopt3~ex14_1_2,ex14_1_5,ex14_2_1,ex14_2_3,ex14_2_4,ex14_2_6,ex14_2_7,ex8_5_1bis,ex8_5_2_1,griewank,rastrigin, mathopt4~ex14_1_1,ex14_1_3,ex14_1_4,ex14_1_8,ex14_1_9,ex14_2_2,exinfinity2,exinfinity3,exp40,least,rosenbrock,schaffer,test_infinity2, mathopt5_4~ex14_1_9,exinfinity2,exinfinity3,exp40,rosenbrock,schaffer,test_infinity2, prob09~ex14_1_9,exinfinity2,exinfinity3,least,rosenbrock,schaffer,test_infinity2, rbrock~ex14_1_9,exinfinity2,exinfinity3,exp40,least,rosenbrock,schaffer,test_infinity2, st_e06~ex14_1_1,ex14_1_3,ex14_1_4,ex14_1_8,ex14_1_9,ex14_2_2,ex14_2_5,ex14_2_8,ex14_2_9,exinfinity2,exinfinity3,rosenbrock,schaffer,test_infinity2, st_robot~ex8_5_1bis, st_z~ex14_1_1,ex14_1_3,ex14_1_4,ex14_1_8,ex14_2_2,ex14_2_5,ex14_2_8,ex14_2_9
+  reformulación probable de un problema usado (misma referencia de origen, o referencia y óptimo compartidos): 16: pooling_bental4pq~ex5_2_4, pooling_bental4stp~ex5_2_4, pooling_bental4tp~ex5_2_4, pooling_bental5pq~ex5_2_5, pooling_bental5stp~ex5_2_5, pooling_bental5tp~ex5_2_5, pooling_haverly1pq~ex5_2_2_case1,haverly, pooling_haverly1stp~ex5_2_2_case1,haverly, pooling_haverly1tp~ex5_2_2_case1,haverly, pooling_haverly2pq~ex5_2_2_case2, pooling_haverly2stp~ex5_2_2_case2, pooling_haverly2tp~ex5_2_2_case2, pooling_haverly3pq~ex5_2_2_case3, pooling_haverly3stp~ex5_2_2_case3, pooling_haverly3tp~ex5_2_2_case3, st_e07~ex5_2_2_case1,haverly
+  relacionadas por una referencia compartida (problema distinto; se trata como «relacionada»): 12: pooling_adhya~haverly
+  en familias ya usadas (regla principal): 152; de ellas en familias de H: 5 (hhfair, polygon100, polygon25, polygon50, polygon75); en familias de E: 35
+
+## 5. Tamaño y características
+  continuas por nvars: 1-5: 120, 6-10: 83, 11-20: 64, 21-50: 58, 51-100: 43, 101-500: 74, 501-1000000000: 133
+  continuas por tipo: NLP 239, QCP 217, QP 74, QCQP 45; resueltas globalmente (gap ≤ 1e-4): sí 363, no 147, desconocido 65; convexas según MINLPLib: 0; maximización: 20
+  candidatas por nvars: 1-5: 54, 6-10: 31, 11-20: 36, 21-50: 42, 51-100: 31, 101-500: 71, 501-1000000000: 132
+  candidatas por tipo: QCP 182, NLP 125, QP 62, QCQP 28; resueltas globalmente (gap ≤ 1e-4): sí 214, no 126, desconocido 57; convexas según MINLPLib: 0; maximización: 20
+  referencia: en los cribados F4-2a (pool) y COCONUT, ninguna instancia de R tuvo más de 65 variables, y ninguna instancia cribada tenía más de 100.
+
+## 6. Familias nuevas candidatas (regla principal; las agrupadas entre corchetes)
+  139 familias principales [74 agrupadas]; por nvars mínimo de la familia: 1-5 39, 6-10 14, 11-20 8, 21-50 11, 51-100 12, 101-500 22, >500 33
+  con alguna instancia de ≤ 100 variables: 84 familias principales [35 agrupadas]; 256 instancias
+  agrupadas cuya etiqueta coincide con una ya usada: ex8, hs
+    trig                         [trig] n= 1 nvars_min=   1 tipos=NLP : trig
+    filter                       [filter] n= 1 nvars_min=   2 tipos=NLP (operadores dudosos) : filter
+    mathopt                      [mathopt] n= 4 nvars_min=   2 tipos=NLP : mathopt1 mathopt2 mathopt3 mathopt4
+    prob                         [prob] n= 3 nvars_min=   2 tipos=NLP,QCP : prob06 prob07 prob09
+    st_e01                       [st] n= 1 nvars_min=   2 tipos=QCP origen GLOBALLib : st_e01
+    st_e08                       [st] n= 1 nvars_min=   2 tipos=QCP origen GLOBALLib : st_e08
+    st_e09                       [st] n= 1 nvars_min=   2 tipos=QCQP origen GLOBALLib : st_e09
+    st_e18                       [st] n= 1 nvars_min=   2 tipos=QCP origen GLOBALLib : st_e18
+    st_e19                       [st] n= 1 nvars_min=   2 tipos=NLP origen GLOBALLib : st_e19
+    st_e22                       [st] n= 1 nvars_min=   2 tipos=QP origen GLOBALLib : st_e22
+    st_e23                       [st] n= 1 nvars_min=   2 tipos=QP origen GLOBALLib : st_e23
+    st_e26                       [st] n= 1 nvars_min=   2 tipos=QP origen GLOBALLib : st_e26
+    st_ht                        [st] n= 1 nvars_min=   2 tipos=QP : st_ht
+    st_ph                        [st] n=10 nvars_min=   2 tipos=QP : st_ph1 st_ph10 st_ph11 st_ph12 st_ph13 st_ph14 st_ph15 st_ph2 st_ph20 st_ph3
+    st_phex                      [st] n= 1 nvars_min=   2 tipos=QP : st_phex
+    st_qpc                       [st] n= 6 nvars_min=   2 tipos=QP origen GLOBALLib : st_qpc-m0 st_qpc-m1 st_qpc-m3a st_qpc-m3b st_qpc-m3c st_qpc-m4
+    st_qpk                       [st] n= 3 nvars_min=   2 tipos=QP origen GLOBALLib : st_qpk1 st_qpk2 st_qpk3
+    trigx                        [trigx] n= 1 nvars_min=   2 tipos=NLP : trigx
+    hs62                         [hs] n= 1 nvars_min=   3 tipos=NLP : hs62
+    st_bsj                       [st] n= 3 nvars_min=   3 tipos=QP : st_bsj2 st_bsj3 st_bsj4
+    st_e02                       [st] n= 1 nvars_min=   3 tipos=QCP origen GLOBALLib : st_e02
+    st_e06                       [st] n= 1 nvars_min=   3 tipos=NLP origen GLOBALLib : st_e06
+    st_e11                       [st] n= 1 nvars_min=   3 tipos=NLP origen GLOBALLib : st_e11
+    st                           [st] n= 3 nvars_min=   3 tipos=QP : st_m1 st_m2 st_z
+    st_pan                       [st] n= 1 nvars_min=   3 tipos=QP : st_pan1
+    dispatch                     [dispatch] n= 1 nvars_min=   4 tipos=QCQP : dispatch
+    st_bpk                       [st] n= 1 nvars_min=   4 tipos=QP origen GLOBALLib : st_bpk1
+    st_bpv                       [st] n= 2 nvars_min=   4 tipos=QP origen GLOBALLib : st_bpv1 st_bpv2
+    st_e04                       [st] n= 1 nvars_min=   4 tipos=NLP origen GLOBALLib (operadores dudosos) : st_e04
+    st_e12                       [st] n= 1 nvars_min=   4 tipos=NLP origen GLOBALLib : st_e12
+    st_e25                       [st] n= 1 nvars_min=   4 tipos=QP origen GLOBALLib : st_e25
+    st_e37                       [st] n= 1 nvars_min=   4 tipos=NLP origen GLOBALLib : st_e37
+    st_e41                       [st] n= 1 nvars_min=   4 tipos=NLP origen GLOBALLib : st_e41
+    st_glmp_fp                   [st] n= 3 nvars_min=   4 tipos=QP : st_glmp_fp1 st_glmp_fp2 st_glmp_fp3
+    st_glmp_kk                   [st] n= 2 nvars_min=   4 tipos=QP : st_glmp_kk90 st_glmp_kk92
+    nemhaus                      [nemhaus] n= 1 nvars_min=   5 tipos=QP : nemhaus
+    pointpack                    [pointpack] n= 7 nvars_min=   5 tipos=QCP : pointpack02 pointpack04 pointpack06 pointpack08 pointpack10 pointpack12 pointpack14
+    st_e05                       [st] n= 1 nvars_min=   5 tipos=QCP origen GLOBALLib : st_e05
+    st_glmp_ss                   [st] n= 2 nvars_min=   5 tipos=QP : st_glmp_ss1 st_glmp_ss2
+    st_e21                       [st] n= 1 nvars_min=   6 tipos=NLP origen GLOBALLib : st_e21
+    st_e34                       [st] n= 1 nvars_min=   6 tipos=QCP origen GLOBALLib : st_e34
+    wallfix                      [wallfix] n= 1 nvars_min=   6 tipos=NLP : wallfix
+    st_e42                       [st] n= 1 nvars_min=   7 tipos=QCP origen GLOBALLib : st_e42
+    st_glmp_kky                  [st] n= 1 nvars_min=   7 tipos=QP : st_glmp_kky
+    inscribedsquare              [inscribedsquare] n= 3 nvars_min=   8 tipos=NLP : inscribedsquare01 inscribedsquare02 inscribedsquare03
+    st_iqpbk                     [st] n= 2 nvars_min=   8 tipos=QP origen GLOBALLib : st_iqpbk1 st_iqpbk2
+    st_robot                     [st] n= 1 nvars_min=   8 tipos=QCP origen GLOBALLib : st_robot
+    alkylation                   [alkylation] n= 1 nvars_min=  10 tipos=NLP : alkylation
+    kall_congruentcircles        [kall] n=11 nvars_min=  10 tipos=QCP : kall_congruentcircles_c31 kall_congruentcircles_c32 kall_congruentcircles_c41 kall_congruentcircles_c42 kall_congruentcircles_c51 kall_congruentcircle
+    shiporig                     [shiporig] n= 1 nvars_min=  10 tipos=NLP : shiporig
+    st_bpaf                      [st] n= 2 nvars_min=  10 tipos=QP origen GLOBALLib : st_bpaf1a st_bpaf1b
+    st_jcbpaf                    [st] n= 1 nvars_min=  10 tipos=QP origen GLOBALLib : st_jcbpaf2
+    st_rv                        [st] n= 6 nvars_min=  10 tipos=QP : st_rv1 st_rv2 st_rv3 st_rv7 st_rv8 st_rv9
+    ann_fermentation             [ann] n= 2 nvars_min=  12 tipos=NLP : ann_fermentation_exp ann_fermentation_tanh
+    st_e16                       [st] n= 1 nvars_min=  12 tipos=NLP origen GLOBALLib (operadores dudosos) : st_e16
+    kall_diffcircles             [kall] n= 7 nvars_min=  14 tipos=QCP : kall_diffcircles_10 kall_diffcircles_5a kall_diffcircles_5b kall_diffcircles_6 kall_diffcircles_7 kall_diffcircles_8 kall_diffcircles_9
+    st_e30                       [st] n= 1 nvars_min=  14 tipos=QCP origen GLOBALLib : st_e30
+    eq                           [eq] n= 1 nvars_min=  16 tipos=NLP : eq6_1
+    kall_circles                 [kall] n= 5 nvars_min=  18 tipos=QCP : kall_circles_c6a kall_circles_c6b kall_circles_c6c kall_circles_c7a kall_circles_c8a
+    wastewater                   [wastewater] n=16 nvars_min=  19 tipos=QCP : wastewater02m1 wastewater02m2 wastewater04m1 wastewater04m2 wastewater05m1 wastewater05m2 wastewater11m1 wastewater11m2 wastewater12m1 wastewater12m2 
+    st_fp                        [st] n= 6 nvars_min=  20 tipos=QP : st_fp7a st_fp7b st_fp7c st_fp7d st_fp7e st_fp8
+    orth                         [orth] n= 3 nvars_min=  25 tipos=NLP : orth_d3m6 orth_d3m6_pl orth_d4m6_pl
+    kriging_peaks                [kriging] n= 7 nvars_min=  26 tipos=NLP : kriging_peaks-full010 kriging_peaks-full020 kriging_peaks-full030 kriging_peaks-full050 kriging_peaks-full100 kriging_peaks-full200 kriging_peaks-full
+    maxmin                       [maxmin] n= 1 nvars_min=  27 tipos=NLP : maxmin
+    pooling_adhya                [pooling] n=12 nvars_min=  33 tipos=QCP [relacionada: haverly] : pooling_adhya1pq pooling_adhya1stp pooling_adhya1tp pooling_adhya2pq pooling_adhya2stp pooling_adhya2tp pooling_adhya3pq pooling_adhya3stp pooling_adh
+    pooling_rt                   [pooling] n= 3 nvars_min=  34 tipos=QCP : pooling_rt2pq pooling_rt2stp pooling_rt2tp
+    pooling_foulds               [pooling] n=12 nvars_min=  36 tipos=QCP : pooling_foulds2pq pooling_foulds2stp pooling_foulds2tp pooling_foulds3pq pooling_foulds3stp pooling_foulds3tp pooling_foulds4pq pooling_foulds4stp poo
+    knp                          [knp] n= 7 nvars_min=  37 tipos=QCP : knp3-12 knp4-24 knp5-40 knp5-41 knp5-42 knp5-43 knp5-44
+    waterund                     [waterund] n=12 nvars_min=  40 tipos=QCP : waterund01 waterund08 waterund11 waterund14 waterund17 waterund18 waterund22 waterund25 waterund27 waterund28 waterund32 waterund36
+    kall_circlespolygons         [kall] n= 6 nvars_min=  43 tipos=QCP : kall_circlespolygons_c1p11 kall_circlespolygons_c1p12 kall_circlespolygons_c1p13 kall_circlespolygons_c1p5a kall_circlespolygons_c1p5b kall_circlespol
+    kall_circlesrectangles       [kall] n= 6 nvars_min=  49 tipos=QCP : kall_circlesrectangles_c1r11 kall_circlesrectangles_c1r12 kall_circlesrectangles_c1r13 kall_circlesrectangles_c6r1 kall_circlesrectangles_c6r29 kall_c
+    pricing                      [pricing] n= 1 nvars_min=  50 tipos=NLP : pricing050
+    powerflow                    [powerflow] n=14 nvars_min=  60 tipos=NLP,QCQP : powerflow0009p powerflow0009r powerflow0014p powerflow0014r powerflow0030p powerflow0030r powerflow0039p powerflow0039r powerflow0057p powerflow0057r 
+    minlphi                      [minlphi] n= 1 nvars_min=  64 tipos=NLP : minlphi
+    demo                         [demo] n= 1 nvars_min=  70 tipos=QCQP : demo7
+    elec                         [elec] n= 4 nvars_min=  75 tipos=NLP : elec100 elec200 elec25 elec50
+    ex8_3                        [ex8] n= 8 nvars_min=  78 tipos=NLP,QCP origen GLOBALLib : ex8_3_13 ex8_3_2 ex8_3_3 ex8_3_4 ex8_3_5 ex8_3_7 ex8_3_8 ex8_3_9
+    gsg                          [gsg] n= 1 nvars_min=  78 tipos=NLP : gsg_0001
+    bayes                        [bayes] n= 3 nvars_min=  86 tipos=QCP : bayes2_20 bayes2_30 bayes2_50
+    lakes                        [lakes] n= 1 nvars_min=  90 tipos=NLP : lakes
+    ann_compressor               [ann] n= 2 nvars_min=  96 tipos=NLP : ann_compressor_exp ann_compressor_tanh
+    korcns                       [korcns] n= 1 nvars_min=  96 tipos=NLP (operadores dudosos) : korcns
+    etamac                       [etamac] n= 1 nvars_min=  97 tipos=NLP (operadores dudosos) : etamac
+    ann_peaks                    [ann] n= 2 nvars_min= 100 tipos=NLP : ann_peaks_exp ann_peaks_tanh

@@ -1,0 +1,15 @@
+# F5-3v: procedencia del archivo de metadatos de MINLPLib
+archivo: instancedata.csv, entregado por el equipo como el archivo de metadatos de MINLPLib
+         (https://www.minlplib.org). Este entorno no puede acceder a minlplib.org (DNS): ni la URL ni la fecha de
+         descarga pudieron verificarse aquí. Recibido en esta sesión de trabajo el 2026-12-21.
+sha256: 8df52de79f503bca9add58ad68105b27878c2ddbd80019e1a68292308b310d0c
+bytes: 704625
+filas (instancias): 1633
+columnas: 78
+fecha de alta (adddate): mínima 2001-05-01, máxima 2026-03-18
+  -> la instantánea es del 2026-03-18 o posterior (MINLPLib no numera versiones; la fecha de alta más reciente
+     es el mejor indicador de versión que contiene el propio archivo; con el sha256 identifica el archivo exacto).
+separador: «;»; formatos por instancia en la columna «formats».
+condiciones de uso: según búsquedas web (no verificado en el sitio, inaccesible desde aquí), las páginas de
+  MINLPLib declaran licencia CC-BY 4.0; algunas instancias proceden de otras colecciones que pueden tener sus
+  propias condiciones. El CSV no se redistribuye en el repositorio; solo se registra su hash.

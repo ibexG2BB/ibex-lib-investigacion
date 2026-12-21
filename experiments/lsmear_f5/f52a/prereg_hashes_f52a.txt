@@ -43,3 +43,15 @@ bb319e73d8432fd9578fe100ace1dcfd18c3b1c9b454c2e473db292aad5d100d  run_f52a_scree
 e06fbf2c13d52f0be1907466888e5a6a5b5d17822248cbbff9c165cb696d1d80  f52a_g2_a3.py
 2604ed896e73b0b4ce561a6e299b48b8c4545ba9255b28306f65c41761221d25  f52a_population_summary.py
 b3e098e3009b87b779cfd48ccfe0a5c35cd454c8a5d9aa0011976b9e85a60585  ../results/f52a/source_cert_tests.txt
+# --- Cribado V1 de COCONUT y población congelada (2026-12-21T20:55:53Z), tras G2-A3: PASA. Ninguna corrida de V2.
+a2a9508fb506caaa8d1d3e606753d1088a91653824a2f6173dbfea7653788b86  ../results/f52a/g2_a3_cert.tsv
+c00b2efc30d4a1163d4ea9b31346d5fdcbcfe2852d7169eeb118dca593d10c28  ../results/f52a/g2_a3.csv
+c8ecff68c5845f9486aeb5a6a58c3fc136bcd06fce6aaf0745228854f76f1c02  ../results/f52a/g2_a3_report.txt
+039121fa0f3b2708ab4238e75df03ba5e8ea9774a352fc5984f904966a5ceac9  ../results/f52a/screen_s1_t60.tsv
+355952bb772355fada857026459cb5494fe7930fc45a8f246d5a8fa5bdc9fad7  ../results/f52a/population.csv
+30a81e938c2dc7b0f2c1f10cd0fdb41e1c489ba741194e9e2abeb4a1ce148e78  ../results/f52a/population.txt
+0202e02dbdbcf41936c044fd1331abb5cc10c12f035af1939e70645715b0decb  ../results/f52a/population_summary.txt
+9a277579a51ba1345c6c501b488644a59360a657d14088c9ddaedc81ca10d9ae  ../results/f52a/screen_infeasible_cert.tsv
+b18adca7d266740c2c4b4307e3852746194e581baf100112d3ceedcd362188f0  ../results/f52a/screen_diag_crash.txt
+afed1fada6a1fa23eb7e36e15785cb1b5ea9aee3ced5eacc372f90f53e15ae15  lists/F52_E.txt
+3ac93264aa8c687f923718eb38bf145aa56cba6797761594b74400eb3cf4fa8e  lists/F52_H.txt

@@ -1,0 +1,12 @@
+# F5-2 conjunto H (congelado por f52a_select.py; PREREG_F5-2a.md §8)
+experiments/lsmear_f5/f52a/bch/dipigri.bch
+experiments/lsmear_f5/f52a/bch/core1.bch
+experiments/lsmear_f5/f52a/bch/hs107.bch
+experiments/lsmear_f5/f52a/bch/hs099.bch
+experiments/lsmear_f5/f52a/bch/mistake.bch
+experiments/lsmear_f5/f52a/bch/s365mod.bch
+experiments/lsmear_f5/f52a/bch/dixchlng.bch
+experiments/lsmear_f5/f52a/bch/hs088.bch
+experiments/lsmear_f5/f52a/bch/hs103.bch
+benchs/optim/others/polygon25.bch
+benchs/optim/blowup/hhfair.bch

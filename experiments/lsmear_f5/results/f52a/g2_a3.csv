@@ -1,0 +1,5 @@
+inst,g2_original,validated,certificate,conv_status,orig_status,clase,motivo
+dualc1,ok,True,sin evaluar,SUCCESS,SUCCESS,PASA,el criterio original de G2 se cumple
+ex2_1_7,ok,True,sin evaluar,SUCCESS,SUCCESS,PASA,el criterio original de G2 se cumple
+ex2_1_8,ok,True,sin evaluar,SUCCESS,SUCCESS,PASA,el criterio original de G2 se cumple
+launch,FALLA,True,CERTIFICADO,INFEASIBLE,SUCCESS,DF,defecto demostrado del modelo fuente: certificado de infactibilidad del texto del .nl (aritmética exacta) y V1 sobre el .bch convertido termina INFEASIBLE

@@ -1,0 +1,20 @@
+# F5-2a, diagnóstico (posterior al cribado; no cambia ninguna clasificación) de las exclusiones por estado anómalo
+# Solo V1, mismo f4_run congelado (sha 875183...c29f), semilla 1, --timeout 60, ulimit -v 3 GB, en un directorio temporal.
+
+robot (estado CRASH en screen_s1_t60.tsv)
+  - repetición: `timeout 240 f4_run experiments/lsmear_f5/f52a/bch/robot.bch --seed 1 --timeout 60`
+  - resultado: sin línea RESULT; detenido por `timeout` a los 240 s (código 124). Es la misma salvaguarda que usa
+    run_f4.sh (3 × límite + 60 s), que registra la corrida como CRASH.
+  - lectura: IBEX no respeta el límite de 60 s en este modelo. El .bch tiene las 7 variables en (-oo, +oo) y
+    restricciones con sin/cos (bch/robot.bch). El .nl declara esas mismas cotas: el archivo está VALIDADO (V-a, V-b,
+    V-c). No es un error de conversión. No se investigó en qué operación interna queda bloqueado IBEX.
+
+3pk, modele_opti (estado UNBOUNDED_OBJ)
+  - IBEX (src/optim/ibex_Optimizer.cpp:536-537) informa UNBOUNDED_OBJ cuando uplo_of_epsboxes = -oo: alguna caja no
+    bisecable tenía cota inferior del objetivo -oo. Es «posiblemente no acotado» (ibex_Optimizer.cpp:636), no una
+    demostración.
+  - 3pk: 30 variables en (-oo, +oo), sin restricciones, objetivo de mínimos cuadrados (acotado por 0). La versión
+    acotada 3pk-borne se cribó por separado (TIME_OUT, LP 0,00).
+  - modele_opti: 5 variables, 12 variables definidas, maximización; loup = -1,113, uplo = -oo.
+  - Ninguna es INFEASIBLE, así que A3.5 no se aplica. Las dos quedan fuera por la regla de §7 («estado distinto de
+    SUCCESS o TIME_OUT»), sin cambios.

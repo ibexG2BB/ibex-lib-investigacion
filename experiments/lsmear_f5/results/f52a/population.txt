@@ -1,0 +1,127 @@
+# F5-2a: población de F5-2 (PREREG_F5-2a.md §6-§8). Solo V1; ninguna corrida de V2.
+U2 (COCONUT): 77 candidatas cribadas
+clases U2: out 44, R 19, D 14
+motivos de exclusión en U2 (cribado):
+  3pk: estado UNBOUNDED_OBJ
+  3pk-borne: TIME_OUT, LP 0.00 < 0.5
+  aircraftb: SUCCESS, LP 0.00 < 0.5; D3: ex14_2_1,ex14_2_4,ex14_2_6,griewank,rastrigin
+  avion2: SUCCESS, LP 0.00 < 0.5
+  brownal: TIME_OUT, LP 0.00 < 0.5
+  catena: TIME_OUT, LP 0.09 < 0.5
+  disc2: SUCCESS, LP 0.00 < 0.5
+  discs: TIME_OUT, LP 0.00 < 0.5
+  dnieper: TIME_OUT, LP 0.36 < 0.5
+  eigencco: TIME_OUT, LP 0.23 < 0.5
+  eigmaxc: SUCCESS, LP 0.00 < 0.5
+  eigminc: SUCCESS con 6 < 50 celdas
+  haifas: SUCCESS, LP 0.00 < 0.5
+  hs070: TIME_OUT, LP 0.00 < 0.5
+  hs087: SUCCESS con 18 < 50 celdas
+  hs089: TIME_OUT, LP 0.00 < 0.5
+  hs090: TIME_OUT, LP 0.19 < 0.5
+  hs091: TIME_OUT, LP 0.01 < 0.5
+  hs092: TIME_OUT, LP 0.01 < 0.5
+  hs093: TIME_OUT, LP 0.24 < 0.5
+  hs097: SUCCESS con 4 < 50 celdas
+  hs110: SUCCESS, LP 0.00 < 0.5
+  hs111: TIME_OUT, LP 0.24 < 0.5
+  hs118: SUCCESS con 0 < 50 celdas
+  hs21mod: SUCCESS con 16 < 50 celdas
+  loadbal: TIME_OUT, LP 0.00 < 0.5
+  lotschd: SUCCESS con 2 < 50 celdas
+  makela3: SUCCESS, LP 0.00 < 0.5; D3: immun
+  makela4: SUCCESS con 0 < 50 celdas; D3: immun
+  matrix2: SUCCESS, LP 0.04 < 0.5; D3: ex14_1_2,ex14_1_5,ex14_2_3,ex14_2_7
+  modele_opti: estado UNBOUNDED_OBJ
+  optcntrl: SUCCESS con 0 < 50 celdas
+  optmass: TIME_OUT, LP 0.40 < 0.5
+  optprloc: SUCCESS con 10 < 50 celdas
+  orthregb: TIME_OUT, LP 0.31 < 0.5
+  orthrege: TIME_OUT, LP 0.00 < 0.5
+  polak2: SUCCESS, LP 0.00 < 0.5
+  polak3: TIME_OUT, LP 0.00 < 0.5
+  polak5: SUCCESS, LP 0.00 < 0.5
+  polak6: TIME_OUT, LP 0.00 < 0.5
+  rk23: TIME_OUT, LP 0.00 < 0.5
+  robot: estado CRASH
+  synthes1: SUCCESS con 36 < 50 celdas
+  zigzag: SUCCESS con 34 < 50 celdas
+U1 (GLOBALLib, reserva de F5-1): 14 representantes (R 4, D 10)
+  ex8_4_2: familia ex8_4 ya tiene 2 en D
+  ex8_4_5: familia ex8_4 ya tiene 2 en D
+
+## E: 34 instancias (R 17, D 17), 29 familias (regla principal), 18 con hs unidas; R: 15 familias; sha256 lista afed1fada6a1fa23eb7e36e15785cb1b5ea9aee3ced5eacc372f90f53e15ae15
+  chakra       U1 D fam=chakra       fam_hs=chakra     TIME_OUT  celdas=   2538 t=  59.99 LP=0.9811 nvar=60 
+  ex5_2_5      U1 D fam=ex5_2        fam_hs=ex5_2      TIME_OUT  celdas=  13074 t=  60.00 LP=0.9989 nvar=32 [contacto V2]
+  ex6_2_5      U1 D fam=ex6_2        fam_hs=ex6_2      TIME_OUT  celdas=  55434 t=  60.00 LP=1.0000 nvar=9 [desarrollo contacto V2]
+  ex6_2_7      U1 D fam=ex6_2        fam_hs=ex6_2      TIME_OUT  celdas=  47124 t=  60.00 LP=0.9996 nvar=9 [desarrollo contacto V2]
+  ex8_4_8      U1 D fam=ex8_4        fam_hs=ex8_4      TIME_OUT  celdas=   4426 t=  59.99 LP=0.9494 nvar=42 [desarrollo contacto V2]
+  ex8_4_6      U1 D fam=ex8_4        fam_hs=ex8_4      TIME_OUT  celdas=  26798 t=  60.00 LP=0.6794 nvar=14 [desarrollo contacto V2]
+  qp1          U1 D fam=qp           fam_hs=qp         TIME_OUT  celdas=   1064 t=  59.96 LP=1.0000 nvar=50 [contacto V2]
+  ex8_5_6      U1 R fam=ex8_5        fam_hs=ex8_5      SUCCESS   celdas=   5352 t=   5.18 LP=0.9810 nvar=6 [desarrollo contacto V2]
+  process      U1 R fam=process      fam_hs=process    SUCCESS   celdas=    154 t=   0.28 LP=1.0000 nvar=10 
+  srcpm        U1 R fam=srcpm        fam_hs=srcpm      SUCCESS   celdas=    364 t=   3.18 LP=1.0000 nvar=38 
+  batch        U2 D fam=batch        fam_hs=batch      TIME_OUT  celdas=   5762 t=  59.99 LP=1.0000 nvar=46 
+  dualc8       U2 D fam=dualc        fam_hs=dualc      TIME_OUT  celdas=  60028 t=  60.00 LP=1.0000 nvar=8 [dualc1 (F4-2 E)]
+  fccu         U2 D fam=fccu         fam_hs=fccu       TIME_OUT  celdas=  27872 t=  60.00 LP=0.6814 nvar=19 
+  hs101        U2 D fam=hs101        fam_hs=hs         TIME_OUT  celdas=  32882 t=  60.00 LP=0.6296 nvar=7 
+  hs102        U2 D fam=hs102        fam_hs=hs         TIME_OUT  celdas=  32864 t=  60.00 LP=0.7338 nvar=7 
+  hs108        U2 D fam=hs108        fam_hs=hs         TIME_OUT  celdas=  31300 t=  60.00 LP=0.9789 nvar=9 
+  hs112        U2 D fam=hs112        fam_hs=hs         TIME_OUT  celdas=  60918 t=  60.00 LP=1.0000 nvar=10 
+  hs117        U2 D fam=hs117        fam_hs=hs         TIME_OUT  celdas=  16196 t=  60.00 LP=0.9981 nvar=15 
+  portfl1      U2 D fam=portfl1      fam_hs=portfl1    TIME_OUT  celdas=  14790 t=  59.99 LP=1.0000 nvar=12 
+  prodpl1      U2 D fam=prodpl       fam_hs=prodpl     TIME_OUT  celdas=   3810 t=  59.97 LP=1.0000 nvar=60 
+  avgasa       U2 R fam=avgas        fam_hs=avgas      SUCCESS   celdas=   1004 t=   1.06 LP=1.0000 nvar=8 
+  avgasb       U2 R fam=avgas        fam_hs=avgas      SUCCESS   celdas=    352 t=   0.42 LP=1.0000 nvar=8 
+  dualc2       U2 R fam=dualc        fam_hs=dualc      SUCCESS   celdas=    268 t=   0.33 LP=1.0000 nvar=7 [dualc1 (F4-2 E)]
+  dualc5       U2 R fam=dualc        fam_hs=dualc      SUCCESS   celdas=  54480 t=  46.09 LP=0.9872 nvar=8 [dualc1 (F4-2 E)]
+  himmelbk     U2 R fam=himmel       fam_hs=himmel     SUCCESS   celdas=    166 t=   4.33 LP=0.7952 nvar=24 [himmel16 (desarrollo A, F3/F4-1 H)]
+  hs056        U2 R fam=hs056        fam_hs=hs         SUCCESS   celdas=    778 t=   0.56 LP=0.9666 nvar=7 
+  hs109        U2 R fam=hs109        fam_hs=hs         SUCCESS   celdas=    138 t=   0.44 LP=1.0000 nvar=9 
+  hs113        U2 R fam=hs113        fam_hs=hs         SUCCESS   celdas=   5254 t=   9.45 LP=0.9878 nvar=10 
+  hs114        U2 R fam=hs114        fam_hs=hs         SUCCESS   celdas=    290 t=   0.51 LP=0.9931 nvar=10 
+  hs116        U2 R fam=hs116        fam_hs=hs         SUCCESS   celdas=     80 t=   0.20 LP=0.7500 nvar=13 
+  hs119        U2 R fam=hs119        fam_hs=hs         SUCCESS   celdas=   2730 t=  14.95 LP=1.0000 nvar=16 
+  genhs28      U2 R fam=hs28         fam_hs=hs         SUCCESS   celdas=     78 t=   0.20 LP=0.8205 nvar=10 
+  odfits       U2 R fam=odfits       fam_hs=odfits     SUCCESS   celdas=  18410 t=  23.40 LP=0.9659 nvar=10 
+  pentagon     U2 R fam=pentagon     fam_hs=pentagon   SUCCESS   celdas=  21088 t=  19.74 LP=1.0000 nvar=6 
+
+## H: 11 instancias (R 6, D 5), 11 familias (regla principal), 7 con hs unidas; R: 6 familias; sha256 lista 3ac93264aa8c687f923718eb38bf145aa56cba6797761594b74400eb3cf4fa8e
+  polygon25    U1 D fam=polygon25    fam_hs=polygon25  TIME_OUT  celdas=   1824 t=  59.03 LP=0.9989 nvar=48 
+  hhfair       U1 R fam=hhfair       fam_hs=hhfair     SUCCESS   celdas=   1692 t=   8.56 LP=0.9748 nvar=27 
+  hs103        U2 D fam=hs103        fam_hs=hs         TIME_OUT  celdas=  34334 t=  60.00 LP=0.7388 nvar=7 
+  hs107        U2 D fam=hs107        fam_hs=hs         TIME_OUT  celdas=  20908 t=  60.00 LP=0.7474 nvar=9 
+  mistake      U2 D fam=mistake      fam_hs=mistake    TIME_OUT  celdas=  33066 t=  60.00 LP=0.8984 nvar=9 
+  s365mod      U2 D fam=s365         fam_hs=hs         TIME_OUT  celdas=  98462 t=  60.00 LP=0.8053 nvar=7 
+  core1        U2 R fam=core1        fam_hs=core1      SUCCESS   celdas=    678 t=  12.70 LP=0.6047 nvar=65 
+  dipigri      U2 R fam=dipigri      fam_hs=dipigri    SUCCESS   celdas=   2678 t=   2.42 LP=0.9791 nvar=7 
+  dixchlng     U2 R fam=dixchlng     fam_hs=dixchlng   SUCCESS   celdas=   1926 t=   3.22 LP=0.5057 nvar=10 
+  hs088        U2 R fam=hs088        fam_hs=hs         SUCCESS   celdas=    464 t=   1.35 LP=0.6509 nvar=2 
+  hs099        U2 R fam=hs099        fam_hs=hs         SUCCESS   celdas=   2950 t=  25.89 LP=1.0000 nvar=19 
+
+estratos de la reserva (fuente, la familia tiene R): k familias sin contacto -> a H
+  ('U1', False): k=2 -> H=1: polygon25
+  ('U1', True): k=3 -> H=1: hhfair
+  ('U2', False): k=13 -> H=4: hs103, hs107, s365, mistake
+  ('U2', True): k=15 -> H=5: dixchlng, dipigri, core1, hs088, hs099
+
+D3 (bandera; óptimo de COCONUT igual al de una instancia GLOBALLib con el mismo nvar; se revisa a mano):
+  aircraftb ~ ex14_2_1: COCONUT [0, 6.78129412e-08] GLOBALLib [0, 4.844029955e-09]
+  aircraftb ~ ex14_2_4: COCONUT [0, 6.78129412e-08] GLOBALLib [0, 2.058735404e-09]
+  aircraftb ~ ex14_2_6: COCONUT [0, 6.78129412e-08] GLOBALLib [0, 3.479681301e-08]
+  aircraftb ~ griewank: COCONUT [0, 6.78129412e-08] GLOBALLib [0, 4.440892099e-16]
+  aircraftb ~ rastrigin: COCONUT [0, 6.78129412e-08] GLOBALLib [0, 2.131628207e-14]
+  dixchlng ~ rosenbrock10: COCONUT [-1.473658739e-08, 8.526341261e-08] GLOBALLib [0, 7.8200111e-08]
+  dixchlng ~ ship-1: COCONUT [-1.473658739e-08, 8.526341261e-08] GLOBALLib [-0, 4.920945484e-08]
+  dixchlng ~ ex14_1_7: COCONUT [-1.473658739e-08, 8.526341261e-08] GLOBALLib [-7.626937023e-10, 6.03515246e-08]
+  makela3 ~ immun: COCONUT [-0, 4.886274921e-08] GLOBALLib [0, 0]
+  makela4 ~ immun: COCONUT [-9.9e-08, 1e-09] GLOBALLib [0, 0]
+  matrix2 ~ ex14_1_5: COCONUT [-0, 9.0714186e-09] GLOBALLib [-9.397054151e-08, 6.029458488e-09]
+  matrix2 ~ ex14_1_2: COCONUT [-0, 9.0714186e-09] GLOBALLib [-9.716932507e-08, 2.830674934e-09]
+  matrix2 ~ ex14_2_3: COCONUT [-0, 9.0714186e-09] GLOBALLib [0, 6.576449162e-08]
+  matrix2 ~ ex14_2_7: COCONUT [-0, 9.0714186e-09] GLOBALLib [0, 1.245265474e-09]
+
+sha256 de entradas:
+  c6cb3b83c37daa63b69da7aa56cf50f6efddfd2b8ae8ffca0983d510bfa6f701  lsmear_f5/results/f52a/validation.csv
+  039121fa0f3b2708ab4238e75df03ba5e8ea9774a352fc5984f904966a5ceac9  lsmear_f5/results/f52a/screen_s1_t60.tsv
+  8ec88d799b7a46d9fac19aae51e2b0167b8ca2a2a058c6cae27b96ec7d0ce484  lsmear_f5/results/f52_design/pool_reserve_v1info.csv

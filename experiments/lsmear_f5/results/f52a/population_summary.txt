@@ -1,0 +1,138 @@
+# F5-2a: resumen de la población de F5-2 (descriptivo; la selección la hizo f52a_select.py)
+ESTADO DE LA POBLACIÓN: DEFINITIVA (ningún INFEASIBLE no explicado en el cribado; A3.5)
+
+## Exclusiones de COCONUT (98 archivos)
+  concon: excluida: V-c: domain_mismatch 4
+  cresc4: excluida: V-c: asl_err_ibex_ok 7
+  dualc1: solo validación (compartida con GLOBALLib)
+  ex2_1_7: solo validación (compartida con GLOBALLib)
+  ex2_1_8: solo validación (compartida con GLOBALLib)
+  haldmads: excluida: duplicado posible de wall
+  hs095: excluida: duplicado posible de hs097 (dentro de COCONUT)
+  hs096: excluida: duplicado posible de hs097 (dentro de COCONUT)
+  hs098: excluida: duplicado posible de hs097 (dentro de COCONUT)
+  hs100: excluida: duplicado confirmado de dipigri (dentro de COCONUT)
+  hs100lnp: excluida: duplicado posible de dipigri (dentro de COCONUT)
+  hs100mod: excluida: duplicado posible de dipigri (dentro de COCONUT)
+  hs104: excluida: duplicado posible de ex7_2_4
+  hs106: excluida: duplicado posible de ex3_1_1,ex5_4_2,ex5_4_2bis,ex7_2_3,ex7_2_3bis
+  launch: solo validación (compartida con GLOBALLib)
+  mconcon: excluida: V-c: domain_mismatch 4
+  model_opti: excluida: excluida por nl2bch: la ASL no puede leer el archivo (fg_read devuelve 1)
+  polak1: excluida: duplicado posible de polak5 (dentro de COCONUT)
+  polak4: excluida: duplicado posible de polak5 (dentro de COCONUT)
+  prodpl0: excluida: duplicado posible de prodpl1 (dentro de COCONUT)
+  ssnlbeam: excluida: excluida por nl2bch: la ASL no puede leer el archivo (fg_read devuelve 1)
+  3pk: cribado -> estado UNBOUNDED_OBJ
+  3pk-borne: cribado -> TIME_OUT, LP 0.00 < 0.5
+  aircraftb: cribado -> SUCCESS, LP 0.00 < 0.5; D3: ex14_2_1,ex14_2_4,ex14_2_6,griewank,rastrigin
+  avion2: cribado -> SUCCESS, LP 0.00 < 0.5
+  brownal: cribado -> TIME_OUT, LP 0.00 < 0.5
+  catena: cribado -> TIME_OUT, LP 0.09 < 0.5
+  disc2: cribado -> SUCCESS, LP 0.00 < 0.5
+  discs: cribado -> TIME_OUT, LP 0.00 < 0.5
+  dnieper: cribado -> TIME_OUT, LP 0.36 < 0.5
+  eigencco: cribado -> TIME_OUT, LP 0.23 < 0.5
+  eigmaxc: cribado -> SUCCESS, LP 0.00 < 0.5
+  eigminc: cribado -> SUCCESS con 6 < 50 celdas
+  haifas: cribado -> SUCCESS, LP 0.00 < 0.5
+  hs070: cribado -> TIME_OUT, LP 0.00 < 0.5
+  hs087: cribado -> SUCCESS con 18 < 50 celdas
+  hs089: cribado -> TIME_OUT, LP 0.00 < 0.5
+  hs090: cribado -> TIME_OUT, LP 0.19 < 0.5
+  hs091: cribado -> TIME_OUT, LP 0.01 < 0.5
+  hs092: cribado -> TIME_OUT, LP 0.01 < 0.5
+  hs093: cribado -> TIME_OUT, LP 0.24 < 0.5
+  hs097: cribado -> SUCCESS con 4 < 50 celdas
+  hs110: cribado -> SUCCESS, LP 0.00 < 0.5
+  hs111: cribado -> TIME_OUT, LP 0.24 < 0.5
+  hs118: cribado -> SUCCESS con 0 < 50 celdas
+  hs21mod: cribado -> SUCCESS con 16 < 50 celdas
+  loadbal: cribado -> TIME_OUT, LP 0.00 < 0.5
+  lotschd: cribado -> SUCCESS con 2 < 50 celdas
+  makela3: cribado -> SUCCESS, LP 0.00 < 0.5; D3: immun
+  makela4: cribado -> SUCCESS con 0 < 50 celdas; D3: immun
+  matrix2: cribado -> SUCCESS, LP 0.04 < 0.5; D3: ex14_1_2,ex14_1_5,ex14_2_3,ex14_2_7
+  modele_opti: cribado -> estado UNBOUNDED_OBJ
+  optcntrl: cribado -> SUCCESS con 0 < 50 celdas
+  optmass: cribado -> TIME_OUT, LP 0.40 < 0.5
+  optprloc: cribado -> SUCCESS con 10 < 50 celdas
+  orthregb: cribado -> TIME_OUT, LP 0.31 < 0.5
+  orthrege: cribado -> TIME_OUT, LP 0.00 < 0.5
+  polak2: cribado -> SUCCESS, LP 0.00 < 0.5
+  polak3: cribado -> TIME_OUT, LP 0.00 < 0.5
+  polak5: cribado -> SUCCESS, LP 0.00 < 0.5
+  polak6: cribado -> TIME_OUT, LP 0.00 < 0.5
+  rk23: cribado -> TIME_OUT, LP 0.00 < 0.5
+  robot: cribado -> estado CRASH
+  synthes1: cribado -> SUCCESS con 36 < 50 celdas
+  zigzag: cribado -> SUCCESS con 34 < 50 celdas
+  recuento: cribado: TIME_OUT con LP < 50 % 20, cribado: estado CRASH 1, cribado: estado UNBOUNDED_OBJ 2, cribado: resuelta con < 50 celdas 11, cribado: resuelta con LP < 50 % 10, solo validación 4, validación o duplicado 17
+
+## Elegibles (tras representante por grupo y topes), antes de separar la reserva
+  GLOBALLib R:   4 instancias,   4 familias (principal),   4 (hs unidas)
+  GLOBALLib D:   8 instancias,   6 familias (principal),   6 (hs unidas)
+  COCONUT   R:  19 instancias,  17 familias (principal),   9 (hs unidas)
+  COCONUT   D:  14 instancias,  14 familias (principal),   7 (hs unidas)
+  total     R:  23 instancias,  21 familias (principal),  13 (hs unidas)
+  total     D:  22 instancias,  20 familias (principal),  13 (hs unidas)
+
+## Familias elegibles por tipo (principal)
+  nueva: 33: chakra (U1), hhfair (U1), polygon25 (U1), process (U1), srcpm (U1), avgas (U2), batch (U2), core1 (U2), dipigri (U2), dixchlng (U2), fccu (U2), hs056 (U2), hs088 (U2), hs099 (U2), hs101 (U2), hs102 (U2), hs103 (U2), hs107 (U2), hs108 (U2), hs109 (U2), hs112 (U2), hs113 (U2), hs114 (U2), hs116 (U2), hs117 (U2), hs119 (U2), hs28 (U2), mistake (U2), odfits (U2), pentagon (U2), portfl1 (U2), prodpl (U2), s365 (U2)
+  relacionada con desarrollo: 4: ex6_2 (U1), ex8_4 (U1), ex8_5 (U1), himmel (U2)
+  contacto con V2 (F4-2 E): 3: ex5_2 (U1), qp (U1), dualc (U2)
+
+## Conjunto E: 34 instancias
+  R: 17 instancias (GLOBALLib 3, COCONUT 14); familias: principal 15, hs unidas 9; nuevas 12
+  D: 17 instancias (GLOBALLib 7, COCONUT 10); familias: principal 15, hs unidas 11; nuevas 10
+    D chakra       GLOBALLib familia=chakra       hs=chakra     nueva                       TIME_OUT  celdas=   2538 t= 59.99 LP=0.98
+    D ex5_2_5      GLOBALLib familia=ex5_2        hs=ex5_2      contacto con V2 (F4-2 E)    TIME_OUT  celdas=  13074 t= 60.00 LP=1.00
+    D ex6_2_5      GLOBALLib familia=ex6_2        hs=ex6_2      relacionada con desarrollo  TIME_OUT  celdas=  55434 t= 60.00 LP=1.00
+    D ex6_2_7      GLOBALLib familia=ex6_2        hs=ex6_2      relacionada con desarrollo  TIME_OUT  celdas=  47124 t= 60.00 LP=1.00
+    D ex8_4_6      GLOBALLib familia=ex8_4        hs=ex8_4      relacionada con desarrollo  TIME_OUT  celdas=  26798 t= 60.00 LP=0.68
+    D ex8_4_8      GLOBALLib familia=ex8_4        hs=ex8_4      relacionada con desarrollo  TIME_OUT  celdas=   4426 t= 59.99 LP=0.95
+    D qp1          GLOBALLib familia=qp           hs=qp         contacto con V2 (F4-2 E)    TIME_OUT  celdas=   1064 t= 59.96 LP=1.00
+    D batch        COCONUT   familia=batch        hs=batch      nueva                       TIME_OUT  celdas=   5762 t= 59.99 LP=1.00
+    D dualc8       COCONUT   familia=dualc        hs=dualc      contacto con V2 (F4-2 E)    TIME_OUT  celdas=  60028 t= 60.00 LP=1.00
+    D fccu         COCONUT   familia=fccu         hs=fccu       nueva                       TIME_OUT  celdas=  27872 t= 60.00 LP=0.68
+    D hs101        COCONUT   familia=hs101        hs=hs         nueva                       TIME_OUT  celdas=  32882 t= 60.00 LP=0.63
+    D hs102        COCONUT   familia=hs102        hs=hs         nueva                       TIME_OUT  celdas=  32864 t= 60.00 LP=0.73
+    D hs108        COCONUT   familia=hs108        hs=hs         nueva                       TIME_OUT  celdas=  31300 t= 60.00 LP=0.98
+    D hs112        COCONUT   familia=hs112        hs=hs         nueva                       TIME_OUT  celdas=  60918 t= 60.00 LP=1.00
+    D hs117        COCONUT   familia=hs117        hs=hs         nueva                       TIME_OUT  celdas=  16196 t= 60.00 LP=1.00
+    D portfl1      COCONUT   familia=portfl1      hs=portfl1    nueva                       TIME_OUT  celdas=  14790 t= 59.99 LP=1.00
+    D prodpl1      COCONUT   familia=prodpl       hs=prodpl     nueva                       TIME_OUT  celdas=   3810 t= 59.97 LP=1.00
+    R ex8_5_6      GLOBALLib familia=ex8_5        hs=ex8_5      relacionada con desarrollo  SUCCESS   celdas=   5352 t=  5.18 LP=0.98
+    R process      GLOBALLib familia=process      hs=process    nueva                       SUCCESS   celdas=    154 t=  0.28 LP=1.00
+    R srcpm        GLOBALLib familia=srcpm        hs=srcpm      nueva                       SUCCESS   celdas=    364 t=  3.18 LP=1.00
+    R avgasa       COCONUT   familia=avgas        hs=avgas      nueva                       SUCCESS   celdas=   1004 t=  1.06 LP=1.00
+    R avgasb       COCONUT   familia=avgas        hs=avgas      nueva                       SUCCESS   celdas=    352 t=  0.42 LP=1.00
+    R dualc2       COCONUT   familia=dualc        hs=dualc      contacto con V2 (F4-2 E)    SUCCESS   celdas=    268 t=  0.33 LP=1.00
+    R dualc5       COCONUT   familia=dualc        hs=dualc      contacto con V2 (F4-2 E)    SUCCESS   celdas=  54480 t= 46.09 LP=0.99
+    R himmelbk     COCONUT   familia=himmel       hs=himmel     relacionada con desarrollo  SUCCESS   celdas=    166 t=  4.33 LP=0.80
+    R hs056        COCONUT   familia=hs056        hs=hs         nueva                       SUCCESS   celdas=    778 t=  0.56 LP=0.97
+    R hs109        COCONUT   familia=hs109        hs=hs         nueva                       SUCCESS   celdas=    138 t=  0.44 LP=1.00
+    R hs113        COCONUT   familia=hs113        hs=hs         nueva                       SUCCESS   celdas=   5254 t=  9.45 LP=0.99
+    R hs114        COCONUT   familia=hs114        hs=hs         nueva                       SUCCESS   celdas=    290 t=  0.51 LP=0.99
+    R hs116        COCONUT   familia=hs116        hs=hs         nueva                       SUCCESS   celdas=     80 t=  0.20 LP=0.75
+    R hs119        COCONUT   familia=hs119        hs=hs         nueva                       SUCCESS   celdas=   2730 t= 14.95 LP=1.00
+    R genhs28      COCONUT   familia=hs28         hs=hs         nueva                       SUCCESS   celdas=     78 t=  0.20 LP=0.82
+    R odfits       COCONUT   familia=odfits       hs=odfits     nueva                       SUCCESS   celdas=  18410 t= 23.40 LP=0.97
+    R pentagon     COCONUT   familia=pentagon     hs=pentagon   nueva                       SUCCESS   celdas=  21088 t= 19.74 LP=1.00
+
+## Conjunto H: 11 instancias
+  R: 6 instancias (GLOBALLib 1, COCONUT 5); familias: principal 6, hs unidas 5; nuevas 6
+  D: 5 instancias (GLOBALLib 1, COCONUT 4); familias: principal 5, hs unidas 3; nuevas 5
+    D polygon25    GLOBALLib familia=polygon25    hs=polygon25  nueva                       TIME_OUT  celdas=   1824 t= 59.03 LP=1.00
+    D hs103        COCONUT   familia=hs103        hs=hs         nueva                       TIME_OUT  celdas=  34334 t= 60.00 LP=0.74
+    D hs107        COCONUT   familia=hs107        hs=hs         nueva                       TIME_OUT  celdas=  20908 t= 60.00 LP=0.75
+    D mistake      COCONUT   familia=mistake      hs=mistake    nueva                       TIME_OUT  celdas=  33066 t= 60.00 LP=0.90
+    D s365mod      COCONUT   familia=s365         hs=hs         nueva                       TIME_OUT  celdas=  98462 t= 60.00 LP=0.81
+    R hhfair       GLOBALLib familia=hhfair       hs=hhfair     nueva                       SUCCESS   celdas=   1692 t=  8.56 LP=0.97
+    R core1        COCONUT   familia=core1        hs=core1      nueva                       SUCCESS   celdas=    678 t= 12.70 LP=0.60
+    R dipigri      COCONUT   familia=dipigri      hs=dipigri    nueva                       SUCCESS   celdas=   2678 t=  2.42 LP=0.98
+    R dixchlng     COCONUT   familia=dixchlng     hs=dixchlng   nueva                       SUCCESS   celdas=   1926 t=  3.22 LP=0.51
+    R hs088        COCONUT   familia=hs088        hs=hs         nueva                       SUCCESS   celdas=    464 t=  1.35 LP=0.65
+    R hs099        COCONUT   familia=hs099        hs=hs         nueva                       SUCCESS   celdas=   2950 t= 25.89 LP=1.00
+
+K (familias R en E): principal 15, tamaños {1: 13, 2: 2}; hs unidas 9, tamaños {1: 6, 2: 2, 7: 1}

@@ -3,7 +3,14 @@
 - **Fecha**: 2026-12-19. Rama `exp/lsmear-f5`.
 - **Alcance autorizado**: respaldos, validación de la infraestructura, cribado con V1 y revisión del diseño. No se
   ejecutó V2 ni V2-N en ninguna instancia, y no se modificó ninguna heurística.
-- **Prerregistro**: `PREREG_F5-2a.md`, con las enmiendas A1 y A2. Hashes en `prereg_hashes_f52a.txt`.
+- **Prerregistro**: `PREREG_F5-2a.md`, con las enmiendas A1, A2 y **A3**. Hashes en `prereg_hashes_f52a.txt`.
+- **Actualización 2026-12-21**:
+  - el equipo aprobó la enmienda A3, publicada antes del cribado (commit `bc8a0e4c7`);
+  - **G2-A3: PASA**: launch queda como defecto demostrado del modelo fuente y se excluye;
+  - el cribado de COCONUT se ejecutó **solo con V1**: §11-§13 (los §0-§9 describen el estado del 2026-12-19 y se
+    conservan como registro);
+  - **población DEFINITIVA**: **K = 15 familias en R** (9 con las hs unidas). Como K < 20, F5-2 queda como estudio de
+    estimación y robustez.
 
 ## 0. Resumen
 
@@ -254,10 +261,12 @@ opciones**: incluso con COCONUT, la no inferioridad con un margen del 10 % neces
 | `build.sh`, `ibex_AmplInterface.{h,cpp}`, `AmplInterface_*.diff` | Lector y construcción reproducible |
 | `nl2bch.cpp`, `nlcheck.cpp`, `bchsig.cpp` | Conversor, validador independiente y firmas |
 | `f52a_lib.py`, `f52a_optests.py`, `f52a_validate.py`, `run_f52a_convert.sh` | Definiciones, pruebas de operadores, validación y conversión |
-| `run_f52a_screen.sh`, `f52a_g2.py`, `f52a_select.py`, `lists/` | G2, cribado y selección (el cribado no se ejecutó) |
+| `run_f52a_screen.sh`, `f52a_g2.py`, `f52a_select.py`, `lists/` | G2, cribado y selección. `lists/F52_E.txt` y `lists/F52_H.txt` son la población congelada (§13) |
+| `f52a_source_cert.py`, `f52a_source_cert_tests.py`, `f52a_g2_a3.py`, `f52a_population_summary.py` | Enmienda A3: certificado del modelo fuente, G2-A3 y resumen de la población |
 | `ctrdiag.cpp`, `diag_launch_nl.py` | Diagnósticos posteriores a G2 |
 | `bch/` | Las 96 conversiones (`.bch`) |
 | `../results/f52a/` | Salidas: `convert/`, `check/`, `validation.*`, `sig_*.tsv`, `g1_firmas.tsv`, `g2_*`, `g2_diag_launch.txt`, `root_hc4.txt`, `optests_report.json`, `runs_log.txt` |
+| `../results/f52a/` (A3 y cribado) | `source_cert_tests.txt`, `g2_a3_cert.tsv`, `g2_a3.csv`, `g2_a3_report.txt`, `screen_s1_t60.tsv`, `population.{csv,txt}`, `population_summary.txt`, `screen_infeasible_cert.tsv` (vacío: no hubo INFEASIBLE), `screen_diag_crash.txt` |
 
 **Para reproducir**, desde la raíz del repositorio (se necesita `prefix-f4` y `f4_run` congelado, sha `875183…c29f`):
 
@@ -276,3 +285,131 @@ cd experiments && python3 -I lsmear_f5/f52a/f52a_validate.py
 ```bash
 bash experiments/lsmear_f5/f52a/run_f52a_screen.sh <f4_run> g2
 ```
+
+```bash
+bash experiments/lsmear_f5/f52a/run_f52a_screen.sh <f4_run> g2a3
+```
+
+```bash
+bash experiments/lsmear_f5/f52a/run_f52a_screen.sh <f4_run> screen
+```
+
+## 11. Enmienda A3 y G2-A3 (2026-12-21)
+
+**Orden de los hechos**, verificable con los commits y las marcas de tiempo de `prereg_hashes_f52a.txt`:
+1. A3 se redactó con el resultado de G2 a la vista (`PREREG_F5-2a.md`, sección «Enmienda A3», que lo declara).
+2. A3 se publicó (`bc8a0e4c7`) antes de ejecutar G2-A3 y el cribado.
+3. G2-A3 se ejecutó sin ninguna corrida de optimización nueva.
+4. Después, el cribado.
+
+**Qué añade A3:**
+- tres clases de discrepancia:
+  - **EC**, error de conversión: detiene F5-2a;
+  - **IN**, incompatibilidad no explicada: detiene F5-2a;
+  - **DF**, defecto demostrado del modelo fuente: se excluye la instancia;
+- un criterio verificable para DF (validación + certificado exacto del texto del `.nl` + V1 INFEASIBLE);
+- la declaración de que la fidelidad de la conversión no garantiza la fidelidad al problema publicado.
+
+**Qué no cambia:** tolerancias, listas, semillas y scripts congelados. Solo `run_f52a_screen.sh` se modificó, con el
+nuevo hash registrado.
+
+**El certificado** (`f52a_source_cert.py`):
+- lee el texto del `.nl` sin ASL, sin el lector de IBEX y sin IBEX;
+- evalúa cada restricción por intervalos con aritmética racional exacta;
+- certifica solo si la envolvente queda a más de 1e-6 relativo del conjunto exigido;
+- pasa sus 8 pruebas (`results/f52a/source_cert_tests.txt`).
+
+Aplicado a los 98 archivos, solo certifica launch.
+
+**G2-A3** (`results/f52a/g2_a3_report.txt`): **PASA**.
+
+| Instancia | Clase | Motivo |
+|---|---|---|
+| dualc1, ex2_1_7, ex2_1_8 | PASA | Criterio original de G2 |
+| launch | **DF** | Restricciones 1, 2 y 3: cuerpo ≤ 4,70 / 4,46 / 2,54 en toda la caja, frente a «= 20» (holguras 15,3 / 15,5 / 17,5; `g2_a3_cert.tsv`); V1 sobre el convertido: INFEASIBLE |
+
+- No hubo ninguna EC ni IN, y 3 ≥ 2 instancias pasan el criterio original.
+- El registro original («G2: FALLA») se conserva intacto, con sus hashes.
+
+## 12. Cribado de COCONUT con V1 (2026-12-21)
+
+**Configuración**: 77 candidatas de la lista congelada; `f4_run` congelado (sha verificada); **solo V1**; semilla 1;
+60 s; 4 procesos; 3 GB; carga inicial 0,21. Duró 13 min (20:32:32-20:45:32 UTC, `runs_log.txt`). Salida: `results/f52a/screen_s1_t60.tsv` (sha256 en
+`population.txt`).
+
+| Resultado | n | Instancias |
+|---|---|---|
+| **R** (SUCCESS, ≥ 50 celdas, LP ≥ 0,5) | 19 | |
+| **D** (TIME_OUT, LP ≥ 0,5) | 14 | |
+| Fuera: TIME_OUT con LP < 0,5 | 20 | |
+| Fuera: SUCCESS con LP < 0,5 | 10 | |
+| Fuera: SUCCESS con < 50 celdas | 11 | |
+| Fuera: UNBOUNDED_OBJ | 2 | 3pk, modele_opti |
+| Fuera: CRASH | 1 | robot |
+| **INFEASIBLE** | **0** | Por eso `screen_infeasible_cert.tsv` está vacío y la población es **DEFINITIVA** (A3.5) |
+
+**Estados anómalos** (`results/f52a/screen_diag_crash.txt`). Ninguno es un error de conversión: las tres instancias
+están VALIDADAS.
+- **robot**: IBEX no respeta el límite de 60 s, con variables en (−∞, +∞) y sin/cos. La salvaguarda de 240 s detiene
+  la corrida. Se reprodujo con una corrida aparte de V1.
+- **3pk y modele_opti**: UNBOUNDED_OBJ significa «posiblemente no acotado». IBEX lo informa cuando alguna caja no
+  bisecable tiene cota inferior −∞ (`src/optim/ibex_Optimizer.cpp:536-537`). En 3pk, un problema de mínimos cuadrados
+  con dominios libres, es un artefacto de los dominios no acotados.
+
+Las tres quedan fuera por la regla prerregistrada (§7), sin cambios.
+
+**Bandera D3** (revisada a mano):
+- aircraftb, makela3, makela4 y matrix2 quedan fuera de todos modos;
+- **dixchlng** (en H) coincide en óptimo (≈ 0) con rosenbrock10, ship-1 y ex14_1_7, pero tiene 5 restricciones,
+  frente a 10, 15 y 17, y otro objetivo. Es una coincidencia del valor 0, **no un duplicado**.
+
+## 13. Población final de F5-2 (`results/f52a/population.txt`, `population_summary.txt`)
+
+**COCONUT, de 98 archivos a la población:**
+- 2 no legibles por la ASL;
+- 3 no validados (V-c);
+- 12 duplicados (de GLOBALLib o dentro de COCONUT);
+- 4 solo para validar (de ellos, launch es DF);
+- 77 cribados: 44 fuera, 19 R y 14 D;
+- los topes por familia no recortaron ninguna instancia de COCONUT.
+
+**Elegibles antes de la reserva** (representante por grupo y topes):
+
+| Fuente | R: instancias / familias (principal; hs unidas) | D: instancias / familias (principal; hs unidas) |
+|---|---|---|
+| GLOBALLib (U1) | 4 / 4 (4) | 8 / 6 (6); ex8_4_2 y ex8_4_5 recortadas por el tope de D |
+| COCONUT (U2) | 19 / 17 (9) | 14 / 14 (7) |
+| **Total** | **23 / 21 (13)** | **22 / 20 (13)** |
+
+**Tipo de familia** (todas las elegibles, regla principal):
+- **33 nuevas**;
+- **4 relacionadas con desarrollo**: ex6_2, ex8_4, ex8_5 y himmel (himmel16 fue instancia de desarrollo);
+- **3 con contacto previo con V2** en F4-2 E: ex5_2, qp y dualc (dualc1).
+
+**Reserva H** (un tercio de las familias sin contacto, por estrato; `lists/F52_H.txt`, sha256 `3ac93264…`):
+**11 instancias en 11 familias**, que no se tocan.
+- R (6): hhfair (U1), core1, dipigri, dixchlng, hs088, hs099;
+- D (5): polygon25 (U1), hs103, hs107, mistake, s365mod.
+
+**Conjunto de evaluación E** (`lists/F52_E.txt`, sha256 `afed1fad…`): 34 instancias.
+
+| Estrato | GLOBALLib | COCONUT | Familias (principal) | Familias (hs unidas) | Nuevas / desarrollo / contacto V2 |
+|---|---|---|---|---|---|
+| **R** | 3: ex8_5_6, process, srcpm | 14: avgasa, avgasb, dualc2, dualc5, himmelbk, hs056, hs109, hs113, hs114, hs116, hs119, genhs28, odfits, pentagon | **15** | **9** | 12 / 2 (ex8_5, himmel) / 1 (dualc) |
+| **D** | 7: chakra, ex5_2_5, ex6_2_5, ex6_2_7, ex8_4_6, ex8_4_8, qp1 | 10: batch, dualc8, fccu, hs101, hs102, hs108, hs112, hs117, portfl1, prodpl1 | 15 | 11 | 10 / 2 (ex6_2, ex8_4) / 3 (ex5_2, qp, dualc) |
+
+**Recuento de familias de Hock-Schittkowski** en E-R:
+- **regla principal** (cada problema HS es su familia): **K = 15**, tamaños 13 × 1 y 2 × 2 (avgas, dualc);
+- **hs unidas** (todas en una familia «hs»): **K = 9**, tamaños 6 × 1, 2 × 2 y 1 × 7 (la familia hs agrupa hs056,
+  hs109, hs113, hs114, hs116, hs119 y genhs28).
+
+**Limitaciones de la composición:**
+1. **7 de los 15 valores de familia de R son problemas HS de COCONUT.** Si se comportan como una sola familia (la
+   regla hs unidas), K efectivo baja a 9.
+2. **Con las hs unidas, la reserva no es disjunta por familias.** La familia hs tiene instancias en E (7 en R y 5 en
+   D) y en H (hs088, hs099, hs103, hs107, s365mod). Además tiene contacto con F4-2 E (hs071). La reserva se fijó con
+   la regla principal, como estaba prerregistrado; esta limitación se declara para la generalización futura.
+3. **Las instancias de R son fáciles para V1 con 60 s**: mediana ≈ 1 s y 13 de 17 por debajo de 10 s. A 300 s, los
+   tiempos de R son cortos y el ruido de medición relativo pesa más (C3).
+4. Ninguna instancia de E coincide con una de F4-2 E. Sí comparten familia ex8_5 y dualc (dualc1), y con las hs
+   unidas también hs (hs071).

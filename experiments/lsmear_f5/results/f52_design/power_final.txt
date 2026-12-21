@@ -1,0 +1,60 @@
+# F5-2: potencia con la composición final de E (cribado F5-2a hecho; ninguna corrida de V2)
+
+## 1. Estrato R del conjunto de evaluación E
+  principal: K = 15 familias (GLOBALLib 3, COCONUT 12), 17 instancias; tamaños {1: 13, 2: 2}
+    ex8_5 (U1, 1), process (U1, 1), srcpm (U1, 1), avgas (U2, 2), dualc (U2, 2), himmel (U2, 1), hs056 (U2, 1), hs109 (U2, 1), hs113 (U2, 1), hs114 (U2, 1), hs116 (U2, 1), hs119 (U2, 1), hs28 (U2, 1), odfits (U2, 1), pentagon (U2, 1)
+  hs unidas: K = 9 familias (GLOBALLib 3, COCONUT 6), 17 instancias; tamaños {1: 6, 2: 2, 7: 1}
+    ex8_5 (U1, 1), process (U1, 1), srcpm (U1, 1), avgas (U2, 2), dualc (U2, 2), himmel (U2, 1), hs (U2, 7), odfits (U2, 1), pentagon (U2, 1)
+  Regla de interpretación (PREREG A3.7, fijada antes del cribado): K = 15 -> K < 20: estudio de estimación y robustez (sin esperar necesariamente demostrar no inferioridad)
+
+## 2. Potencia del análisis principal (principal: K = 15, tamaños reales [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]; 10000 réplicas)
+  P(NI) = P(U < 1,10); P(SUP) = P(U < 1); «sig. peor» = P(L > 1); semiancho = mediana de t·s/√K en log
+  escenario optimista (sd familia 0.18, instancia 0.05, semilla 0.13):
+    θ = 0       P(NI) 0.40  P(SUP) 0.02  P(INCONCLUSO) 0.60  P(sig. peor) 0.03  P(INF) 0.03  semiancho ±0.108 (factor ×1.114)
+    θ = -3,4 %  P(NI) 0.65  P(SUP) 0.09  P(INCONCLUSO) 0.35  P(sig. peor) 0.01  P(INF) 0.01  semiancho ±0.108 (factor ×1.114)
+    θ = +3 %    P(NI) 0.21  P(SUP) 0.01  P(INCONCLUSO) 0.79  P(sig. peor) 0.08  P(INF) 0.08  semiancho ±0.108 (factor ×1.115)
+  escenario central (sd familia 0.22, instancia 0.05, semilla 0.13):
+    θ = 0       P(NI) 0.30  P(SUP) 0.03  P(INCONCLUSO) 0.70  P(sig. peor) 0.03  P(INF) 0.03  semiancho ±0.128 (factor ×1.137)
+    θ = -3,4 %  P(NI) 0.50  P(SUP) 0.08  P(INCONCLUSO) 0.50  P(sig. peor) 0.01  P(INF) 0.01  semiancho ±0.128 (factor ×1.136)
+    θ = +3 %    P(NI) 0.17  P(SUP) 0.01  P(INCONCLUSO) 0.83  P(sig. peor) 0.07  P(INF) 0.07  semiancho ±0.128 (factor ×1.136)
+  escenario pesimista (sd familia 0.28, instancia 0.1, semilla 0.17):
+    θ = 0       P(NI) 0.20  P(SUP) 0.03  P(INCONCLUSO) 0.80  P(sig. peor) 0.03  P(INF) 0.03  semiancho ±0.168 (factor ×1.183)
+    θ = -3,4 %  P(NI) 0.32  P(SUP) 0.06  P(INCONCLUSO) 0.68  P(sig. peor) 0.01  P(INF) 0.01  semiancho ±0.169 (factor ×1.184)
+    θ = +3 %    P(NI) 0.12  P(SUP) 0.01  P(INCONCLUSO) 0.88  P(sig. peor) 0.05  P(INF) 0.06  semiancho ±0.168 (factor ×1.183)
+
+## 2. Potencia del análisis principal (hs unidas: K = 9, tamaños reales [7, 2, 2, 1, 1, 1, 1, 1, 1]; 10000 réplicas)
+  P(NI) = P(U < 1,10); P(SUP) = P(U < 1); «sig. peor» = P(L > 1); semiancho = mediana de t·s/√K en log
+  escenario optimista (sd familia 0.18, instancia 0.05, semilla 0.13):
+    θ = 0       P(NI) 0.25  P(SUP) 0.03  P(INCONCLUSO) 0.75  P(sig. peor) 0.03  P(INF) 0.03  semiancho ±0.145 (factor ×1.156)
+    θ = -3,4 %  P(NI) 0.41  P(SUP) 0.06  P(INCONCLUSO) 0.59  P(sig. peor) 0.01  P(INF) 0.01  semiancho ±0.145 (factor ×1.156)
+    θ = +3 %    P(NI) 0.14  P(SUP) 0.01  P(INCONCLUSO) 0.86  P(sig. peor) 0.06  P(INF) 0.06  semiancho ±0.145 (factor ×1.156)
+  escenario central (sd familia 0.22, instancia 0.05, semilla 0.13):
+    θ = 0       P(NI) 0.19  P(SUP) 0.02  P(INCONCLUSO) 0.80  P(sig. peor) 0.02  P(INF) 0.02  semiancho ±0.173 (factor ×1.189)
+    θ = -3,4 %  P(NI) 0.32  P(SUP) 0.06  P(INCONCLUSO) 0.68  P(sig. peor) 0.01  P(INF) 0.01  semiancho ±0.174 (factor ×1.190)
+    θ = +3 %    P(NI) 0.11  P(SUP) 0.01  P(INCONCLUSO) 0.89  P(sig. peor) 0.05  P(INF) 0.05  semiancho ±0.173 (factor ×1.189)
+  escenario pesimista (sd familia 0.28, instancia 0.1, semilla 0.17):
+    θ = 0       P(NI) 0.13  P(SUP) 0.03  P(INCONCLUSO) 0.87  P(sig. peor) 0.03  P(INF) 0.03  semiancho ±0.224 (factor ×1.251)
+    θ = -3,4 %  P(NI) 0.20  P(SUP) 0.05  P(INCONCLUSO) 0.80  P(sig. peor) 0.01  P(INF) 0.01  semiancho ±0.224 (factor ×1.252)
+    θ = +3 %    P(NI) 0.08  P(SUP) 0.01  P(INCONCLUSO) 0.91  P(sig. peor) 0.05  P(INF) 0.05  semiancho ±0.226 (factor ×1.253)
+
+## 4. Efecto mínimo detectable con el K real (superioridad, potencia 0,80, sd de medias de familia)
+  principal (K = 15): sd 0.2: 14.3%, sd 0.24: 16.9%, sd 0.28: 19.4%
+    margen de NI alcanzable con potencia 0,80 si θ = 0 (sd 0,24): 20.3% (el prerregistrado es 10 %)
+  hs unidas (K = 9): sd 0.2: 18.9%, sd 0.24: 22.3%, sd 0.28: 25.4%
+    margen de NI alcanzable con potencia 0,80 si θ = 0 (sd 0,24): 28.6% (el prerregistrado es 10 %)
+
+## 5. Evidencia acumulada F4-2 E + F5-2 (secundaria), potencia condicional a F4-2 E observado
+  F4-2 E: 16 familias, media de log -0.0447 (ρ = 0.956), sd 0.238
+  principal: familias compartidas ['ex8_5', 'dualc1'] (se funden: media de las dos medias); K acumulado = 29
+    optimista θ = 0: NI 0.88 SUP 0.01 | θ = -3,4 %: NI 0.97 SUP 0.03 | θ = +3 %: NI 0.74 SUP 0.00
+    central   θ = 0: NI 0.79 SUP 0.01 | θ = -3,4 %: NI 0.92 SUP 0.04 | θ = +3 %: NI 0.65 SUP 0.00
+    pesimista θ = 0: NI 0.62 SUP 0.02 | θ = -3,4 %: NI 0.76 SUP 0.05 | θ = +3 %: NI 0.50 SUP 0.01
+  hs unidas: familias compartidas ['ex8_5', 'dualc1', 'hs071'] (se funden: media de las dos medias); K acumulado = 22
+    optimista θ = 0: NI 0.81 SUP 0.00 | θ = -3,4 %: NI 0.91 SUP 0.00 | θ = +3 %: NI 0.68 SUP 0.00
+    central   θ = 0: NI 0.73 SUP 0.00 | θ = -3,4 %: NI 0.83 SUP 0.01 | θ = +3 %: NI 0.60 SUP 0.00
+    pesimista θ = 0: NI 0.58 SUP 0.00 | θ = -3,4 %: NI 0.70 SUP 0.01 | θ = +3 %: NI 0.49 SUP 0.00
+  Advertencia: el término F4-2 está fijo (ya observado, ρ de medias de familia 0.956). Por eso la potencia acumulada es alta
+  incluso con pocas familias nuevas: hereda el resultado de F4-2, que no es independiente de la elección de V2.
+
+Limitación: la simulación no incluye las penalizaciones por fallo (§3 del diseño); la potencia real es, como
+mucho, la calculada aquí.

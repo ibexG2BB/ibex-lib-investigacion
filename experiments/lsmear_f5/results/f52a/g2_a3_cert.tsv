@@ -1,0 +1,5 @@
+inst	status	constraints_evaluated	n_con	constraint	kind	l	u	body_lo	body_hi	gap
+launch	CERTIFICADO	27	29							
+launch	CERTIFICADO	27	29	1	=	20	20	-49998.375	4.69999995	15.30000005
+launch	CERTIFICADO	27	29	2	=	20	20	-29998.6	4.45999997	15.54000003
+launch	CERTIFICADO	27	29	3	=	20	20	-10000.4	2.53999999	17.46000001

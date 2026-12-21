@@ -1,0 +1,10 @@
+# pruebas de f52a_source_cert.py (Pyomo escribe el .nl de texto)
+resultado: TODAS PASAN
+eq_launch: esperado CERTIFICADO, obtenido CERTIFICADO (1/1 evaluables) -> ok; envolvente [-8.375, 4.7]
+le: esperado CERTIFICADO, obtenido CERTIFICADO (1/1 evaluables) -> ok; envolvente [3.25, 13.5]
+ge: esperado CERTIFICADO, obtenido CERTIFICADO (1/1 evaluables) -> ok; envolvente [0.0625, 0.12]
+range: esperado CERTIFICADO, obtenido CERTIFICADO (1/1 evaluables) -> ok; envolvente [2.75, 4.3]
+defvar: esperado CERTIFICADO, obtenido CERTIFICADO (1/1 evaluables) -> ok; envolvente [4.26562, 7.04]
+feasible: esperado SIN_CERTIFICADO, obtenido SIN_CERTIFICADO (1/1 evaluables) -> ok
+tiny_gap: esperado SIN_CERTIFICADO, obtenido SIN_CERTIFICADO (1/1 evaluables) -> ok
+transc: esperado SIN_CERTIFICADO, obtenido SIN_CERTIFICADO (0/1 evaluables) -> ok

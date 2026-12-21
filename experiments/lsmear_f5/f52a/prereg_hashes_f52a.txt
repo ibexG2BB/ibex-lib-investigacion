@@ -28,3 +28,18 @@ afb70a0af23ad39bad27efa8dc02d00fa716010ece784a39555873f686de3fb6  f52a_g2.py
 5d3228e73840410c746dd56734fc76c53c438589bdc21104c80c83af9c589e14  lists/g2_converted.txt
 fe43986b4245a69456ae9b8e7a67c3370440a8717550260a26d5a442ab10ca79  lists/g2_original.txt
 c6cb3b83c37daa63b69da7aa56cf50f6efddfd2b8ae8ffca0983d510bfa6f701  ../results/f52a/validation.csv
+# --- Enmienda A3 (2026-12-21T20:30:17Z): antes de G2-A3 y del cribado; ninguna corrida nueva. Registro original de G2 (sin cambios):
+e2e60a0e52457df413899421eed18942476df1b07f870d45d72de4084b6c774c  ../results/f52a/g2_report.txt
+f6d5aab9411116f3babd3fa5d27d79803b31e728c989427c784a4a939bcee471  ../results/f52a/g2.csv
+4ad0cdc27c2d54701ff57856ff39fa33b50e0bcf3217626a2a03b9c941f9278e  ../results/f52a/g2_conv_s1_t60.tsv
+f5277216f05f8e5bd00b2646b7a749dffb1707b6fc4459070534a6a44eea60a1  ../results/f52a/g2_orig_s1_t60.tsv
+47ab3a0a1cc385b65fd835c1a015d1d733f48fe067af2f5da6a6037fcad97935  ../results/f52a/g2_diag_launch.txt
+62360f5a8067601cacdacfd0278ea4b2815b713d647b0eab1858a86ec9000cf8  ../results/f52a/root_hc4.txt
+# documentos, scripts nuevos y cambiados; sin cambios: f52a_select.py, f52a_lib.py, listas, nl2bch.cpp, nlcheck.cpp (sus hashes anteriores siguen valiendo)
+0c50973eafae493ddf51b48e5568cd4d3922df6fde3b29bcf27eaf5a2948cb80  PREREG_F5-2a.md
+bb319e73d8432fd9578fe100ace1dcfd18c3b1c9b454c2e473db292aad5d100d  run_f52a_screen.sh
+0a5a36a310da8f694b915d58bdd68976b64079d50bf57953e15e9b818323b5b5  f52a_source_cert.py
+6071d2b55c65b71d23193b6ff0b40ab9eff6fde256536905fba66bac293f7f7b  f52a_source_cert_tests.py
+e06fbf2c13d52f0be1907466888e5a6a5b5d17822248cbbff9c165cb696d1d80  f52a_g2_a3.py
+2604ed896e73b0b4ce561a6e299b48b8c4545ba9255b28306f65c41761221d25  f52a_population_summary.py
+b3e098e3009b87b779cfd48ccfe0a5c35cd454c8a5d9aa0011976b9e85a60585  ../results/f52a/source_cert_tests.txt

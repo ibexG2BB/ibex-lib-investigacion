@@ -241,3 +241,122 @@ Los hashes nuevos están en `prereg_hashes_f52a.txt`, sección «Enmienda A1».
 **Transparencia.** El informe lista qué instancias cambian de estado entre la segunda pasada y la tercera.
 
 Los hashes nuevos están en `prereg_hashes_f52a.txt`, sección «Enmienda A2».
+
+---
+
+## Enmienda A3 (2026-12-21, después del fallo de G2 y antes del cribado de COCONUT)
+
+**Contexto.**
+- G2 falló en launch (`results/f52a/g2_report.txt`: «G2: FALLA») y F5-2a se detuvo, como mandaba §5. No se cribó
+  nada.
+- El diagnóstico (`INFORME_F5-2a.md` §6) mostró que el `launch.nl` de COCONUT es infactible dentro de sus propias
+  cotas, mientras que la conversión reproduce fielmente el archivo.
+- El equipo autorizó esta enmienda para separar los errores de conversión de los defectos del modelo fuente.
+
+**Transparencia.** Esta enmienda se escribe **conociendo** el resultado de G2:
+- 3 de 4 instancias pasan;
+- launch tiene certificado.
+
+El verificador de certificados se desarrolló y se ejecutó sobre los 98 archivos antes de redactar este texto: solo
+launch obtiene certificado.
+
+### A3.1 El registro original se conserva
+
+- `g2_report.txt`, `g2.csv`, `g2_conv_s1_t60.tsv`, `g2_orig_s1_t60.tsv`, `g2_diag_launch.txt` y `root_hc4.txt` no se
+  modifican. Su sha256 queda en `prereg_hashes_f52a.txt`, sección A3.
+- A3 escribe archivos nuevos: `g2_a3_cert.tsv`, `g2_a3.csv` y `g2_a3_report.txt`.
+
+### A3.2 Tres clases de discrepancia
+
+| Clase | Definición | Consecuencia |
+|---|---|---|
+| **EC**, error de conversión | El `.bch` no representa el `.nl` tal como lo lee la ASL: falla V-a, V-b o V-c, o se identifica cualquier diferencia reproducible entre ambos | En G2: **se detiene F5-2a**. En una instancia del pool: exclusión (§4, sin cambios) |
+| **IN**, incompatibilidad no explicada | Cualquier discrepancia con una referencia (G2: el `.bch` de GLOBALLib) que no sea EC ni DF | **Se detiene F5-2a** |
+| **DF**, defecto demostrado del modelo fuente | Se cumplen las tres condiciones de A3.3 | Se excluye la instancia y se documenta el certificado. **El modelo nunca se corrige** |
+
+### A3.3 Criterio verificable de DF (las tres condiciones)
+
+1. **Fidelidad de la conversión**: la instancia cumple V-a, V-b y V-c con las tolerancias de §4, sin cambios.
+2. **Certificado obtenido solo del texto del `.nl`** (`f52a_source_cert.py`):
+   - lector propio del formato de texto, independiente de la ASL, del lector de IBEX y de IBEX;
+   - evaluación por intervalos del cuerpo de cada restricción sobre la caja de las variables, con aritmética racional
+     **exacta** (sin redondeo);
+   - la envolvente no corta el conjunto exigido (=, ≤, ≥ o rango) y la holgura supera
+     1e-6 · max(1, |cota|, |envolvente|);
+   - operadores admitidos: + − × ÷ (sin 0 en el denominador), menos unario, sumlist, abs, min, max, cuadrado,
+     potencia entera ≥ 0 y variables definidas. Con otros operadores la restricción es «no evaluable», lo que no
+     certifica nada.
+
+   Pruebas (`f52a_source_cert_tests.py`): 8 modelos escritos por Pyomo, todos con el resultado esperado:
+   - 5 infactibles certificados (=, ≤, ≥, rango y variable definida);
+   - 1 factible sin certificado;
+   - 1 infactible por 1e-9 (menos que la holgura), sin certificado;
+   - 1 infactible solo vía `exp`, sin certificado.
+3. **Coherencia con IBEX**: V1 sobre el `.bch` convertido termina INFEASIBLE.
+
+### A3.4 G2 bajo A3 (`f52a_g2_a3.py`)
+
+Cada instancia compartida queda en una de cuatro situaciones:
+- **PASA**: cumple el criterio original de G2;
+- **EC**: no está VALIDADA;
+- **DF**: cumple A3.3;
+- **IN**: cualquier otro caso.
+
+**G2-A3 PASA** si no hay ninguna EC ni IN, **y** al menos 2 de las 4 cumplen el criterio original. Este mínimo
+asegura una validación de extremo a extremo. Las DF no se usan en ninguna parte.
+
+### A3.5 Cribado (§7 y §8 sin cambios)
+
+**No cambia:**
+- la clasificación (MIN_CELLS = 50, MIN_LP = 0,5);
+- semilla 1, 60 s, `f4_run` congelado, 4 procesos, 3 GB;
+- la lista congelada de 77 candidatas;
+- `f52a_select.py`, `f52a_lib.py`, `nl2bch`, `nlcheck` y las tolerancias;
+- los topes y la reserva.
+
+**Lo que A3 añade es solo documentación y una condición de parada:**
+- **INFEASIBLE en el cribado**: la instancia sigue quedando fuera, como en §7. Además, `f52a_source_cert.py` la
+  clasifica:
+  - «DF certificado», si cumple A3.3;
+  - o «INFEASIBLE no explicado» (IBEX demuestra la infactibilidad del `.bch`, pero no hay certificado independiente
+    del modelo fuente).
+
+  Si hay **al menos un INFEASIBLE no explicado**, la población se calcula y se informa, pero queda **condicional**: no
+  se usa para F5-2 hasta que el equipo revise esos casos. Es la detención ante una discrepancia sin causa justificada.
+- **D3** (óptimo de COCONUT igual al de una instancia de GLOBALLib con el mismo número de variables): sigue siendo una
+  bandera que se informa y se revisa a mano, como en §6.
+
+### A3.6 Lo que la validación no garantiza
+
+- V-a, V-b, V-c y G2 comprueban que el `.bch` reproduce el **archivo** `.nl`. **No garantizan que el archivo
+  represente el problema publicado** con ese nombre.
+- launch lo demuestra: su archivo no es el problema de GLOBALLib.
+- Un modelo fuente alterado pero factible pasaría todas las comprobaciones.
+
+**Consecuencias:**
+- en F5-2, el nombre de una instancia de COCONUT identifica un archivo (con su sha256), no necesariamente el problema
+  publicado;
+- las familias por nombre pueden agrupar mal un archivo alterado;
+- la validez externa respecto de los problemas publicados es limitada;
+- la comparación V1/V2 sigue siendo válida, porque los dos brazos resuelven el mismo `.bch`.
+
+### A3.7 Regla de interpretación de F5-2 (aceptada por el equipo; fijada antes del cribado)
+
+- **K** = número de familias, con la regla principal (cada problema HS es su propia familia), con alguna instancia
+  del estrato R en el conjunto de evaluación E. También se informa K con las hs unidas.
+- **K ≥ 20**: F5-2 se plantea como evaluación de no inferioridad (margen del 10 %), informando explícitamente su
+  potencia.
+- **K < 20**: F5-2 se plantea como estudio de estimación y robustez, sin esperar necesariamente demostrar no
+  inferioridad. La matriz de veredictos es la misma.
+- **K ≥ 20 no garantiza potencia suficiente.** La potencia se recalcula con la composición final de E (tamaños de
+  familia reales), en tres escenarios: optimista, central y pesimista.
+
+### A3.8 Scripts
+
+| Estado | Archivos |
+|---|---|
+| Nuevos | `f52a_source_cert.py`, `f52a_source_cert_tests.py`, `f52a_g2_a3.py`, `f52a_population_summary.py` |
+| Cambiado (mínimo) | `run_f52a_screen.sh`: el cribado exige «G2: PASA» **o** «G2-A3: PASA»; nuevo modo `g2a3`, sin optimización; tras la selección, certificados de los INFEASIBLE y resumen |
+| Sin cambios | Todos los demás |
+
+Los hashes están en `prereg_hashes_f52a.txt`, sección «Enmienda A3».

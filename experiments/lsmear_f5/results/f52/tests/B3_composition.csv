@@ -1,0 +1,11 @@
+inst,set,stratum,source,path,family,family_nomerge,family_s4,family_s2,s5_contact_family
+a1,principal,R,U1,synthetic/a1.bch,dualc,dualc,HS,dualc,0
+a2,principal,R,U1,synthetic/a2.bch,dualc,dualc,HS,dualc,0
+b1,principal,R,U2,synthetic/b1.bch,hs114,hs114,FB,hs114,0
+c1,principal,R,U2,synthetic/c1.bch,FC,FC,FC,FC,0
+d1,principal,R,U1,synthetic/d1.bch,FD,FD,HS,FD,1
+g1,principal,D,U1,synthetic/g1.bch,FG,FG,FG,FG,0
+e1,adicional,R,U3,synthetic/e1.bch,FE,FE,FE,FE,0
+e2,adicional,R,U3,synthetic/e2.bch,FE,FE,FE,FE,0
+h1,adicional,R,U3,synthetic/h1.bch,FH,FH,FH,FH,0
+g2,adicional,D,U3,synthetic/g2.bch,FG2,FG2,FG2,FG2,0

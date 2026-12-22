@@ -1,0 +1,208 @@
+{
+ "principal": {
+  "rho": 0.9562917561891099,
+  "L": 0.8424036185118028,
+  "U": 1.08557691688315,
+  "K": 16,
+  "K_ef": 16,
+  "time_rho": 0.9754248902021705,
+  "time_L": 0.8589732340381477,
+  "time_U": 1.107663986167538,
+  "C3": false,
+  "C4": true,
+  "C5": true,
+  "new_failures": 0,
+  "Ri_gt2": [],
+  "Ri_gt15": [],
+  "row": "NO INFERIOR, sin diferencia significativa",
+  "verdict": "NO SE ACEPTA (NO INFERIOR, sin diferencia significativa en celdas, pero falla C3)",
+  "alarms": []
+ },
+ "ampliado": {
+  "rho": 0.9562917561891099,
+  "L": 0.8424036185118028,
+  "U": 1.08557691688315,
+  "K": 16,
+  "K_ef": 16,
+  "time_rho": 0.9754248902021705,
+  "time_L": 0.8589732340381477,
+  "time_U": 1.107663986167538,
+  "C3": false,
+  "C4": true,
+  "C5": true,
+  "new_failures": 0,
+  "Ri_gt2": [],
+  "Ri_gt15": [],
+  "row": "NO INFERIOR, sin diferencia significativa",
+  "verdict": "NO SE ACEPTA (NO INFERIOR, sin diferencia significativa en celdas, pero falla C3)",
+  "alarms": []
+ },
+ "sensitivities": {
+  "principal": {
+   "S1 solo semillas resueltas por ambos": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S2 sin el piso de log 2": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S3 unidad instancia, bootstrap por familias": {
+    "rho": 0.9664414595638086,
+    "L": 0.8832229360761487,
+    "U": 1.0339098937203568,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S4 hs unidas": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S5 sin familias con contacto (ex8_5, himmel, dualc)": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S6 fuente F42": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S7 censura doble como empate": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S8 tiempo con cotas observadas (en vez de PAR2)": {
+    "rho": 0.9754248902021705,
+    "L": 0.8589732340381477,
+    "U": 1.107663986167538,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S9 sin instancias con alarma X": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S10 sin fusionar process y hs114 (K de F5-2 v2)": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S11 agrupada por primer token (S2 de F5-3a)": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   }
+  },
+  "ampliado": {
+   "S1 solo semillas resueltas por ambos": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S2 sin el piso de log 2": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S3 unidad instancia, bootstrap por familias": {
+    "rho": 0.9664414595638086,
+    "L": 0.8832229360761487,
+    "U": 1.0339098937203568,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S4 hs unidas": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S5 sin familias con contacto (ex8_5, himmel, dualc)": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S6 fuente F42": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S7 censura doble como empate": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S8 tiempo con cotas observadas (en vez de PAR2)": {
+    "rho": 0.9754248902021705,
+    "L": 0.8589732340381477,
+    "U": 1.107663986167538,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S9 sin instancias con alarma X": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S10 sin fusionar process y hs114 (K de F5-2 v2)": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   },
+   "S11 agrupada por primer token (S2 de F5-3a)": {
+    "rho": 0.9562917561891099,
+    "L": 0.8424036185118028,
+    "U": 1.08557691688315,
+    "K": 16,
+    "K_ef": 16
+   }
+  }
+ },
+ "accumulated": {},
+ "integrity": {
+  "missing": 0,
+  "det_bad": 0,
+  "control_bad": 0,
+  "problems": 0,
+  "alarms_x": []
+ }
+}

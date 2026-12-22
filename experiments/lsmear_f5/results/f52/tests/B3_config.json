@@ -1,0 +1,25 @@
+{
+ "composition": "results/f52/tests/B3_composition.csv",
+ "timed": [
+  "results/f52/tests/B_timed.tsv"
+ ],
+ "logged": {},
+ "data": {},
+ "seeds": [
+  2,
+  3,
+  4
+ ],
+ "timeout": 300,
+ "f42": {
+  "timed": "../lsmear_f4/results/f42b_timed_E.tsv",
+  "list": "../lsmear_f4/f42_design/frozen/instances_E_final.txt",
+  "seeds": [
+   1,
+   2,
+   3
+  ]
+ },
+ "alarm_attribution": "results/f52/tests/B_attribution.json",
+ "title": "Prueba B3: fusi\u00f3n"
+}

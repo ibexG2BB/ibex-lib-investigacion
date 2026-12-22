@@ -1,0 +1,14 @@
+set,inst,family,source,R_i,R_i_S1_both_solved,R_i_S2_no_floor,n_values,n_penalty,n_double_censored,n_new_failures,alarm_x
+principal,a1,FA,U1,0.8,0.8,0.8,3,0,0,0,0
+principal,a2,FA,U1,1.1,1.1,1.1,3,0,0,0,0
+principal,b1,FB,U2,2.2894284851066637,,2.121320343559643,3,2,0,3,0
+principal,c1,FC,U2,0.5,,0.5,1,0,1,0,0
+principal,d1,FD,U1,1.2599210498948732,1.0,1.0,3,1,0,1,1
+ampliado,a1,FA,U1,0.8,0.8,0.8,3,0,0,0,0
+ampliado,a2,FA,U1,1.1,1.1,1.1,3,0,0,0,0
+ampliado,b1,FB,U2,2.2894284851066637,,2.121320343559643,3,2,0,3,0
+ampliado,c1,FC,U2,0.5,,0.5,1,0,1,0,0
+ampliado,d1,FD,U1,1.2599210498948732,1.0,1.0,3,1,0,1,1
+ampliado,e1,FE,U3,,,,0,0,3,0,0
+ampliado,e2,FE,U3,,,,0,0,3,0,0
+ampliado,h1,FH,U3,1.2599210498948732,1.0,1.0,3,1,0,1,1

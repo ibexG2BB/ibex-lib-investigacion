@@ -1,0 +1,17 @@
+{
+ "composition": "results/f52/tests/C_composition.csv",
+ "timed": [
+  "results/f52/tests/C2_timed.tsv"
+ ],
+ "logged": {},
+ "data": {},
+ "seeds": [
+  2,
+  3,
+  4
+ ],
+ "timeout": 300,
+ "f42": null,
+ "alarm_attribution": null,
+ "title": "C2"
+}

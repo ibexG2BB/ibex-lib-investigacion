@@ -1,0 +1,7 @@
+set,inst,stratum,family,seed,outcome,why
+principal,dd,D,FD,2,win,brecha 0.05 < 0.1
+principal,dd,D,FD,3,win,brecha 0.05 < 0.1
+principal,dd,D,FD,4,win,brecha 0.05 < 0.1
+ampliado,dd,D,FD,2,win,brecha 0.05 < 0.1
+ampliado,dd,D,FD,3,win,brecha 0.05 < 0.1
+ampliado,dd,D,FD,4,win,brecha 0.05 < 0.1

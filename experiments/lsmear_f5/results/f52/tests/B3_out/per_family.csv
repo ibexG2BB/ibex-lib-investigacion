@@ -1,0 +1,10 @@
+set,family,R_fam,n_inst
+principal,dualc,0.938083151964686,2
+principal,hs114,2.2894284851066637,1
+principal,FC,0.5,1
+principal,FD,1.2599210498948732,1
+ampliado,dualc,0.938083151964686,2
+ampliado,hs114,2.2894284851066637,1
+ampliado,FC,0.5,1
+ampliado,FD,1.2599210498948732,1
+ampliado,FH,1.2599210498948732,1

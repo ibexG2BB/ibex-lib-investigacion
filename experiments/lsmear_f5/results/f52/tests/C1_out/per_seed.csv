@@ -1,0 +1,28 @@
+inst,set,stratum,family,source,seed,st_V1,st_V2,cells_V1,cells_V2,time_V1,time_V2,reps_V1,reps_V2,uplo_V1,loup_V1,uplo_V2,loup_V2,r_s,r_type,new_failure,par2,ordinal,ordinal_why,alarm_x
+dd,principal,D,FD,U1,2,TIME_OUT,TIME_OUT,900.0,900.0,300.0,300.0,1,1,0.0,0.1,0.0,0.05,,estrato D (regla ordinal),0,0.0,win,brecha 0.05 < 0.1,0
+dd,principal,D,FD,U1,3,TIME_OUT,TIME_OUT,900.0,900.0,300.0,300.0,1,1,0.0,0.1,0.0,0.05,,estrato D (regla ordinal),0,0.0,win,brecha 0.05 < 0.1,0
+dd,principal,D,FD,U1,4,TIME_OUT,TIME_OUT,900.0,900.0,300.0,300.0,1,1,0.0,0.1,0.0,0.05,,estrato D (regla ordinal),0,0.0,win,brecha 0.05 < 0.1,0
+r0,principal,R,F0,U1,2,SUCCESS,SUCCESS,1000.0,856.0,10.0,8.56,1,1,0.0,1.0,0.0,1.0,-0.15548490284039498,observado,0,-0.15548490284039485,win,"ambos resuelven, r = 0.856",0
+r0,principal,R,F0,U1,3,SUCCESS,SUCCESS,1000.0,864.0,10.0,8.64,1,1,0.0,1.0,0.0,1.0,-0.14618251017808145,observado,0,-0.14618251017808132,win,"ambos resuelven, r = 0.864",0
+r0,principal,R,F0,U1,4,SUCCESS,SUCCESS,1000.0,856.0,10.0,8.56,1,1,0.0,1.0,0.0,1.0,-0.15548490284039498,observado,0,-0.15548490284039485,win,"ambos resuelven, r = 0.856",0
+r1,principal,R,F1,U1,2,SUCCESS,SUCCESS,1000.0,828.0,10.0,8.28,1,1,0.0,1.0,0.0,1.0,-0.18874212459687742,observado,0,-0.18874212459687742,win,"ambos resuelven, r = 0.828",0
+r1,principal,R,F1,U1,3,SUCCESS,SUCCESS,1000.0,866.0,10.0,8.66,1,1,0.0,1.0,0.0,1.0,-0.1438703704197019,observado,0,-0.1438703704197019,win,"ambos resuelven, r = 0.866",0
+r1,principal,R,F1,U1,4,SUCCESS,SUCCESS,1000.0,858.0,10.0,8.58,1,1,0.0,1.0,0.0,1.0,-0.15315117949417478,observado,0,-0.15315117949417478,win,"ambos resuelven, r = 0.858",0
+r2,principal,R,F2,U1,2,SUCCESS,SUCCESS,1000.0,841.0,10.0,8.41,1,1,0.0,1.0,0.0,1.0,-0.17316361900918903,observado,0,-0.17316361900918903,win,"ambos resuelven, r = 0.841",0
+r2,principal,R,F2,U1,3,SUCCESS,SUCCESS,1000.0,860.0,10.0,8.6,1,1,0.0,1.0,0.0,1.0,-0.15082288973458366,observado,0,-0.15082288973458366,win,"ambos resuelven, r = 0.860",0
+r2,principal,R,F2,U1,4,SUCCESS,SUCCESS,1000.0,856.0,10.0,8.56,1,1,0.0,1.0,0.0,1.0,-0.15548490284039498,observado,0,-0.15548490284039485,win,"ambos resuelven, r = 0.856",0
+r3,principal,R,F3,U1,2,SUCCESS,SUCCESS,1000.0,855.0,10.0,8.55,1,1,0.0,1.0,0.0,1.0,-0.15665381004537685,observado,0,-0.15665381004537673,win,"ambos resuelven, r = 0.855",0
+r3,principal,R,F3,U1,3,SUCCESS,SUCCESS,1000.0,850.0,10.0,8.5,1,1,0.0,1.0,0.0,1.0,-0.16251892949777494,observado,0,-0.16251892949777494,win,"ambos resuelven, r = 0.850",0
+r3,principal,R,F3,U1,4,SUCCESS,SUCCESS,1000.0,859.0,10.0,8.59,1,1,0.0,1.0,0.0,1.0,-0.1519863569978817,observado,0,-0.1519863569978817,win,"ambos resuelven, r = 0.859",0
+r4,principal,R,F4,U1,2,SUCCESS,SUCCESS,1000.0,838.0,10.0,8.38,1,1,0.0,1.0,0.0,1.0,-0.17673717850005405,observado,0,-0.1767371785000539,win,"ambos resuelven, r = 0.838",0
+r4,principal,R,F4,U1,3,SUCCESS,SUCCESS,1000.0,847.0,10.0,8.47,1,1,0.0,1.0,0.0,1.0,-0.1660545843300827,observado,0,-0.16605458433008255,win,"ambos resuelven, r = 0.847",0
+r4,principal,R,F4,U1,4,SUCCESS,SUCCESS,1000.0,842.0,10.0,8.42,1,1,0.0,1.0,0.0,1.0,-0.17197526473981037,observado,0,-0.17197526473981037,win,"ambos resuelven, r = 0.842",0
+r5,principal,R,F5,U1,2,SUCCESS,SUCCESS,1000.0,860.0,10.0,8.6,1,1,0.0,1.0,0.0,1.0,-0.15082288973458366,observado,0,-0.15082288973458366,win,"ambos resuelven, r = 0.860",0
+r5,principal,R,F5,U1,3,SUCCESS,SUCCESS,1000.0,851.0,10.0,8.51,1,1,0.0,1.0,0.0,1.0,-0.16134315040876293,observado,0,-0.16134315040876293,win,"ambos resuelven, r = 0.851",0
+r5,principal,R,F5,U1,4,SUCCESS,SUCCESS,1000.0,845.0,10.0,8.45,1,1,0.0,1.0,0.0,1.0,-0.16841865162496325,observado,0,-0.16841865162496325,win,"ambos resuelven, r = 0.845",0
+r6,principal,R,F6,U1,2,SUCCESS,SUCCESS,1000.0,837.0,10.0,8.370000000000001,1,1,0.0,1.0,0.0,1.0,-0.17793120849266178,observado,0,-0.17793120849266164,win,"ambos resuelven, r = 0.837",0
+r6,principal,R,F6,U1,3,SUCCESS,SUCCESS,1000.0,846.0,10.0,8.46,1,1,0.0,1.0,0.0,1.0,-0.1672359193759138,observado,0,-0.16723591937591367,win,"ambos resuelven, r = 0.846",0
+r6,principal,R,F6,U1,4,SUCCESS,SUCCESS,1000.0,850.0,10.0,8.5,1,1,0.0,1.0,0.0,1.0,-0.16251892949777494,observado,0,-0.16251892949777494,win,"ambos resuelven, r = 0.850",0
+r7,principal,R,F7,U1,2,SUCCESS,SUCCESS,1000.0,845.0,10.0,8.45,1,1,0.0,1.0,0.0,1.0,-0.16841865162496325,observado,0,-0.16841865162496325,win,"ambos resuelven, r = 0.845",0
+r7,principal,R,F7,U1,3,SUCCESS,SUCCESS,1000.0,872.0,10.0,8.72,1,1,0.0,1.0,0.0,1.0,-0.13696585507315742,observado,0,-0.1369658550731573,win,"ambos resuelven, r = 0.872",0
+r7,principal,R,F7,U1,4,SUCCESS,SUCCESS,1000.0,867.0,10.0,8.67,1,1,0.0,1.0,0.0,1.0,-0.1427163022015952,observado,0,-0.1427163022015952,win,"ambos resuelven, r = 0.867",0

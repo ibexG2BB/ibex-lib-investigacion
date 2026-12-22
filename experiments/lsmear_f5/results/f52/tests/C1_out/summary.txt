@@ -1,0 +1,101 @@
+# C1
+# Análisis registrado en F5-2_REGISTRO.md §6. Celdas: razón V2/V1; ρ < 1 favorece a V2.
+# semillas [2, 3, 4]; límite 300 s; corridas cronometradas: 54 líneas (0 reintentos por CRASH)
+
+## 0. Integridad
+- faltan corridas cronometradas: 0
+- repeticiones con celdas, estado o cotas distintos: 0
+- control celdas cronometradas = celdas con registro (ambas SUCCESS): 0/0
+- problemas de formato o de indicadores: 0
+- carga load1 antes de cada corrida: mediana 0.20, máximo 0.20; corridas con load1 > 1,10 tras la espera: 0
+- alarmas X: 0
+
+## ANÁLISIS PRINCIPAL: conjunto F52_E
+- estrato R: 8 instancias, 8 familias (K_ef = 8); tipos de valor por semilla: {'observado': 24}
+- semillas con penalización: 0 (instancias 0, familias 0)
+- semillas de R con censura doble: 0 de 24 (0%)
+- **celdas (C1/C2)**: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8
+- **tiempo PAR2 (C3)**: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> C3 se cumple
+- **C4 robustez**: fallos nuevos 0; R_i > 2: ninguna; R_i > 1,5: ninguna -> se cumple
+- **C5 difíciles** (D y R con censura doble): semillas resueltas de D V1 0 / V2 0; instancias: victorias 1, derrotas 0, empates 0 -> se cumple; signos por familia 1 a favor / 0 en contra, p exacta = 1.000
+- fila de la matriz (solo el IC de celdas): SUPERIOR
+- **lectura registrada de la matriz**: SUPERIOR
+  (K < 20: estudio de estimación y robustez. Esta lectura describe el IC; no es una demostración confirmatoria de no inferioridad ni de superioridad: F5-2_REGISTRO.md §6.8.)
+- tiempo, descriptivo: razón observada en los 24 pares resueltos por ambos: GM 0.852; GM desplazada (1 s, PAR2) V1/V2: R 10.00 / 8.52 s, D 600.0 / 600.0 s; tiempo por celda V1 10.000 ms / V2 10.000 ms
+- resueltas: R V1 24 / V2 24 semillas; D V1 0 / V2 0; fallos nuevos 0; soluciones nuevas 0; corridas no resueltas V1 3 / V2 3
+
+### Sensibilidades (principal)
+- S1 solo semillas resueltas por ambos: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S2 sin el piso de log 2: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S3 unidad instancia, bootstrap por familias: ρ = 0.852 (-14.8 %), IC 95 % [0.848, 0.856], K = 8, K_ef = 8 (bootstrap; unidad instancia) -> SUPERIOR
+- S4 hs unidas: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S5 sin familias con contacto (ex8_5, himmel, dualc): ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S6 fuente U1: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S7 censura doble como empate: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S8 tiempo con cotas observadas (en vez de PAR2): ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S9 sin instancias con alarma X: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S10 sin fusionar process y hs114 (K de F5-2 v2): ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S11 agrupada por primer token (S2 de F5-3a): ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- C6 (descriptivo; PROPUESTA §6.7): GM con peso por instancia 0.852 (≤ 1); solo familias sin contacto previo con V2 0.852 (≤ 1); con peso por familia (principal) 0.852 (≤ 1)
+
+### Por familia (principal, estrato R, regla principal)
+  familia      fuente  n   R_fam  instancias (R_i)
+  F4           U1      1   0.842  r4 (0.842)
+  F6           U1      1   0.844  r6 (0.844)
+  F1           U1      1   0.851  r1 (0.851)
+  F5           U1      1   0.852  r5 (0.852)
+  F2           U1      1   0.852  r2 (0.852)
+  F3           U1      1   0.855  r3 (0.855)
+  F0           U1      1   0.859  r0 (0.859)
+  F7           U1      1   0.861  r7 (0.861)
+
+### Por fuente (principal)
+- U1: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8
+
+### Instancias difíciles (principal): D y semillas de R con censura doble
+  dd               D win   s2 win (brecha 0.05 < 0.1); s3 win (brecha 0.05 < 0.1); s4 win (brecha 0.05 < 0.1)
+
+## ANÁLISIS SECUNDARIO: conjunto ampliado F52_E + F53_E
+- estrato R: 8 instancias, 8 familias (K_ef = 8); tipos de valor por semilla: {'observado': 24}
+- semillas con penalización: 0 (instancias 0, familias 0)
+- semillas de R con censura doble: 0 de 24 (0%)
+- **celdas (C1/C2)**: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8
+- **tiempo PAR2 (C3)**: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> C3 se cumple
+- **C4 robustez**: fallos nuevos 0; R_i > 2: ninguna; R_i > 1,5: ninguna -> se cumple
+- **C5 difíciles** (D y R con censura doble): semillas resueltas de D V1 0 / V2 0; instancias: victorias 1, derrotas 0, empates 0 -> se cumple; signos por familia 1 a favor / 0 en contra, p exacta = 1.000
+- fila de la matriz (solo el IC de celdas): SUPERIOR
+- **lectura registrada de la matriz**: SUPERIOR
+  (K < 20: estudio de estimación y robustez. Esta lectura describe el IC; no es una demostración confirmatoria de no inferioridad ni de superioridad: F5-2_REGISTRO.md §6.8.)
+- tiempo, descriptivo: razón observada en los 24 pares resueltos por ambos: GM 0.852; GM desplazada (1 s, PAR2) V1/V2: R 10.00 / 8.52 s, D 600.0 / 600.0 s; tiempo por celda V1 10.000 ms / V2 10.000 ms
+- resueltas: R V1 24 / V2 24 semillas; D V1 0 / V2 0; fallos nuevos 0; soluciones nuevas 0; corridas no resueltas V1 3 / V2 3
+
+### Sensibilidades (ampliado)
+- S1 solo semillas resueltas por ambos: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S2 sin el piso de log 2: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S3 unidad instancia, bootstrap por familias: ρ = 0.852 (-14.8 %), IC 95 % [0.848, 0.856], K = 8, K_ef = 8 (bootstrap; unidad instancia) -> SUPERIOR
+- S4 hs unidas: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S5 sin familias con contacto (ex8_5, himmel, dualc): ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S6 fuente U1: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S7 censura doble como empate: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S8 tiempo con cotas observadas (en vez de PAR2): ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S9 sin instancias con alarma X: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S10 sin fusionar process y hs114 (K de F5-2 v2): ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- S11 agrupada por primer token (S2 de F5-3a): ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8 -> SUPERIOR
+- C6 (descriptivo; PROPUESTA §6.7): GM con peso por instancia 0.852 (≤ 1); solo familias sin contacto previo con V2 0.852 (≤ 1); con peso por familia (principal) 0.852 (≤ 1)
+
+### Por familia (ampliado, estrato R, regla principal)
+  familia      fuente  n   R_fam  instancias (R_i)
+  F4           U1      1   0.842  r4 (0.842)
+  F6           U1      1   0.844  r6 (0.844)
+  F1           U1      1   0.851  r1 (0.851)
+  F5           U1      1   0.852  r5 (0.852)
+  F2           U1      1   0.852  r2 (0.852)
+  F3           U1      1   0.855  r3 (0.855)
+  F0           U1      1   0.859  r0 (0.859)
+  F7           U1      1   0.861  r7 (0.861)
+
+### Por fuente (ampliado)
+- U1: ρ = 0.852 (-14.8 %), IC 95 % [0.847, 0.857], K = 8, K_ef = 8
+
+### Instancias difíciles (ampliado): D y semillas de R con censura doble
+  dd               D win   s2 win (brecha 0.05 < 0.1); s3 win (brecha 0.05 < 0.1); s4 win (brecha 0.05 < 0.1)

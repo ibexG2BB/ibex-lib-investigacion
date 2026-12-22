@@ -1,0 +1,17 @@
+{
+ "composition": "results/f52/tests/B_composition.csv",
+ "timed": [
+  "results/f52/tests/B_timed.tsv"
+ ],
+ "logged": {},
+ "data": {},
+ "seeds": [
+  2,
+  3,
+  4
+ ],
+ "timeout": 300,
+ "f42": null,
+ "alarm_attribution": "results/f52/tests/B_attribution.json",
+ "title": "Prueba B: sint\u00e9tica"
+}

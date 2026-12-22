@@ -1,0 +1,31 @@
+inst,set,stratum,family,source,seed,st_V1,st_V2,cells_V1,cells_V2,time_V1,time_V2,reps_V1,reps_V2,uplo_V1,loup_V1,uplo_V2,loup_V2,r_s,r_type,new_failure,par2,ordinal,ordinal_why,alarm_x
+a1,principal,R,FA,U1,2,SUCCESS,SUCCESS,100.0,80.0,1.0,0.8,3,1,0.0,1.0,0.0,1.0,-0.2231435513142097,observado,0,-0.2231435513142097,win,"ambos resuelven, r = 0.800",0
+a1,principal,R,FA,U1,3,SUCCESS,SUCCESS,100.0,80.0,1.0,0.8,1,1,0.0,1.0,0.0,1.0,-0.2231435513142097,observado,0,-0.2231435513142097,win,"ambos resuelven, r = 0.800",0
+a1,principal,R,FA,U1,4,SUCCESS,SUCCESS,100.0,80.0,1.0,0.8,1,1,0.0,1.0,0.0,1.0,-0.2231435513142097,observado,0,-0.2231435513142097,win,"ambos resuelven, r = 0.800",0
+a2,principal,R,FA,U1,2,SUCCESS,SUCCESS,200.0,220.0,2.0,2.2,1,1,0.0,1.0,0.0,1.0,0.09531017980432493,observado,0,0.09531017980432493,loss,"ambos resuelven, r = 1.100",0
+a2,principal,R,FA,U1,3,SUCCESS,SUCCESS,200.0,220.0,2.0,2.2,1,1,0.0,1.0,0.0,1.0,0.09531017980432493,observado,0,0.09531017980432493,loss,"ambos resuelven, r = 1.100",0
+a2,principal,R,FA,U1,4,SUCCESS,SUCCESS,200.0,220.0,2.0,2.2,1,1,0.0,1.0,0.0,1.0,0.09531017980432493,observado,0,0.09531017980432493,loss,"ambos resuelven, r = 1.100",0
+b1,principal,R,FB,U2,2,SUCCESS,TIME_OUT,100.0,150.0,1.0,300.0,1,1,0.0,1.0,0.0,1.0,0.6931471805599453,penalización (piso log 2),1,6.396929655216146,loss,solo resuelve V1,0
+b1,principal,R,FB,U2,3,SUCCESS,TIME_OUT,100.0,300.0,1.0,300.0,1,1,0.0,1.0,0.0,1.0,1.0986122886681098,cota inferior observada,1,6.396929655216146,loss,solo resuelve V1,0
+b1,principal,R,FB,U2,4,SUCCESS,CRASH,100.0,,1.0,,1,1,0.0,1.0,,,0.6931471805599453,penalización (V2 CRASH),1,6.396929655216146,loss,solo resuelve V1,0
+c1,principal,R,FC,U2,2,TIME_OUT,SUCCESS,500.0,250.0,300.0,100.0,1,1,0.0,1.0,0.0,1.0,-0.6931471805599453,cota superior observada,0,-1.791759469228055,win,solo resuelve V2,0
+c1,principal,R,FC,U2,3,TIME_OUT,TIME_OUT,900.0,950.0,300.0,300.0,1,1,0.0,0.1,0.0,0.05,,censura doble (regla ordinal),0,0.0,win,brecha 0.05 < 0.1,0
+c1,principal,R,FC,U2,4,CRASH,SUCCESS,,120.0,,1.2,1,1,,,0.0,1.0,,V1 CRASH (sin valor),0,,win,solo resuelve V2,0
+d1,principal,R,FD,U1,2,SUCCESS,INFEASIBLE,100.0,40.0,1.0,0.5,1,1,0.0,1.0,inf,inf,0.6931471805599453,penalización (alarma X),1,6.396929655216146,loss,alarma X (cuenta como fallo de V2),1
+d1,principal,R,FD,U1,3,SUCCESS,SUCCESS,100.0,100.0,1.0,1.0,1,1,0.0,1.0,0.0,1.0,0.0,observado,0,0.0,tie,"ambos resuelven, r = 1.000",0
+d1,principal,R,FD,U1,4,SUCCESS,SUCCESS,100.0,100.0,1.0,1.0,1,1,0.0,1.0,0.0,1.0,0.0,observado,0,0.0,tie,"ambos resuelven, r = 1.000",0
+e1,adicional,R,FE,U3,2,TIME_OUT,TIME_OUT,900.0,900.0,300.0,300.0,1,1,0.0,0.2,0.0,0.1,,censura doble (regla ordinal),0,0.0,win,brecha 0.1 < 0.2,0
+e1,adicional,R,FE,U3,3,TIME_OUT,TIME_OUT,900.0,900.0,300.0,300.0,1,1,0.0,0.2,0.0,inf,,censura doble (regla ordinal),0,0.0,loss,solo V1 tiene factible,0
+e1,adicional,R,FE,U3,4,TIME_OUT,TIME_OUT,900.0,900.0,300.0,300.0,1,1,-1.0,inf,-0.5,inf,,censura doble (regla ordinal),0,0.0,win,LB -0.5 > -1,0
+e2,adicional,R,FE,U3,2,TIME_OUT,TIME_OUT,900.0,900.0,300.0,300.0,1,1,0.0,0.3,0.0,0.3,,censura doble (regla ordinal),0,0.0,tie,brecha 0.3 ~ 0.3,0
+e2,adicional,R,FE,U3,3,TIME_OUT,TIME_OUT,900.0,900.0,300.0,300.0,1,1,0.0,0.3,0.0,0.3,,censura doble (regla ordinal),0,0.0,tie,brecha 0.3 ~ 0.3,0
+e2,adicional,R,FE,U3,4,TIME_OUT,TIME_OUT,900.0,900.0,300.0,300.0,1,1,0.0,0.3,0.0,0.3,,censura doble (regla ordinal),0,0.0,tie,brecha 0.3 ~ 0.3,0
+g1,principal,D,FG,U1,2,TIME_OUT,SUCCESS,5000.0,4000.0,300.0,200.0,1,1,0.0,1.0,0.0,1.0,,estrato D (regla ordinal),0,-1.0986122886681098,win,solo resuelve V2,0
+g1,principal,D,FG,U1,3,TIME_OUT,TIME_OUT,5000.0,5000.0,300.0,300.0,1,1,0.0,1.0,0.0,1.005,,estrato D (regla ordinal),0,0.0,tie,brecha 1 ~ 1,0
+g1,principal,D,FG,U1,4,SUCCESS,TIME_OUT,4000.0,6000.0,250.0,300.0,1,1,0.0,1.0,0.0,1.0,,estrato D (regla ordinal),0,0.8754687373538999,loss,solo resuelve V1,0
+g2,adicional,D,FG2,U3,2,TIME_OUT,TIME_OUT,900.0,900.0,300.0,300.0,1,1,0.0,0.1,0.0,0.2,,estrato D (regla ordinal),0,0.0,loss,brecha 0.2 > 0.1,0
+g2,adicional,D,FG2,U3,3,TIME_OUT,TIME_OUT,900.0,900.0,300.0,300.0,1,1,0.0,0.1,0.0,0.2,,estrato D (regla ordinal),0,0.0,loss,brecha 0.2 > 0.1,0
+g2,adicional,D,FG2,U3,4,TIME_OUT,TIME_OUT,900.0,900.0,300.0,300.0,1,1,0.0,0.1,0.0,0.2,,estrato D (regla ordinal),0,0.0,loss,brecha 0.2 > 0.1,0
+h1,adicional,R,FH,U3,2,SUCCESS,SUCCESS,100.0,100.0,1.0,1.0,1,1,6.0,6.1,4.9,5.0,0.6931471805599453,penalización (alarma X),1,0.0,loss,alarma X (cuenta como fallo de V2),1
+h1,adicional,R,FH,U3,3,SUCCESS,SUCCESS,100.0,100.0,1.0,1.0,1,1,5.95,6.1,5.95,6.1,0.0,observado,0,0.0,tie,"ambos resuelven, r = 1.000",0
+h1,adicional,R,FH,U3,4,SUCCESS,SUCCESS,100.0,100.0,1.0,1.0,1,1,5.95,6.1,5.95,6.1,0.0,observado,0,0.0,tie,"ambos resuelven, r = 1.000",0

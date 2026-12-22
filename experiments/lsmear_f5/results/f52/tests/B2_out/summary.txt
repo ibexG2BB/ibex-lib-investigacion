@@ -1,0 +1,116 @@
+# Prueba B2: acumulada
+# Análisis registrado en F5-2_REGISTRO.md §6. Celdas: razón V2/V1; ρ < 1 favorece a V2.
+# semillas [2, 3, 4]; límite 300 s; corridas cronometradas: 64 líneas (2 reintentos por CRASH)
+
+## 0. Integridad
+- faltan corridas cronometradas: 0
+- repeticiones con celdas, estado o cotas distintos: 0
+- control celdas cronometradas = celdas con registro (ambas SUCCESS): 0/0
+- problemas de formato o de indicadores: 0
+- carga load1 antes de cada corrida: mediana 0.20, máximo 0.20; corridas con load1 > 1,10 tras la espera: 0
+- alarmas X: 2
+    d1 [común]: V2 s2 (cronometrada) INFEASIBLE donde otra corrida encontró un punto factible (V1 s2 cronometrada, loup 1)
+    h1 [no establecida]: intervalos disjuntos: uplo 6 (V1 s2 cronometrada) > loup 5 (V2 s2 cronometrada); exceso 1
+
+## ANÁLISIS PRINCIPAL: conjunto F52_E
+- estrato R: 5 instancias, 4 familias (K_ef = 4); tipos de valor por semilla: {'observado': 8, 'penalización (piso log 2)': 1, 'cota inferior observada': 1, 'penalización (V2 CRASH)': 1, 'cota superior observada': 1, 'censura doble (regla ordinal)': 1, 'V1 CRASH (sin valor)': 1, 'penalización (alarma X)': 1}
+- semillas con penalización: 3 (instancias 2, familias 2)
+- semillas de R con censura doble: 1 de 15 (7%)
+- **celdas (C1/C2)**: ρ = 1.079 (+7.9 %), IC 95 % [0.394, 2.952], K = 4, K_ef = 4
+- **tiempo PAR2 (C3)**: ρ = 6.635 (+563.5 %), IC 95 % [0.037, 1194.179], K = 4, K_ef = 4 -> C3 NO se cumple
+- **C4 robustez**: fallos nuevos 4 (b1 s2: penalización (piso log 2); b1 s3: cota inferior observada; b1 s4: penalización (V2 CRASH); d1 s2: penalización (alarma X)); R_i > 2: ['b1']; R_i > 1,5: ['b1'] -> NO se cumple
+- **C5 difíciles** (D y R con censura doble): semillas resueltas de D V1 1 / V2 1; instancias: victorias 1, derrotas 0, empates 1 -> se cumple; signos por familia 1 a favor / 0 en contra, p exacta = 1.000
+- fila de la matriz (solo el IC de celdas): INCONCLUSO
+- **lectura registrada de la matriz**: INCONCLUSO (y falla C3, C4)
+  (K < 20: estudio de estimación y robustez. Esta lectura describe el IC; no es una demostración confirmatoria de no inferioridad ni de superioridad: F5-2_REGISTRO.md §6.8.)
+- S9 (sin alarmas X): ρ = 1.024 (+2.4 %), IC 95 % [0.153, 6.841], K = 3, K_ef = 3
+- tiempo, descriptivo: razón observada en los 8 pares resueltos por ambos: GM 0.953; GM desplazada (1 s, PAR2) V1/V2: R 5.79 / 17.83 s, D 448.2 / 416.2 s; tiempo por celda V1 11.514 ms / V2 16.188 ms
+- resueltas: R V1 12 / V2 10 semillas; D V1 1 / V2 1; fallos nuevos 5; soluciones nuevas 3; corridas no resueltas V1 5 / V2 7
+
+### Sensibilidades (principal)
+- S1 solo semillas resueltas por ambos: ρ = 0.969 (-3.1 %), IC 95 % [0.645, 1.454], K = 4, K_ef = 2 -> INCONCLUSO
+- S2 sin el piso de log 2: ρ = 0.999 (-0.1 %), IC 95 % [0.390, 2.560], K = 4, K_ef = 4 -> INCONCLUSO
+- S3 unidad instancia, bootstrap por familias: ρ = 1.049 (+4.9 %), IC 95 % [0.643, 1.698], K = 4, K_ef = 4 (bootstrap; unidad instancia) -> INCONCLUSO
+- S4 hs unidas: ρ = 1.058 (+5.8 %), IC 95 % [0.160, 7.007], K = 3, K_ef = 3 -> INCONCLUSO
+- S5 sin familias con contacto (ex8_5, himmel, dualc): ρ = 1.024 (+2.4 %), IC 95 % [0.153, 6.841], K = 3, K_ef = 3 -> INCONCLUSO
+- S6 fuente U1: ρ = 1.087 (+8.7 %), IC 95 % [0.167, 7.082], K = 2, K_ef = 2 -> INCONCLUSO
+- S6 fuente U2: ρ = 1.070 (+7.0 %), IC 95 % [0.000, 16873.528], K = 2, K_ef = 2 -> INCONCLUSO
+- S7 censura doble como empate: ρ = 1.176 (+17.6 %), IC 95 % [0.528, 2.618], K = 4, K_ef = 4 -> INCONCLUSO
+- S8 tiempo con cotas observadas (en vez de PAR2): ρ = 5.743 (+474.3 %), IC 95 % [0.062, 528.662], K = 4, K_ef = 4 -> INCONCLUSO
+- S9 sin instancias con alarma X: ρ = 1.024 (+2.4 %), IC 95 % [0.153, 6.841], K = 3, K_ef = 3 -> INCONCLUSO
+- S10 sin fusionar process y hs114 (K de F5-2 v2): ρ = 1.079 (+7.9 %), IC 95 % [0.394, 2.952], K = 4, K_ef = 4 -> INCONCLUSO
+- S11 agrupada por primer token (S2 de F5-3a): ρ = 1.079 (+7.9 %), IC 95 % [0.394, 2.952], K = 4, K_ef = 4 -> INCONCLUSO
+- C6 (descriptivo; PROPUESTA §6.7): GM con peso por instancia 1.049 (> 1); solo familias sin contacto previo con V2 1.024 (> 1); con peso por familia (principal) 1.079 (> 1)
+
+### Por familia (principal, estrato R, regla principal)
+  familia      fuente  n   R_fam  instancias (R_i)
+  FC           U2      1   0.500  c1 (0.500)
+  FA           U1      2   0.938  a1 (0.800), a2 (1.100)
+  FD           U1      1   1.260  d1 (1.260)
+  FB           U2      1   2.289  b1 (2.289)
+
+### Por fuente (principal)
+- U1: ρ = 1.087 (+8.7 %), IC 95 % [0.167, 7.082], K = 2, K_ef = 2
+- U2: ρ = 1.070 (+7.0 %), IC 95 % [0.000, 16873.528], K = 2, K_ef = 2
+
+### Instancias difíciles (principal): D y semillas de R con censura doble
+  c1               R win   s3 win (brecha 0.05 < 0.1)
+  g1               D tie   s2 win (solo resuelve V2); s3 tie (brecha 1 ~ 1); s4 loss (solo resuelve V1)
+
+## ANÁLISIS SECUNDARIO: conjunto ampliado F52_E + F53_E
+- estrato R: 8 instancias, 6 familias (K_ef = 5); tipos de valor por semilla: {'observado': 10, 'censura doble (regla ordinal)': 7, 'penalización (alarma X)': 2, 'penalización (piso log 2)': 1, 'cota inferior observada': 1, 'penalización (V2 CRASH)': 1, 'cota superior observada': 1, 'V1 CRASH (sin valor)': 1}
+- semillas con penalización: 4 (instancias 3, familias 3)
+- semillas de R con censura doble: 7 de 24 (29%)  ATENCIÓN: > 20 %: el cribado de 60 s no anticipó la dificultad a 300 s
+- **celdas (C1/C2)**: ρ = 1.113 (+11.3 %), IC 95 % [0.560, 2.209], K = 6, K_ef = 5
+- **tiempo PAR2 (C3)**: ρ = 3.531 (+253.1 %), IC 95 % [0.205, 60.686], K = 6, K_ef = 6 -> C3 NO se cumple
+- **C4 robustez**: fallos nuevos 5 (b1 s2: penalización (piso log 2); b1 s3: cota inferior observada; b1 s4: penalización (V2 CRASH); d1 s2: penalización (alarma X); h1 s2: penalización (alarma X)); R_i > 2: ['b1']; R_i > 1,5: ['b1'] -> NO se cumple
+- **C5 difíciles** (D y R con censura doble): semillas resueltas de D V1 1 / V2 1; instancias: victorias 2, derrotas 1, empates 2 -> se cumple; signos por familia 2 a favor / 1 en contra, p exacta = 1.000
+- fila de la matriz (solo el IC de celdas): INCONCLUSO
+- **lectura registrada de la matriz**: INCONCLUSO (y falla C3, C4)
+  (K < 20: estudio de estimación y robustez. Esta lectura describe el IC; no es una demostración confirmatoria de no inferioridad ni de superioridad: F5-2_REGISTRO.md §6.8.)
+- S9 (sin alarmas X): ρ = 1.024 (+2.4 %), IC 95 % [0.153, 6.841], K = 4, K_ef = 3
+- tiempo, descriptivo: razón observada en los 11 pares resueltos por ambos: GM 0.966; GM desplazada (1 s, PAR2) V1/V2: R 16.87 / 32.82 s, D 518.6 / 499.7 s; tiempo por celda V1 11.214 ms / V2 14.600 ms
+- resueltas: R V1 15 / V2 13 semillas; D V1 1 / V2 1; fallos nuevos 5; soluciones nuevas 3; corridas no resueltas V1 14 / V2 16
+
+### Sensibilidades (ampliado)
+- S1 solo semillas resueltas por ambos: ρ = 0.979 (-2.1 %), IC 95 % [0.893, 1.073], K = 6, K_ef = 3 -> NO INFERIOR, sin diferencia significativa
+- S2 sin el piso de log 2: ρ = 0.999 (-0.1 %), IC 95 % [0.529, 1.887], K = 6, K_ef = 5 -> INCONCLUSO
+- S3 unidad instancia, bootstrap por familias: ρ = 1.081 (+8.1 %), IC 95 % [0.724, 1.600], K = 6, K_ef = 5 (bootstrap; unidad instancia) -> INCONCLUSO
+- S4 hs unidas: ρ = 1.105 (+10.5 %), IC 95 % [0.407, 3.000], K = 5, K_ef = 4 -> INCONCLUSO
+- S5 sin familias con contacto (ex8_5, himmel, dualc): ρ = 1.079 (+7.9 %), IC 95 % [0.394, 2.952], K = 5, K_ef = 4 -> INCONCLUSO
+- S6 fuente U1: ρ = 1.087 (+8.7 %), IC 95 % [0.167, 7.082], K = 2, K_ef = 2 -> INCONCLUSO
+- S6 fuente U2: ρ = 1.070 (+7.0 %), IC 95 % [0.000, 16873.528], K = 2, K_ef = 2 -> INCONCLUSO
+- S6 fuente U3: ρ = 1.260 (+26.0 %), IC 95 % [—, —], K = 2, K_ef = 1 -> SIN IC
+- S7 censura doble como empate: ρ = 1.158 (+15.8 %), IC 95 % [0.763, 1.756], K = 6, K_ef = 6 -> INCONCLUSO
+- S8 tiempo con cotas observadas (en vez de PAR2): ρ = 3.207 (+220.7 %), IC 95 % [0.264, 38.949], K = 6, K_ef = 6 -> INCONCLUSO
+- S9 sin instancias con alarma X: ρ = 1.024 (+2.4 %), IC 95 % [0.153, 6.841], K = 4, K_ef = 3 -> INCONCLUSO
+- S10 sin fusionar process y hs114 (K de F5-2 v2): ρ = 1.113 (+11.3 %), IC 95 % [0.560, 2.209], K = 6, K_ef = 5 -> INCONCLUSO
+- S11 agrupada por primer token (S2 de F5-3a): ρ = 1.113 (+11.3 %), IC 95 % [0.560, 2.209], K = 6, K_ef = 5 -> INCONCLUSO
+- C6 (descriptivo; PROPUESTA §6.7): GM con peso por instancia 1.081 (> 1); solo familias sin contacto previo con V2 1.079 (> 1); con peso por familia (principal) 1.113 (> 1)
+
+### Por familia (ampliado, estrato R, regla principal)
+  familia      fuente  n   R_fam  instancias (R_i)
+  FC           U2      1   0.500  c1 (0.500)
+  FA           U1      2   0.938  a1 (0.800), a2 (1.100)
+  FD           U1      1   1.260  d1 (1.260)
+  FH           U3      1   1.260  h1 (1.260)
+  FB           U2      1   2.289  b1 (2.289)
+  familias sin valor (no entran en K_ef): ['FE']
+
+### Por fuente (ampliado)
+- U1: ρ = 1.087 (+8.7 %), IC 95 % [0.167, 7.082], K = 2, K_ef = 2
+- U2: ρ = 1.070 (+7.0 %), IC 95 % [0.000, 16873.528], K = 2, K_ef = 2
+- U3: ρ = 1.260 (+26.0 %), IC 95 % [—, —], K = 2, K_ef = 1
+
+### Instancias difíciles (ampliado): D y semillas de R con censura doble
+  c1               R win   s3 win (brecha 0.05 < 0.1)
+  e1               R win   s2 win (brecha 0.1 < 0.2); s3 loss (solo V1 tiene factible); s4 win (LB -0.5 > -1)
+  e2               R tie   s2 tie (brecha 0.3 ~ 0.3); s3 tie (brecha 0.3 ~ 0.3); s4 tie (brecha 0.3 ~ 0.3)
+  g1               D tie   s2 win (solo resuelve V2); s3 tie (brecha 1 ~ 1); s4 loss (solo resuelve V1)
+  g2               D loss  s2 loss (brecha 0.2 > 0.1); s3 loss (brecha 0.2 > 0.1); s4 loss (brecha 0.2 > 0.1)
+
+## EVIDENCIA ACUMULADA F4-2 E + F5-2 (secundaria; nunca decide; DISENO §10)
+- regla principal, F5-2 principal: ρ = 0.980 (-2.0 %), IC 95 % [0.839, 1.144], K = 20, K_ef = 20; familias F4-2 16 (ρ F4-2 sola 0.956), F5-2 4, compartidas y fundidas: []
+- regla principal, F5-2 ampliado: ρ = 0.991 (-0.9 %), IC 95 % [0.854, 1.151], K = 21, K_ef = 21; familias F4-2 16 (ρ F4-2 sola 0.956), F5-2 5, compartidas y fundidas: []
+- regla S4, F5-2 principal: ρ = 0.970 (-3.0 %), IC 95 % [0.817, 1.152], K = 18, K_ef = 18; familias F4-2 15 (ρ F4-2 sola 0.953), F5-2 3, compartidas y fundidas: []
+- regla S4, F5-2 ampliado: ρ = 0.984 (-1.6 %), IC 95 % [0.834, 1.159], K = 19, K_ef = 19; familias F4-2 15 (ρ F4-2 sola 0.953), F5-2 4, compartidas y fundidas: []

@@ -1,0 +1,18 @@
+set,inst,stratum,family,seed,outcome,why
+principal,c1,R,FC,3,win,brecha 0.05 < 0.1
+principal,g1,D,FG,2,win,solo resuelve V2
+principal,g1,D,FG,3,tie,brecha 1 ~ 1
+principal,g1,D,FG,4,loss,solo resuelve V1
+ampliado,c1,R,FC,3,win,brecha 0.05 < 0.1
+ampliado,e1,R,FE,2,win,brecha 0.1 < 0.2
+ampliado,e1,R,FE,3,loss,solo V1 tiene factible
+ampliado,e1,R,FE,4,win,LB -0.5 > -1
+ampliado,e2,R,FE,2,tie,brecha 0.3 ~ 0.3
+ampliado,e2,R,FE,3,tie,brecha 0.3 ~ 0.3
+ampliado,e2,R,FE,4,tie,brecha 0.3 ~ 0.3
+ampliado,g1,D,FG,2,win,solo resuelve V2
+ampliado,g1,D,FG,3,tie,brecha 1 ~ 1
+ampliado,g1,D,FG,4,loss,solo resuelve V1
+ampliado,g2,D,FG2,2,loss,brecha 0.2 > 0.1
+ampliado,g2,D,FG2,3,loss,brecha 0.2 > 0.1
+ampliado,g2,D,FG2,4,loss,brecha 0.2 > 0.1

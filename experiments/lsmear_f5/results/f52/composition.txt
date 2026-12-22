@@ -1,0 +1,85 @@
+# F5-2, diseño definitivo (composición B): composición congelada y comprobaciones de consistencia
+# Solo lee archivos congelados y publicados; no ejecuta IBEX ni usa ningún dato de V2.
+
+## 1. Listas congeladas (sha256 comprobados)
+  afed1fada6a1fa23eb7e36e15785cb1b5ea9aee3ced5eacc372f90f53e15ae15  f52a/lists/F52_E.txt  (34 instancias)
+  3ac93264aa8c687f923718eb38bf145aa56cba6797761594b74400eb3cf4fa8e  f52a/lists/F52_H.txt  (11 instancias)
+  94fffa5b5027461c07e2dee3c12e3d42aca4803ec24a302174da52bb9c33f190  f53a/lists/F53_E.txt  (6 instancias)
+  6618d453ab9fcbc2731dbdeab058b90444bf047862ba813fa2345b7339a56904  f53a/lists/F53_H.txt  (5 instancias)
+
+## 2. F5-2a (COCONUT + GLOBALLib): elegibles, topes y reserva
+  elegibles R/D en population.csv: 47; (clase, decisión): {('D', 'E'): 17, ('D', 'H'): 5, ('D', 'fuera'): 2, ('R', 'E'): 17, ('R', 'H'): 6}
+  E: 34 (R 17, D 17); H: 11 (R 6, D 5) = DISENO §2 (17/17 y 6/5)
+
+## 3. F5-3a (MINLPLib): 12 elegibles frente a 11 distribuidas
+  elegibles en el cribado: 12 (R 10, D 2)
+  fuera por el tope de 3 por familia: 1 (st_qpk3, R, familia st_iqp: «familia st_iqp ya tiene 3»)
+  distribuidas: 11 = E 6 (R 5, D 1) + H 5 (R 4, D 1)
+  topes: máximo por familia 3 (≤ 3; st_iqp tiene 3 tras el tope), máximo en D 1 (≤ 2)
+  reserva, estrato «la familia tiene R» = False: k = 2 -> H = floor(k/3 + 0,5) = 1: minlphi (reproducido con sha256(«F5-3|holdout|» + familia))
+  reserva, estrato «la familia tiene R» = True: k = 6 -> H = floor(k/3 + 0,5) = 2: hs62, st_iqp (reproducido con sha256(«F5-3|holdout|» + familia))
+  familias de E nueva: ['ann', 'mathopt', 'pricing', 'st_e16', 'wastewater']; de H nueva: ['hs62', 'minlphi', 'st_iqp']; disjuntas con la regla principal
+
+## 4. Familias de E (regla principal de F5-3a: process ~ hs114 y hs101 ~ hs102 en una familia cada una)
+  principal (F52_E): 34 instancias (R 17, D 17)
+    principal              K(R) = 14   familias D = 14
+    sin fusión (F5-2 v2)   K(R) = 15   familias D = 15
+    S4 hs unidas           K(R) =  8   familias D = 11
+    S2 agrupada            K(R) =  8   familias D = 11
+  ampliado (F52_E + F53_E): 40 instancias (R 22, D 18)
+    principal              K(R) = 18   familias D = 15
+    sin fusión (F5-2 v2)   K(R) = 19   familias D = 16
+    S4 hs unidas           K(R) = 12   familias D = 12
+    S2 agrupada            K(R) = 12   familias D = 12
+
+  R, regla principal, conjunto principal (K = 14):
+    avgas      avgasa, avgasb
+    dualc      dualc2, dualc5
+    ex8_5      ex8_5_6
+    himmel     himmelbk
+    hs056      hs056
+    hs109      hs109
+    hs113      hs113
+    hs114      process, hs114
+    hs116      hs116
+    hs119      hs119
+    hs28       genhs28
+    odfits     odfits
+    pentagon   pentagon
+    srcpm      srcpm
+  R, familias nuevas del conjunto ampliado:
+    ann        ann_fermentation_exp
+    mathopt    mathopt3
+    st_e16     st_e16
+    wastewater wastewater02m1, wastewater04m1
+  D, regla principal (conjunto ampliado; pricing es la única D nueva):
+    batch      batch
+    chakra     chakra
+    dualc      dualc8
+    ex5_2      ex5_2_5
+    ex6_2      ex6_2_5, ex6_2_7
+    ex8_4      ex8_4_6, ex8_4_8
+    fccu       fccu
+    hs101      hs101, hs102
+    hs108      hs108
+    hs112      hs112
+    hs117      hs117
+    portfl1    portfl1
+    pricing    pricing050
+    prodpl     prodpl1
+    qp         qp1
+
+  Relaciones declaradas (no cambian ninguna instancia):
+    process (E) ~ hs114: process (GLOBALLib) y hs114 (COCONUT): el mismo proceso de alquilación, mismo objetivo; process con igualdades, HS114 con tolerancias ±1 %
+    hs102 (E) ~ hs101: HS101-HS103: la misma función con otro parámetro (variantes de datos)
+    hs103 (H) ~ hs101: HS101-HS103: la misma función con otro parámetro (variantes de datos)
+    hs103 está en H (F52_H) y es de la familia de hs101/hs102 (E-D): H no es disjunta de E por familia en ese caso.
+    Con S4 (hs unidas) y S2, hs62 (F53_H) comparte «hs» con E; con S2, st_iqp (F53_H) comparte «st» con st_e16 (E).
+
+## 5. Archivos de las instancias de E
+  40 archivos .bch: seguidos por git e idénticos a HEAD; los de benchs/optim, además, idénticos a master
+  (6d13d4ba9); los de F5-3a, con el sha256 publicado en f53a/results_hashes_f53a.txt. El sha256 del contenido
+  de cada uno queda en composition.csv (columna sha256) y lo comprueban los scripts de corrida.
+
+## 6. Corridas cortas (V1 < 1 s en el cribado; R): pares repetidos hasta 5 veces
+  ann_fermentation_exp, avgasb, dualc2, genhs28, hs056, hs109, hs114, hs116, mathopt3, process, st_e16, wastewater04m1

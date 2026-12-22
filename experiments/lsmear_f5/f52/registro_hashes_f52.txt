@@ -1,0 +1,51 @@
+# F5-2: hashes del registro definitivo (F5-2_REGISTRO.md §10), escritos ANTES de cualquier corrida de V2 sobre E.
+# Rutas relativas a experiments/lsmear_f5/. Comprobación: grep -E '^[0-9a-f]{64}  ' f52/registro_hashes_f52.txt | sha256sum -c
+# (run_f52.sh lo hace antes de cada fase).
+# Binario congelado (no versionado; comprobado contra ../lsmear_f4/freeze_v2n.txt):
+#   875183823986d274b2f00860691219c748cf1fc7e58b7e3677757eb1a894c29f  bin_f4/f4_run
+## registro, scripts y planes
+ed67c8aa428b537aae20e9173d98f4b6b40c42e5e3ce2b34c277c5a44b8c138f  f52/F5-2_REGISTRO.md
+5684bf2ab2400bb0158fff5f1cbf02ce662171465d3da82029ae1ef7d38059b4  f52/f52_compose.py
+47484eceb5d2e78d21db106c27426378cd80da881fd3b7e486d7689fcbf41aa8  f52/f52_plan.py
+e5dda95625e71e88b7603d80c0786cdb3ec1fa246c9058ec7a3fdd72547ea7cb  f52/f52_identity.py
+93b150af00cfcba11cc5b88b8a13c941f8cead6ca9093a02f82f8d3addc7de92  f52/f52_resume.py
+f5d3ee86d6dddb4036555ba1b9f9ea267e15a4a2b0423087cf83da860907d6a9  f52/f52_analyze.py
+110645c98018ee0b2b994f4dc12ea330bda1784943ab9ccdbaa5e764eda34c0c  f52/f52_analyze_tests.py
+8cec8b5f608a51ea54cd35f9af092fad2307c9c645013e76fcdcc41a0c94f447  f52/run_f52.sh
+79958d26a164758f7970a3f1a3df700c09de8fef5cd93eeab20d8af8897c6068  f52/run_timing_f52.sh
+ce340e75edacad5fbb1596076206484a63374be3e395a1fe4e3a2dec07bea4f2  f52/run_logged_f52.sh
+1fd70efeee1c0f2fa906a9c393ff7a20ece6f10f47e49fedcb562e74783cc71f  results/f52/composition.csv
+500c2e3e31581336293f16bbeeacce262eebe2da6c22cac9b186a166fc619830  results/f52/composition.txt
+b6bb09141832fffac06bf39e7f0648405f5c7ca162ae47b17e250c09a3eba5ed  results/f52/plan_timed_R.tsv
+6f992273af55e993cec3df6555c005c472736dc1101c82b5c3c603ce48af7424  results/f52/plan_timed_D.tsv
+0118b98ec99b7f2d70b5fbbb0b29120010f1d77aa3a1d5d0228745bf90d6e6cf  results/f52/plan_logged.tsv
+## salidas de las pruebas del analizador (f52_analyze_tests.py)
+82e573ac89d4839b49e2a5fcc120a325ce1a58de3c6e572dfe5a35f70728b325  results/f52/tests/A_out/criteria.json
+0a47fe14940e94449ce8cd4dd6262cff4c4c5725618f94ca7d0ba04b0d00f68a  results/f52/tests/A_out/summary.txt
+44815fef9344c44ff02fc20fae131b759ee3db8e840dc89108195a8fbc0b87f3  results/f52/tests/B2_out/criteria.json
+715b771274c85fbcd4180c39ba47f420dab252a0a495f5dc85f467378e46bb45  results/f52/tests/B2_out/summary.txt
+6fc914dd40f1c00c42be5d7cdcd14c6a7a2f343192453b4fcec26b573b7088eb  results/f52/tests/B3_out/criteria.json
+f3e04e51fecaef000351b43982820ebc26ef3cd570c06d173af41ec43704ff4b  results/f52/tests/B3_out/summary.txt
+ef4e4d8262dab255058d8c0ae321abd1de4474ded7ebef27df2684fb86d8d359  results/f52/tests/B_out/criteria.json
+cfbf25ae6e471926d7305713c005262ede4979ebddc7cc36dcffbb66b5fc6769  results/f52/tests/B_out/summary.txt
+ee966f3ffee047250bffdcfae2f11ab400e208e1e21023b6f9fed1af5a350017  results/f52/tests/C1_out/criteria.json
+ca7d3a1c153b29ee1f8a57e8b97e7a27bc6a4620dba5f27eac6d69492a42cf9c  results/f52/tests/C1_out/summary.txt
+9185d6ef4448def491fefe7419a3ea57d445005499e78642d360498b79990127  results/f52/tests/C2_out/criteria.json
+25294a564456383773d28b36cb621690b6a3eb932c6f24faf4f2e8ae13e351fd  results/f52/tests/C2_out/summary.txt
+## archivos externos que se usan (ya publicados)
+8f3c6393f8ad2ab1a05b178e40093702dde1f917114f18096803cdef504d4d4d  F5-2_DISENO.md
+29614e202f3440a381af0994f966ed69ffc5d7bc5291e4216886b9e5bc108455  F5-2_PROPUESTA.md
+afed1fada6a1fa23eb7e36e15785cb1b5ea9aee3ced5eacc372f90f53e15ae15  f52a/lists/F52_E.txt
+3ac93264aa8c687f923718eb38bf145aa56cba6797761594b74400eb3cf4fa8e  f52a/lists/F52_H.txt
+94fffa5b5027461c07e2dee3c12e3d42aca4803ec24a302174da52bb9c33f190  f53a/lists/F53_E.txt
+6618d453ab9fcbc2731dbdeab058b90444bf047862ba813fa2345b7339a56904  f53a/lists/F53_H.txt
+355952bb772355fada857026459cb5494fe7930fc45a8f246d5a8fa5bdc9fad7  results/f52a/population.csv
+005659711527f016a439ee2e8fa22bae36cb6fb4ca7fedf15451ba62ee6afc88  results/f53a/population.csv
+231e86cc4e589daed7a5d2de1e3440430471e4c400d4af97cdf9e729685020fd  results/f53a/links.csv
+6f153e86e9dabf006d89de144c64ff93ec733f96304ddcd49580764c3e92d666  f53a/results_hashes_f53a.txt
+532fad92878759e77eecb1428a61a5fa34c4ed7f8a8e046b302ee782bed81376  f53a/f53a_lib.py
+d5baf8f59fd6df6a1c6c3d10da2e12adc4b77879fc17a635436b33d9bf391479  ../lsmear_f4/freeze_v2n.txt
+ce50c82d5c513f33edba25bc7e478cb8cafa5d022ff235b77f171d1df10228f4  ../lsmear_f4/results/f42b_timed_E.tsv
+cf92117f6f6df9243f189c81ec8eaed9e972276a0ad5687004add4aeabfd41bb  ../lsmear_f4/results/f42b/per_instance.csv
+21e62a1a64cc6b894433b6758c6dc645aacf76b6ea85d71dad01487dad639769  ../lsmear_f4/f42_design/frozen/instances_E_final.txt
+1167828355fb711b1e5dc95c473065b3e94fb62f59dd8a2c951aaefe92a21a29  ../lsmear_f4/f42_design/f42_lib.py

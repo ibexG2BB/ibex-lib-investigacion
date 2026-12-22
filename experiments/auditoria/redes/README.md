@@ -336,6 +336,47 @@ Escala, 32 instancias `ctr`, 60 s, δ por defecto. Semilla 0 = corrida base; sem
   falsos óptimos de SCIP en este conjunto es baja (3 de 80 declaraciones en full), pero no es
   nula ni estable. Una auditoría debe correr varias semillas.
 
+### 12. Couenne en detalle (`scripts/couenne_detalle.py`; en curso)
+
+El script llama al ejecutable `couenne` directamente: escribe el `.nl` con nombres simbólicos y
+un `couenne.opt` por corrida, y lee el `.sol` a mano. El registro completo se guarda comprimido
+en `resultados/<salida>_logs/`. Una caída queda registrada con su código de salida. Cada fila
+guarda la versión del ejecutable.
+
+| etapa | qué prueba | corridas |
+|---|---|---|
+| E1 | Reproducir las 3 anomalías y 5 controles con registro detallado; 2 repeticiones; 120 s | 16 |
+| E2 | Apagar una componente por vez (FBBT, OBBT, ABT, RCBT, FBBT en ramificación, heurística local) y `feas_tolerance` 10⁻⁶/10⁻⁷/10⁻⁹ | 45 |
+| E3 | Escritura de tanh: f1 = 1−2/(e^{2a}+1) (la usada), f2 = 2/(1+e^{−2a})−1, f3 = (e^{2a}−1)/(e^{2a}+1) | 16 |
+| E4 | Semillas (`random_generator_seed` 1–3) y permutaciones del modelo (orden de entradas y neuronas, 1–3); piloto `ctr` 30 s y casos 120 s | 510 |
+| E5 | Misma tolerancia nominal que los demás (`feas_tolerance` 10⁻⁶) en todo `ctr`: piloto 30 s, escala 60 s | 144 |
+
+Las 3 anomalías son: falso infactible en `rand_d6_w16_L3_s4_ctr` (red y full), falso óptimo
+−1,96 en `rand_d4_w16_L3_s4_ctr` full y caída en `styb_d4_w16_L2_ctr` red. Los controles son el
+mismo problema en la otra formulación, `rand_d6_w8_L3_s4_ctr` (falso óptimo de SCIP) y
+`rand_L4_s4_r2_ctr` (mal condicionado).
+
+Hallazgos previos a correr en el computador propio:
+* **La tolerancia por defecto de Couenne es 10⁻⁵** (`feas_tolerance`, según el código fuente),
+  diez veces más laxa que la de SCIP, Gurobi, BARON y MAiNGO (10⁻⁶). Las corridas de la
+  sección 7 la usaron. En sus propias unidades, la amplificación de Couenne de 49–92 veces 10⁻⁶
+  equivale a 5–9 veces su tolerancia. E5 lo compara a igual tolerancia nominal.
+* **Una opción desconocida en `couenne.opt` hace abortar a Couenne** (`IpoptException`, código
+  134). `couenne_detalle.py version` prueba cada opción antes de correr.
+* **Compilación de referencia en el servidor:** Couenne 0.5 compilado desde el código fuente
+  (rama stable/0.5; Bonmin 1.8, Cbc 2.10, Ipopt 3.14, MUMPS 5.9.2). El E1 en el servidor
+  (`resultados/couenne_detalle_servidor.jsonl`) **no reproduce ninguna de las 3 anomalías**:
+  * resuelve `rand_d6_w16_L3_s4_ctr` (−6, el óptimo) en 0,2 s;
+  * en `rand_d4_w16_L3_s4_ctr` full llega al límite sin declarar un óptimo falso;
+  * no se cae en `styb_d4_w16_L2_ctr`.
+
+  Las anomalías dependen de la compilación de AMPL o del sistema. Por eso E1–E5 deben correrse
+  con el Couenne de AMPL.
+* **En la compilación del servidor**, `rand_L4_s4_r2_ctr` red declara óptimo −1,5495 con un
+  punto que viola 1,9·10⁻⁵, casi el doble de su propia tolerancia. Es 0,093 (6 %) mejor que lo
+  posible: el óptimo verificado es −1,4562. Es un error tipo A/B grande, con la tolerancia por
+  defecto.
+
 ## Lectura
 
 * **Corrección:** hay errores reales y medibles. El caso más fuerte es el de espacio

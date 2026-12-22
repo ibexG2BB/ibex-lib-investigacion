@@ -1,0 +1,8 @@
+# F5-2: comprobaciones de identidad antes de las corridas cronometradas (F5-2_REGISTRO.md §5)
+I1 (F4-2 E, 24 instancias x semillas 1-3 x V1, V2; 300 s): 144/144 corridas idénticas (estado, celdas, uplo y loup)
+I2 (cribado: V1, semilla 1, 60 s): R 22/22 con SUCCESS y las mismas celdas; D 17/18 con TIME_OUT
+I3 (indicadores de brazo v2/v2n): correctos
+I4 (reservas intactas): ninguna instancia de F52_H ni F53_H en los archivos de F5-2
+  FALLO: I2 hs117 (D): cribado TIME_OUT / ahora SUCCESS 17274
+IDENTIDAD: FALLA
+identity failed

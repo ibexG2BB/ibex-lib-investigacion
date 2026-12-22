@@ -1,0 +1,54 @@
+F5-2: respaldo descargable de los datos crudos (fuera de GitHub)
+================================================================
+
+Preparado a partir de exp/lsmear-f5 en el commit @C@ (resultados de F5-2).
+
+CONTENIDO DEL PAQUETE
+---------------------
+El paquete es un archivo tar, F5-2_respaldo_@C@.tar, dividido en partes de 95 MiB:
+  F5-2_respaldo_@C@.tar.part-aa, .part-ab, ...
+
+Dentro del tar hay:
+  f52_data_@C@.tar             data/f52/: registros de las 240 corridas con registro (E1 y dual, ya comprimidos
+                               con gzip) y la copia del binario congelado f4_run (sha256 875183823986...94c29f)
+  f52_data_@C@.tar.sha256
+  f52_results_@C@.tar.xz       results/f52/: líneas RESULT de todas las corridas (identidad, cronometradas, con
+                               registro), registros de los drivers, salidas del análisis y de las pruebas
+  f52_results_@C@.tar.xz.sha256
+  MANIFEST_F5-2.txt            sha256 y tamaño de cada archivo de los dos archivos anteriores
+
+results/f52/ también está publicado en git (exp/lsmear-f5); el paquete lo incluye para que sea autosuficiente.
+data/f52/ no está en git.
+
+SHA256SUMS lista el sha256 de cada parte y del paquete completo. PRUEBA_RESTAURACION.txt es la prueba hecha al
+prepararlo: unir las partes, comprobar todos los sha256, extraer y comparar cada archivo con MANIFEST y con el original.
+
+RESTAURAR EN LINUX O MACOS
+--------------------------
+1. Comprobar las partes:
+     sha256sum -c SHA256SUMS --ignore-missing
+   En macOS, usar "shasum -a 256 -c" en lugar de "sha256sum -c".
+2. Unir las partes:
+     cat F5-2_respaldo_@C@.tar.part-* > F5-2_respaldo_@C@.tar
+3. Comprobar el paquete completo:
+     sha256sum -c SHA256SUMS --ignore-missing
+4. Extraer el paquete y comprobar los archivos internos:
+     mkdir F5-2_respaldo && tar -xf F5-2_respaldo_@C@.tar -C F5-2_respaldo
+     cd F5-2_respaldo
+     sha256sum -c f52_data_@C@.tar.sha256
+     sha256sum -c f52_results_@C@.tar.xz.sha256
+5. Opcional: extraer los datos dentro de experiments/lsmear_f5/ del repositorio:
+     tar -xf f52_data_@C@.tar
+     xz -dc f52_results_@C@.tar.xz | tar -xf -
+   Se crean data/f52/ y results/f52/. Cada archivo puede comprobarse contra MANIFEST_F5-2.txt.
+
+RESTAURAR EN WINDOWS (PowerShell)
+---------------------------------
+1. Comprobar cada parte. Debe dar el mismo valor que SHA256SUMS:
+     Get-FileHash .\F5-2_respaldo_@C@.tar.part-aa -Algorithm SHA256
+2. Unir las partes en orden alfabético:
+     cmd /c copy /b F5-2_respaldo_@C@.tar.part-aa+F5-2_respaldo_@C@.tar.part-ab+... F5-2_respaldo_@C@.tar
+   Hay que escribir todas las partes, en orden, separadas por "+".
+3. Comprobar el paquete:
+     Get-FileHash .\F5-2_respaldo_@C@.tar -Algorithm SHA256
+4. Extraerlo con "tar -xf" (incluido en Windows 10 y posteriores) o con 7-Zip; el .tar.xz, con 7-Zip.

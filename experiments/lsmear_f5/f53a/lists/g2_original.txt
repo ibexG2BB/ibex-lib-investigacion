@@ -1,0 +1,13 @@
+# F5-3a G2 análogo: originales de benchs/optim
+benchs/optim/medium/ex2_1_9.bch
+benchs/optim/easy/ex7_3_3.bch
+benchs/optim/easy/ex4_1_9.bch
+benchs/optim/easy/ex14_1_3.bch
+benchs/optim/easy/ex14_2_6.bch
+benchs/optim/medium/ex2_1_8.bch
+benchs/optim/easy/ex3_1_1.bch
+benchs/optim/easy/ex14_2_8.bch
+benchs/optim/medium/ex14_2_7.bch
+benchs/optim/medium/ex5_2_2_case3.bch
+benchs/optim/medium/ex6_2_12.bch
+benchs/optim/easy/ex6_1_2.bch

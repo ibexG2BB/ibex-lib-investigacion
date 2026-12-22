@@ -1,0 +1,195 @@
+name,nvars,ncons,probtype,op_class,family_f53v,family,family_s1,family_s2,group,excluded,screen,reason
+alkylation,10,11,NLP,compatible,alkylation,alkylation,alkylation,alkylation,alkylation,True,False,"N:alkylation -[optimo: óptimo -1768.806964 dentro del intervalo de hs114. proceso de alquilación de HS114 (Bracken-McCormick): mismas 10 variables, mismas ecuaciones con tolerancias 0,99/1,0101 y el mismo objetivo, en forma de maximización]-> N:hs114"
+ann_compressor_exp,96,95,NLP,compatible,ann_compressor,ann,ann,ann,ann_compressor,False,True,
+ann_compressor_tanh,96,95,NLP,compatible,ann_compressor,ann,ann,ann,ann_compressor,False,True,
+ann_fermentation_exp,12,9,NLP,compatible,ann_fermentation,ann,ann,ann,ann_fermentation,False,True,
+ann_fermentation_tanh,12,9,NLP,compatible,ann_fermentation,ann,ann,ann,ann_fermentation,False,True,
+ann_peaks_exp,100,98,NLP,compatible,ann_peaks,ann,ann,ann,ann_peaks,False,True,
+ann_peaks_tanh,100,98,NLP,compatible,ann_peaks,ann,ann,ann,ann_peaks,False,True,
+bayes2_20,86,77,QCP,compatible,bayes,bayes,bayes,bayes,bayes2_20,False,True,
+bayes2_30,86,77,QCP,compatible,bayes,bayes,bayes,bayes,bayes2_30,False,True,
+bayes2_50,86,77,QCP,compatible,bayes,bayes,bayes,bayes,bayes2_50,False,True,
+demo7,70,57,QCQP,compatible,demo,demo,demo,demo,demo7,False,True,
+dispatch,4,2,QCQP,compatible,dispatch,dispatch,dispatch,dispatch,dispatch,False,True,
+elec25,75,25,NLP,compatible,elec,elec,elec,elec,elec25,False,True,
+eq6_1,16,60,NLP,compatible,eq,eq,eq,eq,eq6_1,False,True,
+etamac,97,70,NLP,dudoso,etamac,etamac,etamac,etamac,etamac,False,True,
+ex8_3_9,78,45,QCP,compatible,ex8_3,ex8_3,ex8_3,ex8,ex8_3_9,False,True,
+filter,2,1,NLP,dudoso,filter,filter,filter,filter,filter,False,True,
+gsg_0001,78,112,NLP,compatible,gsg,gsg,gsg,gsg,gsg_0001,False,True,
+hs62,3,1,NLP,compatible,hs62,hs62,hs,hs,hs62,False,True,
+inscribedsquare01,8,8,NLP,compatible,inscribedsquare,inscribedsquare,inscribedsquare,inscribedsquare,inscribedsquare01,False,True,
+inscribedsquare02,8,8,NLP,compatible,inscribedsquare,inscribedsquare,inscribedsquare,inscribedsquare,inscribedsquare02,False,True,
+inscribedsquare03,8,8,NLP,compatible,inscribedsquare,inscribedsquare,inscribedsquare,inscribedsquare,inscribedsquare03,False,True,
+kall_circles_c6a,18,54,QCP,compatible,kall_circles,kall,kall,kall,kall_circles_c6a,False,True,
+kall_circles_c6b,18,54,QCP,compatible,kall_circles,kall,kall,kall,kall_circles_c6b,False,True,
+kall_circles_c6c,20,63,QCP,compatible,kall_circles,kall,kall,kall,kall_circles_c6c,False,True,
+kall_circles_c7a,20,69,QCP,compatible,kall_circles,kall,kall,kall,kall_circles_c7a,False,True,
+kall_circles_c8a,22,86,QCP,compatible,kall_circles,kall,kall,kall,kall_circles_c8a,False,True,
+kall_circlespolygons_c1p11,43,48,QCP,compatible,kall_circlespolygons,kall,kall,kall,kall_circlespolygons_c1p11,False,True,
+kall_circlespolygons_c1p12,43,48,QCP,compatible,kall_circlespolygons,kall,kall,kall,kall_circlespolygons_c1p12,False,True,
+kall_circlespolygons_c1p13,43,48,QCP,compatible,kall_circlespolygons,kall,kall,kall,kall_circlespolygons_c1p13,False,True,
+kall_circlesrectangles_c1r11,49,52,QCP,compatible,kall_circlesrectangles,kall,kall,kall,kall_circlesrectangles_c1r11,False,True,
+kall_circlesrectangles_c1r12,49,52,QCP,compatible,kall_circlesrectangles,kall,kall,kall,kall_circlesrectangles_c1r12,False,True,
+kall_circlesrectangles_c1r13,49,52,QCP,compatible,kall_circlesrectangles,kall,kall,kall,kall_circlesrectangles_c1r13,False,True,
+kall_congruentcircles_c31,10,16,QCP,compatible,kall_congruentcircles,kall,kall,kall,kall_congruentcircles_c31,False,True,
+kall_congruentcircles_c32,10,16,QCP,compatible,kall_congruentcircles,kall,kall,kall,kall_congruentcircles_c32,False,True,
+kall_congruentcircles_c41,12,24,QCP,compatible,kall_congruentcircles,kall,kall,kall,kall_congruentcircles_c41,False,True,
+kall_congruentcircles_c42,12,24,QCP,compatible,kall_congruentcircles,kall,kall,kall,kall_congruentcircles_c42,False,True,
+kall_congruentcircles_c51,14,34,QCP,compatible,kall_congruentcircles,kall,kall,kall,kall_congruentcircles_c51,False,True,
+kall_congruentcircles_c52,14,34,QCP,compatible,kall_congruentcircles,kall,kall,kall,kall_congruentcircles_c52,False,True,
+kall_congruentcircles_c61,16,46,QCP,compatible,kall_congruentcircles,kall,kall,kall,kall_congruentcircles_c61,False,True,
+kall_congruentcircles_c62,16,46,QCP,compatible,kall_congruentcircles,kall,kall,kall,kall_congruentcircles_c62,False,True,
+kall_congruentcircles_c63,16,46,QCP,compatible,kall_congruentcircles,kall,kall,kall,kall_congruentcircles_c63,False,True,
+kall_congruentcircles_c71,18,60,QCP,compatible,kall_congruentcircles,kall,kall,kall,kall_congruentcircles_c71,False,True,
+kall_congruentcircles_c72,18,60,QCP,compatible,kall_congruentcircles,kall,kall,kall,kall_congruentcircles_c72,False,True,
+kall_diffcircles_10,24,71,QCP,compatible,kall_diffcircles,kall,kall,kall,kall_diffcircles_10,False,True,
+kall_diffcircles_5a,14,24,QCP,compatible,kall_diffcircles,kall,kall,kall,kall_diffcircles_5a,False,True,
+kall_diffcircles_5b,14,24,QCP,compatible,kall_diffcircles,kall,kall,kall,kall_diffcircles_5b,False,True,
+kall_diffcircles_6,16,31,QCP,compatible,kall_diffcircles,kall,kall,kall,kall_diffcircles_6,False,True,
+kall_diffcircles_7,18,40,QCP,compatible,kall_diffcircles,kall,kall,kall,kall_diffcircles_7,False,True,
+kall_diffcircles_8,20,49,QCP,compatible,kall_diffcircles,kall,kall,kall,kall_diffcircles_8,False,True,
+kall_diffcircles_9,22,60,QCP,compatible,kall_diffcircles,kall,kall,kall,kall_diffcircles_9,False,True,
+knp3-12,37,78,QCP,compatible,knp,knp,knp,knp,knp3-12,False,True,
+knp4-24,97,300,QCP,compatible,knp,knp,knp,knp,knp4-24,False,True,
+korcns,96,78,NLP,dudoso,korcns,korcns,korcns,korcns,korcns,False,True,
+kriging_peaks-full010,26,24,NLP,compatible,kriging_peaks,kriging_peaks,kriging_peaks,kriging,kriging_peaks-010,False,True,
+kriging_peaks-full020,46,44,NLP,compatible,kriging_peaks,kriging_peaks,kriging_peaks,kriging,kriging_peaks-020,False,True,
+kriging_peaks-full030,66,64,NLP,compatible,kriging_peaks,kriging_peaks,kriging_peaks,kriging,kriging_peaks-030,False,True,
+lakes,90,78,NLP,compatible,lakes,lakes,lakes,lakes,lakes,False,True,
+mathopt1,2,2,NLP,compatible,mathopt,mathopt,mathopt,mathopt,mathopt1,False,True,
+mathopt2,2,4,NLP,compatible,mathopt,mathopt,mathopt,mathopt,mathopt2,False,True,
+mathopt3,6,7,NLP,compatible,mathopt,mathopt,mathopt,mathopt,mathopt3,False,True,
+mathopt4,2,2,NLP,compatible,mathopt,mathopt,mathopt,mathopt,mathopt4,False,True,
+maxmin,27,78,NLP,compatible,maxmin,maxmin,maxmin,maxmin,maxmin,False,True,
+minlphi,64,79,NLP,compatible,minlphi,minlphi,minlphi,minlphi,minlphi,False,True,
+nemhaus,5,5,QP,compatible,nemhaus,nemhaus,nemhaus,nemhaus,nemhaus,False,True,
+orth_d3m6,25,62,NLP,compatible,orth,orth,orth,orth,orth_d3m6,False,True,
+orth_d3m6_pl,42,127,NLP,compatible,orth,orth,orth,orth,orth_d3m6,False,True,
+orth_d4m6_pl,42,86,NLP,compatible,orth,orth,orth,orth,orth_d4m6,False,True,
+pointpack02,5,3,QCP,compatible,pointpack,pointpack,pointpack,pointpack,pointpack02,False,True,
+pointpack04,9,10,QCP,compatible,pointpack,pointpack,pointpack,pointpack,pointpack04,False,True,
+pointpack06,13,21,QCP,compatible,pointpack,pointpack,pointpack,pointpack,pointpack06,False,True,
+pointpack08,17,36,QCP,compatible,pointpack,pointpack,pointpack,pointpack,pointpack08,False,True,
+pointpack10,21,55,QCP,compatible,pointpack,pointpack,pointpack,pointpack,pointpack10,False,True,
+pointpack12,25,78,QCP,compatible,pointpack,pointpack,pointpack,pointpack,pointpack12,False,True,
+pointpack14,29,105,QCP,compatible,pointpack,pointpack,pointpack,pointpack,pointpack14,False,True,
+pooling_adhya1pq,33,49,QCP,compatible,pooling_adhya,pooling,pooling,pooling,pooling_adhya1,True,False,"N:pooling_adhya1pq -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_adhya1stp,46,71,QCP,compatible,pooling_adhya,pooling,pooling,pooling,pooling_adhya1,True,False,"N:pooling_adhya1stp -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_adhya1tp,33,49,QCP,compatible,pooling_adhya,pooling,pooling,pooling,pooling_adhya1,True,False,"N:pooling_adhya1tp -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_adhya2pq,33,57,QCP,compatible,pooling_adhya,pooling,pooling,pooling,pooling_adhya2,True,False,"N:pooling_adhya2pq -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_adhya2stp,46,79,QCP,compatible,pooling_adhya,pooling,pooling,pooling,pooling_adhya2,True,False,"N:pooling_adhya2stp -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_adhya2tp,33,57,QCP,compatible,pooling_adhya,pooling,pooling,pooling,pooling_adhya2,True,False,"N:pooling_adhya2tp -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_adhya3pq,52,74,QCP,compatible,pooling_adhya,pooling,pooling,pooling,pooling_adhya3,True,False,"N:pooling_adhya3pq -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_adhya3stp,72,109,QCP,compatible,pooling_adhya,pooling,pooling,pooling,pooling_adhya3,True,False,"N:pooling_adhya3stp -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_adhya3tp,52,74,QCP,compatible,pooling_adhya,pooling,pooling,pooling,pooling_adhya3,True,False,"N:pooling_adhya3tp -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_adhya4pq,58,77,QCP,compatible,pooling_adhya,pooling,pooling,pooling,pooling_adhya4,True,False,"N:pooling_adhya4pq -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_adhya4stp,76,119,QCP,compatible,pooling_adhya,pooling,pooling,pooling,pooling_adhya4,True,False,"N:pooling_adhya4stp -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_adhya4tp,58,77,QCP,compatible,pooling_adhya,pooling,pooling,pooling,pooling_adhya4,True,False,"N:pooling_adhya4tp -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_foulds2pq,36,34,QCP,compatible,pooling_foulds,pooling,pooling,pooling,pooling_foulds2,True,False,"N:pooling_foulds2pq -[ref: Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of]-> REF:AlfakiHaugland2013 | REF:AlfakiHaugland2013 -[ref: Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of]-> N:pooling_adhya1pq | N:pooling_adhya1pq -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_foulds2stp,48,52,QCP,compatible,pooling_foulds,pooling,pooling,pooling,pooling_foulds2,True,False,"N:pooling_foulds2stp -[ref: Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of]-> REF:AlfakiHaugland2013 | REF:AlfakiHaugland2013 -[ref: Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of]-> N:pooling_adhya1pq | N:pooling_adhya1pq -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_foulds2tp,36,34,QCP,compatible,pooling_foulds,pooling,pooling,pooling,pooling_foulds2,True,False,"N:pooling_foulds2tp -[ref: Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of]-> REF:AlfakiHaugland2013 | REF:AlfakiHaugland2013 -[ref: Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of]-> N:pooling_adhya1pq | N:pooling_adhya1pq -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_rt2pq,34,52,QCP,compatible,pooling_rt,pooling,pooling,pooling,pooling_rt2,True,False,"N:pooling_rt2pq -[ref: Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of]-> REF:AlfakiHaugland2013 | REF:AlfakiHaugland2013 -[ref: Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of]-> N:pooling_adhya1pq | N:pooling_adhya1pq -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_rt2stp,46,72,QCP,compatible,pooling_rt,pooling,pooling,pooling,pooling_rt2,True,False,"N:pooling_rt2stp -[ref: Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of]-> REF:AlfakiHaugland2013 | REF:AlfakiHaugland2013 -[ref: Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of]-> N:pooling_adhya1pq | N:pooling_adhya1pq -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+pooling_rt2tp,34,52,QCP,compatible,pooling_rt,pooling,pooling,pooling,pooling_rt2,True,False,"N:pooling_rt2tp -[ref: Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of]-> REF:AlfakiHaugland2013 | REF:AlfakiHaugland2013 -[ref: Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of]-> N:pooling_adhya1pq | N:pooling_adhya1pq -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly"
+powerflow0009p,60,139,NLP,compatible,powerflow,powerflow,powerflow,powerflow,powerflow0009,False,True,
+powerflow0009r,60,103,QCQP,compatible,powerflow,powerflow,powerflow,powerflow,powerflow0009,False,True,
+pricing050,50,5,NLP,compatible,pricing,pricing,pricing,pricing,pricing050,False,True,
+prob06,2,2,QCP,compatible,prob,prob,prob,prob,prob06,True,False,"N:prob06 -[ref: Maranas, C D and Floudas, C A, Global Optimization in Generalized Geometric Programming , ]-> REF:g00276 | REF:g00276 -[ref: Maranas, C D and Floudas, C A, Global Optimization in Generalized Geometric Programming , ]-> N:ex7_2_2"
+prob07,15,36,NLP,compatible,prob,prob,prob,prob,prob07,True,False,"N:prob07 -[nombre: familia fina de F5-3v]-> FAM:prob | FAM:prob -[nombre: familia fina de F5-3v]-> N:prob06 | N:prob06 -[ref: Maranas, C D and Floudas, C A, Global Optimization in Generalized Geometric Programming , ]-> REF:g00276 | REF:g00276 -[ref: Maranas, C D and Floudas, C A, Global Optimization in Generalized Geometric Programming , ]-> N:ex7_2_2"
+prob09,3,1,NLP,compatible,prob,prob,prob,prob,prob09,True,False,"N:prob09 -[nombre: familia fina de F5-3v]-> FAM:prob | FAM:prob -[nombre: familia fina de F5-3v]-> N:prob06 | N:prob06 -[ref: Maranas, C D and Floudas, C A, Global Optimization in Generalized Geometric Programming , ]-> REF:g00276 | REF:g00276 -[ref: Maranas, C D and Floudas, C A, Global Optimization in Generalized Geometric Programming , ]-> N:ex7_2_2"
+shiporig,10,17,NLP,compatible,shiporig,shiporig,shiporig,shiporig,shiporig,False,True,
+st_bpaf1a,10,10,QP,compatible,st_bpaf,st_iqp,st_iqp,st,st_bpaf1a,False,True,
+st_bpaf1b,10,10,QP,compatible,st_bpaf,st_iqp,st_iqp,st,st_bpaf1b,False,True,
+st_bpk1,4,6,QP,compatible,st_bpk,st_iqp,st_iqp,st,st_bpk1,False,True,
+st_bpv1,4,4,QP,compatible,st_bpv,st_iqp,st_iqp,st,st_bpv1,False,True,
+st_bpv2,4,5,QP,compatible,st_bpv,st_iqp,st_iqp,st,st_bpv2,False,True,
+st_bsj2,3,5,QP,compatible,st_bsj,st_concave,st_concave,st,st_bsj2,True,False,"N:st_bsj2 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_bsj3,6,1,QP,compatible,st_bsj,st_concave,st_concave,st,st_bsj3,True,False,"N:st_bsj3 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_bsj4,6,4,QP,compatible,st_bsj,st_concave,st_concave,st,st_bsj4,True,False,"N:st_bsj4 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_e01,2,1,QCP,compatible,st_e01,st_e01,st_e,st,st_e01,False,True,
+st_e02,3,3,QCP,compatible,st_e02,st_e02,st_e,st,st_e02,False,True,
+st_e04,4,2,NLP,dudoso,st_e04,st_e04,st_e,st,st_e04,False,True,
+st_e05,5,3,QCP,compatible,st_e05,prob,st_e,prob,st_e05,True,False,"N:st_e05 -[optimo: óptimo 7049.249272 dentro del intervalo de ex3_1_1,ex7_2_3,ex7_2_3bis. red de tres intercambiadores de HS106 (ex3_1_1, ex7_2_3) con variables eliminadas: mismas ecuaciones de balance y el mismo óptimo 7049,2493]-> N:ex3_1_1"
+st_e06,3,3,NLP,compatible,st_e06,st_e06,st_e,st,st_e06,False,True,
+st_e08,2,2,QCP,compatible,st_e08,st_e08,st_e,st,st_e08,False,True,
+st_e09,2,1,QCQP,compatible,st_e09,st_e08,st_e,st,st_e09,False,True,
+st_e11,3,2,NLP,compatible,st_e11,st_e11,st_e,st,st_e11,False,True,
+st_e12,4,3,NLP,compatible,st_e12,st_e12,st_e,st,st_e12,False,True,
+st_e16,12,9,NLP,dudoso,st_e16,st_e16,st_e,st,st_e16,False,True,
+st_e18,2,4,QCP,compatible,st_e18,st_e18,st_e,st,st_e18,False,True,
+st_e19,2,2,NLP,compatible,st_e19,prob,st_e,prob,st_e19,True,False,"N:st_e19 -[ref: Manousiouthakis, V and Sourlas, D, A Global Optimization Approach to Rationally Constraine]-> REF:g00275 | REF:g00275 -[ref: Manousiouthakis, V and Sourlas, D, A Global Optimization Approach to Rationally Constraine]-> N:ex7_2_2"
+st_e21,6,6,NLP,compatible,st_e21,st_e12,st_e,st,st_e21,False,True,
+st_e22,2,5,QP,compatible,st_e22,st_concave,st_e,st,st_e22,True,False,"N:st_e22 -[texto: mismas 5 restricciones en el modelo GAMS]-> N:st_phex | N:st_phex -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_e23,2,2,QP,compatible,st_e23,st_e23,st_e,st,st_e23,False,True,
+st_e25,4,8,QP,compatible,st_e25,st_e25,st_e,st,st_e25,False,True,
+st_e26,2,4,QP,compatible,st_e26,st_e26,st_e,st,st_e26,False,True,
+st_e30,14,15,QCP,compatible,st_e30,st_e30,st_e,st,st_e30,False,True,
+st_e34,6,4,QCP,compatible,st_e34,st_e34,st_e,st,st_e34,True,False,"N:st_e34 -[constantes: Jaccard máx. 0.98 (46 de 46) con COCONUT:hs096. HS95 (hs095 en COCONUT): las mismas 46 constantes, las mismas cotas y el mismo óptimo 0,0156195]-> N:hs095"
+st_e37,4,1,NLP,compatible,st_e37,st_e37,st_e,st,st_e37,False,True,
+st_e41,4,2,NLP,compatible,st_e41,st_e41,st_e,st,st_e41,False,True,
+st_e42,7,2,QCP,compatible,st_e42,st_e42,st_e,st,st_e42,False,True,
+st_fp7a,20,10,QP,compatible,st_fp,st_concave,st_concave,st,st_fp7a,True,False,N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7
+st_fp7b,20,10,QP,compatible,st_fp,st_concave,st_concave,st,st_fp7b,True,False,N:st_fp7b -[texto: mismas 10 restricciones en el modelo GAMS]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7
+st_fp7c,20,10,QP,compatible,st_fp,st_concave,st_concave,st,st_fp7c,True,False,N:st_fp7c -[nombre: familia fina de F5-3v]-> FAM:st_fp | FAM:st_fp -[nombre: familia fina de F5-3v]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7
+st_fp7d,20,10,QP,compatible,st_fp,st_concave,st_concave,st,st_fp7d,True,False,N:st_fp7d -[texto: mismas 10 restricciones en el modelo GAMS]-> N:st_fp7e | N:st_fp7e -[constantes: Jaccard máx. 0.44 (11 de 25) con COCONUT:ex2_1_7. misma matriz de restricciones que ex2_1_7 (también lo detecta la comparación de texto)]-> N:ex2_1_2
+st_fp7e,20,10,QP,compatible,st_fp,st_concave,st_concave,st,st_fp7e,True,False,N:st_fp7e -[constantes: Jaccard máx. 0.44 (11 de 25) con COCONUT:ex2_1_7. misma matriz de restricciones que ex2_1_7 (también lo detecta la comparación de texto)]-> N:ex2_1_2
+st_fp8,24,20,QP,compatible,st_fp,st_concave,st_concave,st,st_fp8,True,False,N:st_fp8 -[optimo: óptimo 15639 dentro del intervalo de ex2_1_8. problema de prueba 8 de Floudas y Pardalos = ex2_1_8: mismo óptimo 15639 y 31 de 31 constantes comunes]-> N:ex2_1_8
+st_glmp_fp1,4,8,QP,compatible,st_glmp_fp,st_glmp,st_glmp,st,st_glmp_fp1,False,True,
+st_glmp_fp2,4,9,QP,compatible,st_glmp_fp,st_glmp,st_glmp,st,st_glmp_fp2,False,True,
+st_glmp_fp3,4,8,QP,compatible,st_glmp_fp,st_glmp,st_glmp,st,st_glmp_fp3,False,True,
+st_glmp_kk90,5,7,QP,compatible,st_glmp_kk,st_glmp,st_glmp,st,st_glmp_kk90,False,True,
+st_glmp_kk92,4,8,QP,compatible,st_glmp_kk,st_glmp,st_glmp,st,st_glmp_kk92,False,True,
+st_glmp_kky,7,13,QP,compatible,st_glmp_kky,st_glmp,st_glmp,st,st_glmp_kky,False,True,
+st_glmp_ss1,5,11,QP,compatible,st_glmp_ss,st_glmp,st_glmp,st,st_glmp_ss1,False,True,
+st_glmp_ss2,5,8,QP,compatible,st_glmp_ss,st_glmp,st_glmp,st,st_glmp_ss2,False,True,
+st_ht,2,3,QP,compatible,st_ht,st_concave,st_concave,st,st_ht,True,False,"N:st_ht -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_iqpbk1,8,7,QP,compatible,st_iqpbk,st_iqp,st_iqp,st,st_iqpbk1,False,True,
+st_iqpbk2,8,7,QP,compatible,st_iqpbk,st_iqp,st_iqp,st,st_iqpbk2,False,True,
+st_jcbpaf2,10,13,QP,compatible,st_jcbpaf,st_iqp,st_iqp,st,st_jcbpaf2,False,True,
+st_m1,20,11,QP,compatible,st,st_concave,st_concave,st,st_m1,True,False,"N:st_m1 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_m2,30,21,QP,compatible,st,st_concave,st_concave,st,st_m2,True,False,"N:st_m2 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_pan1,3,4,QP,compatible,st_pan,st_concave,st_concave,st,st_pan1,True,False,"N:st_pan1 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_ph1,6,5,QP,compatible,st_ph,st_concave,st_concave,st,st_ph1,True,False,"N:st_ph1 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_ph10,2,4,QP,compatible,st_ph,st_concave,st_concave,st,st_ph10,True,False,"N:st_ph10 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_ph11,3,4,QP,compatible,st_ph,st_concave,st_concave,st,st_ph11,True,False,"N:st_ph11 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_ph12,3,4,QP,compatible,st_ph,st_concave,st_concave,st,st_ph12,True,False,"N:st_ph12 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_ph13,3,10,QP,compatible,st_ph,st_concave,st_concave,st,st_ph13,True,False,"N:st_ph13 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_ph14,3,10,QP,compatible,st_ph,st_concave,st_concave,st,st_ph14,True,False,"N:st_ph14 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_ph15,4,4,QP,compatible,st_ph,st_concave,st_concave,st,st_ph15,True,False,"N:st_ph15 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_ph2,6,5,QP,compatible,st_ph,st_concave,st_concave,st,st_ph2,True,False,"N:st_ph2 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_ph20,3,9,QP,compatible,st_ph,st_concave,st_concave,st,st_ph20,True,False,"N:st_ph20 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_ph3,6,5,QP,compatible,st_ph,st_concave,st_concave,st,st_ph3,True,False,"N:st_ph3 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_phex,2,5,QP,compatible,st_phex,st_concave,st_concave,st,st_phex,True,False,"N:st_phex -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_qpc-m0,2,2,QP,compatible,st_qpc,st_iqp,st_iqp,st,st_qpc-m0,False,True,
+st_qpc-m1,5,5,QP,compatible,st_qpc,st_iqp,st_iqp,st,st_qpc-m1,False,True,
+st_qpc-m3a,10,10,QP,compatible,st_qpc,st_iqp,st_iqp,st,st_qpc-m3a,False,True,
+st_qpc-m3b,10,10,QP,compatible,st_qpc,st_iqp,st_iqp,st,st_qpc-m3b,False,True,
+st_qpc-m3c,10,10,QP,compatible,st_qpc,st_iqp,st_iqp,st,st_qpc-m3c,False,True,
+st_qpc-m4,10,10,QP,compatible,st_qpc,st_iqp,st_iqp,st,st_qpc-m4,False,True,
+st_qpk1,2,4,QP,compatible,st_qpk,st_iqp,st_iqp,st,st_qpk1,False,True,
+st_qpk2,6,12,QP,compatible,st_qpk,st_iqp,st_iqp,st,st_qpk2,False,True,
+st_qpk3,11,22,QP,compatible,st_qpk,st_iqp,st_iqp,st,st_qpk3,False,True,
+st_robot,8,8,QCP,compatible,st_robot,st_robot,st_robot,st,st_robot,True,False,N:st_robot -[constantes: Jaccard máx. 1.00 (13 de 13) con benchs/others:ex14_1_6. cinemática del robot de Tsai y Morgan = ex14_1_6 (mismas ecuaciones; ex14_1_6 minimiza la holgura)]-> N:ex14_1_6
+st_rv1,10,5,QP,compatible,st_rv,st_concave,st_concave,st,st_rv1,True,False,"N:st_rv1 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_rv2,20,10,QP,compatible,st_rv,st_concave,st_concave,st,st_rv2,True,False,"N:st_rv2 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_rv3,20,20,QP,compatible,st_rv,st_concave,st_concave,st,st_rv3,True,False,"N:st_rv3 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_rv7,30,20,QP,compatible,st_rv,st_concave,st_concave,st,st_rv7,True,False,"N:st_rv7 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_rv8,40,20,QP,compatible,st_rv,st_concave,st_concave,st,st_rv8,True,False,"N:st_rv8 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_rv9,50,20,QP,compatible,st_rv,st_concave,st_concave,st,st_rv9,True,False,"N:st_rv9 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+st_z,3,5,QP,compatible,st,st_concave,st_concave,st,st_z,True,False,"N:st_z -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7"
+trig,1,1,NLP,compatible,trig,trig,trig,trig,trig,False,True,
+trigx,2,2,NLP,compatible,trigx,trigx,trigx,trigx,trigx,False,True,
+wallfix,6,6,NLP,compatible,wallfix,wallfix,wallfix,wallfix,wallfix,False,True,
+wastewater02m1,19,14,QCP,compatible,wastewater,wastewater,wastewater,wastewater,wastewater02,False,True,
+wastewater02m2,41,44,QCP,compatible,wastewater,wastewater,wastewater,wastewater,wastewater02,False,True,
+wastewater04m1,23,21,QCP,compatible,wastewater,wastewater,wastewater,wastewater,wastewater04,False,True,
+wastewater04m2,55,65,QCP,compatible,wastewater,wastewater,wastewater,wastewater,wastewater04,False,True,
+wastewater05m1,46,40,QCP,compatible,wastewater,wastewater,wastewater,wastewater,wastewater05,False,True,
+wastewater14m1,74,46,QCP,compatible,wastewater,wastewater,wastewater,wastewater,wastewater14,False,True,
+wastewater15m1,46,40,QCP,compatible,wastewater,wastewater,wastewater,wastewater,wastewater15,False,True,
+waterund01,40,38,QCP,compatible,waterund,waterund,waterund,waterund,waterund01,False,True,
+waterund08,90,95,QCP,compatible,waterund,waterund,waterund,waterund,waterund08,False,True,
+waterund11,64,64,QCP,compatible,waterund,waterund,waterund,waterund,waterund11,False,True,
+waterund17,74,66,QCP,compatible,waterund,waterund,waterund,waterund,waterund17,False,True,
+waterund18,60,64,QCP,compatible,waterund,waterund,waterund,waterund,waterund18,False,True,

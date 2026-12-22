@@ -1,0 +1,13 @@
+# F5-3a G2 análogo: convertidas de MINLPLib
+experiments/lsmear_f5/f53a/bch/ex2_1_9.bch
+experiments/lsmear_f5/f53a/bch/ex7_3_3.bch
+experiments/lsmear_f5/f53a/bch/ex4_1_9.bch
+experiments/lsmear_f5/f53a/bch/ex14_1_3.bch
+experiments/lsmear_f5/f53a/bch/ex14_2_6.bch
+experiments/lsmear_f5/f53a/bch/ex2_1_8.bch
+experiments/lsmear_f5/f53a/bch/ex3_1_1.bch
+experiments/lsmear_f5/f53a/bch/ex14_2_8.bch
+experiments/lsmear_f5/f53a/bch/ex14_2_7.bch
+experiments/lsmear_f5/f53a/bch/ex5_2_2_case3.bch
+experiments/lsmear_f5/f53a/bch/ex6_2_12.bch
+experiments/lsmear_f5/f53a/bch/ex6_1_2.bch

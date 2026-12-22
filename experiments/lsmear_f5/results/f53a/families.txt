@@ -1,0 +1,142 @@
+# F5-3a: familias de las candidatas de MINLPLib (<= 100 variables) y exclusiones (PREREG_F5-3a.md §3)
+
+candidatas de F5-3v con <= 100 variables: 194 en 84 familias finas de F5-3v
+familias con la regla principal: 55
+excluidas por vínculo con una instancia usada: 58 instancias en 6 familias
+para cribar (si se validan): 136 instancias en 49 familias principales; 34 con «hs y st_e unidas»; 32 agrupadas
+G2 análogo: 77 compartidas elegibles; muestra de 12 (sha256 «F5-3|g2|»): ex2_1_9, ex7_3_3, ex4_1_9, ex14_1_3, ex14_2_6, ex2_1_8, ex3_1_1, ex14_2_8, ex14_2_7, ex5_2_2_case3, ex6_2_12, ex6_1_2
+claves sin clasificar en componentes con candidatas (vinculan por prudencia): ninguna
+candidatas para cribar con < 5 constantes distintivas (la comparación de constantes no las cubre): 88 de 136
+
+## Familias principales excluidas (camino más corto hasta una instancia usada)
+- alkylation (1: alkylation)
+    N:alkylation -[optimo: óptimo -1768.806964 dentro del intervalo de hs114. proceso de alquilación de HS114 (Bracken-McCormick): mismas 10 variables, mismas ecuaciones con tolerancias 0,99/1,0101 y el mismo objetivo, en forma de maximización]-> N:hs114
+- pooling (18: pooling_adhya1pq pooling_adhya1stp pooling_adhya1tp pooling_adhya2pq pooling_adhya2stp pooling_adhya2tp pooling_adhya3pq pooling_adhya3stp pooling_adhya3tp pooling_adhya4pq pooling_adhya4stp pooling_adhya4tp pooling_foulds2pq pooling_foulds2stp pooling_foulds2tp pooling_rt2pq pooling_rt2stp pooling_rt2tp)
+    N:pooling_adhya1pq -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> REF:AdhyaTawarmalaniSahinidis1999 | REF:AdhyaTawarmalaniSahinidis1999 -[ref: Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem]-> N:haverly
+- prob (5: prob06 prob07 prob09 st_e05 st_e19)
+    N:prob06 -[ref: Maranas, C D and Floudas, C A, Global Optimization in Generalized Geometric Programming , ]-> REF:g00276 | REF:g00276 -[ref: Maranas, C D and Floudas, C A, Global Optimization in Generalized Geometric Programming , ]-> N:ex7_2_2
+- st_concave (32: st_bsj2 st_bsj3 st_bsj4 st_e22 st_fp7a st_fp7b st_fp7c st_fp7d st_fp7e st_fp8 st_ht st_m1 st_m2 st_pan1 st_ph1 st_ph10 st_ph11 st_ph12 st_ph13 st_ph14 st_ph15 st_ph2 st_ph20 st_ph3 st_phex st_rv1 st_rv2 st_rv3 st_rv7 st_rv8 st_rv9 st_z)
+    N:st_bsj2 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> REF:g00434 | REF:g00434 -[ref: Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable ]-> N:st_fp7a | N:st_fp7a -[texto: mismas 10 restricciones en el modelo GAMS]-> N:ex2_1_7
+- st_e34 (1: st_e34)
+    N:st_e34 -[constantes: Jaccard máx. 0.98 (46 de 46) con COCONUT:hs096. HS95 (hs095 en COCONUT): las mismas 46 constantes, las mismas cotas y el mismo óptimo 0,0156195]-> N:hs095
+- st_robot (1: st_robot)
+    N:st_robot -[constantes: Jaccard máx. 1.00 (13 de 13) con benchs/others:ex14_1_6. cinemática del robot de Tsai y Morgan = ex14_1_6 (mismas ecuaciones; ex14_1_6 minimiza la holgura)]-> N:ex14_1_6
+
+## Familias principales para el cribado
+- ann                     6  S1=ann            S2=ann          ann_compressor_exp ann_compressor_tanh ann_fermentation_exp ann_fermentation_tanh ann_peaks_exp ann_peaks_tanh
+- bayes                   3  S1=bayes          S2=bayes        bayes2_20 bayes2_30 bayes2_50
+- demo                    1  S1=demo           S2=demo         demo7
+- dispatch                1  S1=dispatch       S2=dispatch     dispatch
+- elec                    1  S1=elec           S2=elec         elec25
+- eq                      1  S1=eq             S2=eq           eq6_1
+- etamac                  1  S1=etamac         S2=etamac       etamac
+- ex8_3                   1  S1=ex8_3          S2=ex8          ex8_3_9
+- filter                  1  S1=filter         S2=filter       filter
+- gsg                     1  S1=gsg            S2=gsg          gsg_0001
+- hs62                    1  S1=hs             S2=hs           hs62
+- inscribedsquare         3  S1=inscribedsquare S2=inscribedsquare inscribedsquare01 inscribedsquare02 inscribedsquare03
+- kall                   29  S1=kall           S2=kall         kall_circles_c6a kall_circles_c6b kall_circles_c6c kall_circles_c7a kall_circles_c8a kall_circlespolygons_c1p11 kall_circlespolygons_c1p12 kall_circlespolygons_c1p13 kall_circlesrectangles_c1r11 kall_circlesrectangles_c1r12 kall_circlesrectangles_c1r13 kall_congruentcircles_c31 kall_congruentcircles_c32 kall_congruentcircles_c41 kall_congruentcircles_c42 kall_congruentcircles_c51 kall_congruentcircles_c52 kall_congruentcircles_c61 kall_congruentcircles_c62 kall_congruentcircles_c63 kall_congruentcircles_c71 kall_congruentcircles_c72 kall_diffcircles_10 kall_diffcircles_5a kall_diffcircles_5b kall_diffcircles_6 kall_diffcircles_7 kall_diffcircles_8 kall_diffcircles_9
+- knp                     2  S1=knp            S2=knp          knp3-12 knp4-24
+- korcns                  1  S1=korcns         S2=korcns       korcns
+- kriging_peaks           3  S1=kriging_peaks  S2=kriging      kriging_peaks-full010 kriging_peaks-full020 kriging_peaks-full030
+- lakes                   1  S1=lakes          S2=lakes        lakes
+- mathopt                 4  S1=mathopt        S2=mathopt      mathopt1 mathopt2 mathopt3 mathopt4
+- maxmin                  1  S1=maxmin         S2=maxmin       maxmin
+- minlphi                 1  S1=minlphi        S2=minlphi      minlphi
+- nemhaus                 1  S1=nemhaus        S2=nemhaus      nemhaus
+- orth                    3  S1=orth           S2=orth         orth_d3m6 orth_d3m6_pl orth_d4m6_pl
+- pointpack               7  S1=pointpack      S2=pointpack    pointpack02 pointpack04 pointpack06 pointpack08 pointpack10 pointpack12 pointpack14
+- powerflow               2  S1=powerflow      S2=powerflow    powerflow0009p powerflow0009r
+- pricing                 1  S1=pricing        S2=pricing      pricing050
+- shiporig                1  S1=shiporig       S2=shiporig     shiporig
+- st_e01                  1  S1=st_e           S2=st           st_e01
+- st_e02                  1  S1=st_e           S2=st           st_e02
+- st_e04                  1  S1=st_e           S2=st           st_e04
+- st_e06                  1  S1=st_e           S2=st           st_e06
+- st_e08                  2  S1=st_e           S2=st           st_e08 st_e09
+- st_e11                  1  S1=st_e           S2=st           st_e11
+- st_e12                  2  S1=st_e           S2=st           st_e12 st_e21
+- st_e16                  1  S1=st_e           S2=st           st_e16
+- st_e18                  1  S1=st_e           S2=st           st_e18
+- st_e23                  1  S1=st_e           S2=st           st_e23
+- st_e25                  1  S1=st_e           S2=st           st_e25
+- st_e26                  1  S1=st_e           S2=st           st_e26
+- st_e30                  1  S1=st_e           S2=st           st_e30
+- st_e37                  1  S1=st_e           S2=st           st_e37
+- st_e41                  1  S1=st_e           S2=st           st_e41
+- st_e42                  1  S1=st_e           S2=st           st_e42
+- st_glmp                 8  S1=st_glmp        S2=st           st_glmp_fp1 st_glmp_fp2 st_glmp_fp3 st_glmp_kk90 st_glmp_kk92 st_glmp_kky st_glmp_ss1 st_glmp_ss2
+- st_iqp                 17  S1=st_iqp         S2=st           st_bpaf1a st_bpaf1b st_bpk1 st_bpv1 st_bpv2 st_iqpbk1 st_iqpbk2 st_jcbpaf2 st_qpc-m0 st_qpc-m1 st_qpc-m3a st_qpc-m3b st_qpc-m3c st_qpc-m4 st_qpk1 st_qpk2 st_qpk3
+- trig                    1  S1=trig           S2=trig         trig
+- trigx                   1  S1=trigx          S2=trigx        trigx
+- wallfix                 1  S1=wallfix        S2=wallfix      wallfix
+- wastewater              7  S1=wastewater     S2=wastewater   wastewater02m1 wastewater02m2 wastewater04m1 wastewater04m2 wastewater05m1 wastewater14m1 wastewater15m1
+- waterund                5  S1=waterund       S2=waterund     waterund01 waterund08 waterund11 waterund17 waterund18
+
+## Señales de «mismo modelo» y su adjudicación (f53a_lib.ADJ)
+- alkylation [optimo] -> hs114: óptimo -1768.806964 dentro del intervalo de hs114. VINCULAR: proceso de alquilación de HS114 (Bracken-McCormick): mismas 10 variables, mismas ecuaciones con tolerancias 0,99/1,0101 y el mismo objetivo, en forma de maximización
+- alkylation [constantes] -> hs114,process: Jaccard máx. 0.73 (32 de 42) con COCONUT:hs114. VINCULAR: mismo modelo de alquilación que hs114, process y alkyl/alkylbis (32 de 42 constantes comunes con hs114)
+- knp4-24 [optimo] -> eigminc,ex9_1_5,ex9_2_6: óptimo -1 dentro del intervalo de eigminc,ex9_1_5,ex9_2_6. NO: óptimo 1 (entero pequeño); número de contacto frente a problemas de autovalores y binivel: modelos distintos
+- pointpack04 [optimo] -> eigminc,ex9_1_5,ex9_2_6: óptimo -0.9999999995 dentro del intervalo de eigminc,ex9_1_5,ex9_2_6. NO: óptimo 1 (entero pequeño); empaquetamiento de puntos frente a problemas de autovalores y binivel
+- st_bpk1 [optimo] -> ex9_1_1: óptimo -13 dentro del intervalo de ex9_1_1. NO: óptimo -13: programa bilineal disjunto de 4 variables; ex9_1_1 es un binivel distinto (Clark y Westerberg) con otras restricciones
+- st_e05 [optimo] -> ex3_1_1,ex7_2_3,ex7_2_3bis: óptimo 7049.249272 dentro del intervalo de ex3_1_1,ex7_2_3,ex7_2_3bis. VINCULAR: red de tres intercambiadores de HS106 (ex3_1_1, ex7_2_3) con variables eliminadas: mismas ecuaciones de balance y el mismo óptimo 7049,2493
+- st_e34 [constantes] -> hs095,hs096,hs097,hs098: Jaccard máx. 0.98 (46 de 46) con COCONUT:hs096. VINCULAR: HS95 (hs095 en COCONUT): las mismas 46 constantes, las mismas cotas y el mismo óptimo 0,0156195
+- st_fp7e [constantes] -> ex2_1_2,ex2_1_7,hs117: Jaccard máx. 0.44 (11 de 25) con COCONUT:ex2_1_7. VINCULAR: misma matriz de restricciones que ex2_1_7 (también lo detecta la comparación de texto)
+- st_fp8 [optimo] -> ex2_1_8: óptimo 15639 dentro del intervalo de ex2_1_8. VINCULAR: problema de prueba 8 de Floudas y Pardalos = ex2_1_8: mismo óptimo 15639 y 31 de 31 constantes comunes
+- st_fp8 [constantes] -> ex2_1_8: Jaccard máx. 0.97 (31 de 31) con benchs/medium:ex2_1_8. VINCULAR: ex2_1_8: 31 de 31 constantes comunes
+- st_glmp_kk90 [optimo] -> ex8_1_3,exbaron: óptimo 3 dentro del intervalo de ex8_1_3,exbaron. NO: óptimo 3: programa multiplicativo lineal; ex8_1_3 es Goldstein-Price y exbaron otro problema de 2 variables
+- st_glmp_ss2 [optimo] -> ex8_1_3,exbaron: óptimo 2.999999997 dentro del intervalo de ex8_1_3,exbaron. NO: óptimo 3: programa multiplicativo lineal; ex8_1_3 es Goldstein-Price y exbaron otro problema de 2 variables
+- st_robot [constantes] -> ex14_1_6: Jaccard máx. 1.00 (13 de 13) con benchs/others:ex14_1_6. VINCULAR: cinemática del robot de Tsai y Morgan = ex14_1_6 (mismas ecuaciones; ex14_1_6 minimiza la holgura)
+- knp4-24 ~ pointpack04 [entre candidatas]: mismo óptimo -1. NO: óptimo 1 (entero pequeño): número de contacto en 4D frente a empaquetamiento de 4 puntos en el cuadrado
+- st_bpv1 ~ st_glmp_fp1 [entre candidatas]: mismo óptimo 10. NO: óptimo 10: programa bilineal x1*x3+x2*x4 con 4 restricciones lineales frente a producto de dos formas lineales con otras 6 restricciones
+
+## Recopilaciones (clase H): instancias usadas y candidatas para cribar que las citan
+(si una recopilación se tratara como vínculo, estas candidatas quedarían excluidas o unidas)
+- g00013 «Edgar, T F, Himmelblau, D M, and Lasdon, L S, Optimization of Chemical»: 2 instancias; usadas 0 (); para cribar 1 (filter)
+- g00041 «Floudas, C A, Pardalos, Panos M, Adjiman, C S, Esposito, W R, Gumus, Z»: 124 instancias; usadas 100 (ex14_1_1 ex14_1_2 ex14_1_3 ex14_1_4 ex14_1_5 ex14_1_6 ...); para cribar 1 (ex8_3_9)
+- g00126 «Kutcher, Gary P, Meeraus, Alexander, and O'Mara, Gerald T, Agriculture»: 1 instancias; usadas 0 (); para cribar 1 (demo7)
+- g00185 «Bracken, Jerome and McCormick, Garth P, Chapter 6. In Bracken, Jerome »: 1 instancias; usadas 0 (); para cribar 1 (shiporig)
+- g00195 «Morari, M and Grossmann, I E, Eds, Chemical Engineering Optimization M»: 1 instancias; usadas 0 (); para cribar 1 (minlphi)
+- g00242 «Hock, W and Schittkowski, K, Test Examples for Nonlinear Programming C»: 3 instancias; usadas 1 (ex3_1_1); para cribar 1 (hs62)
+- g00320 «Dolan, E D and More, J J, Benchmarking Optimization Software with COPS»: 51 instancias; usadas 1 (polygon25); para cribar 1 (elec25)
+- g00407 «Tawarmalani, M and Sahinidis, N V, Convexification and Global Optimiza»: 84 instancias; usadas 0 (); para cribar 43 (st_bpaf1a st_bpaf1b st_bpk1 st_bpv1 st_bpv2 st_e01 st_e02 st_e04 ...)
+- g00411 «Stoecker, W F, Design of Thermal Systems, McGraw Hill Book Co., New Yo»: 2 instancias; usadas 0 (); para cribar 2 (st_e02 st_e04)
+- g00412 «Liebman, J, Lasdon, L S, Schrage, L, and Waren, A D, Modeling and Opti»: 2 instancias; usadas 0 (); para cribar 1 (st_e06)
+- g00418 «Visweswaran, V and Floudas, C A, A global optimization algorithm (GOP)»: 1 instancias; usadas 0 (); para cribar 1 (st_e18)
+- g00430 «Beck, J V and Arnold, K J, Parameter Estimation in Engineering and Sci»: 1 instancias; usadas 0 (); para cribar 1 (st_e37)
+- g00435 «Shectman, J P, Finite Algorithms for Global Optimization of Concave Pr»: 48 instancias; usadas 0 (); para cribar 17 (st_bpaf1a st_bpaf1b st_bpk1 st_bpv1 st_bpv2 st_iqpbk1 st_iqpbk2 st_jcbpaf2 ...)
+- g00447 «Pinter, J D, LGO - A Model Development System for Continuous Global Op»: 4 instancias; usadas 0 (); para cribar 2 (maxmin trig)
+- g00448 «Mathematica, MathOptimizer - An Advanced Modeling and Optimization Sys»: 13 instancias; usadas 0 (); para cribar 4 (mathopt1 mathopt2 mathopt3 mathopt4)
+- g00449 «Pinter, J D, Global Optimization in Action - Continuous and Lipschitz »: 13 instancias; usadas 0 (); para cribar 4 (mathopt1 mathopt2 mathopt3 mathopt4)
+- g00450 «Pinter, J D, Computational Global Optimization in Nonlinear Systems - »: 13 instancias; usadas 0 (); para cribar 4 (mathopt1 mathopt2 mathopt3 mathopt4)
+- g00560 «Pinter, J D, Nonlinear optimization with GAMS/LGO , Journal of Global »: 1 instancias; usadas 0 (); para cribar 1 (trigx)
+
+## Identidad de restricciones en el texto GAMS (vínculo automático)
+- arki0005 = arki0006 (5152 restricciones)
+- ex2_1_7 = st_fp7a = st_fp7b = st_fp7c = st_fp7d = st_fp7e (10 restricciones)
+- ex5_2_2_case1 = ex5_2_2_case2 = ex5_2_2_case3 (6 restricciones)
+- ex6_2_11 = ex6_2_6 = ex6_2_8 (1 restricciones)
+- ex6_2_12 = ex6_2_14 = ex6_2_9 (2 restricciones)
+- ex8_5_1 = ex8_5_2 (4 restricciones)
+- himmel11 = st_e28 (4 restricciones)
+- st_bpaf1a = st_bpaf1b (10 restricciones)
+- st_e22 = st_phex (5 restricciones)
+- st_iqpbk1 = st_iqpbk2 (7 restricciones)
+- st_ph1 = st_ph2 = st_ph3 (5 restricciones)
+- st_ph11 = st_ph12 (4 restricciones)
+- st_ph13 = st_ph14 (10 restricciones)
+- st_qpc-m3a = st_qpc-m3b = st_qpc-m3c = st_qpc-m4 (10 restricciones)
+
+## §E. Vínculos entre fuentes dentro del E/H congelado de F5-2 (sin modificar las listas)
+- hs101 ~ hs102: 20 constantes comunes, Jaccard 0.87
+- hs101 ~ hs103: 20 constantes comunes, Jaccard 0.91
+- hs102 ~ hs103: 21 constantes comunes, Jaccard 0.95
+- hs114 ~ process: 27 constantes comunes, Jaccard 0.75
+  process -> hs114: process (GLOBALLib) y hs114 (COCONUT): el mismo proceso de alquilación, mismo objetivo; process con igualdades, HS114 con tolerancias ±1 %
+  hs102 -> hs101: HS101-HS103: la misma función con otro parámetro (variantes de datos)
+  hs103 -> hs101: HS101-HS103: la misma función con otro parámetro (variantes de datos)
+
+sha256 de entradas:
+  8df52de79f503bca9add58ad68105b27878c2ddbd80019e1a68292308b310d0c  instancedata.csv (instantánea del equipo)
+  bba6faf050850112933eddde83cacf3e4f176514fb721279961677035f1ea97e  lsmear_f5/results/f53v/minlplib_continuous.csv
+  445ef54356ee5a4c9051c45d6580d6ab978c8a2082cd642177179be5953580c6  MANIFEST.sha256 de las 575 páginas

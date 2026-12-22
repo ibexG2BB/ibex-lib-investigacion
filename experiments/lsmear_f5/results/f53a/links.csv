@@ -1,0 +1,1224 @@
+kind,a,b,decision,evidence
+candidatas,N:knp4-24,N:pointpack04,descartada,mismo óptimo -1. óptimo 1 (entero pequeño): número de contacto en 4D frente a empaquetamiento de 4 puntos en el cuadrado
+candidatas,N:st_bpv1,N:st_glmp_fp1,descartada,mismo óptimo 10. óptimo 10: programa bilineal x1*x3+x2*x4 con 4 restricciones lineales frente a producto de dos formas lineales con otras 6 restricciones
+conjunto,N:st_bpaf1a,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_bpaf1b,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_bpk1,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_bpv1,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_bpv2,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_glmp_fp1,SET:st_glmp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_glmp_fp2,SET:st_glmp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_glmp_fp3,SET:st_glmp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_glmp_kk90,SET:st_glmp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_glmp_kk92,SET:st_glmp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_glmp_kky,SET:st_glmp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_glmp_ss1,SET:st_glmp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_glmp_ss2,SET:st_glmp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_iqpbk1,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_iqpbk2,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_jcbpaf2,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_qpc-m0,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_qpc-m1,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_qpc-m3a,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_qpc-m3b,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_qpc-m3c,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_qpc-m4,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_qpk1,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_qpk2,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+conjunto,N:st_qpk3,SET:st_iqp,vínculo,conjunto de prueba homogéneo del libro de BARON
+constantes,N:alkylation,N:hs114,vínculo,"Jaccard máx. 0.73 (32 de 42) con COCONUT:hs114. mismo modelo de alquilación que hs114, process y alkyl/alkylbis (32 de 42 constantes comunes con hs114)"
+constantes,N:alkylation,N:process,vínculo,"Jaccard máx. 0.73 (32 de 42) con COCONUT:hs114. mismo modelo de alquilación que hs114, process y alkyl/alkylbis (32 de 42 constantes comunes con hs114)"
+constantes,N:st_e34,N:hs095,vínculo,"Jaccard máx. 0.98 (46 de 46) con COCONUT:hs096. HS95 (hs095 en COCONUT): las mismas 46 constantes, las mismas cotas y el mismo óptimo 0,0156195"
+constantes,N:st_e34,N:hs096,vínculo,"Jaccard máx. 0.98 (46 de 46) con COCONUT:hs096. HS95 (hs095 en COCONUT): las mismas 46 constantes, las mismas cotas y el mismo óptimo 0,0156195"
+constantes,N:st_e34,N:hs097,vínculo,"Jaccard máx. 0.98 (46 de 46) con COCONUT:hs096. HS95 (hs095 en COCONUT): las mismas 46 constantes, las mismas cotas y el mismo óptimo 0,0156195"
+constantes,N:st_e34,N:hs098,vínculo,"Jaccard máx. 0.98 (46 de 46) con COCONUT:hs096. HS95 (hs095 en COCONUT): las mismas 46 constantes, las mismas cotas y el mismo óptimo 0,0156195"
+constantes,N:st_fp7e,N:ex2_1_2,vínculo,Jaccard máx. 0.44 (11 de 25) con COCONUT:ex2_1_7. misma matriz de restricciones que ex2_1_7 (también lo detecta la comparación de texto)
+constantes,N:st_fp7e,N:ex2_1_7,vínculo,Jaccard máx. 0.44 (11 de 25) con COCONUT:ex2_1_7. misma matriz de restricciones que ex2_1_7 (también lo detecta la comparación de texto)
+constantes,N:st_fp7e,N:hs117,vínculo,Jaccard máx. 0.44 (11 de 25) con COCONUT:ex2_1_7. misma matriz de restricciones que ex2_1_7 (también lo detecta la comparación de texto)
+constantes,N:st_fp8,N:ex2_1_8,vínculo,Jaccard máx. 0.97 (31 de 31) con benchs/medium:ex2_1_8. ex2_1_8: 31 de 31 constantes comunes
+constantes,N:st_robot,N:ex14_1_6,vínculo,Jaccard máx. 1.00 (13 de 13) con benchs/others:ex14_1_6. cinemática del robot de Tsai y Morgan = ex14_1_6 (mismas ecuaciones; ex14_1_6 minimiza la holgura)
+nombre,N:alkylation,FAM:alkylation,vínculo,familia fina de F5-3v
+nombre,N:ann_compressor_exp,FAM:ann_compressor,vínculo,familia fina de F5-3v
+nombre,N:ann_compressor_tanh,FAM:ann_compressor,vínculo,familia fina de F5-3v
+nombre,N:ann_cumene_exp,FAM:ann_cumene,vínculo,familia fina de F5-3v
+nombre,N:ann_cumene_tanh,FAM:ann_cumene,vínculo,familia fina de F5-3v
+nombre,N:ann_fermentation_exp,FAM:ann_fermentation,vínculo,familia fina de F5-3v
+nombre,N:ann_fermentation_tanh,FAM:ann_fermentation,vínculo,familia fina de F5-3v
+nombre,N:ann_peaks_exp,FAM:ann_peaks,vínculo,familia fina de F5-3v
+nombre,N:ann_peaks_tanh,FAM:ann_peaks,vínculo,familia fina de F5-3v
+nombre,N:bayes2_20,FAM:bayes,vínculo,familia fina de F5-3v
+nombre,N:bayes2_30,FAM:bayes,vínculo,familia fina de F5-3v
+nombre,N:bayes2_50,FAM:bayes,vínculo,familia fina de F5-3v
+nombre,N:demo7,FAM:demo,vínculo,familia fina de F5-3v
+nombre,N:dispatch,FAM:dispatch,vínculo,familia fina de F5-3v
+nombre,N:elec100,FAM:elec,vínculo,familia fina de F5-3v
+nombre,N:elec200,FAM:elec,vínculo,familia fina de F5-3v
+nombre,N:elec25,FAM:elec,vínculo,familia fina de F5-3v
+nombre,N:elec50,FAM:elec,vínculo,familia fina de F5-3v
+nombre,N:eq6_1,FAM:eq,vínculo,familia fina de F5-3v
+nombre,N:etamac,FAM:etamac,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_1,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_1,FAM:ex14_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex14_1_1,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_2,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_2,FAM:ex14_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex14_1_2,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_3,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_3,FAM:ex14_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex14_1_3,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_4,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_4,FAM:ex14_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex14_1_4,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_5,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_5,FAM:ex14_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex14_1_5,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_6,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_6,FAM:ex14_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex14_1_6,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_7,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_7,FAM:ex14_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex14_1_7,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_8,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_8,FAM:ex14_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex14_1_8,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_9,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex14_1_9,FAM:ex14_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex14_1_9,FAM:ex14_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_1,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_1,FAM:ex2_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex2_1_1,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_10,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_10,FAM:ex2_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex2_1_10,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_2,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_2,FAM:ex2_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex2_1_2,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_3,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_3,FAM:ex2_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex2_1_3,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_4,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_4,FAM:ex2_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex2_1_4,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_5,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_5,FAM:ex2_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex2_1_5,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_5bis,FAM:ex2_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex2_1_5bis,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_6,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_6,FAM:ex2_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex2_1_6,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_7,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_7,FAM:ex2_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex2_1_7,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_8,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_8,FAM:ex2_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex2_1_8,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_9,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_9,FAM:ex2_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex2_1_9,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_9bis,FAM:ex2_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex2_1_9bis,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex2_1_9fact,FAM:ex2_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex2_1_9fact,FAM:ex2_1,vínculo,familia fina de F5-3v
+nombre,N:ex3_1_1,FAM:ex3_1,vínculo,familia fina de F5-3v
+nombre,N:ex3_1_1,FAM:ex3_1,vínculo,familia fina de F5-3v
+nombre,N:ex3_1_1,FAM:ex7_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex3_1_2,FAM:ex3_1,vínculo,familia fina de F5-3v
+nombre,N:ex3_1_2,FAM:ex3_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex3_1_2,FAM:ex3_1,vínculo,familia fina de F5-3v
+nombre,N:ex3_1_3,FAM:ex3_1,vínculo,familia fina de F5-3v
+nombre,N:ex3_1_3,FAM:ex3_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex3_1_3,FAM:ex3_1,vínculo,familia fina de F5-3v
+nombre,N:ex3_1_3bis,FAM:ex3_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex3_1_3bis,FAM:ex3_1,vínculo,familia fina de F5-3v
+nombre,N:ex3_1_4,FAM:ex3_1,vínculo,familia fina de F5-3v
+nombre,N:ex3_1_4,FAM:ex3_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex3_1_4,FAM:ex3_1,vínculo,familia fina de F5-3v
+nombre,N:ex4_1_1,FAM:ex4_1,vínculo,familia fina de F5-3v
+nombre,N:ex4_1_2,FAM:ex4_1,vínculo,familia fina de F5-3v
+nombre,N:ex4_1_3,FAM:ex4_1,vínculo,familia fina de F5-3v
+nombre,N:ex4_1_4,FAM:ex4_1,vínculo,familia fina de F5-3v
+nombre,N:ex4_1_5,FAM:ex4_1,vínculo,familia fina de F5-3v
+nombre,N:ex4_1_5,FAM:ex4_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex4_1_5,FAM:ex4_1,vínculo,familia fina de F5-3v
+nombre,N:ex4_1_6,FAM:ex4_1,vínculo,familia fina de F5-3v
+nombre,N:ex4_1_7,FAM:ex4_1,vínculo,familia fina de F5-3v
+nombre,N:ex4_1_8,FAM:ex4_1,vínculo,familia fina de F5-3v
+nombre,N:ex4_1_8,FAM:ex4_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex4_1_8,FAM:ex4_1,vínculo,familia fina de F5-3v
+nombre,N:ex4_1_9,FAM:ex4_1,vínculo,familia fina de F5-3v
+nombre,N:ex4_1_9,FAM:ex4_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex4_1_9,FAM:ex4_1,vínculo,familia fina de F5-3v
+nombre,N:ex5_2_2_case1,FAM:ex5_2,vínculo,familia fina de F5-3v
+nombre,N:ex5_2_2_case1,FAM:ex5_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex5_2_2_case1,FAM:ex5_2,vínculo,familia fina de F5-3v
+nombre,N:ex5_2_2_case2,FAM:ex5_2,vínculo,familia fina de F5-3v
+nombre,N:ex5_2_2_case2,FAM:ex5_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex5_2_2_case2,FAM:ex5_2,vínculo,familia fina de F5-3v
+nombre,N:ex5_2_2_case3,FAM:ex5_2,vínculo,familia fina de F5-3v
+nombre,N:ex5_2_2_case3,FAM:ex5_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex5_2_2_case3,FAM:ex5_2,vínculo,familia fina de F5-3v
+nombre,N:ex5_2_4,FAM:ex5_2,vínculo,familia fina de F5-3v
+nombre,N:ex5_2_4,FAM:ex5_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex5_2_4,FAM:ex5_2,vínculo,familia fina de F5-3v
+nombre,N:ex5_2_5,FAM:ex5_2,vínculo,familia fina de F5-3v
+nombre,N:ex5_2_5,FAM:ex5_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex5_2_5,FAM:ex5_2,vínculo,familia fina de F5-3v
+nombre,N:ex5_3_2,FAM:ex5_3,vínculo,familia fina de F5-3v
+nombre,N:ex5_3_2,FAM:ex5_3,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex5_3_2,FAM:ex5_3,vínculo,familia fina de F5-3v
+nombre,N:ex5_3_3,FAM:ex5_3,vínculo,familia fina de F5-3v
+nombre,N:ex5_3_3,FAM:ex5_3,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex5_3_3,FAM:ex5_3,vínculo,familia fina de F5-3v
+nombre,N:ex5_4_2,FAM:ex5_4,vínculo,familia fina de F5-3v
+nombre,N:ex5_4_2,FAM:ex5_4,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex5_4_2,FAM:ex5_4,vínculo,familia fina de F5-3v
+nombre,N:ex5_4_2bis,FAM:ex5_4,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex5_4_2bis,FAM:ex5_4,vínculo,familia fina de F5-3v
+nombre,N:ex5_4_3,FAM:ex5_4,vínculo,familia fina de F5-3v
+nombre,N:ex5_4_3,FAM:ex5_4,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex5_4_3,FAM:ex5_4,vínculo,familia fina de F5-3v
+nombre,N:ex5_4_4,FAM:ex5_4,vínculo,familia fina de F5-3v
+nombre,N:ex5_4_4,FAM:ex5_4,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex5_4_4,FAM:ex5_4,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_1,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_1,FAM:ex7_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex7_2_1,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_10,FAM:ex7_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex7_2_10,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_1bis,FAM:ex7_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex7_2_1bis,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_2,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_2,FAM:ex7_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex7_2_2,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_3,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_3,FAM:ex7_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex7_2_3,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_3bis,FAM:ex7_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex7_2_3bis,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_4,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_4,FAM:ex7_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex7_2_4,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_5,FAM:ex7_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex7_2_5,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_6,FAM:ex7_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex7_2_6,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_7,FAM:ex7_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex7_2_7,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_8,FAM:ex7_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex7_2_8,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex7_2_9,FAM:ex7_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex7_2_9,FAM:ex7_2,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_1,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_1,FAM:ex8_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex8_1_1,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_2,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_2,FAM:ex8_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex8_1_2,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_3,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_3,FAM:ex8_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex8_1_3,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_4,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_4,FAM:ex8_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex8_1_4,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_5,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_5,FAM:ex8_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex8_1_5,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_6,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_6,FAM:ex8_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex8_1_6,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_6bis,FAM:ex8_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex8_1_6bis,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_7,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_7,FAM:ex8_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex8_1_7,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_8,FAM:ex8_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex8_1_8,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_1_8bis,FAM:ex8_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:ex8_1_8bis,FAM:ex8_1,vínculo,familia fina de F5-3v
+nombre,N:ex8_3_13,FAM:ex8_3,vínculo,familia fina de F5-3v
+nombre,N:ex8_3_2,FAM:ex8_3,vínculo,familia fina de F5-3v
+nombre,N:ex8_3_3,FAM:ex8_3,vínculo,familia fina de F5-3v
+nombre,N:ex8_3_4,FAM:ex8_3,vínculo,familia fina de F5-3v
+nombre,N:ex8_3_5,FAM:ex8_3,vínculo,familia fina de F5-3v
+nombre,N:ex8_3_7,FAM:ex8_3,vínculo,familia fina de F5-3v
+nombre,N:ex8_3_8,FAM:ex8_3,vínculo,familia fina de F5-3v
+nombre,N:ex8_3_9,FAM:ex8_3,vínculo,familia fina de F5-3v
+nombre,N:filter,FAM:filter,vínculo,familia fina de F5-3v
+nombre,N:gsg_0001,FAM:gsg,vínculo,familia fina de F5-3v
+nombre,N:haverly,FAM:ex5_2,vínculo,familia de F4-2 / F5-2a
+nombre,N:haverly,FAM:haverly,vínculo,familia fina de F5-3v
+nombre,N:haverly,FAM:haverly,vínculo,familia fina de F5-3v
+nombre,N:hs095,FAM:hs095,vínculo,familia de F4-2 / F5-2a
+nombre,N:hs095,FAM:hs095,vínculo,familia fina de F5-3v
+nombre,N:hs096,FAM:hs096,vínculo,familia de F4-2 / F5-2a
+nombre,N:hs096,FAM:hs096,vínculo,familia fina de F5-3v
+nombre,N:hs097,FAM:hs097,vínculo,familia de F4-2 / F5-2a
+nombre,N:hs097,FAM:hs097,vínculo,familia fina de F5-3v
+nombre,N:hs098,FAM:hs098,vínculo,familia de F4-2 / F5-2a
+nombre,N:hs098,FAM:hs098,vínculo,familia fina de F5-3v
+nombre,N:hs114,FAM:hs114,vínculo,familia de F4-2 / F5-2a
+nombre,N:hs114,FAM:hs114,vínculo,familia fina de F5-3v
+nombre,N:hs117,FAM:hs117,vínculo,familia de F4-2 / F5-2a
+nombre,N:hs117,FAM:hs117,vínculo,familia fina de F5-3v
+nombre,N:hs62,FAM:hs62,vínculo,familia fina de F5-3v
+nombre,N:inscribedsquare01,FAM:inscribedsquare,vínculo,familia fina de F5-3v
+nombre,N:inscribedsquare02,FAM:inscribedsquare,vínculo,familia fina de F5-3v
+nombre,N:inscribedsquare03,FAM:inscribedsquare,vínculo,familia fina de F5-3v
+nombre,N:kall_circles_c6a,FAM:kall_circles,vínculo,familia fina de F5-3v
+nombre,N:kall_circles_c6b,FAM:kall_circles,vínculo,familia fina de F5-3v
+nombre,N:kall_circles_c6c,FAM:kall_circles,vínculo,familia fina de F5-3v
+nombre,N:kall_circles_c7a,FAM:kall_circles,vínculo,familia fina de F5-3v
+nombre,N:kall_circles_c8a,FAM:kall_circles,vínculo,familia fina de F5-3v
+nombre,N:kall_circlespolygons_c1p11,FAM:kall_circlespolygons,vínculo,familia fina de F5-3v
+nombre,N:kall_circlespolygons_c1p12,FAM:kall_circlespolygons,vínculo,familia fina de F5-3v
+nombre,N:kall_circlespolygons_c1p13,FAM:kall_circlespolygons,vínculo,familia fina de F5-3v
+nombre,N:kall_circlespolygons_c1p5a,FAM:kall_circlespolygons,vínculo,familia fina de F5-3v
+nombre,N:kall_circlespolygons_c1p5b,FAM:kall_circlespolygons,vínculo,familia fina de F5-3v
+nombre,N:kall_circlespolygons_c1p6a,FAM:kall_circlespolygons,vínculo,familia fina de F5-3v
+nombre,N:kall_circlesrectangles_c1r11,FAM:kall_circlesrectangles,vínculo,familia fina de F5-3v
+nombre,N:kall_circlesrectangles_c1r12,FAM:kall_circlesrectangles,vínculo,familia fina de F5-3v
+nombre,N:kall_circlesrectangles_c1r13,FAM:kall_circlesrectangles,vínculo,familia fina de F5-3v
+nombre,N:kall_circlesrectangles_c6r1,FAM:kall_circlesrectangles,vínculo,familia fina de F5-3v
+nombre,N:kall_circlesrectangles_c6r29,FAM:kall_circlesrectangles,vínculo,familia fina de F5-3v
+nombre,N:kall_circlesrectangles_c6r39,FAM:kall_circlesrectangles,vínculo,familia fina de F5-3v
+nombre,N:kall_congruentcircles_c31,FAM:kall_congruentcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_congruentcircles_c32,FAM:kall_congruentcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_congruentcircles_c41,FAM:kall_congruentcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_congruentcircles_c42,FAM:kall_congruentcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_congruentcircles_c51,FAM:kall_congruentcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_congruentcircles_c52,FAM:kall_congruentcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_congruentcircles_c61,FAM:kall_congruentcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_congruentcircles_c62,FAM:kall_congruentcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_congruentcircles_c63,FAM:kall_congruentcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_congruentcircles_c71,FAM:kall_congruentcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_congruentcircles_c72,FAM:kall_congruentcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_diffcircles_10,FAM:kall_diffcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_diffcircles_5a,FAM:kall_diffcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_diffcircles_5b,FAM:kall_diffcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_diffcircles_6,FAM:kall_diffcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_diffcircles_7,FAM:kall_diffcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_diffcircles_8,FAM:kall_diffcircles,vínculo,familia fina de F5-3v
+nombre,N:kall_diffcircles_9,FAM:kall_diffcircles,vínculo,familia fina de F5-3v
+nombre,N:knp3-12,FAM:knp,vínculo,familia fina de F5-3v
+nombre,N:knp4-24,FAM:knp,vínculo,familia fina de F5-3v
+nombre,N:knp5-40,FAM:knp,vínculo,familia fina de F5-3v
+nombre,N:knp5-41,FAM:knp,vínculo,familia fina de F5-3v
+nombre,N:knp5-42,FAM:knp,vínculo,familia fina de F5-3v
+nombre,N:knp5-43,FAM:knp,vínculo,familia fina de F5-3v
+nombre,N:knp5-44,FAM:knp,vínculo,familia fina de F5-3v
+nombre,N:korcns,FAM:korcns,vínculo,familia fina de F5-3v
+nombre,N:kriging_peaks-full010,FAM:kriging_peaks,vínculo,familia fina de F5-3v
+nombre,N:kriging_peaks-full020,FAM:kriging_peaks,vínculo,familia fina de F5-3v
+nombre,N:kriging_peaks-full030,FAM:kriging_peaks,vínculo,familia fina de F5-3v
+nombre,N:kriging_peaks-full050,FAM:kriging_peaks,vínculo,familia fina de F5-3v
+nombre,N:kriging_peaks-full100,FAM:kriging_peaks,vínculo,familia fina de F5-3v
+nombre,N:kriging_peaks-full200,FAM:kriging_peaks,vínculo,familia fina de F5-3v
+nombre,N:kriging_peaks-full500,FAM:kriging_peaks,vínculo,familia fina de F5-3v
+nombre,N:kriging_peaks-red010,FAM:kriging_peaks,vínculo,familia fina de F5-3v
+nombre,N:kriging_peaks-red020,FAM:kriging_peaks,vínculo,familia fina de F5-3v
+nombre,N:kriging_peaks-red030,FAM:kriging_peaks,vínculo,familia fina de F5-3v
+nombre,N:kriging_peaks-red050,FAM:kriging_peaks,vínculo,familia fina de F5-3v
+nombre,N:kriging_peaks-red100,FAM:kriging_peaks,vínculo,familia fina de F5-3v
+nombre,N:kriging_peaks-red200,FAM:kriging_peaks,vínculo,familia fina de F5-3v
+nombre,N:kriging_peaks-red500,FAM:kriging_peaks,vínculo,familia fina de F5-3v
+nombre,N:lakes,FAM:lakes,vínculo,familia fina de F5-3v
+nombre,N:m4wd,FAM:ex8_1,vínculo,familia de F4-2 / F5-2a
+nombre,N:m4wd,FAM:m4wd,vínculo,familia fina de F5-3v
+nombre,N:mathopt1,FAM:mathopt,vínculo,familia fina de F5-3v
+nombre,N:mathopt2,FAM:mathopt,vínculo,familia fina de F5-3v
+nombre,N:mathopt3,FAM:mathopt,vínculo,familia fina de F5-3v
+nombre,N:mathopt4,FAM:mathopt,vínculo,familia fina de F5-3v
+nombre,N:mathopt5_1,FAM:mathopt,vínculo,familia fina de F5-3v
+nombre,N:mathopt5_2,FAM:mathopt,vínculo,familia fina de F5-3v
+nombre,N:mathopt5_3,FAM:mathopt,vínculo,familia fina de F5-3v
+nombre,N:mathopt5_4,FAM:mathopt,vínculo,familia fina de F5-3v
+nombre,N:mathopt5_5,FAM:mathopt,vínculo,familia fina de F5-3v
+nombre,N:mathopt5_6,FAM:mathopt,vínculo,familia fina de F5-3v
+nombre,N:mathopt5_7,FAM:mathopt,vínculo,familia fina de F5-3v
+nombre,N:mathopt5_8,FAM:mathopt,vínculo,familia fina de F5-3v
+nombre,N:mathopt6,FAM:mathopt,vínculo,familia fina de F5-3v
+nombre,N:maxmin,FAM:maxmin,vínculo,familia fina de F5-3v
+nombre,N:minlphi,FAM:minlphi,vínculo,familia fina de F5-3v
+nombre,N:nemhaus,FAM:nemhaus,vínculo,familia fina de F5-3v
+nombre,N:orth_d3m6,FAM:orth,vínculo,familia fina de F5-3v
+nombre,N:orth_d3m6_pl,FAM:orth,vínculo,familia fina de F5-3v
+nombre,N:orth_d4m6_pl,FAM:orth,vínculo,familia fina de F5-3v
+nombre,N:pointpack02,FAM:pointpack,vínculo,familia fina de F5-3v
+nombre,N:pointpack04,FAM:pointpack,vínculo,familia fina de F5-3v
+nombre,N:pointpack06,FAM:pointpack,vínculo,familia fina de F5-3v
+nombre,N:pointpack08,FAM:pointpack,vínculo,familia fina de F5-3v
+nombre,N:pointpack10,FAM:pointpack,vínculo,familia fina de F5-3v
+nombre,N:pointpack12,FAM:pointpack,vínculo,familia fina de F5-3v
+nombre,N:pointpack14,FAM:pointpack,vínculo,familia fina de F5-3v
+nombre,N:pooling_adhya1pq,FAM:pooling_adhya,vínculo,familia fina de F5-3v
+nombre,N:pooling_adhya1stp,FAM:pooling_adhya,vínculo,familia fina de F5-3v
+nombre,N:pooling_adhya1tp,FAM:pooling_adhya,vínculo,familia fina de F5-3v
+nombre,N:pooling_adhya2pq,FAM:pooling_adhya,vínculo,familia fina de F5-3v
+nombre,N:pooling_adhya2stp,FAM:pooling_adhya,vínculo,familia fina de F5-3v
+nombre,N:pooling_adhya2tp,FAM:pooling_adhya,vínculo,familia fina de F5-3v
+nombre,N:pooling_adhya3pq,FAM:pooling_adhya,vínculo,familia fina de F5-3v
+nombre,N:pooling_adhya3stp,FAM:pooling_adhya,vínculo,familia fina de F5-3v
+nombre,N:pooling_adhya3tp,FAM:pooling_adhya,vínculo,familia fina de F5-3v
+nombre,N:pooling_adhya4pq,FAM:pooling_adhya,vínculo,familia fina de F5-3v
+nombre,N:pooling_adhya4stp,FAM:pooling_adhya,vínculo,familia fina de F5-3v
+nombre,N:pooling_adhya4tp,FAM:pooling_adhya,vínculo,familia fina de F5-3v
+nombre,N:pooling_bental4pq,FAM:pooling_bental,vínculo,familia fina de F5-3v
+nombre,N:pooling_bental4stp,FAM:pooling_bental,vínculo,familia fina de F5-3v
+nombre,N:pooling_bental4tp,FAM:pooling_bental,vínculo,familia fina de F5-3v
+nombre,N:pooling_bental5pq,FAM:pooling_bental,vínculo,familia fina de F5-3v
+nombre,N:pooling_bental5stp,FAM:pooling_bental,vínculo,familia fina de F5-3v
+nombre,N:pooling_bental5tp,FAM:pooling_bental,vínculo,familia fina de F5-3v
+nombre,N:pooling_foulds2pq,FAM:pooling_foulds,vínculo,familia fina de F5-3v
+nombre,N:pooling_foulds2stp,FAM:pooling_foulds,vínculo,familia fina de F5-3v
+nombre,N:pooling_foulds2tp,FAM:pooling_foulds,vínculo,familia fina de F5-3v
+nombre,N:pooling_foulds3pq,FAM:pooling_foulds,vínculo,familia fina de F5-3v
+nombre,N:pooling_foulds3stp,FAM:pooling_foulds,vínculo,familia fina de F5-3v
+nombre,N:pooling_foulds3tp,FAM:pooling_foulds,vínculo,familia fina de F5-3v
+nombre,N:pooling_foulds4pq,FAM:pooling_foulds,vínculo,familia fina de F5-3v
+nombre,N:pooling_foulds4stp,FAM:pooling_foulds,vínculo,familia fina de F5-3v
+nombre,N:pooling_foulds4tp,FAM:pooling_foulds,vínculo,familia fina de F5-3v
+nombre,N:pooling_foulds5pq,FAM:pooling_foulds,vínculo,familia fina de F5-3v
+nombre,N:pooling_foulds5stp,FAM:pooling_foulds,vínculo,familia fina de F5-3v
+nombre,N:pooling_foulds5tp,FAM:pooling_foulds,vínculo,familia fina de F5-3v
+nombre,N:pooling_haverly1pq,FAM:pooling_haverly,vínculo,familia fina de F5-3v
+nombre,N:pooling_haverly1stp,FAM:pooling_haverly,vínculo,familia fina de F5-3v
+nombre,N:pooling_haverly1tp,FAM:pooling_haverly,vínculo,familia fina de F5-3v
+nombre,N:pooling_haverly2pq,FAM:pooling_haverly,vínculo,familia fina de F5-3v
+nombre,N:pooling_haverly2stp,FAM:pooling_haverly,vínculo,familia fina de F5-3v
+nombre,N:pooling_haverly2tp,FAM:pooling_haverly,vínculo,familia fina de F5-3v
+nombre,N:pooling_haverly3pq,FAM:pooling_haverly,vínculo,familia fina de F5-3v
+nombre,N:pooling_haverly3stp,FAM:pooling_haverly,vínculo,familia fina de F5-3v
+nombre,N:pooling_haverly3tp,FAM:pooling_haverly,vínculo,familia fina de F5-3v
+nombre,N:pooling_rt2pq,FAM:pooling_rt,vínculo,familia fina de F5-3v
+nombre,N:pooling_rt2stp,FAM:pooling_rt,vínculo,familia fina de F5-3v
+nombre,N:pooling_rt2tp,FAM:pooling_rt,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppa0pq,FAM:pooling_sppa,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppa0stp,FAM:pooling_sppa,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppa0tp,FAM:pooling_sppa,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppa5pq,FAM:pooling_sppa,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppa5stp,FAM:pooling_sppa,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppa5tp,FAM:pooling_sppa,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppa9pq,FAM:pooling_sppa,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppa9stp,FAM:pooling_sppa,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppa9tp,FAM:pooling_sppa,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppb0pq,FAM:pooling_sppb,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppb0stp,FAM:pooling_sppb,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppb0tp,FAM:pooling_sppb,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppb2pq,FAM:pooling_sppb,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppb2stp,FAM:pooling_sppb,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppb2tp,FAM:pooling_sppb,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppb5pq,FAM:pooling_sppb,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppb5stp,FAM:pooling_sppb,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppb5tp,FAM:pooling_sppb,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppc0pq,FAM:pooling_sppc,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppc0stp,FAM:pooling_sppc,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppc0tp,FAM:pooling_sppc,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppc1pq,FAM:pooling_sppc,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppc1stp,FAM:pooling_sppc,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppc1tp,FAM:pooling_sppc,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppc3pq,FAM:pooling_sppc,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppc3stp,FAM:pooling_sppc,vínculo,familia fina de F5-3v
+nombre,N:pooling_sppc3tp,FAM:pooling_sppc,vínculo,familia fina de F5-3v
+nombre,N:powerflow0009p,FAM:powerflow,vínculo,familia fina de F5-3v
+nombre,N:powerflow0009r,FAM:powerflow,vínculo,familia fina de F5-3v
+nombre,N:powerflow0014p,FAM:powerflow,vínculo,familia fina de F5-3v
+nombre,N:powerflow0014r,FAM:powerflow,vínculo,familia fina de F5-3v
+nombre,N:powerflow0030p,FAM:powerflow,vínculo,familia fina de F5-3v
+nombre,N:powerflow0030r,FAM:powerflow,vínculo,familia fina de F5-3v
+nombre,N:powerflow0039p,FAM:powerflow,vínculo,familia fina de F5-3v
+nombre,N:powerflow0039r,FAM:powerflow,vínculo,familia fina de F5-3v
+nombre,N:powerflow0057p,FAM:powerflow,vínculo,familia fina de F5-3v
+nombre,N:powerflow0057r,FAM:powerflow,vínculo,familia fina de F5-3v
+nombre,N:powerflow0118p,FAM:powerflow,vínculo,familia fina de F5-3v
+nombre,N:powerflow0118r,FAM:powerflow,vínculo,familia fina de F5-3v
+nombre,N:powerflow0300p,FAM:powerflow,vínculo,familia fina de F5-3v
+nombre,N:powerflow0300r,FAM:powerflow,vínculo,familia fina de F5-3v
+nombre,N:powerflow2383wpp,FAM:powerflow2383wpp,vínculo,familia fina de F5-3v
+nombre,N:powerflow2383wpr,FAM:powerflow2383wpr,vínculo,familia fina de F5-3v
+nombre,N:powerflow2736spp,FAM:powerflow2736spp,vínculo,familia fina de F5-3v
+nombre,N:powerflow2736spr,FAM:powerflow2736spr,vínculo,familia fina de F5-3v
+nombre,N:pricing050,FAM:pricing,vínculo,familia fina de F5-3v
+nombre,N:prob06,FAM:prob,vínculo,familia fina de F5-3v
+nombre,N:prob07,FAM:prob,vínculo,familia fina de F5-3v
+nombre,N:prob09,FAM:prob,vínculo,familia fina de F5-3v
+nombre,N:process,FAM:process,vínculo,familia fina de F5-3v
+nombre,N:process,FAM:process,vínculo,familia de F4-2 / F5-2a
+nombre,N:process,FAM:process,vínculo,familia fina de F5-3v
+nombre,N:shiporig,FAM:shiporig,vínculo,familia fina de F5-3v
+nombre,N:st_bpaf1a,FAM:st_bpaf,vínculo,familia fina de F5-3v
+nombre,N:st_bpaf1b,FAM:st_bpaf,vínculo,familia fina de F5-3v
+nombre,N:st_bpk1,FAM:st_bpk,vínculo,familia fina de F5-3v
+nombre,N:st_bpv1,FAM:st_bpv,vínculo,familia fina de F5-3v
+nombre,N:st_bpv2,FAM:st_bpv,vínculo,familia fina de F5-3v
+nombre,N:st_bsj2,FAM:st_bsj,vínculo,familia fina de F5-3v
+nombre,N:st_bsj3,FAM:st_bsj,vínculo,familia fina de F5-3v
+nombre,N:st_bsj4,FAM:st_bsj,vínculo,familia fina de F5-3v
+nombre,N:st_e01,FAM:st_e01,vínculo,familia fina de F5-3v
+nombre,N:st_e02,FAM:st_e02,vínculo,familia fina de F5-3v
+nombre,N:st_e04,FAM:st_e04,vínculo,familia fina de F5-3v
+nombre,N:st_e05,FAM:st_e05,vínculo,familia fina de F5-3v
+nombre,N:st_e06,FAM:st_e06,vínculo,familia fina de F5-3v
+nombre,N:st_e07,FAM:st_e07,vínculo,familia fina de F5-3v
+nombre,N:st_e08,FAM:st_e08,vínculo,familia fina de F5-3v
+nombre,N:st_e09,FAM:st_e09,vínculo,familia fina de F5-3v
+nombre,N:st_e11,FAM:st_e11,vínculo,familia fina de F5-3v
+nombre,N:st_e12,FAM:st_e12,vínculo,familia fina de F5-3v
+nombre,N:st_e16,FAM:st_e16,vínculo,familia fina de F5-3v
+nombre,N:st_e18,FAM:st_e18,vínculo,familia fina de F5-3v
+nombre,N:st_e19,FAM:st_e19,vínculo,familia fina de F5-3v
+nombre,N:st_e21,FAM:st_e21,vínculo,familia fina de F5-3v
+nombre,N:st_e22,FAM:st_e22,vínculo,familia fina de F5-3v
+nombre,N:st_e23,FAM:st_e23,vínculo,familia fina de F5-3v
+nombre,N:st_e24,FAM:st_e24,vínculo,familia fina de F5-3v
+nombre,N:st_e25,FAM:st_e25,vínculo,familia fina de F5-3v
+nombre,N:st_e26,FAM:st_e26,vínculo,familia fina de F5-3v
+nombre,N:st_e30,FAM:st_e30,vínculo,familia fina de F5-3v
+nombre,N:st_e34,FAM:st_e34,vínculo,familia fina de F5-3v
+nombre,N:st_e37,FAM:st_e37,vínculo,familia fina de F5-3v
+nombre,N:st_e41,FAM:st_e41,vínculo,familia fina de F5-3v
+nombre,N:st_e42,FAM:st_e42,vínculo,familia fina de F5-3v
+nombre,N:st_fp7a,FAM:st_fp,vínculo,familia fina de F5-3v
+nombre,N:st_fp7b,FAM:st_fp,vínculo,familia fina de F5-3v
+nombre,N:st_fp7c,FAM:st_fp,vínculo,familia fina de F5-3v
+nombre,N:st_fp7d,FAM:st_fp,vínculo,familia fina de F5-3v
+nombre,N:st_fp7e,FAM:st_fp,vínculo,familia fina de F5-3v
+nombre,N:st_fp8,FAM:st_fp,vínculo,familia fina de F5-3v
+nombre,N:st_glmp_fp1,FAM:st_glmp_fp,vínculo,familia fina de F5-3v
+nombre,N:st_glmp_fp2,FAM:st_glmp_fp,vínculo,familia fina de F5-3v
+nombre,N:st_glmp_fp3,FAM:st_glmp_fp,vínculo,familia fina de F5-3v
+nombre,N:st_glmp_kk90,FAM:st_glmp_kk,vínculo,familia fina de F5-3v
+nombre,N:st_glmp_kk92,FAM:st_glmp_kk,vínculo,familia fina de F5-3v
+nombre,N:st_glmp_kky,FAM:st_glmp_kky,vínculo,familia fina de F5-3v
+nombre,N:st_glmp_ss1,FAM:st_glmp_ss,vínculo,familia fina de F5-3v
+nombre,N:st_glmp_ss2,FAM:st_glmp_ss,vínculo,familia fina de F5-3v
+nombre,N:st_ht,FAM:st_ht,vínculo,familia fina de F5-3v
+nombre,N:st_iqpbk1,FAM:st_iqpbk,vínculo,familia fina de F5-3v
+nombre,N:st_iqpbk2,FAM:st_iqpbk,vínculo,familia fina de F5-3v
+nombre,N:st_jcbpaf2,FAM:st_jcbpaf,vínculo,familia fina de F5-3v
+nombre,N:st_m1,FAM:st,vínculo,familia fina de F5-3v
+nombre,N:st_m2,FAM:st,vínculo,familia fina de F5-3v
+nombre,N:st_pan1,FAM:st_pan,vínculo,familia fina de F5-3v
+nombre,N:st_ph1,FAM:st_ph,vínculo,familia fina de F5-3v
+nombre,N:st_ph10,FAM:st_ph,vínculo,familia fina de F5-3v
+nombre,N:st_ph11,FAM:st_ph,vínculo,familia fina de F5-3v
+nombre,N:st_ph12,FAM:st_ph,vínculo,familia fina de F5-3v
+nombre,N:st_ph13,FAM:st_ph,vínculo,familia fina de F5-3v
+nombre,N:st_ph14,FAM:st_ph,vínculo,familia fina de F5-3v
+nombre,N:st_ph15,FAM:st_ph,vínculo,familia fina de F5-3v
+nombre,N:st_ph2,FAM:st_ph,vínculo,familia fina de F5-3v
+nombre,N:st_ph20,FAM:st_ph,vínculo,familia fina de F5-3v
+nombre,N:st_ph3,FAM:st_ph,vínculo,familia fina de F5-3v
+nombre,N:st_phex,FAM:st_phex,vínculo,familia fina de F5-3v
+nombre,N:st_qpc-m0,FAM:st_qpc,vínculo,familia fina de F5-3v
+nombre,N:st_qpc-m1,FAM:st_qpc,vínculo,familia fina de F5-3v
+nombre,N:st_qpc-m3a,FAM:st_qpc,vínculo,familia fina de F5-3v
+nombre,N:st_qpc-m3b,FAM:st_qpc,vínculo,familia fina de F5-3v
+nombre,N:st_qpc-m3c,FAM:st_qpc,vínculo,familia fina de F5-3v
+nombre,N:st_qpc-m4,FAM:st_qpc,vínculo,familia fina de F5-3v
+nombre,N:st_qpk1,FAM:st_qpk,vínculo,familia fina de F5-3v
+nombre,N:st_qpk2,FAM:st_qpk,vínculo,familia fina de F5-3v
+nombre,N:st_qpk3,FAM:st_qpk,vínculo,familia fina de F5-3v
+nombre,N:st_robot,FAM:st_robot,vínculo,familia fina de F5-3v
+nombre,N:st_rv1,FAM:st_rv,vínculo,familia fina de F5-3v
+nombre,N:st_rv2,FAM:st_rv,vínculo,familia fina de F5-3v
+nombre,N:st_rv3,FAM:st_rv,vínculo,familia fina de F5-3v
+nombre,N:st_rv7,FAM:st_rv,vínculo,familia fina de F5-3v
+nombre,N:st_rv8,FAM:st_rv,vínculo,familia fina de F5-3v
+nombre,N:st_rv9,FAM:st_rv,vínculo,familia fina de F5-3v
+nombre,N:st_z,FAM:st,vínculo,familia fina de F5-3v
+nombre,N:trig,FAM:trig,vínculo,familia fina de F5-3v
+nombre,N:trigx,FAM:trigx,vínculo,familia fina de F5-3v
+nombre,N:wallfix,FAM:wallfix,vínculo,familia fina de F5-3v
+nombre,N:wastewater02m1,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:wastewater02m2,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:wastewater04m1,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:wastewater04m2,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:wastewater05m1,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:wastewater05m2,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:wastewater11m1,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:wastewater11m2,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:wastewater12m1,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:wastewater12m2,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:wastewater13m1,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:wastewater13m2,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:wastewater14m1,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:wastewater14m2,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:wastewater15m1,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:wastewater15m2,FAM:wastewater,vínculo,familia fina de F5-3v
+nombre,N:waterund01,FAM:waterund,vínculo,familia fina de F5-3v
+nombre,N:waterund08,FAM:waterund,vínculo,familia fina de F5-3v
+nombre,N:waterund11,FAM:waterund,vínculo,familia fina de F5-3v
+nombre,N:waterund14,FAM:waterund,vínculo,familia fina de F5-3v
+nombre,N:waterund17,FAM:waterund,vínculo,familia fina de F5-3v
+nombre,N:waterund18,FAM:waterund,vínculo,familia fina de F5-3v
+nombre,N:waterund22,FAM:waterund,vínculo,familia fina de F5-3v
+nombre,N:waterund25,FAM:waterund,vínculo,familia fina de F5-3v
+nombre,N:waterund27,FAM:waterund,vínculo,familia fina de F5-3v
+nombre,N:waterund28,FAM:waterund,vínculo,familia fina de F5-3v
+nombre,N:waterund32,FAM:waterund,vínculo,familia fina de F5-3v
+nombre,N:waterund36,FAM:waterund,vínculo,familia fina de F5-3v
+optimo,N:alkylation,N:hs114,vínculo,"óptimo -1768.806964 dentro del intervalo de hs114. proceso de alquilación de HS114 (Bracken-McCormick): mismas 10 variables, mismas ecuaciones con tolerancias 0,99/1,0101 y el mismo objetivo, en forma de maximización"
+optimo,N:knp4-24,N:eigminc,descartada,"óptimo -1 dentro del intervalo de eigminc,ex9_1_5,ex9_2_6. óptimo 1 (entero pequeño); número de contacto frente a problemas de autovalores y binivel: modelos distintos"
+optimo,N:knp4-24,N:ex9_1_5,descartada,"óptimo -1 dentro del intervalo de eigminc,ex9_1_5,ex9_2_6. óptimo 1 (entero pequeño); número de contacto frente a problemas de autovalores y binivel: modelos distintos"
+optimo,N:knp4-24,N:ex9_2_6,descartada,"óptimo -1 dentro del intervalo de eigminc,ex9_1_5,ex9_2_6. óptimo 1 (entero pequeño); número de contacto frente a problemas de autovalores y binivel: modelos distintos"
+optimo,N:pointpack04,N:eigminc,descartada,"óptimo -0.9999999995 dentro del intervalo de eigminc,ex9_1_5,ex9_2_6. óptimo 1 (entero pequeño); empaquetamiento de puntos frente a problemas de autovalores y binivel"
+optimo,N:pointpack04,N:ex9_1_5,descartada,"óptimo -0.9999999995 dentro del intervalo de eigminc,ex9_1_5,ex9_2_6. óptimo 1 (entero pequeño); empaquetamiento de puntos frente a problemas de autovalores y binivel"
+optimo,N:pointpack04,N:ex9_2_6,descartada,"óptimo -0.9999999995 dentro del intervalo de eigminc,ex9_1_5,ex9_2_6. óptimo 1 (entero pequeño); empaquetamiento de puntos frente a problemas de autovalores y binivel"
+optimo,N:st_bpk1,N:ex9_1_1,descartada,óptimo -13 dentro del intervalo de ex9_1_1. óptimo -13: programa bilineal disjunto de 4 variables; ex9_1_1 es un binivel distinto (Clark y Westerberg) con otras restricciones
+optimo,N:st_e05,N:ex3_1_1,vínculo,"óptimo 7049.249272 dentro del intervalo de ex3_1_1,ex7_2_3,ex7_2_3bis. red de tres intercambiadores de HS106 (ex3_1_1, ex7_2_3) con variables eliminadas: mismas ecuaciones de balance y el mismo óptimo 7049,2493"
+optimo,N:st_e05,N:ex7_2_3,vínculo,"óptimo 7049.249272 dentro del intervalo de ex3_1_1,ex7_2_3,ex7_2_3bis. red de tres intercambiadores de HS106 (ex3_1_1, ex7_2_3) con variables eliminadas: mismas ecuaciones de balance y el mismo óptimo 7049,2493"
+optimo,N:st_e05,N:ex7_2_3bis,vínculo,"óptimo 7049.249272 dentro del intervalo de ex3_1_1,ex7_2_3,ex7_2_3bis. red de tres intercambiadores de HS106 (ex3_1_1, ex7_2_3) con variables eliminadas: mismas ecuaciones de balance y el mismo óptimo 7049,2493"
+optimo,N:st_fp8,N:ex2_1_8,vínculo,óptimo 15639 dentro del intervalo de ex2_1_8. problema de prueba 8 de Floudas y Pardalos = ex2_1_8: mismo óptimo 15639 y 31 de 31 constantes comunes
+optimo,N:st_glmp_kk90,N:ex8_1_3,descartada,"óptimo 3 dentro del intervalo de ex8_1_3,exbaron. óptimo 3: programa multiplicativo lineal; ex8_1_3 es Goldstein-Price y exbaron otro problema de 2 variables"
+optimo,N:st_glmp_kk90,N:exbaron,descartada,"óptimo 3 dentro del intervalo de ex8_1_3,exbaron. óptimo 3: programa multiplicativo lineal; ex8_1_3 es Goldstein-Price y exbaron otro problema de 2 variables"
+optimo,N:st_glmp_ss2,N:ex8_1_3,descartada,"óptimo 2.999999997 dentro del intervalo de ex8_1_3,exbaron. óptimo 3: programa multiplicativo lineal; ex8_1_3 es Goldstein-Price y exbaron otro problema de 2 variables"
+optimo,N:st_glmp_ss2,N:exbaron,descartada,"óptimo 2.999999997 dentro del intervalo de ex8_1_3,exbaron. óptimo 3: programa multiplicativo lineal; ex8_1_3 es Goldstein-Price y exbaron otro problema de 2 variables"
+ref,N:acopf_case1354pegase_qcqp,REF:BienstockVillagra2024,vínculo,"Bienstock, Daniel and Villagra, Matias, Accurate and Warm-Startable Linear Cutting-Plane R"
+ref,N:acopf_case1354pegase_qcqp,REF:Carpentier1962,vínculo,"Carpentier, J. L., Contribution a l'Etude du Dispatching Economique, Bulletin de la Societ"
+ref,N:acopf_case1354pegase_qcqp,REF:FliscounakisPanciaticiCapitanescuWehenkel2013,vínculo,"Fliscounakis, Stéphane, Panciatici, Patrick, Capitanescu, Florin, and Wehenkel, Louis, Con"
+ref,N:acopf_case1354pegase_qcqp,REF:JoszFliscounakisMaeghtPanciatici2016,vínculo,"Josz, Cédric, Fliscounakis, Stéphane, Maeght, Jean, and Panciatici, Patrick, AC Power Flow"
+ref,N:acopf_case1354pegase_qcqp,REF:WeiSasakiKubokawaYokoyama1997,vínculo,"Wei, Hua, Sasaki, H., Kubokawa, J., and Yokoyama, R., An interior point nonlinear programm"
+ref,N:acopf_case13659pegase_qcqp,REF:BienstockVillagra2024,vínculo,"Bienstock, Daniel and Villagra, Matias, Accurate and Warm-Startable Linear Cutting-Plane R"
+ref,N:acopf_case13659pegase_qcqp,REF:Carpentier1962,vínculo,"Carpentier, J. L., Contribution a l'Etude du Dispatching Economique, Bulletin de la Societ"
+ref,N:acopf_case13659pegase_qcqp,REF:FliscounakisPanciaticiCapitanescuWehenkel2013,vínculo,"Fliscounakis, Stéphane, Panciatici, Patrick, Capitanescu, Florin, and Wehenkel, Louis, Con"
+ref,N:acopf_case13659pegase_qcqp,REF:JoszFliscounakisMaeghtPanciatici2016,vínculo,"Josz, Cédric, Fliscounakis, Stéphane, Maeght, Jean, and Panciatici, Patrick, AC Power Flow"
+ref,N:acopf_case13659pegase_qcqp,REF:WeiSasakiKubokawaYokoyama1997,vínculo,"Wei, Hua, Sasaki, H., Kubokawa, J., and Yokoyama, R., An interior point nonlinear programm"
+ref,N:acopf_case6468rte_qcqp,REF:BienstockVillagra2024,vínculo,"Bienstock, Daniel and Villagra, Matias, Accurate and Warm-Startable Linear Cutting-Plane R"
+ref,N:acopf_case6468rte_qcqp,REF:Carpentier1962,vínculo,"Carpentier, J. L., Contribution a l'Etude du Dispatching Economique, Bulletin de la Societ"
+ref,N:acopf_case6468rte_qcqp,REF:JoszFliscounakisMaeghtPanciatici2016,vínculo,"Josz, Cédric, Fliscounakis, Stéphane, Maeght, Jean, and Panciatici, Patrick, AC Power Flow"
+ref,N:acopf_case6468rte_qcqp,REF:WeiSasakiKubokawaYokoyama1997,vínculo,"Wei, Hua, Sasaki, H., Kubokawa, J., and Yokoyama, R., An interior point nonlinear programm"
+ref,N:acopf_case6515rte_qcqp,REF:BienstockVillagra2024,vínculo,"Bienstock, Daniel and Villagra, Matias, Accurate and Warm-Startable Linear Cutting-Plane R"
+ref,N:acopf_case6515rte_qcqp,REF:Carpentier1962,vínculo,"Carpentier, J. L., Contribution a l'Etude du Dispatching Economique, Bulletin de la Societ"
+ref,N:acopf_case6515rte_qcqp,REF:JoszFliscounakisMaeghtPanciatici2016,vínculo,"Josz, Cédric, Fliscounakis, Stéphane, Maeght, Jean, and Panciatici, Patrick, AC Power Flow"
+ref,N:acopf_case6515rte_qcqp,REF:WeiSasakiKubokawaYokoyama1997,vínculo,"Wei, Hua, Sasaki, H., Kubokawa, J., and Yokoyama, R., An interior point nonlinear programm"
+ref,N:acopf_case9241pegase_qcqp,REF:BienstockVillagra2024,vínculo,"Bienstock, Daniel and Villagra, Matias, Accurate and Warm-Startable Linear Cutting-Plane R"
+ref,N:acopf_case9241pegase_qcqp,REF:Carpentier1962,vínculo,"Carpentier, J. L., Contribution a l'Etude du Dispatching Economique, Bulletin de la Societ"
+ref,N:acopf_case9241pegase_qcqp,REF:FliscounakisPanciaticiCapitanescuWehenkel2013,vínculo,"Fliscounakis, Stéphane, Panciatici, Patrick, Capitanescu, Florin, and Wehenkel, Louis, Con"
+ref,N:acopf_case9241pegase_qcqp,REF:JoszFliscounakisMaeghtPanciatici2016,vínculo,"Josz, Cédric, Fliscounakis, Stéphane, Maeght, Jean, and Panciatici, Patrick, AC Power Flow"
+ref,N:acopf_case9241pegase_qcqp,REF:WeiSasakiKubokawaYokoyama1997,vínculo,"Wei, Hua, Sasaki, H., Kubokawa, J., and Yokoyama, R., An interior point nonlinear programm"
+ref,N:acopf_caseactivsg25k_qcqp,REF:BienstockVillagra2024,vínculo,"Bienstock, Daniel and Villagra, Matias, Accurate and Warm-Startable Linear Cutting-Plane R"
+ref,N:acopf_caseactivsg25k_qcqp,REF:BirchfieldXuGegnerShetyeOverbye2017,vínculo,"Birchfield, Adam B., Xu, Ti, Gegner, Kathleen M., Shetye, Komal S., and Overbye, Thomas J."
+ref,N:acopf_caseactivsg25k_qcqp,REF:BirchfieldXuOverbye2018,vínculo,"Birchfield, Adam B., Xu, Ti, and Overbye, Thomas J., Power Flow Convergence and Reactive P"
+ref,N:acopf_caseactivsg25k_qcqp,REF:Carpentier1962,vínculo,"Carpentier, J. L., Contribution a l'Etude du Dispatching Economique, Bulletin de la Societ"
+ref,N:acopf_caseactivsg25k_qcqp,REF:WeiSasakiKubokawaYokoyama1997,vínculo,"Wei, Hua, Sasaki, H., Kubokawa, J., and Yokoyama, R., An interior point nonlinear programm"
+ref,N:acopf_caseactivsg70k_qcqp,REF:BienstockVillagra2024,vínculo,"Bienstock, Daniel and Villagra, Matias, Accurate and Warm-Startable Linear Cutting-Plane R"
+ref,N:acopf_caseactivsg70k_qcqp,REF:BirchfieldXuGegnerShetyeOverbye2017,vínculo,"Birchfield, Adam B., Xu, Ti, Gegner, Kathleen M., Shetye, Komal S., and Overbye, Thomas J."
+ref,N:acopf_caseactivsg70k_qcqp,REF:BirchfieldXuOverbye2018,vínculo,"Birchfield, Adam B., Xu, Ti, and Overbye, Thomas J., Power Flow Convergence and Reactive P"
+ref,N:acopf_caseactivsg70k_qcqp,REF:Carpentier1962,vínculo,"Carpentier, J. L., Contribution a l'Etude du Dispatching Economique, Bulletin de la Societ"
+ref,N:acopf_caseactivsg70k_qcqp,REF:WeiSasakiKubokawaYokoyama1997,vínculo,"Wei, Hua, Sasaki, H., Kubokawa, J., and Yokoyama, R., An interior point nonlinear programm"
+ref,N:alkyl,REF:g00088,vínculo,"Berna, T J, Locke, M H, and Westerberg, A W, A New Approach to Optimization of Chemical Pr"
+ref,N:ann_compressor_exp,REF:SchweidtmannMitsos2019,vínculo,"Schweidtmann, Artur M. and Mitsos, Alexander, Deterministic Global Optimization with Artif"
+ref,N:ann_compressor_tanh,REF:SchweidtmannMitsos2019,vínculo,"Schweidtmann, Artur M. and Mitsos, Alexander, Deterministic Global Optimization with Artif"
+ref,N:ann_cumene_exp,REF:SchweidtmannMitsos2019,vínculo,"Schweidtmann, Artur M. and Mitsos, Alexander, Deterministic Global Optimization with Artif"
+ref,N:ann_cumene_tanh,REF:SchweidtmannMitsos2019,vínculo,"Schweidtmann, Artur M. and Mitsos, Alexander, Deterministic Global Optimization with Artif"
+ref,N:ann_fermentation_exp,REF:SchweidtmannMitsos2019,vínculo,"Schweidtmann, Artur M. and Mitsos, Alexander, Deterministic Global Optimization with Artif"
+ref,N:ann_fermentation_tanh,REF:SchweidtmannMitsos2019,vínculo,"Schweidtmann, Artur M. and Mitsos, Alexander, Deterministic Global Optimization with Artif"
+ref,N:ann_peaks_exp,REF:SchweidtmannMitsos2019,vínculo,"Schweidtmann, Artur M. and Mitsos, Alexander, Deterministic Global Optimization with Artif"
+ref,N:ann_peaks_tanh,REF:SchweidtmannMitsos2019,vínculo,"Schweidtmann, Artur M. and Mitsos, Alexander, Deterministic Global Optimization with Artif"
+ref,N:bayes2_20,REF:g00455,vínculo,"Greenberg, Betsy, Lasdon, L S, and Plummer, John, Using Global Optimization to Estimate Po"
+ref,N:bayes2_30,REF:g00455,vínculo,"Greenberg, Betsy, Lasdon, L S, and Plummer, John, Using Global Optimization to Estimate Po"
+ref,N:bayes2_50,REF:g00455,vínculo,"Greenberg, Betsy, Lasdon, L S, and Plummer, John, Using Global Optimization to Estimate Po"
+ref,N:camcns,REF:g00187,vínculo,"Condon, T, Dahl, H, and Devarajan, S, Implementing a Computable General equilibrium Model "
+ref,N:camshape100,REF:g00314,vínculo,"Anitescu, M and Serban, R, A Sparse Superlinearly Convergent SQP with Applications to Two-"
+ref,N:camshape200,REF:g00314,vínculo,"Anitescu, M and Serban, R, A Sparse Superlinearly Convergent SQP with Applications to Two-"
+ref,N:camshape400,REF:g00314,vínculo,"Anitescu, M and Serban, R, A Sparse Superlinearly Convergent SQP with Applications to Two-"
+ref,N:camshape800,REF:g00314,vínculo,"Anitescu, M and Serban, R, A Sparse Superlinearly Convergent SQP with Applications to Two-"
+ref,N:catmix100,REF:g00318,vínculo,"von Stryk, O, User's Guide for DIRCOL (Version 2.1): A Direct Collocation Method for the N"
+ref,N:catmix200,REF:g00318,vínculo,"von Stryk, O, User's Guide for DIRCOL (Version 2.1): A Direct Collocation Method for the N"
+ref,N:catmix400,REF:g00318,vínculo,"von Stryk, O, User's Guide for DIRCOL (Version 2.1): A Direct Collocation Method for the N"
+ref,N:catmix800,REF:g00318,vínculo,"von Stryk, O, User's Guide for DIRCOL (Version 2.1): A Direct Collocation Method for the N"
+ref,N:cesam2cent,REF:g00214,vínculo,"Robinson, S, Cattaneo, A, and El-Said, M, Updating and Estimating a Social Accounting Matr"
+ref,N:cesam2cent,REF:g00215,vínculo,"Golan, A, Judge, G, and Miller, D, Maximum Entropy Econometrics, John Wiley and Sons, 1996"
+ref,N:cesam2cent,REF:g00567,vínculo,"Judge, G and Mittelhammer, R C, An Information Theoretic Approach to Econometrics, Cambrid"
+ref,N:cesam2log,REF:g00214,vínculo,"Robinson, S, Cattaneo, A, and El-Said, M, Updating and Estimating a Social Accounting Matr"
+ref,N:cesam2log,REF:g00215,vínculo,"Golan, A, Judge, G, and Miller, D, Maximum Entropy Econometrics, John Wiley and Sons, 1996"
+ref,N:cesam2log,REF:g00567,vínculo,"Judge, G and Mittelhammer, R C, An Information Theoretic Approach to Econometrics, Cambrid"
+ref,N:chain100,REF:g00308,vínculo,"Cesari, L, Optimization - Theory and Applications , Springer Verlag, 1983."
+ref,N:chain200,REF:g00308,vínculo,"Cesari, L, Optimization - Theory and Applications , Springer Verlag, 1983."
+ref,N:chain400,REF:g00308,vínculo,"Cesari, L, Optimization - Theory and Applications , Springer Verlag, 1983."
+ref,N:chain50,REF:g00308,vínculo,"Cesari, L, Optimization - Theory and Applications , Springer Verlag, 1983."
+ref,N:chakra,REF:g00204,vínculo,"Kendrick, D and Taylor, L, Numerical methods and Nonlinear Optimizing models for Economic "
+ref,N:chance,REF:g00093,vínculo,"Bracken, Jerome and McCormick, Garth P, Chapter 9. In Bracken, Jerome and McCormick, Garth"
+ref,N:chem,REF:g00097,vínculo,"Bracken, Jerome and McCormick, Garth P, Chapter 5. In Bracken, Jerome and McCormick, Garth"
+ref,N:chenery,REF:g00206,vínculo,"Chenery, Hollis B and Raduchel, W J, Substitution and Structural Change. In Chenery, Holli"
+ref,N:cont6-qq,REF:MaurerMittelmann2001,vínculo,"Maurer, Helmut and Mittelmann, Hans D., Optimization Techniques for Solving Elliptic Contr"
+ref,N:dispatch,REF:g00016,vínculo,"Wood, A J and Wollenberg, B F, Example Problem 4e. In Wood, A J and Wollenberg, B F, Power"
+ref,N:dtoc5,REF:ColemanLiao1995,vínculo,"Coleman, Thomas F. and Liao, Aiping, An efficient trust region method for unconstrained di"
+ref,N:elec100,REF:g00302,vínculo,"Morris, J R, Deaven, D M, and Ho, K M, Genetic Algorithm Energy Minimization for Point Cha"
+ref,N:elec100,REF:g00303,vínculo,"Saff, E B and Kuijlaars, A, Distributing Many Points on a Sphere , The Mathematical Intell"
+ref,N:elec200,REF:g00302,vínculo,"Morris, J R, Deaven, D M, and Ho, K M, Genetic Algorithm Energy Minimization for Point Cha"
+ref,N:elec200,REF:g00303,vínculo,"Saff, E B and Kuijlaars, A, Distributing Many Points on a Sphere , The Mathematical Intell"
+ref,N:elec25,REF:g00302,vínculo,"Morris, J R, Deaven, D M, and Ho, K M, Genetic Algorithm Energy Minimization for Point Cha"
+ref,N:elec25,REF:g00303,vínculo,"Saff, E B and Kuijlaars, A, Distributing Many Points on a Sphere , The Mathematical Intell"
+ref,N:elec50,REF:g00302,vínculo,"Morris, J R, Deaven, D M, and Ho, K M, Genetic Algorithm Energy Minimization for Point Cha"
+ref,N:elec50,REF:g00303,vínculo,"Saff, E B and Kuijlaars, A, Distributing Many Points on a Sphere , The Mathematical Intell"
+ref,N:etamac,REF:g00192,vínculo,"Manne, Alan S, ETA-MACRO: A Model of Energy-Economy Interactions. In Hitch, Charles J, Ed,"
+ref,N:ex14_1_2,REF:g00271,vínculo,"Meintjes, K and Morgan, A P, Chemical-Equilibrium Systems as Numerical Test Problems , ACM"
+ref,N:ex14_1_3,REF:g00229,vínculo,"Bullard, L G and Biegler, L T, Iterative Linear-Programming Strategies for Constrained Sim"
+ref,N:ex14_1_4,REF:g00230,vínculo,"Ferraris, G B and Tronconi, E, BUNLSI - a FORTRAN Program for Solution of Systems of Nonli"
+ref,N:ex14_1_7,REF:g00281,vínculo,"Ratschek, H and Rokne, J, Experiments using interval analysis for solving a circuit design"
+ref,N:ex14_1_8,REF:g00266,vínculo,"Kubíček, M, Hofmann, H, Hlaváček, V, and Sinkule, J, Multiplicity and Stability in a Seque"
+ref,N:ex3_1_3,REF:g00239,vínculo,"Hesse, R, A Heuristic Search Procedure for Estimating a Global Solution of Nonconvex Progr"
+ref,N:ex3_1_4,REF:g00231,vínculo,"Ben-Sadd, S, An Algorithm for a Class of Nonlinear Nonconvex Optimization Problems, PhD th"
+ref,N:ex4_1_1,REF:g00218,vínculo,"Wingo, D, Globally Minimizing Polynomials Without Evaluating Derivatives , International J"
+ref,N:ex4_1_6,REF:g00223,vínculo,"Goldstein, A and Price, J, On Descent From Local Minima , Mathematics of Computation, 25, "
+ref,N:ex4_1_7,REF:g00225,vínculo,"Dixon, L, On Finding the Global Minimum of a Function of One Variable. In SIAM National Me"
+ref,N:ex4_1_8,REF:g00227,vínculo,"Soland, R M, An Algorithm for Separable Nonconvex Programming Problems II: Nonconvex Const"
+ref,N:ex5_2_2_case1,REF:Haverly1978,vínculo,"Haverly, C A, Studies of the Behavior of Recursion for the Pooling Problem , ACM SIGMAP Bu"
+ref,N:ex5_2_2_case2,REF:Haverly1978,vínculo,"Haverly, C A, Studies of the Behavior of Recursion for the Pooling Problem , ACM SIGMAP Bu"
+ref,N:ex5_2_2_case3,REF:Haverly1978,vínculo,"Haverly, C A, Studies of the Behavior of Recursion for the Pooling Problem , ACM SIGMAP Bu"
+ref,N:ex5_2_4,REF:BenTalEigerGershovitz1994,vínculo,"Ben-Tal, A, Eiger, G, and Gershovitz, V, Global Minimization by Reducing the Duality Gap ,"
+ref,N:ex5_2_5,REF:BenTalEigerGershovitz1994,vínculo,"Ben-Tal, A, Eiger, G, and Gershovitz, V, Global Minimization by Reducing the Duality Gap ,"
+ref,N:ex5_3_2,REF:g00257,vínculo,"Visweswaran, V and Floudas, C A, Computational Results for an Efficient Implementation of "
+ref,N:ex5_3_3,REF:g00026,vínculo,"Aggarwal, Avanish and Floudas, C A, Synthesis of General Distillation Sequences - Nonsharp"
+ref,N:ex5_4_2,REF:g00244,vínculo,"Avriel, M and Williams, A C, An Extension of Geometric Programming with Applications in En"
+ref,N:ex5_4_3,REF:g00257,vínculo,"Visweswaran, V and Floudas, C A, Computational Results for an Efficient Implementation of "
+ref,N:ex6_1_1,REF:g00267,vínculo,"McDonald, C M and Floudas, C A, GLOPEQ: A New Computational Tool for the Phase and Chemica"
+ref,N:ex6_1_1,REF:g00269,vínculo,"Heidemann, R and Mandhane, J, Some Properties of the NRTL Equation in Correlating Liquid-L"
+ref,N:ex6_1_2,REF:g00265,vínculo,"McDonald, C M and Floudas, C A, Global Optimization for the Phase Stability Problem , AICh"
+ref,N:ex6_1_3,REF:g00273,vínculo,"McDonald, C M and Floudas, C A, Global Optimization for the Phase and Chemical Equilibrium"
+ref,N:ex6_1_3,REF:g00282,vínculo,"Castillo, J and Grossmann, I E, Computation of Phase and Chemical Equilibria , Computers a"
+ref,N:ex6_1_4,REF:g00273,vínculo,"McDonald, C M and Floudas, C A, Global Optimization for the Phase and Chemical Equilibrium"
+ref,N:ex6_2_10,REF:g00267,vínculo,"McDonald, C M and Floudas, C A, GLOPEQ: A New Computational Tool for the Phase and Chemica"
+ref,N:ex6_2_10,REF:g00274,vínculo,"Magnussen, T, Rasmussen, P, and Fredenslund, A, UNIFAC Parameter Table for Prediction of L"
+ref,N:ex6_2_11,REF:g00264,vínculo,"McDonald, C M, Global Optimization for the Phase and Chemical Equilibrium Problem, PhD the"
+ref,N:ex6_2_12,REF:g00267,vínculo,"McDonald, C M and Floudas, C A, GLOPEQ: A New Computational Tool for the Phase and Chemica"
+ref,N:ex6_2_13,REF:g00267,vínculo,"McDonald, C M and Floudas, C A, GLOPEQ: A New Computational Tool for the Phase and Chemica"
+ref,N:ex6_2_13,REF:g00269,vínculo,"Heidemann, R and Mandhane, J, Some Properties of the NRTL Equation in Correlating Liquid-L"
+ref,N:ex6_2_14,REF:g00268,vínculo,"McDonald, C M and Floudas, C A, Global Optimization and Analysis for the Gibbs Free Energy"
+ref,N:ex6_2_5,REF:g00267,vínculo,"McDonald, C M and Floudas, C A, GLOPEQ: A New Computational Tool for the Phase and Chemica"
+ref,N:ex6_2_6,REF:g00265,vínculo,"McDonald, C M and Floudas, C A, Global Optimization for the Phase Stability Problem , AICh"
+ref,N:ex6_2_7,REF:g00267,vínculo,"McDonald, C M and Floudas, C A, GLOPEQ: A New Computational Tool for the Phase and Chemica"
+ref,N:ex6_2_8,REF:g00265,vínculo,"McDonald, C M and Floudas, C A, Global Optimization for the Phase Stability Problem , AICh"
+ref,N:ex6_2_9,REF:g00267,vínculo,"McDonald, C M and Floudas, C A, GLOPEQ: A New Computational Tool for the Phase and Chemica"
+ref,N:ex6_2_9,REF:g00269,vínculo,"Heidemann, R and Mandhane, J, Some Properties of the NRTL Equation in Correlating Liquid-L"
+ref,N:ex7_2_2,REF:g00228,vínculo,"Adjiman, C S, Dallwig, S, Floudas, C A, and Neumaier, A, A Global Optimization Method, alp"
+ref,N:ex7_2_2,REF:g00240,vínculo,"Ryoo, H S and Sahinidis, N V, Global Optimization of Nonconvex NLPs and MINLPs with Applic"
+ref,N:ex7_2_2,REF:g00275,vínculo,"Manousiouthakis, V and Sourlas, D, A Global Optimization Approach to Rationally Constraine"
+ref,N:ex7_2_2,REF:g00276,vínculo,"Maranas, C D and Floudas, C A, Global Optimization in Generalized Geometric Programming , "
+ref,N:ex7_2_3,REF:g00244,vínculo,"Avriel, M and Williams, A C, An Extension of Geometric Programming with Applications in En"
+ref,N:ex7_3_1,REF:g00270,vínculo,"de Gaston, R R E and Safonov, M G, Exact Calculation of the Multi-Loop Stability Margin , "
+ref,N:ex7_3_2,REF:g00233,vínculo,"Sideris, A and Sanchez Pena, R S, Fast Computation of the Multivariable Stability Margin f"
+ref,N:ex7_3_3,REF:g00237,vínculo,"Ackermann, J, Kaesbauer, D, and Muench, R, Robust Gamma-Stability Analysis in a Plant Para"
+ref,N:ex7_3_4,REF:g00252,vínculo,"Vicino, A, Tesi, A, and Milanese, M, Computation of Nonconservative Stability Perturbation"
+ref,N:ex7_3_5,REF:g00237,vínculo,"Ackermann, J, Kaesbauer, D, and Muench, R, Robust Gamma-Stability Analysis in a Plant Para"
+ref,N:ex7_3_6,REF:g00287,vínculo,"Barmish, B R, New Tools for Robustness of Linear Systems, MacMillan Publishing Company, Ne"
+ref,N:ex7_3_6,REF:g00288,vínculo,"Abate, M, Barmish, B R, Murillo-Sanchez, C, and Tempo, R, Application of Some New Tools to"
+ref,N:ex8_1_1,REF:g00228,vínculo,"Adjiman, C S, Dallwig, S, Floudas, C A, and Neumaier, A, A Global Optimization Method, alp"
+ref,N:ex8_1_2,REF:g00226,vínculo,"Maranas, C D and Floudas, C A, Global Minimum Potential Energy Conformations of Small Mole"
+ref,N:ex8_1_3,REF:g00223,vínculo,"Goldstein, A and Price, J, On Descent From Local Minima , Mathematics of Computation, 25, "
+ref,N:ex8_1_7,REF:g00228,vínculo,"Adjiman, C S, Dallwig, S, Floudas, C A, and Neumaier, A, A Global Optimization Method, alp"
+ref,N:ex8_2_1b,REF:g00292,vínculo,"Grossmann, I E and Sargent, R, Optimal Design of Multipurpose Chemical Plants , Industrial"
+ref,N:ex8_2_1b,REF:g00293,vínculo,"Harding, S T and Floudas, C A, Global Optimization in Multiproduct and Multipurpose Batch "
+ref,N:ex8_2_4b,REF:g00293,vínculo,"Harding, S T and Floudas, C A, Global Optimization in Multiproduct and Multipurpose Batch "
+ref,N:ex8_3_13,REF:g00295,vínculo,"Schweiger, C A and Floudas, C A, Optimization Framework for the Synthesis of Chemical Reac"
+ref,N:ex8_4_1,REF:g00286,vínculo,"Esposito, W R and Floudas, C A, Global Optimization in Parameter Estimation of Nonlinear A"
+ref,N:ex8_4_1,REF:g00290,vínculo,"Tjoa, I B and Biegler, L T, Reduced Successive Quadratic Programming Strategy for Errors-i"
+ref,N:ex8_4_2,REF:g00286,vínculo,"Esposito, W R and Floudas, C A, Global Optimization in Parameter Estimation of Nonlinear A"
+ref,N:ex8_4_2,REF:g00290,vínculo,"Tjoa, I B and Biegler, L T, Reduced Successive Quadratic Programming Strategy for Errors-i"
+ref,N:ex8_4_3,REF:g00286,vínculo,"Esposito, W R and Floudas, C A, Global Optimization in Parameter Estimation of Nonlinear A"
+ref,N:ex8_4_3,REF:g00290,vínculo,"Tjoa, I B and Biegler, L T, Reduced Successive Quadratic Programming Strategy for Errors-i"
+ref,N:ex8_4_3,REF:g00291,vínculo,"Rod, V and Hancil, V, Iterative Estimation of Model Parameters When Measurements of All Va"
+ref,N:ex8_4_4,REF:g00286,vínculo,"Esposito, W R and Floudas, C A, Global Optimization in Parameter Estimation of Nonlinear A"
+ref,N:ex8_4_4,REF:g00289,vínculo,"Csendes, T and Ratz, D, Subdivision Direction Selection in Interval Methods for Global Opt"
+ref,N:ex8_4_5,REF:g00285,vínculo,"Moore, R E, Hansen, E, and Leclerc, A, Rigorous Methods for Global Optimization. In Flouda"
+ref,N:ex8_4_5,REF:g00286,vínculo,"Esposito, W R and Floudas, C A, Global Optimization in Parameter Estimation of Nonlinear A"
+ref,N:ex8_4_6,REF:g00296,vínculo,"Esposito, W R and Floudas, C A, Parameter Estimation of Nonlinear Algebraic Models via Glo"
+ref,N:ex8_4_7,REF:g00286,vínculo,"Esposito, W R and Floudas, C A, Global Optimization in Parameter Estimation of Nonlinear A"
+ref,N:ex8_4_7,REF:g00294,vínculo,"Kim, I, Liebman, M J, and Edgar, T F, Robust Error-in-Variables Estimation Using Nonlinear"
+ref,N:ex8_4_8_bnd,REF:g00286,vínculo,"Esposito, W R and Floudas, C A, Global Optimization in Parameter Estimation of Nonlinear A"
+ref,N:ex8_4_8_bnd,REF:g00294,vínculo,"Kim, I, Liebman, M J, and Edgar, T F, Robust Error-in-Variables Estimation Using Nonlinear"
+ref,N:ex8_5_1,REF:g00246,vínculo,"Green, K, Zhou, S, and Luks, K, The Fractal Response of Robust Solution Techniques to the "
+ref,N:ex8_5_3,REF:g00283,vínculo,"Michelsen, M L, The Isothermal Flash Problem. Part I. Stability , Fluid Phase Equilibria, "
+ref,N:ex8_5_4,REF:g00279,vínculo,"Hua, J, Brennecke, J, and Stadtherr, M, Enhanced Interval Analysis for Phase Stability: Cu"
+ref,N:ex8_5_5,REF:g00279,vínculo,"Hua, J, Brennecke, J, and Stadtherr, M, Enhanced Interval Analysis for Phase Stability: Cu"
+ref,N:ex8_5_6,REF:g00279,vínculo,"Hua, J, Brennecke, J, and Stadtherr, M, Enhanced Interval Analysis for Phase Stability: Cu"
+ref,N:ex9_1_1,REF:g00245,vínculo,"Clark, P A and Westerberg, A W, Bilevel Programming for Steady-State Chemical Process Desi"
+ref,N:ex9_1_2,REF:g00247,vínculo,"Liu, Y H and Hart, S M, Characterizing an Optimal Solution to the Linear Bilevel Programmi"
+ref,N:ex9_1_4,REF:g00248,vínculo,"Clark, P A and Westerberg, A W, 3.0.CO;2-6"">A Note on the Optimality Conditions for the Bi"
+ref,N:ex9_1_5,REF:g00253,vínculo,"Bard, J F, Some Properties of the Bilevel Programming Problem , Journal of Optimization Th"
+ref,N:ex9_1_8,REF:g00255,vínculo,"Bard, J F and Falk, J E, An Explicit Solution to the Multi-Level Programming Problem , Com"
+ref,N:ex9_2_2,REF:g00249,vínculo,"Shimizu, K and Aiyoshi, E, A New Computational Method for Stackelberg and Min-Max Problems"
+ref,N:ex9_2_3,REF:g00251,vínculo,"Visweswaran, V, Floudas, C A, Ierapetritou, M G, and Pistikopoulos, E N, A Decomposition-B"
+ref,N:ex9_2_4,REF:g00234,vínculo,"Yezza, A, First-Order Necessary Optimality Conditions for General Bilevel Programming Prob"
+ref,N:ex9_2_5,REF:g00245,vínculo,"Clark, P A and Westerberg, A W, Bilevel Programming for Steady-State Chemical Process Desi"
+ref,N:ex9_2_6,REF:g00278,vínculo,"Falk, J E and Liu, J, On Bilevel Programming, Part I: General Nonlinear Cases , Mathematic"
+ref,N:ex9_2_7,REF:g00251,vínculo,"Visweswaran, V, Floudas, C A, Ierapetritou, M G, and Pistikopoulos, E N, A Decomposition-B"
+ref,N:ex9_2_8,REF:g00234,vínculo,"Yezza, A, First-Order Necessary Optimality Conditions for General Bilevel Programming Prob"
+ref,N:gancns,REF:g00186,vínculo,"Mitra, P K and Tendulkar, S D, Coping with Internal and External Exogenous Shocks: India, "
+ref,N:gasoil100,REF:g00297,vínculo,"Tjoa, I B and Biegler, L T, Simultaneous Solution and Optimization Strategies for Paramete"
+ref,N:gasoil100,REF:g00298,vínculo,"Averick, B M, Carter, R G, More, J J, and Xue, G L, The MINPACK-2 Test Problem Collection "
+ref,N:gasoil100,REF:g00304,vínculo,"Ascher, U M, Mattheij, R M M, and Russell, R D, Numerical Solution of Boundary Value Probl"
+ref,N:gasoil200,REF:g00297,vínculo,"Tjoa, I B and Biegler, L T, Simultaneous Solution and Optimization Strategies for Paramete"
+ref,N:gasoil200,REF:g00298,vínculo,"Averick, B M, Carter, R G, More, J J, and Xue, G L, The MINPACK-2 Test Problem Collection "
+ref,N:gasoil200,REF:g00304,vínculo,"Ascher, U M, Mattheij, R M M, and Russell, R D, Numerical Solution of Boundary Value Probl"
+ref,N:gasoil400,REF:g00297,vínculo,"Tjoa, I B and Biegler, L T, Simultaneous Solution and Optimization Strategies for Paramete"
+ref,N:gasoil400,REF:g00298,vínculo,"Averick, B M, Carter, R G, More, J J, and Xue, G L, The MINPACK-2 Test Problem Collection "
+ref,N:gasoil400,REF:g00304,vínculo,"Ascher, U M, Mattheij, R M M, and Russell, R D, Numerical Solution of Boundary Value Probl"
+ref,N:gasoil50,REF:g00297,vínculo,"Tjoa, I B and Biegler, L T, Simultaneous Solution and Optimization Strategies for Paramete"
+ref,N:gasoil50,REF:g00298,vínculo,"Averick, B M, Carter, R G, More, J J, and Xue, G L, The MINPACK-2 Test Problem Collection "
+ref,N:gasoil50,REF:g00304,vínculo,"Ascher, U M, Mattheij, R M M, and Russell, R D, Numerical Solution of Boundary Value Probl"
+ref,N:gastransnlp,REF:g00012,vínculo,"de Wolf, Daniel and Smeers, Yves, The Gas Transmission Problem Solved by and Extension of "
+ref,N:gilbert,REF:Gilbert1993,vínculo,"Gilbert, Jean Charles, On the Realization of the Wolfe Conditions in Reduced Quasi-Newton "
+ref,N:glider100,REF:g00307,vínculo,"Bulirsch, R, Nerz, E, Pesch, H J, and von Stryk, O, Combining Direct and Indirect Methods "
+ref,N:glider200,REF:g00307,vínculo,"Bulirsch, R, Nerz, E, Pesch, H J, and von Stryk, O, Combining Direct and Indirect Methods "
+ref,N:glider400,REF:g00307,vínculo,"Bulirsch, R, Nerz, E, Pesch, H J, and von Stryk, O, Combining Direct and Indirect Methods "
+ref,N:glider50,REF:g00307,vínculo,"Bulirsch, R, Nerz, E, Pesch, H J, and von Stryk, O, Combining Direct and Indirect Methods "
+ref,N:haverly,REF:AdhyaTawarmalaniSahinidis1999,vínculo,"Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem"
+ref,N:haverly,REF:Haverly1978,vínculo,"Haverly, C A, Studies of the Behavior of Recursion for the Pooling Problem , ACM SIGMAP Bu"
+ref,N:hhfair,REF:g00135,vínculo,"Fair, Ray C, Specification, Estimation, and Analysis of Macroeconomic Models, Harvard Univ"
+ref,N:himmel11,REF:g00124,vínculo,"Himmelblau, D M, Problem Number 11. In Himmelblau, D M, Applied Nonlinear Programming, Mc "
+ref,N:himmel16,REF:g00155,vínculo,"Himmelblau, D M, Problem Number 16. In Himmelblau, D M, Applied Nonlinear Programming, Mc "
+ref,N:house,REF:g00158,vínculo,"Borland, Eureka: The Solver, Borland International, Scotts Valley, California, 1987."
+ref,N:hvycrash,REF:Ivashkevich1976,vínculo,"Ivashkevich, A. K., Multistage US spacecraft Space Shuttle, 1976. Survey of foreign papers"
+ref,N:hvycrash,REF:Tyatushkin1992,vínculo,"Tyatushkin, A. I., Zholudev, A. I., and Erinchek, N. M., The gradient method for solving o"
+ref,N:hybriddynamic_fixedcc,REF:MINLP27,vínculo,"Baumrucker, Brian and Biegler, L T, MINLP & MPCC Strategies for Optimization of a Class of"
+ref,N:hybriddynamic_varcc,REF:MINLP27,vínculo,"Baumrucker, Brian and Biegler, L T, MINLP & MPCC Strategies for Optimization of a Class of"
+ref,N:hydro,REF:g00087,vínculo,"Wood, A J and Wollenberg, B F, Example Problem 7b. Chapter 7 in Wood, A J and Wollenberg, "
+ref,N:inscribedsquare01,REF:Toeplitz1911,vínculo,"Toeplitz, Otto, Über einige Aufgaben der Analysis situs, Verhandlungen der Schweizerischen"
+ref,N:inscribedsquare02,REF:Toeplitz1911,vínculo,"Toeplitz, Otto, Über einige Aufgaben der Analysis situs, Verhandlungen der Schweizerischen"
+ref,N:inscribedsquare03,REF:Toeplitz1911,vínculo,"Toeplitz, Otto, Über einige Aufgaben der Analysis situs, Verhandlungen der Schweizerischen"
+ref,N:junkturn,REF:JunkinsTurner1980,vínculo,"Junkins, J. L. and Turner, J. D., Optimal Continuous Torque Attitude Maneuvers , Journal o"
+ref,N:junkturn,REF:TyatushkinZholudevErinchek1992,vínculo,"Tyatushkin, A. I., Zholudev, A. I., and Erinchek, N. M., The gradient method for solving o"
+ref,N:kall_circles_c6a,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circles_c6b,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circles_c6c,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circles_c7a,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circles_c8a,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circlespolygons_c1p11,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circlespolygons_c1p12,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circlespolygons_c1p13,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circlespolygons_c1p5a,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circlespolygons_c1p5b,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circlespolygons_c1p6a,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circlesrectangles_c1r11,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circlesrectangles_c1r12,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circlesrectangles_c1r13,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circlesrectangles_c6r1,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circlesrectangles_c6r29,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_circlesrectangles_c6r39,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_congruentcircles_c31,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_congruentcircles_c32,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_congruentcircles_c41,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_congruentcircles_c42,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_congruentcircles_c51,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_congruentcircles_c52,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_congruentcircles_c61,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_congruentcircles_c62,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_congruentcircles_c63,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_congruentcircles_c71,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_congruentcircles_c72,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_diffcircles_10,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_diffcircles_5a,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_diffcircles_5b,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_diffcircles_6,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_diffcircles_7,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_diffcircles_8,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_diffcircles_9,REF:Kallrath2009,vínculo,"Kallrath, Josef, Cutting circles and polygons from area-minimizing rectangles , Journal of"
+ref,N:kall_ellipsoids_tc02b,REF:Kallrath2015,vínculo,"Kallrath, Josef, Packing ellipsoids into volume-minimizing rectangular boxes , Journal of "
+ref,N:kall_ellipsoids_tc03c,REF:Kallrath2015,vínculo,"Kallrath, Josef, Packing ellipsoids into volume-minimizing rectangular boxes , Journal of "
+ref,N:kall_ellipsoids_tc05a,REF:Kallrath2015,vínculo,"Kallrath, Josef, Packing ellipsoids into volume-minimizing rectangular boxes , Journal of "
+ref,N:kissing2,REF:ConwaySloane1999,vínculo,"Conway, J and Sloane, N J A, Sphere Packings, Lattices and Groups , Springer-Verlag New Yo"
+ref,N:knp3-12,REF:g00510,vínculo,"Kucherenko, S, Belotti, P, Liberti, L, and Maculan, N, New formulations for the Kissing Nu"
+ref,N:knp4-24,REF:g00510,vínculo,"Kucherenko, S, Belotti, P, Liberti, L, and Maculan, N, New formulations for the Kissing Nu"
+ref,N:knp5-40,REF:g00510,vínculo,"Kucherenko, S, Belotti, P, Liberti, L, and Maculan, N, New formulations for the Kissing Nu"
+ref,N:knp5-41,REF:g00510,vínculo,"Kucherenko, S, Belotti, P, Liberti, L, and Maculan, N, New formulations for the Kissing Nu"
+ref,N:knp5-42,REF:g00510,vínculo,"Kucherenko, S, Belotti, P, Liberti, L, and Maculan, N, New formulations for the Kissing Nu"
+ref,N:knp5-43,REF:g00510,vínculo,"Kucherenko, S, Belotti, P, Liberti, L, and Maculan, N, New formulations for the Kissing Nu"
+ref,N:knp5-44,REF:g00510,vínculo,"Kucherenko, S, Belotti, P, Liberti, L, and Maculan, N, New formulations for the Kissing Nu"
+ref,N:korcns,REF:g00053,vínculo,"Lewis, J and Robinson, S, Chapter 11. In Chenery, Hollis B, Robinson, Sherman, and Syrquin"
+ref,N:kriging_peaks-full010,REF:SchweidtmannBongartzGrotheKerkenhoffLinNajmanMitsos2021,vínculo,"Schweidtmann, Artur M., Bongartz, Dominik, Grothe, Daniel, Kerkenhoff, Tim, Lin, Xiaopeng,"
+ref,N:kriging_peaks-full020,REF:SchweidtmannBongartzGrotheKerkenhoffLinNajmanMitsos2021,vínculo,"Schweidtmann, Artur M., Bongartz, Dominik, Grothe, Daniel, Kerkenhoff, Tim, Lin, Xiaopeng,"
+ref,N:kriging_peaks-full030,REF:SchweidtmannBongartzGrotheKerkenhoffLinNajmanMitsos2021,vínculo,"Schweidtmann, Artur M., Bongartz, Dominik, Grothe, Daniel, Kerkenhoff, Tim, Lin, Xiaopeng,"
+ref,N:kriging_peaks-full050,REF:SchweidtmannBongartzGrotheKerkenhoffLinNajmanMitsos2021,vínculo,"Schweidtmann, Artur M., Bongartz, Dominik, Grothe, Daniel, Kerkenhoff, Tim, Lin, Xiaopeng,"
+ref,N:kriging_peaks-full100,REF:SchweidtmannBongartzGrotheKerkenhoffLinNajmanMitsos2021,vínculo,"Schweidtmann, Artur M., Bongartz, Dominik, Grothe, Daniel, Kerkenhoff, Tim, Lin, Xiaopeng,"
+ref,N:kriging_peaks-full200,REF:SchweidtmannBongartzGrotheKerkenhoffLinNajmanMitsos2021,vínculo,"Schweidtmann, Artur M., Bongartz, Dominik, Grothe, Daniel, Kerkenhoff, Tim, Lin, Xiaopeng,"
+ref,N:kriging_peaks-full500,REF:SchweidtmannBongartzGrotheKerkenhoffLinNajmanMitsos2021,vínculo,"Schweidtmann, Artur M., Bongartz, Dominik, Grothe, Daniel, Kerkenhoff, Tim, Lin, Xiaopeng,"
+ref,N:kriging_peaks-red010,REF:SchweidtmannBongartzGrotheKerkenhoffLinNajmanMitsos2021,vínculo,"Schweidtmann, Artur M., Bongartz, Dominik, Grothe, Daniel, Kerkenhoff, Tim, Lin, Xiaopeng,"
+ref,N:kriging_peaks-red020,REF:SchweidtmannBongartzGrotheKerkenhoffLinNajmanMitsos2021,vínculo,"Schweidtmann, Artur M., Bongartz, Dominik, Grothe, Daniel, Kerkenhoff, Tim, Lin, Xiaopeng,"
+ref,N:kriging_peaks-red030,REF:SchweidtmannBongartzGrotheKerkenhoffLinNajmanMitsos2021,vínculo,"Schweidtmann, Artur M., Bongartz, Dominik, Grothe, Daniel, Kerkenhoff, Tim, Lin, Xiaopeng,"
+ref,N:kriging_peaks-red050,REF:SchweidtmannBongartzGrotheKerkenhoffLinNajmanMitsos2021,vínculo,"Schweidtmann, Artur M., Bongartz, Dominik, Grothe, Daniel, Kerkenhoff, Tim, Lin, Xiaopeng,"
+ref,N:kriging_peaks-red100,REF:SchweidtmannBongartzGrotheKerkenhoffLinNajmanMitsos2021,vínculo,"Schweidtmann, Artur M., Bongartz, Dominik, Grothe, Daniel, Kerkenhoff, Tim, Lin, Xiaopeng,"
+ref,N:kriging_peaks-red200,REF:SchweidtmannBongartzGrotheKerkenhoffLinNajmanMitsos2021,vínculo,"Schweidtmann, Artur M., Bongartz, Dominik, Grothe, Daniel, Kerkenhoff, Tim, Lin, Xiaopeng,"
+ref,N:kriging_peaks-red500,REF:SchweidtmannBongartzGrotheKerkenhoffLinNajmanMitsos2021,vínculo,"Schweidtmann, Artur M., Bongartz, Dominik, Grothe, Daniel, Kerkenhoff, Tim, Lin, Xiaopeng,"
+ref,N:launch,REF:g00091,vínculo,"Bracken, Jerome and McCormick, Garth P, Chapter 7. In Bracken, Jerome and McCormick, Garth"
+ref,N:least,REF:g00095,vínculo,"Bracken, Jerome and McCormick, Garth P, Chapter 8.4. In Bracken, Jerome and McCormick, Gar"
+ref,N:like,REF:g00094,vínculo,"Bracken, Jerome and McCormick, Garth P, Chapter 8.5. In Bracken, Jerome and McCormick, Gar"
+ref,N:lnts100,REF:g00311,vínculo,"Betts, J, Eldersveld, S, and Huffman, W, Sparse Nonlinear Programming Test Problems, Tech."
+ref,N:lnts100,REF:g00319,vínculo,"Bryson, A E and Ho, Yu-Chi, Applied Optimal Control: Optimization, Estimation, and Control"
+ref,N:lnts200,REF:g00311,vínculo,"Betts, J, Eldersveld, S, and Huffman, W, Sparse Nonlinear Programming Test Problems, Tech."
+ref,N:lnts200,REF:g00319,vínculo,"Bryson, A E and Ho, Yu-Chi, Applied Optimal Control: Optimization, Estimation, and Control"
+ref,N:lnts400,REF:g00311,vínculo,"Betts, J, Eldersveld, S, and Huffman, W, Sparse Nonlinear Programming Test Problems, Tech."
+ref,N:lnts400,REF:g00319,vínculo,"Bryson, A E and Ho, Yu-Chi, Applied Optimal Control: Optimization, Estimation, and Control"
+ref,N:lnts50,REF:g00311,vínculo,"Betts, J, Eldersveld, S, and Huffman, W, Sparse Nonlinear Programming Test Problems, Tech."
+ref,N:lnts50,REF:g00319,vínculo,"Bryson, A E and Ho, Yu-Chi, Applied Optimal Control: Optimization, Estimation, and Control"
+ref,N:lukvle10,REF:LuksanVlcek1999,vínculo,"Lukšan, Ladislav and Vlček, Jan, Sparse and partially separable test problems for unconstr"
+ref,N:maxmin,REF:g00452,vínculo,"Stinstra, E, den Hertog, D, Stehouwer, P, and Vestjens, A, Constrained Maximin Designs for"
+ref,N:methanol100,REF:g00297,vínculo,"Tjoa, I B and Biegler, L T, Simultaneous Solution and Optimization Strategies for Paramete"
+ref,N:methanol100,REF:g00298,vínculo,"Averick, B M, Carter, R G, More, J J, and Xue, G L, The MINPACK-2 Test Problem Collection "
+ref,N:methanol100,REF:g00299,vínculo,"Maria, G, An Adaptive Strategy for Solving Kinetic Model Concomitant Estimation - Reductio"
+ref,N:methanol100,REF:g00304,vínculo,"Ascher, U M, Mattheij, R M M, and Russell, R D, Numerical Solution of Boundary Value Probl"
+ref,N:methanol200,REF:g00297,vínculo,"Tjoa, I B and Biegler, L T, Simultaneous Solution and Optimization Strategies for Paramete"
+ref,N:methanol200,REF:g00298,vínculo,"Averick, B M, Carter, R G, More, J J, and Xue, G L, The MINPACK-2 Test Problem Collection "
+ref,N:methanol200,REF:g00299,vínculo,"Maria, G, An Adaptive Strategy for Solving Kinetic Model Concomitant Estimation - Reductio"
+ref,N:methanol200,REF:g00304,vínculo,"Ascher, U M, Mattheij, R M M, and Russell, R D, Numerical Solution of Boundary Value Probl"
+ref,N:methanol400,REF:g00297,vínculo,"Tjoa, I B and Biegler, L T, Simultaneous Solution and Optimization Strategies for Paramete"
+ref,N:methanol400,REF:g00298,vínculo,"Averick, B M, Carter, R G, More, J J, and Xue, G L, The MINPACK-2 Test Problem Collection "
+ref,N:methanol400,REF:g00299,vínculo,"Maria, G, An Adaptive Strategy for Solving Kinetic Model Concomitant Estimation - Reductio"
+ref,N:methanol400,REF:g00304,vínculo,"Ascher, U M, Mattheij, R M M, and Russell, R D, Numerical Solution of Boundary Value Probl"
+ref,N:methanol50,REF:g00297,vínculo,"Tjoa, I B and Biegler, L T, Simultaneous Solution and Optimization Strategies for Paramete"
+ref,N:methanol50,REF:g00298,vínculo,"Averick, B M, Carter, R G, More, J J, and Xue, G L, The MINPACK-2 Test Problem Collection "
+ref,N:methanol50,REF:g00299,vínculo,"Maria, G, An Adaptive Strategy for Solving Kinetic Model Concomitant Estimation - Reductio"
+ref,N:methanol50,REF:g00304,vínculo,"Ascher, U M, Mattheij, R M M, and Russell, R D, Numerical Solution of Boundary Value Probl"
+ref,N:mhw4d,REF:g00128,vínculo,"Wright, M H, Numerical Methods for Nonlinearly Constraint Optimization, PhD thesis, Stanfo"
+ref,N:minlphi,REF:g00001,vínculo,"Floudas, C A and Paules IV, Granville E, A Mixed-Integer Nonlinear Programming Formulation"
+ref,N:nemhaus,REF:g00077,vínculo,"Carlson, R C and Nemhauser, G L, Scheduling to Minimize Interaction Cost , Operations Rese"
+ref,N:optcdeg2,REF:g00196,vínculo,"Murtagh, B A and Saunders, M A, A Projected Lagrangian Algorithm and its Implementation fo"
+ref,N:optmass,REF:GawandeDunn1988,vínculo,"Gawande, M. and Dunn, J. C., A projected Newton method in a Cartesian product of balls , J"
+ref,N:otpop,REF:g00145,vínculo,"Blitzer, C, Meeraus, Alexander, and Stoutjesdijk, Ardy J, A Dynamic model of OPEC Trade an"
+ref,N:parabol5_2_2,REF:Mittelmann2001,vínculo,"Mittelmann, Hans D., Sufficient Optimality for Discretized Parabolic and Elliptic Control "
+ref,N:parabol5_2_2,REF:MittelmannTroeltzsch2002,vínculo,"Mittelmann, Hans D. and Tröltzsch, Fredi, Sufficient Optimality in a Parabolic Control Pro"
+ref,N:parabol5_2_3,REF:Mittelmann2001,vínculo,"Mittelmann, Hans D., Sufficient Optimality for Discretized Parabolic and Elliptic Control "
+ref,N:parabol5_2_3,REF:MittelmannTroeltzsch2002,vínculo,"Mittelmann, Hans D. and Tröltzsch, Fredi, Sufficient Optimality in a Parabolic Control Pro"
+ref,N:parabol5_2_4,REF:Mittelmann2001,vínculo,"Mittelmann, Hans D., Sufficient Optimality for Discretized Parabolic and Elliptic Control "
+ref,N:parabol5_2_4,REF:MittelmannTroeltzsch2002,vínculo,"Mittelmann, Hans D. and Tröltzsch, Fredi, Sufficient Optimality in a Parabolic Control Pro"
+ref,N:parabol_p,REF:Mittelmann2001,vínculo,"Mittelmann, Hans D., Sufficient Optimality for Discretized Parabolic and Elliptic Control "
+ref,N:parabol_p,REF:MittelmannTroeltzsch2002,vínculo,"Mittelmann, Hans D. and Tröltzsch, Fredi, Sufficient Optimality in a Parabolic Control Pro"
+ref,N:pindyck,REF:g00163,vínculo,"Pindyck, R S, Gains to Producers from the Cartelization of Exhaustible Resources , The Rev"
+ref,N:pinene100,REF:g00297,vínculo,"Tjoa, I B and Biegler, L T, Simultaneous Solution and Optimization Strategies for Paramete"
+ref,N:pinene100,REF:g00298,vínculo,"Averick, B M, Carter, R G, More, J J, and Xue, G L, The MINPACK-2 Test Problem Collection "
+ref,N:pinene100,REF:g00304,vínculo,"Ascher, U M, Mattheij, R M M, and Russell, R D, Numerical Solution of Boundary Value Probl"
+ref,N:pinene200,REF:g00297,vínculo,"Tjoa, I B and Biegler, L T, Simultaneous Solution and Optimization Strategies for Paramete"
+ref,N:pinene200,REF:g00298,vínculo,"Averick, B M, Carter, R G, More, J J, and Xue, G L, The MINPACK-2 Test Problem Collection "
+ref,N:pinene200,REF:g00304,vínculo,"Ascher, U M, Mattheij, R M M, and Russell, R D, Numerical Solution of Boundary Value Probl"
+ref,N:pinene50,REF:g00297,vínculo,"Tjoa, I B and Biegler, L T, Simultaneous Solution and Optimization Strategies for Paramete"
+ref,N:pinene50,REF:g00298,vínculo,"Averick, B M, Carter, R G, More, J J, and Xue, G L, The MINPACK-2 Test Problem Collection "
+ref,N:pinene50,REF:g00304,vínculo,"Ascher, U M, Mattheij, R M M, and Russell, R D, Numerical Solution of Boundary Value Probl"
+ref,N:pointpack02,REF:Anstreicher2009,vínculo,"Anstreicher, Kurt, Semidefinite programming versus the reformulation-linearization techniq"
+ref,N:pointpack04,REF:Anstreicher2009,vínculo,"Anstreicher, Kurt, Semidefinite programming versus the reformulation-linearization techniq"
+ref,N:pointpack06,REF:Anstreicher2009,vínculo,"Anstreicher, Kurt, Semidefinite programming versus the reformulation-linearization techniq"
+ref,N:pointpack08,REF:Anstreicher2009,vínculo,"Anstreicher, Kurt, Semidefinite programming versus the reformulation-linearization techniq"
+ref,N:pointpack10,REF:Anstreicher2009,vínculo,"Anstreicher, Kurt, Semidefinite programming versus the reformulation-linearization techniq"
+ref,N:pointpack12,REF:Anstreicher2009,vínculo,"Anstreicher, Kurt, Semidefinite programming versus the reformulation-linearization techniq"
+ref,N:pointpack14,REF:Anstreicher2009,vínculo,"Anstreicher, Kurt, Semidefinite programming versus the reformulation-linearization techniq"
+ref,N:polygon100,REF:g00310,vínculo,"Graham, R L, The Largest Small Hexagon , Journal of Combinatorial Theory, Series A, 18:2, "
+ref,N:polygon25,REF:g00310,vínculo,"Graham, R L, The Largest Small Hexagon , Journal of Combinatorial Theory, Series A, 18:2, "
+ref,N:polygon50,REF:g00310,vínculo,"Graham, R L, The Largest Small Hexagon , Journal of Combinatorial Theory, Series A, 18:2, "
+ref,N:polygon75,REF:g00310,vínculo,"Graham, R L, The Largest Small Hexagon , Journal of Combinatorial Theory, Series A, 18:2, "
+ref,N:pooling_adhya1pq,REF:AdhyaTawarmalaniSahinidis1999,vínculo,"Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem"
+ref,N:pooling_adhya1pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_adhya1stp,REF:AdhyaTawarmalaniSahinidis1999,vínculo,"Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem"
+ref,N:pooling_adhya1stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_adhya1tp,REF:AdhyaTawarmalaniSahinidis1999,vínculo,"Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem"
+ref,N:pooling_adhya1tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_adhya2pq,REF:AdhyaTawarmalaniSahinidis1999,vínculo,"Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem"
+ref,N:pooling_adhya2pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_adhya2stp,REF:AdhyaTawarmalaniSahinidis1999,vínculo,"Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem"
+ref,N:pooling_adhya2stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_adhya2tp,REF:AdhyaTawarmalaniSahinidis1999,vínculo,"Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem"
+ref,N:pooling_adhya2tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_adhya3pq,REF:AdhyaTawarmalaniSahinidis1999,vínculo,"Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem"
+ref,N:pooling_adhya3pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_adhya3stp,REF:AdhyaTawarmalaniSahinidis1999,vínculo,"Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem"
+ref,N:pooling_adhya3stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_adhya3tp,REF:AdhyaTawarmalaniSahinidis1999,vínculo,"Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem"
+ref,N:pooling_adhya3tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_adhya4pq,REF:AdhyaTawarmalaniSahinidis1999,vínculo,"Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem"
+ref,N:pooling_adhya4pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_adhya4stp,REF:AdhyaTawarmalaniSahinidis1999,vínculo,"Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem"
+ref,N:pooling_adhya4stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_adhya4tp,REF:AdhyaTawarmalaniSahinidis1999,vínculo,"Adhya, N, Tawarmalani, M, and Sahinidis, N V, A Lagrangian Approach to the Pooling Problem"
+ref,N:pooling_adhya4tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_bental4pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_bental4pq,REF:BenTalEigerGershovitz1994,vínculo,"Ben-Tal, A, Eiger, G, and Gershovitz, V, Global Minimization by Reducing the Duality Gap ,"
+ref,N:pooling_bental4stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_bental4stp,REF:BenTalEigerGershovitz1994,vínculo,"Ben-Tal, A, Eiger, G, and Gershovitz, V, Global Minimization by Reducing the Duality Gap ,"
+ref,N:pooling_bental4tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_bental4tp,REF:BenTalEigerGershovitz1994,vínculo,"Ben-Tal, A, Eiger, G, and Gershovitz, V, Global Minimization by Reducing the Duality Gap ,"
+ref,N:pooling_bental5pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_bental5pq,REF:BenTalEigerGershovitz1994,vínculo,"Ben-Tal, A, Eiger, G, and Gershovitz, V, Global Minimization by Reducing the Duality Gap ,"
+ref,N:pooling_bental5stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_bental5stp,REF:BenTalEigerGershovitz1994,vínculo,"Ben-Tal, A, Eiger, G, and Gershovitz, V, Global Minimization by Reducing the Duality Gap ,"
+ref,N:pooling_bental5tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_bental5tp,REF:BenTalEigerGershovitz1994,vínculo,"Ben-Tal, A, Eiger, G, and Gershovitz, V, Global Minimization by Reducing the Duality Gap ,"
+ref,N:pooling_digabel16,REF:AudetBrimbergHansenDigabelMladenovic2004,vínculo,"Audet, Charles, Brimberg, Jack, Hansen, Pierre, Digabel, Sébastien Le, and Mladenović, Nen"
+ref,N:pooling_digabel18,REF:AudetBrimbergHansenDigabelMladenovic2004,vínculo,"Audet, Charles, Brimberg, Jack, Hansen, Pierre, Digabel, Sébastien Le, and Mladenović, Nen"
+ref,N:pooling_digabel19,REF:AudetBrimbergHansenDigabelMladenovic2004,vínculo,"Audet, Charles, Brimberg, Jack, Hansen, Pierre, Digabel, Sébastien Le, and Mladenović, Nen"
+ref,N:pooling_foulds2pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_foulds2pq,REF:FouldsHauglandJoernsten1992,vínculo,"Foulds, L. R., Haugland, D., and Jörnsten, K., A bilinear approach to the pooling problem "
+ref,N:pooling_foulds2stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_foulds2stp,REF:FouldsHauglandJoernsten1992,vínculo,"Foulds, L. R., Haugland, D., and Jörnsten, K., A bilinear approach to the pooling problem "
+ref,N:pooling_foulds2tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_foulds2tp,REF:FouldsHauglandJoernsten1992,vínculo,"Foulds, L. R., Haugland, D., and Jörnsten, K., A bilinear approach to the pooling problem "
+ref,N:pooling_foulds3pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_foulds3pq,REF:FouldsHauglandJoernsten1992,vínculo,"Foulds, L. R., Haugland, D., and Jörnsten, K., A bilinear approach to the pooling problem "
+ref,N:pooling_foulds3stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_foulds3stp,REF:FouldsHauglandJoernsten1992,vínculo,"Foulds, L. R., Haugland, D., and Jörnsten, K., A bilinear approach to the pooling problem "
+ref,N:pooling_foulds3tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_foulds3tp,REF:FouldsHauglandJoernsten1992,vínculo,"Foulds, L. R., Haugland, D., and Jörnsten, K., A bilinear approach to the pooling problem "
+ref,N:pooling_foulds4pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_foulds4pq,REF:FouldsHauglandJoernsten1992,vínculo,"Foulds, L. R., Haugland, D., and Jörnsten, K., A bilinear approach to the pooling problem "
+ref,N:pooling_foulds4stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_foulds4stp,REF:FouldsHauglandJoernsten1992,vínculo,"Foulds, L. R., Haugland, D., and Jörnsten, K., A bilinear approach to the pooling problem "
+ref,N:pooling_foulds4tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_foulds4tp,REF:FouldsHauglandJoernsten1992,vínculo,"Foulds, L. R., Haugland, D., and Jörnsten, K., A bilinear approach to the pooling problem "
+ref,N:pooling_foulds5pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_foulds5pq,REF:FouldsHauglandJoernsten1992,vínculo,"Foulds, L. R., Haugland, D., and Jörnsten, K., A bilinear approach to the pooling problem "
+ref,N:pooling_foulds5stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_foulds5stp,REF:FouldsHauglandJoernsten1992,vínculo,"Foulds, L. R., Haugland, D., and Jörnsten, K., A bilinear approach to the pooling problem "
+ref,N:pooling_foulds5tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_foulds5tp,REF:FouldsHauglandJoernsten1992,vínculo,"Foulds, L. R., Haugland, D., and Jörnsten, K., A bilinear approach to the pooling problem "
+ref,N:pooling_haverly1pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_haverly1pq,REF:Haverly1978,vínculo,"Haverly, C A, Studies of the Behavior of Recursion for the Pooling Problem , ACM SIGMAP Bu"
+ref,N:pooling_haverly1stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_haverly1stp,REF:Haverly1978,vínculo,"Haverly, C A, Studies of the Behavior of Recursion for the Pooling Problem , ACM SIGMAP Bu"
+ref,N:pooling_haverly1tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_haverly1tp,REF:Haverly1978,vínculo,"Haverly, C A, Studies of the Behavior of Recursion for the Pooling Problem , ACM SIGMAP Bu"
+ref,N:pooling_haverly2pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_haverly2pq,REF:Haverly1978,vínculo,"Haverly, C A, Studies of the Behavior of Recursion for the Pooling Problem , ACM SIGMAP Bu"
+ref,N:pooling_haverly2stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_haverly2stp,REF:Haverly1978,vínculo,"Haverly, C A, Studies of the Behavior of Recursion for the Pooling Problem , ACM SIGMAP Bu"
+ref,N:pooling_haverly2tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_haverly2tp,REF:Haverly1978,vínculo,"Haverly, C A, Studies of the Behavior of Recursion for the Pooling Problem , ACM SIGMAP Bu"
+ref,N:pooling_haverly3pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_haverly3pq,REF:Haverly1978,vínculo,"Haverly, C A, Studies of the Behavior of Recursion for the Pooling Problem , ACM SIGMAP Bu"
+ref,N:pooling_haverly3stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_haverly3stp,REF:Haverly1978,vínculo,"Haverly, C A, Studies of the Behavior of Recursion for the Pooling Problem , ACM SIGMAP Bu"
+ref,N:pooling_haverly3tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_haverly3tp,REF:Haverly1978,vínculo,"Haverly, C A, Studies of the Behavior of Recursion for the Pooling Problem , ACM SIGMAP Bu"
+ref,N:pooling_rt2pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_rt2pq,REF:AudetHansenJaumardSavard2000,vínculo,"Audet, Charles, Hansen, Pierre, Jaumard, Brigitte, and Savard, Gilles, A branch and cut al"
+ref,N:pooling_rt2stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_rt2stp,REF:AudetHansenJaumardSavard2000,vínculo,"Audet, Charles, Hansen, Pierre, Jaumard, Brigitte, and Savard, Gilles, A branch and cut al"
+ref,N:pooling_rt2tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_rt2tp,REF:AudetHansenJaumardSavard2000,vínculo,"Audet, Charles, Hansen, Pierre, Jaumard, Brigitte, and Savard, Gilles, A branch and cut al"
+ref,N:pooling_sppa0pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppa0stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppa0tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppa5pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppa5stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppa5tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppa9pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppa9stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppa9tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppb0pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppb0stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppb0tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppb2pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppb2stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppb2tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppb5pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppb5stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppb5tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppc0pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppc0stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppc0tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppc1pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppc1stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppc1tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppc3pq,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppc3stp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:pooling_sppc3tp,REF:AlfakiHaugland2013,vínculo,"Alfaki, Mohammed and Haugland, D, Strong formulations for the pooling problem , Journal of"
+ref,N:popdynm100,REF:g00312,vínculo,"Rothschild, B J, Sharov, A F, Kearsley, A J, and Bondarenko, A S, Estimating Growth and Mo"
+ref,N:popdynm200,REF:g00312,vínculo,"Rothschild, B J, Sharov, A F, Kearsley, A J, and Bondarenko, A S, Estimating Growth and Mo"
+ref,N:popdynm25,REF:g00312,vínculo,"Rothschild, B J, Sharov, A F, Kearsley, A J, and Bondarenko, A S, Estimating Growth and Mo"
+ref,N:popdynm50,REF:g00312,vínculo,"Rothschild, B J, Sharov, A F, Kearsley, A J, and Bondarenko, A S, Estimating Growth and Mo"
+ref,N:powerflow0009p,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow0009r,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow0014p,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow0014r,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow0030p,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow0030r,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow0039p,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow0039r,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow0057p,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow0057r,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow0118p,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow0118r,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow0300p,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow0300r,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow2383wpp,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow2383wpr,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow2736spp,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:powerflow2736spr,REF:HijaziCoffrinVanHentenryck2013,vínculo,"Hijazi, H L, Coffrin, C, and Van Hentenryck, P, Convex Quadratic Relaxations of Nonlinear "
+ref,N:pricing050,REF:Davarnia2021,vínculo,"Davarnia, Danial, Strong relaxations for continuous nonlinear programs based on decision d"
+ref,N:pricing050,REF:DavarniaHoeve2021,vínculo,"Davarnia, Danial and van Hoeve, Willem-Jan, Outer approximation for integer nonlinear prog"
+ref,N:prob06,REF:g00276,vínculo,"Maranas, C D and Floudas, C A, Global Optimization in Generalized Geometric Programming , "
+ref,N:prolog,REF:g00151,vínculo,"Norton, R D and Scandizzo, P L, Market Equilibrium Computations in Activity Analysis Model"
+ref,N:qp3,REF:g00121,vínculo,"Brooke, Anthony, Kendrick, D, and Meeraus, Alexander, GAMS: A User's Guide, The Scientific"
+ref,N:quantum,REF:g00491,vínculo,"Ogura, Akihiro, Post-Gaussian variational method for quantum anharmonic oscillator, Tech. "
+ref,N:ramsey,REF:g00138,vínculo,"Ramsey, F P, A Mathematical Theory of Saving, The Economic Journal, 38:152, 1928, 543-559."
+ref,N:ramsey,REF:g00196,vínculo,"Murtagh, B A and Saunders, M A, A Projected Lagrangian Algorithm and its Implementation fo"
+ref,N:rbrock,REF:g00129,vínculo,"Rosenbrock, H H, An Automatic Method for finding the Greatest or least value of a function"
+ref,N:rocket100,REF:g00305,vínculo,"Bryson, A E, Dynamic Optimization, Addison Wesley, 1999."
+ref,N:rocket200,REF:g00305,vínculo,"Bryson, A E, Dynamic Optimization, Addison Wesley, 1999."
+ref,N:rocket400,REF:g00305,vínculo,"Bryson, A E, Dynamic Optimization, Addison Wesley, 1999."
+ref,N:rocket50,REF:g00305,vínculo,"Bryson, A E, Dynamic Optimization, Addison Wesley, 1999."
+ref,N:st_bsj2,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_bsj3,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_bsj4,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_e01,REF:g00410,vínculo,"Sahinidis, N V and Grossmann, I E, Convergence properties of generalized Benders' decompos"
+ref,N:st_e07,REF:Haverly1978,vínculo,"Haverly, C A, Studies of the Behavior of Recursion for the Pooling Problem , ACM SIGMAP Bu"
+ref,N:st_e08,REF:g00413,vínculo,"Swaney, R E, Global solution of algebraic nonlinear programs, 1990. American Institute of "
+ref,N:st_e09,REF:g00413,vínculo,"Swaney, R E, Global solution of algebraic nonlinear programs, 1990. American Institute of "
+ref,N:st_e11,REF:g00414,vínculo,"Westerberg, A W and Shah, J V, Assuring a global optimum by the use of an upper bound on t"
+ref,N:st_e12,REF:g00415,vínculo,"Stephanopoulos, G and Westerberg, A W, The use of Hestenes' method of multipliers to resol"
+ref,N:st_e16,REF:g00417,vínculo,"Floudas, C A and Ciric, A R, Strategies for overcoming uncertainties in heat exchanger net"
+ref,N:st_e19,REF:g00275,vínculo,"Manousiouthakis, V and Sourlas, D, A Global Optimization Approach to Rationally Constraine"
+ref,N:st_e21,REF:g00415,vínculo,"Stephanopoulos, G and Westerberg, A W, The use of Hestenes' method of multipliers to resol"
+ref,N:st_e22,REF:g00420,vínculo,"Kalantari, B and Rosen, J B, An Algorithm for Global Minimization of Linearly Constrained "
+ref,N:st_e23,REF:g00421,vínculo,"Al-Khayyal, F A and Falk, J E, Jointly Constrained Biconvex Programming , Mathematics of O"
+ref,N:st_e24,REF:g00406,vínculo,"Konno, H and Kuno, T, Linear multiplicative programming , Mathematical Programming, 56:1, "
+ref,N:st_e25,REF:g00408,vínculo,"Thoai, N V, A global optimization approach for solving convex multiplicative programming p"
+ref,N:st_e26,REF:g00422,vínculo,"Thakur, L S, Domain Contraction in Nonlinear Programming: Minimizing a Quadratic Concave O"
+ref,N:st_e30,REF:g00425,vínculo,"Marin, R, Points of location on a fixture, 1998. Personal Communication."
+ref,N:st_e33,REF:g00427,vínculo,"Xia, Q, A constrained problem difficult for genetic algorithms , 1996."
+ref,N:st_e41,REF:g00432,vínculo,"Kim, Y S, Problems in reliability, 1998. Personal Communication."
+ref,N:st_e42,REF:g00433,vínculo,"Tawarmalani, M and Ahmed, S, Analysis of a machining process, 1997. Project Report on Desi"
+ref,N:st_fp7a,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_fp7b,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_fp7c,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_fp7d,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_fp7e,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_fp8,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_glmp_fp1,REF:g00436,vínculo,"Falk, J E and Polocsay, S W, Image space analysis of generalized fractional programs , Jou"
+ref,N:st_glmp_fp2,REF:g00436,vínculo,"Falk, J E and Polocsay, S W, Image space analysis of generalized fractional programs , Jou"
+ref,N:st_glmp_fp3,REF:g00436,vínculo,"Falk, J E and Polocsay, S W, Image space analysis of generalized fractional programs , Jou"
+ref,N:st_glmp_kk90,REF:g00406,vínculo,"Konno, H and Kuno, T, Linear multiplicative programming , Mathematical Programming, 56:1, "
+ref,N:st_glmp_kk92,REF:g00406,vínculo,"Konno, H and Kuno, T, Linear multiplicative programming , Mathematical Programming, 56:1, "
+ref,N:st_glmp_kky,REF:g00437,vínculo,"Konno, H, Kuno, T, and Yajima, Y, Global optimization of a generalized convex multiplicati"
+ref,N:st_glmp_ss1,REF:g00438,vínculo,"Schaible, S and Sodini, C, Finite algorithm for generalized linear multiplicative programm"
+ref,N:st_glmp_ss2,REF:g00438,vínculo,"Schaible, S and Sodini, C, Finite algorithm for generalized linear multiplicative programm"
+ref,N:st_ht,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_m1,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_m2,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_pan1,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_ph1,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_ph10,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_ph11,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_ph12,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_ph13,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_ph14,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_ph15,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_ph2,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_ph20,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_ph3,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_phex,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_robot,REF:g00443,vínculo,"Tsai, L-W and Morgan, A P, Solving the kinematics of the most general six- and five-degree"
+ref,N:st_rv1,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_rv2,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_rv3,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_rv7,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_rv8,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_rv9,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:st_z,REF:g00434,vínculo,"Shectman, J P and Sahinidis, N V, A finite algorithm for global minimization of separable "
+ref,N:steenbrf,REF:Steenbrink1974,vínculo,"Steenbrink, P. A., Optimization of Transport Networks, Wiley, 1974."
+ref,N:torsion100,REF:g00298,vínculo,"Averick, B M, Carter, R G, More, J J, and Xue, G L, The MINPACK-2 Test Problem Collection "
+ref,N:torsion100,REF:g00300,vínculo,"Glowinski, R, Numerical Methods for Nonlinear Variational Problems, Springer Verlag, 1984."
+ref,N:torsion25,REF:g00298,vínculo,"Averick, B M, Carter, R G, More, J J, and Xue, G L, The MINPACK-2 Test Problem Collection "
+ref,N:torsion25,REF:g00300,vínculo,"Glowinski, R, Numerical Methods for Nonlinear Variational Problems, Springer Verlag, 1984."
+ref,N:torsion50,REF:g00298,vínculo,"Averick, B M, Carter, R G, More, J J, and Xue, G L, The MINPACK-2 Test Problem Collection "
+ref,N:torsion50,REF:g00300,vínculo,"Glowinski, R, Numerical Methods for Nonlinear Variational Problems, Springer Verlag, 1984."
+ref,N:torsion75,REF:g00298,vínculo,"Averick, B M, Carter, R G, More, J J, and Xue, G L, The MINPACK-2 Test Problem Collection "
+ref,N:torsion75,REF:g00300,vínculo,"Glowinski, R, Numerical Methods for Nonlinear Variational Problems, Springer Verlag, 1984."
+ref,N:trainf,REF:KautskyNichols1983,vínculo,"Kautsky, J and Nichols, N K, OTEP-2: Optimal Train Energy Programme, mark 2 , Tech. Rep. N"
+ref,N:tricp,REF:g00570,vínculo,"Fuenfzig, C, Michelucci, D, and Foufou, S, Nonlinear systems solver in floating-point arit"
+ref,N:truck,REF:Bryson1999,vínculo,"Bryson, A E, Dynamic Optimization, Addison-Wesley, 1999."
+ref,N:truck,REF:DieterKraft,vínculo,"Kraft, Dieter, Interior Point Methods in Engineering Applications ."
+ref,N:wallfix,REF:g00116,vínculo,"Wall, T W, Greening, D, and Woolsey, R E D, Solving Complex Chemical Equilibria Using a Ge"
+ref,N:wastewater02m1,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater02m1,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:wastewater02m2,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater02m2,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:wastewater04m1,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater04m1,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:wastewater04m2,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater04m2,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:wastewater05m1,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater05m1,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:wastewater05m2,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater05m2,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:wastewater11m1,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater11m1,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:wastewater11m2,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater11m2,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:wastewater12m1,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater12m1,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:wastewater12m2,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater12m2,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:wastewater13m1,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater13m1,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:wastewater13m2,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater13m2,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:wastewater14m1,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater14m1,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:wastewater14m2,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater14m2,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:wastewater15m1,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater15m1,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:wastewater15m2,REF:CastroMatosNovais2007,vínculo,"Castro, Pedro M, Matos, Henrique A, and Novais, Augusto Q, An efficient heuristic procedur"
+ref,N:wastewater15m2,REF:CastroTelesNovais2009,vínculo,"Castro, Pedro M, Teles, João P, and Novais, Augusto Q, Linear program-based algorithm for "
+ref,N:water,REF:g00006,vínculo,"Drud, Arne S and Rosenborg, A, Dimensioning Water Distribution Networks, Masters thesis, I"
+ref,N:water,REF:g00008,vínculo,"Brooke, Anthony, Drud, Arne S, and Meeraus, Alexander, Modeling Systems and Nonlinear Prog"
+ref,N:waterund01,REF:CastroTeles2013,vínculo,"Castro, Pedro M and Teles, João P, Comparison of global optimization algorithms for the de"
+ref,N:waterund01,REF:TelesCastroMatos2012,vínculo,"Teles, João P, Castro, Pedro M, and Matos, Henrique A, Global optimization of water networ"
+ref,N:waterund01,REF:TelesCastroNovais2008,vínculo,"Teles, João P, Castro, Pedro M, and Novais, Augusto Q, LP-based solution strategies for th"
+ref,N:waterund08,REF:CastroTeles2013,vínculo,"Castro, Pedro M and Teles, João P, Comparison of global optimization algorithms for the de"
+ref,N:waterund08,REF:TelesCastroMatos2012,vínculo,"Teles, João P, Castro, Pedro M, and Matos, Henrique A, Global optimization of water networ"
+ref,N:waterund08,REF:TelesCastroNovais2008,vínculo,"Teles, João P, Castro, Pedro M, and Novais, Augusto Q, LP-based solution strategies for th"
+ref,N:waterund11,REF:CastroTeles2013,vínculo,"Castro, Pedro M and Teles, João P, Comparison of global optimization algorithms for the de"
+ref,N:waterund11,REF:TelesCastroMatos2012,vínculo,"Teles, João P, Castro, Pedro M, and Matos, Henrique A, Global optimization of water networ"
+ref,N:waterund11,REF:TelesCastroNovais2008,vínculo,"Teles, João P, Castro, Pedro M, and Novais, Augusto Q, LP-based solution strategies for th"
+ref,N:waterund14,REF:CastroTeles2013,vínculo,"Castro, Pedro M and Teles, João P, Comparison of global optimization algorithms for the de"
+ref,N:waterund14,REF:TelesCastroMatos2012,vínculo,"Teles, João P, Castro, Pedro M, and Matos, Henrique A, Global optimization of water networ"
+ref,N:waterund14,REF:TelesCastroNovais2008,vínculo,"Teles, João P, Castro, Pedro M, and Novais, Augusto Q, LP-based solution strategies for th"
+ref,N:waterund17,REF:CastroTeles2013,vínculo,"Castro, Pedro M and Teles, João P, Comparison of global optimization algorithms for the de"
+ref,N:waterund17,REF:TelesCastroMatos2012,vínculo,"Teles, João P, Castro, Pedro M, and Matos, Henrique A, Global optimization of water networ"
+ref,N:waterund17,REF:TelesCastroNovais2008,vínculo,"Teles, João P, Castro, Pedro M, and Novais, Augusto Q, LP-based solution strategies for th"
+ref,N:waterund18,REF:CastroTeles2013,vínculo,"Castro, Pedro M and Teles, João P, Comparison of global optimization algorithms for the de"
+ref,N:waterund18,REF:TelesCastroMatos2012,vínculo,"Teles, João P, Castro, Pedro M, and Matos, Henrique A, Global optimization of water networ"
+ref,N:waterund18,REF:TelesCastroNovais2008,vínculo,"Teles, João P, Castro, Pedro M, and Novais, Augusto Q, LP-based solution strategies for th"
+ref,N:waterund22,REF:CastroTeles2013,vínculo,"Castro, Pedro M and Teles, João P, Comparison of global optimization algorithms for the de"
+ref,N:waterund22,REF:TelesCastroMatos2012,vínculo,"Teles, João P, Castro, Pedro M, and Matos, Henrique A, Global optimization of water networ"
+ref,N:waterund22,REF:TelesCastroNovais2008,vínculo,"Teles, João P, Castro, Pedro M, and Novais, Augusto Q, LP-based solution strategies for th"
+ref,N:waterund25,REF:CastroTeles2013,vínculo,"Castro, Pedro M and Teles, João P, Comparison of global optimization algorithms for the de"
+ref,N:waterund25,REF:TelesCastroMatos2012,vínculo,"Teles, João P, Castro, Pedro M, and Matos, Henrique A, Global optimization of water networ"
+ref,N:waterund25,REF:TelesCastroNovais2008,vínculo,"Teles, João P, Castro, Pedro M, and Novais, Augusto Q, LP-based solution strategies for th"
+ref,N:waterund27,REF:CastroTeles2013,vínculo,"Castro, Pedro M and Teles, João P, Comparison of global optimization algorithms for the de"
+ref,N:waterund27,REF:TelesCastroMatos2012,vínculo,"Teles, João P, Castro, Pedro M, and Matos, Henrique A, Global optimization of water networ"
+ref,N:waterund27,REF:TelesCastroNovais2008,vínculo,"Teles, João P, Castro, Pedro M, and Novais, Augusto Q, LP-based solution strategies for th"
+ref,N:waterund28,REF:CastroTeles2013,vínculo,"Castro, Pedro M and Teles, João P, Comparison of global optimization algorithms for the de"
+ref,N:waterund28,REF:TelesCastroMatos2012,vínculo,"Teles, João P, Castro, Pedro M, and Matos, Henrique A, Global optimization of water networ"
+ref,N:waterund28,REF:TelesCastroNovais2008,vínculo,"Teles, João P, Castro, Pedro M, and Novais, Augusto Q, LP-based solution strategies for th"
+ref,N:waterund32,REF:CastroTeles2013,vínculo,"Castro, Pedro M and Teles, João P, Comparison of global optimization algorithms for the de"
+ref,N:waterund32,REF:TelesCastroMatos2012,vínculo,"Teles, João P, Castro, Pedro M, and Matos, Henrique A, Global optimization of water networ"
+ref,N:waterund32,REF:TelesCastroNovais2008,vínculo,"Teles, João P, Castro, Pedro M, and Novais, Augusto Q, LP-based solution strategies for th"
+ref,N:waterund36,REF:CastroTeles2013,vínculo,"Castro, Pedro M and Teles, João P, Comparison of global optimization algorithms for the de"
+ref,N:waterund36,REF:TelesCastroMatos2012,vínculo,"Teles, João P, Castro, Pedro M, and Matos, Henrique A, Global optimization of water networ"
+ref,N:waterund36,REF:TelesCastroNovais2008,vínculo,"Teles, João P, Castro, Pedro M, and Novais, Augusto Q, LP-based solution strategies for th"
+ref,N:worst,REF:g00025,vínculo,"Dahl, H, Meeraus, Alexander, and Zenios, Stavros A, Some Financial Optimization Models: Ri"
+texto,N:arki0005,N:arki0006,vínculo,mismas 5152 restricciones en el modelo GAMS
+texto,N:ex2_1_7,N:st_fp7a,vínculo,mismas 10 restricciones en el modelo GAMS
+texto,N:ex5_2_2_case1,N:ex5_2_2_case2,vínculo,mismas 6 restricciones en el modelo GAMS
+texto,N:ex5_2_2_case2,N:ex5_2_2_case3,vínculo,mismas 6 restricciones en el modelo GAMS
+texto,N:ex6_2_11,N:ex6_2_6,vínculo,mismas 1 restricciones en el modelo GAMS
+texto,N:ex6_2_12,N:ex6_2_14,vínculo,mismas 2 restricciones en el modelo GAMS
+texto,N:ex6_2_14,N:ex6_2_9,vínculo,mismas 2 restricciones en el modelo GAMS
+texto,N:ex6_2_6,N:ex6_2_8,vínculo,mismas 1 restricciones en el modelo GAMS
+texto,N:ex8_5_1,N:ex8_5_2,vínculo,mismas 4 restricciones en el modelo GAMS
+texto,N:himmel11,N:st_e28,vínculo,mismas 4 restricciones en el modelo GAMS
+texto,N:st_bpaf1a,N:st_bpaf1b,vínculo,mismas 10 restricciones en el modelo GAMS
+texto,N:st_e22,N:st_phex,vínculo,mismas 5 restricciones en el modelo GAMS
+texto,N:st_fp7a,N:st_fp7b,vínculo,mismas 10 restricciones en el modelo GAMS
+texto,N:st_fp7b,N:st_fp7c,vínculo,mismas 10 restricciones en el modelo GAMS
+texto,N:st_fp7c,N:st_fp7d,vínculo,mismas 10 restricciones en el modelo GAMS
+texto,N:st_fp7d,N:st_fp7e,vínculo,mismas 10 restricciones en el modelo GAMS
+texto,N:st_iqpbk1,N:st_iqpbk2,vínculo,mismas 7 restricciones en el modelo GAMS
+texto,N:st_ph1,N:st_ph2,vínculo,mismas 5 restricciones en el modelo GAMS
+texto,N:st_ph11,N:st_ph12,vínculo,mismas 4 restricciones en el modelo GAMS
+texto,N:st_ph13,N:st_ph14,vínculo,mismas 10 restricciones en el modelo GAMS
+texto,N:st_ph2,N:st_ph3,vínculo,mismas 5 restricciones en el modelo GAMS
+texto,N:st_qpc-m3a,N:st_qpc-m3b,vínculo,mismas 10 restricciones en el modelo GAMS
+texto,N:st_qpc-m3b,N:st_qpc-m3c,vínculo,mismas 10 restricciones en el modelo GAMS
+texto,N:st_qpc-m3c,N:st_qpc-m4,vínculo,mismas 10 restricciones en el modelo GAMS

@@ -71,3 +71,44 @@ Archivos:
 | C | Considerar fallida la identidad y revisar el diseño | Sin motivo técnico: la reproducibilidad está confirmada (I1 144/144, I2 R 22/22, hs117 determinista) |
 
 Recomiendo **A**.
+
+## 5. Decisión del equipo (2026-12-22): opción A, excepción metodológica documentada
+
+**Autorización**: el equipo acepta el diagnóstico de hs117 y autoriza la opción A. Considera que las corridas
+adicionales con V1 y la semilla 1 respaldan que la discrepancia se debe a la variabilidad del tiempo de ejecución, y
+no a un problema de reproducibilidad del algoritmo.
+
+**Excepción metodológica**:
+- I2 se da por superada con una excepción declarada: **hs117 (D) terminó con SUCCESS a los 60 s, en lugar de
+  TIME_OUT**.
+- **Justificación** (§2):
+  - el árbol es determinista: 17 274 celdas y cotas idénticas en dos corridas secuenciales;
+  - el corte del cribado (16 196 celdas) es coherente con un prefijo de ese árbol;
+  - la diferencia se explica por la velocidad de las corridas en paralelo en el borde de 60 s.
+- **Lo que no cambia**:
+  - el criterio de I2 no se reescribe;
+  - el resultado original se conserva tal cual: `results/f52/identity_report.txt` dice «IDENTIDAD: FALLA» y
+    `identity_I2.tsv` no se modifica;
+  - la marca de `runs_log.txt` «identity FALLA» se mantiene. Se añade después la marca «identity end», con referencia
+    a esta sección.
+
+**Condiciones de la autorización** (se cumplen todas):
+1. **hs117 sigue en el estrato D**, como quedó en el cribado original. No entra en ρ, sí en C5 con la regla ordinal.
+2. **No se modifica la composición** de los conjuntos de evaluación (F52_E, F53_E) ni de reserva (F52_H, F53_H).
+3. **El informe final presenta aparte el comportamiento de hs117**:
+   - semilla a semilla: estado, celdas, tiempo y resultado ordinal de V1 y V2;
+   - qué cambiaría si se tratara como una instancia de R, **solo como descripción**: no es una sensibilidad registrada
+     y no cambia ningún análisis.
+
+   Se obtiene de `per_seed.csv` y `hard.csv`. No se modifica `f52_analyze.py`.
+4. **Se mantienen** los criterios, las semillas (2, 3 y 4), el límite de 300 s y los análisis registrados
+   (F5-2_REGISTRO.md y `registro_hashes_f52.txt`, sin cambios).
+5. Si aparece una nueva discrepancia de integridad, reproducibilidad o corrección, **se detiene la fase** y se informa
+   antes de modificar el protocolo. Esto incluye:
+   - un estado INFEASIBLE o UNBOUNDED_OBJ frente a un punto factible;
+   - intervalos [uplo, loup] disjuntos;
+   - repeticiones que no coinciden;
+   - celdas cronometradas distintas de las celdas con registro;
+   - indicadores de brazo incorrectos.
+
+   Para detectarlo mientras corren las fases se usa `f52/f52_watch.py`, que solo lee los resultados.

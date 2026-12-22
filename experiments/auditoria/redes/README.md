@@ -361,6 +361,14 @@ Hallazgos previos a correr en el computador propio:
   diez veces más laxa que la de SCIP, Gurobi, BARON y MAiNGO (10⁻⁶). Las corridas de la
   sección 7 la usaron. En sus propias unidades, la amplificación de Couenne de 49–92 veces 10⁻⁶
   equivale a 5–9 veces su tolerancia. E5 lo compara a igual tolerancia nominal.
+* **Caída por lectura de nombres (corregida en el script).** La primera corrida de E1–E3 en el
+  computador propio abortó en todas las instancias de escala (SIGABRT, 0 s), con
+  `BonColReader.cpp:56: Assertion 'i==indices_[names_[i].c_str()]' failed`. Si junto al `.nl` hay
+  un `.col` con los nombres, Bonmin los lee y guarda punteros a strings de un `std::vector` que
+  se realoja al crecer. Esos punteros quedan colgando, y la compilación de AMPL tiene los `assert`
+  activos. Es un error de Bonmin, no de la red ni del modelo. El script ahora borra `.col`/`.row`
+  antes de llamar a Couenne. Esas corridas se descartaron. Las corridas de la sección 7 (vía Pyomo,
+  sin nombres) no estaban afectadas.
 * **Una opción desconocida en `couenne.opt` hace abortar a Couenne** (`IpoptException`, código
   134). `couenne_detalle.py version` prueba cada opción antes de correr.
 * **Compilación de referencia en el servidor:** Couenne 0.5 compilado desde el código fuente

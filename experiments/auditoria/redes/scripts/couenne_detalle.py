@@ -211,6 +211,11 @@ def una(t, exe):
     m, d, tipo, q = modelo(t)
     m.write(os.path.join(tmp, "m.nl"), io_options={"symbolic_solver_labels": True})
     cols = open(os.path.join(tmp, "m.col")).read().split()
+    # Los nombres se usan solo aquí para leer el .sol. Se borran antes de llamar a Couenne: el lector de
+    # nombres de Bonmin (BonColReader.cpp) guarda punteros a strings de un vector que se realoja, y en la
+    # compilación de AMPL (con assert activo) aborta con SIGABRT en modelos de más de unas pocas variables.
+    for f in ("m.col", "m.row"):
+        os.remove(os.path.join(tmp, f))
     opt = [f"time_limit {t['tlim']}"] + BASE + VARIANTES[t["variante"]] + (REGISTRO if t["registro"] else [])
     if t["semilla"]:
         opt.append(f"random_generator_seed {t['semilla']}")
@@ -280,7 +285,8 @@ def version(args):
     p = subprocess.run([exe, "-v"], capture_output=True, text=True)
     print("ejecutable:", exe); print((p.stdout + p.stderr).strip().splitlines()[0])
     # prueba que cada opción sea aceptada (una opción desconocida hace abortar a Couenne)
-    t = dict(dir="instancias", inst="rand_L2_s2_r1_ctr", form="red", expr="f1", perm=0, semilla=0,
+    # instancia de escala: las del piloto son muy chicas para detectar algunos problemas de lectura
+    t = dict(dir="instancias_escala", inst="rand_d6_w16_L3_s4_ctr", form="full", expr="f1", perm=0, semilla=0,
              variante="defecto", tlim=10, rep=0, registro=False)
     todas = sorted({o for v in VARIANTES.values() for o in v} | set(REGISTRO) | {"random_generator_seed 1"})
     malas = []

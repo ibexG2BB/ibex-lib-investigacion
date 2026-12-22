@@ -390,7 +390,7 @@ Cada caso se repitió 2 veces y dio lo mismo: el comportamiento es determinista.
 
 | caso | f1 (por defecto) | variantes que lo cambian | f2 / f3 |
 |---|---|---|---|
-| `rand_d6_w16_L3_s4_ctr` red y full | **falso infactible** (óptimo −6) | sin FBBT u sin heurística local → óptimo −6; la tolerancia no influye | correcto / correcto |
+| `rand_d6_w16_L3_s4_ctr` red y full | **falso infactible** (óptimo −6) | sin FBBT o sin heurística local → óptimo −6; la tolerancia no influye | correcto / correcto |
 | `rand_d4_w16_L3_s4_ctr` full | **falso óptimo −1,960** (real −2,511) | sin FBBT → falso óptimo −2,3577 (el mismo valor falso de SCIP); tolerancia 10⁻⁹ → falso infactible (cota −2,001); sin heurística local → límite sin punto | falso −1,920 / falso −2,3577 |
 | `rand_d4_w16_L3_s4_ctr` red | límite, con el óptimo como mejor punto | sin FBBT, sin OBBT o sin RCBT → óptimo correcto −2,511 en 4–6 s | límite / límite |
 | `rand_d6_w8_L3_s4_ctr` full | límite (−4,984) | — | límite / **falso óptimo −3,914** (error 1,07, 21 %) |

@@ -1,0 +1,7 @@
+# F5-3a: parte nueva (MINLPLib) del conjunto E (congelada por f53a_select.py; PREREG_F5-3a.md §7)
+experiments/lsmear_f5/f53a/bch/mathopt3.bch
+experiments/lsmear_f5/f53a/bch/ann_fermentation_exp.bch
+experiments/lsmear_f5/f53a/bch/wastewater04m1.bch
+experiments/lsmear_f5/f53a/bch/wastewater02m1.bch
+experiments/lsmear_f5/f53a/bch/st_e16.bch
+experiments/lsmear_f5/f53a/bch/pricing050.bch

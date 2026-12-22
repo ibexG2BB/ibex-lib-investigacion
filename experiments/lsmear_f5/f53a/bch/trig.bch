@@ -1,0 +1,18 @@
+/* trig.nl: converted from AMPL .nl by experiments/lsmear_f5/f52a/nl2bch (IBEX AmplInterface fb9eb5b37 + F5-2a [P1]-[P4], System::minibex(false) + [P5] log->ln). */
+variables
+x in [-#4000000000000000,#4014000000000000];
+
+function _f_0(x)
+  return (((sin((#4026000000000000*x))+cos((#402a000000000000*x)))-sin((#4031000000000000*x)))-cos((#4033000000000000*x)));
+end
+
+function _f_2(x)
+  return ((#4014000000000000*sin(x))-x);
+end
+
+minimize
+ _f_0(x);
+
+constraints
+ _f_2(x)[0]<=0;
+end

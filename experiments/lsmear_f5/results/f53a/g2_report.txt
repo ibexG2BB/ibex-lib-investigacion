@@ -1,0 +1,14 @@
+G2: PASA
+# F5-3a G2 análogo (PREREG §6): V1, semilla 1, 60 s; [uplo, loup] del convertido frente al original
+ex2_1_9: ok (los intervalos se cortan); convertido SUCCESS [-0.37536707670163627, -0.37499170962493466] 5366 celdas 5.518741 s; original SUCCESS [-0.37537538213213211, -0.37500000675000005] 5010 celdas 5.551491 s
+ex7_3_3: ok (los intervalos se cortan); convertido SUCCESS [0.81731601957342893, 0.81813333559300228] 142 celdas 0.086232 s; original SUCCESS [0.81750264303356435, 0.81832014567659784] 120 celdas 0.094364 s
+ex4_1_9: ok (los intervalos se cortan); convertido SUCCESS [-5.5081408609676127, -5.5026327201066456] 30 celdas 0.008539 s; original SUCCESS [-5.5081408609676127, -5.5026327201066456] 30 celdas 0.006798 s
+ex14_1_3: ok (los intervalos se cortan); convertido SUCCESS [-3.1360626373270927e-08, 6.8639373626729062e-08] 16 celdas 0.003626 s; original SUCCESS [-2.0337634250481841e-09, 2.6937608896965282e-09] 16 celdas 0.005630 s
+ex14_2_6: ok (los intervalos se cortan); convertido SUCCESS [-0, 2.8201733032195975e-08] 278 celdas 0.457707 s; original SUCCESS [0, 3.4796813014326134e-08] 172 celdas 0.213426 s
+ex2_1_8: ok (los intervalos se cortan); convertido SUCCESS [15623.376605070944, 15638.999981676014] 1850 celdas 7.783209 s; original SUCCESS [15623.376605070944, 15638.999981676014] 1850 celdas 7.858070 s
+ex3_1_1: ok (los intervalos se cortan); convertido SUCCESS [7045.2031586602262, 7052.2483618188854] 108 celdas 0.159763 s; original SUCCESS [7048.2970950632417, 7055.3453921583041] 96 celdas 0.108821 s
+ex14_2_8: ok (los intervalos se cortan); convertido SUCCESS [-0, 1.0058196497908512e-09] 56 celdas 0.073891 s; original SUCCESS [0, 1.0032270569837465e-09] 48 celdas 0.039901 s
+ex14_2_7: ok (los intervalos se cortan); convertido SUCCESS [-0, 1.4125977459695898e-09] 12340 celdas 22.793089 s; original SUCCESS [0, 1.245265474070223e-09] 11934 celdas 20.740717 s
+ex5_2_2_case3: ok (los intervalos se cortan); convertido SUCCESS [-750.75075080510885, -750.00000005430388] 12 celdas 0.023115 s; original SUCCESS [-750.7507511272596, -750.00000037613244] 22 celdas 0.022604 s
+ex6_2_12: ok (los intervalos se cortan); convertido SUCCESS [0.28890688301837453, 0.28919578990139284] 7760 celdas 4.399320 s; original SUCCESS [0.28890680172511136, 0.28919570852683641] 7840 celdas 4.114742 s
+ex6_1_2: ok (los intervalos se cortan); convertido SUCCESS [-0.032487633007078291, -0.032455145374071223] 30 celdas 0.020554 s; original SUCCESS [-0.032487633007078291, -0.032455145374071223] 30 celdas 0.017036 s

@@ -1,0 +1,20 @@
+/* st_e04.nl: converted from AMPL .nl by experiments/lsmear_f5/f52a/nl2bch (IBEX AmplInterface fb9eb5b37 + F5-2a [P1]-[P4], System::minibex(false) + [P5] log->ln). */
+variables
+x[4] in ([#0,#402e333333333334] ; [#0,#40b4fb0000000000] ; [-#407cbab851eb851f,#4054000000000000] ; [#402d666666666667,#40578ccccccccccd]);
+
+function _f_0(x[4])
+  return ((((#4079000000000000*exp((#3feccccccccccccd*ln(x(1)))))+(#4036000000000000*exp((#3ff3333333333334*ln((x(4)+-#402d666666666667))))))+x(2))+#408f400000000000);
+end
+
+function _f_3(x[4])
+  _tmp_0_ = x(3);
+  return ((((x(2)*x(1))+(#4062000000000000*_tmp_0_))-#40c6800000000000);((-exp(((-(#40aedc0000000000/(_tmp_0_+#407cc00000000000)))+#4027b851eb851eb9)))+x(4)));
+end
+
+minimize
+ _f_0(x);
+
+constraints
+ _f_3(x)[0]>=0;
+ _f_3(x)[1]=0;
+end

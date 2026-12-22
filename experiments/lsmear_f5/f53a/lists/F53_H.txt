@@ -1,0 +1,6 @@
+# F5-3a: parte nueva (MINLPLib) del conjunto H (congelada por f53a_select.py; PREREG_F5-3a.md §7)
+experiments/lsmear_f5/f53a/bch/st_jcbpaf2.bch
+experiments/lsmear_f5/f53a/bch/hs62.bch
+experiments/lsmear_f5/f53a/bch/minlphi.bch
+experiments/lsmear_f5/f53a/bch/st_qpk2.bch
+experiments/lsmear_f5/f53a/bch/st_iqpbk2.bch

@@ -1,0 +1,34 @@
+/* ann_fermentation_tanh.nl: converted from AMPL .nl by experiments/lsmear_f5/f52a/nl2bch (IBEX AmplInterface fb9eb5b37 + F5-2a [P1]-[P4], System::minibex(false) + [P5] log->ln). */
+variables
+x[12] in ([-oo,+oo] ; [-oo,+oo] ; [#4059000000000000,#4066800000000000] ; [-oo,+oo] ; [#3ff0000000000000,#4008000000000000] ; [#4024000000000000,#404e000000000000] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo] ; [-oo,+oo]);
+
+function _f_0(x[12])
+  return (-((#4056fa5a5a5a5a5a*x(4))/x(3)));
+end
+
+function _f_10(x[12])
+  _tmp_0_ = x(9);
+  _tmp_1_ = x(8);
+  _tmp_2_ = x(7);
+  _tmp_3_ = x(12);
+  _tmp_4_ = x(11);
+  _tmp_5_ = x(2);
+  _tmp_6_ = x(10);
+  _tmp_7_ = x(1);
+  return (((-tanh(_tmp_7_))+_tmp_6_);((-tanh(_tmp_5_))+_tmp_4_);((((-#3fb84e7998ba9f7e*_tmp_6_)+(#3feeff138c25d404*_tmp_4_))+_tmp_3_)-#3f647a09172a0a42);((x(4)+(-#405594bc6a7ef9dc*_tmp_3_))-#40572f5c28f5c290);(((-#3f9999999999999a*x(3))+_tmp_2_)+#400c000000000000);(((-x(5))+_tmp_1_)+#4000000000000000);(((-#3fa47ae147ae147b*x(6))+_tmp_0_)+#3ff6666666666667);((((_tmp_7_+(-#4038702579579292*_tmp_2_))+(-#403607caee6391c8*_tmp_1_))+(#40627d7d0108221d*_tmp_0_))-#40594f0a892b5432);((((_tmp_5_+(#3ff7c554a416d211*_tmp_2_))+(-#3fab4814e5c3cb76*_tmp_1_))+(#3fed238edb37236d*_tmp_0_))-#3fc806f7282c01f6));
+end
+
+minimize
+ _f_0(x);
+
+constraints
+ _f_10(x)[0]=0;
+ _f_10(x)[1]=0;
+ _f_10(x)[2]=0;
+ _f_10(x)[3]=0;
+ _f_10(x)[4]=0;
+ _f_10(x)[5]=0;
+ _f_10(x)[6]=0;
+ _f_10(x)[7]=0;
+ _f_10(x)[8]=0;
+end

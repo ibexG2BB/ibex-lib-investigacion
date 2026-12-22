@@ -1,0 +1,149 @@
+inst,g2,group,family,n_var,n_con,n_eq,n_range,n_defvar,objtype,nl2bch_exit,nlcheck_exit,max_disc,min_valid,domain_mismatch,asl_err_ibex_ok,validated,reason,dup,dup_with,use
+ann_compressor_exp,False,ann_compressor,ann,96,95,95,0,0,0,0,0,4.30911e-16,300,0,0,True,,,,excluida: duplicado confirmado de ann_compressor_tanh (dentro de MINLPLib)
+ann_compressor_tanh,False,ann_compressor,ann,96,95,95,0,0,0,0,0,4.30911e-16,300,0,0,True,,,,candidata al cribado
+ann_fermentation_exp,False,ann_fermentation,ann,12,9,9,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+ann_fermentation_tanh,False,ann_fermentation,ann,12,9,9,0,0,0,0,0,2.77556e-17,300,0,0,True,,,,excluida: duplicado confirmado de ann_fermentation_exp (dentro de MINLPLib)
+ann_peaks_exp,False,ann_peaks,ann,100,98,98,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+ann_peaks_tanh,False,ann_peaks,ann,100,98,98,0,0,0,0,0,2.21985e-16,300,0,0,True,,,,excluida: duplicado confirmado de ann_peaks_exp (dentro de MINLPLib)
+bayes2_20,False,bayes2_20,bayes,86,77,67,0,0,0,0,0,0,300,0,0,True,,,,excluida: duplicado posible de bayes2_50 (dentro de MINLPLib)
+bayes2_30,False,bayes2_30,bayes,86,77,67,0,0,0,0,0,0,300,0,0,True,,,,excluida: duplicado posible de bayes2_50 (dentro de MINLPLib)
+bayes2_50,False,bayes2_50,bayes,86,77,67,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+demo7,False,demo7,demo,70,57,29,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+dispatch,False,dispatch,dispatch,4,2,1,0,0,0,0,0,4.56878e-16,300,0,0,True,,,,candidata al cribado
+elec25,False,elec25,elec,75,25,25,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+eq6_1,False,eq6_1,eq,16,60,0,0,0,0,0,0,1.98867e-16,300,0,0,True,,,,candidata al cribado
+etamac,False,etamac,etamac,97,70,69,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+ex14_1_3,True,ex14_1_3,,3,4,0,0,0,0,0,0,3.59887e-16,300,0,0,True,,,,validación (G2 análogo)
+ex14_2_6,True,ex14_2_6,,5,7,1,0,0,0,0,0,0,300,0,0,True,,,,validación (G2 análogo)
+ex14_2_7,True,ex14_2_7,,6,9,1,0,0,0,0,0,0,300,0,0,True,,,,validación (G2 análogo)
+ex14_2_8,True,ex14_2_8,,4,5,1,0,0,0,0,0,0,300,0,0,True,,,,validación (G2 análogo)
+ex2_1_8,True,ex2_1_8,,24,10,10,0,0,0,0,0,0,300,0,0,True,,confirmado,ex2_1_8,validación (G2 análogo)
+ex2_1_9,True,ex2_1_9,,10,1,1,0,0,0,0,0,0,300,0,0,True,,,,validación (G2 análogo)
+ex3_1_1,True,ex3_1_1,,8,6,0,0,0,0,0,0,0,300,0,0,True,,confirmado,"ex3_1_1,ex5_4_2,ex5_4_2bis,ex7_2_3,ex7_2_3bis,hs106",validación (G2 análogo)
+ex4_1_9,True,ex4_1_9,,2,2,0,0,0,0,0,0,0,300,0,0,True,,confirmado,ex4_1_9,validación (G2 análogo)
+ex5_2_2_case3,True,ex5_2_2_case3,,9,6,4,0,0,0,0,0,0,300,0,0,True,,confirmado,ex5_2_2_case3,validación (G2 análogo)
+ex6_1_2,True,ex6_1_2,,4,3,3,0,0,0,0,0,2.53558e-16,300,0,0,True,,,,validación (G2 análogo)
+ex6_2_12,True,ex6_2_12,,4,2,2,0,0,0,0,0,0,300,0,0,True,,confirmado,ex6_2_12,validación (G2 análogo)
+ex7_3_3,True,ex7_3_3,,5,8,2,0,0,0,0,0,5.92835e-15,300,0,0,True,,,,validación (G2 análogo)
+ex8_3_9,False,ex8_3_9,ex8_3,78,45,45,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+filter,False,filter,filter,2,1,1,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+gsg_0001,False,gsg_0001,gsg,78,112,41,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+hs62,False,hs62,hs62,3,1,1,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+inscribedsquare01,False,inscribedsquare01,inscribedsquare,8,8,8,0,0,1,0,0,0,300,0,0,True,,,,excluida: duplicado posible de inscribedsquare02 (dentro de MINLPLib)
+inscribedsquare02,False,inscribedsquare02,inscribedsquare,8,8,8,0,0,1,0,0,0,300,0,0,True,,,,candidata al cribado
+inscribedsquare03,False,inscribedsquare03,inscribedsquare,8,8,8,0,0,1,0,0,0,300,0,0,True,,,,excluida: duplicado posible de inscribedsquare02 (dentro de MINLPLib)
+kall_circles_c6a,False,kall_circles_c6a,kall,18,54,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_circles_c6b,False,kall_circles_c6b,kall,18,54,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_circles_c6c,False,kall_circles_c6c,kall,20,63,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_circles_c7a,False,kall_circles_c7a,kall,20,69,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_circles_c8a,False,kall_circles_c8a,kall,22,86,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_circlespolygons_c1p11,False,kall_circlespolygons_c1p11,kall,43,48,36,0,0,0,0,0,0,300,0,0,True,,,,excluida: duplicado posible de kall_circlespolygons_c1p12 (dentro de MINLPLib)
+kall_circlespolygons_c1p12,False,kall_circlespolygons_c1p12,kall,43,48,36,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_circlespolygons_c1p13,False,kall_circlespolygons_c1p13,kall,43,48,36,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_circlesrectangles_c1r11,False,kall_circlesrectangles_c1r11,kall,49,52,40,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_circlesrectangles_c1r12,False,kall_circlesrectangles_c1r12,kall,49,52,40,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_circlesrectangles_c1r13,False,kall_circlesrectangles_c1r13,kall,49,52,40,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_congruentcircles_c31,False,kall_congruentcircles_c31,kall,10,16,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_congruentcircles_c32,False,kall_congruentcircles_c32,kall,10,16,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_congruentcircles_c41,False,kall_congruentcircles_c41,kall,12,24,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_congruentcircles_c42,False,kall_congruentcircles_c42,kall,12,24,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_congruentcircles_c51,False,kall_congruentcircles_c51,kall,14,34,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_congruentcircles_c52,False,kall_congruentcircles_c52,kall,14,34,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_congruentcircles_c61,False,kall_congruentcircles_c61,kall,16,46,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_congruentcircles_c62,False,kall_congruentcircles_c62,kall,16,46,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_congruentcircles_c63,False,kall_congruentcircles_c63,kall,16,46,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_congruentcircles_c71,False,kall_congruentcircles_c71,kall,18,60,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_congruentcircles_c72,False,kall_congruentcircles_c72,kall,18,60,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_diffcircles_10,False,kall_diffcircles_10,kall,24,71,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_diffcircles_5a,False,kall_diffcircles_5a,kall,14,24,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_diffcircles_5b,False,kall_diffcircles_5b,kall,14,24,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_diffcircles_6,False,kall_diffcircles_6,kall,16,31,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_diffcircles_7,False,kall_diffcircles_7,kall,18,40,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_diffcircles_8,False,kall_diffcircles_8,kall,20,49,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kall_diffcircles_9,False,kall_diffcircles_9,kall,22,60,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+knp3-12,False,knp3-12,knp,37,78,12,0,0,1,0,0,0,300,0,0,True,,,,candidata al cribado
+knp4-24,False,knp4-24,knp,97,300,24,0,0,1,0,0,0,300,0,0,True,,,,candidata al cribado
+korcns,False,korcns,korcns,96,78,78,0,0,-1,3,,,,,,False,excluida por nl2bch: objetivos=0,,,excluida: excluida por nl2bch: objetivos=0
+kriging_peaks-full010,False,kriging_peaks-010,kriging_peaks,26,24,24,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kriging_peaks-full020,False,kriging_peaks-020,kriging_peaks,46,44,44,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+kriging_peaks-full030,False,kriging_peaks-030,kriging_peaks,66,64,64,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+lakes,False,lakes,lakes,90,78,78,0,0,0,0,0,1.77636e-15,300,0,0,True,,,,candidata al cribado
+mathopt1,False,mathopt1,mathopt,2,2,1,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+mathopt2,False,mathopt2,mathopt,2,4,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+mathopt3,False,mathopt3,mathopt,6,7,4,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+mathopt4,False,mathopt4,mathopt,2,2,1,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+maxmin,False,maxmin,maxmin,27,78,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+minlphi,False,minlphi,minlphi,64,79,27,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+nemhaus,False,nemhaus,nemhaus,5,5,5,0,0,0,0,0,2.78421e-16,300,0,0,True,,,,candidata al cribado
+orth_d3m6,False,orth_d3m6,orth,25,62,17,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+orth_d3m6_pl,False,orth_d3m6,orth,42,127,67,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+orth_d4m6_pl,False,orth_d4m6,orth,42,86,42,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+pointpack02,False,pointpack02,pointpack,5,3,0,0,0,1,0,0,0,300,0,0,True,,,,candidata al cribado
+pointpack04,False,pointpack04,pointpack,9,10,0,0,0,1,0,0,0,300,0,0,True,,,,candidata al cribado
+pointpack06,False,pointpack06,pointpack,13,21,0,0,0,1,0,0,0,300,0,0,True,,,,candidata al cribado
+pointpack08,False,pointpack08,pointpack,17,36,0,0,0,1,0,0,0,300,0,0,True,,,,candidata al cribado
+pointpack10,False,pointpack10,pointpack,21,55,0,0,0,1,0,0,0,300,0,0,True,,,,candidata al cribado
+pointpack12,False,pointpack12,pointpack,25,78,0,0,0,1,0,0,0,300,0,0,True,,,,candidata al cribado
+pointpack14,False,pointpack14,pointpack,29,105,0,0,0,1,0,0,0,300,0,0,True,,,,candidata al cribado
+powerflow0009p,False,powerflow0009,powerflow,60,139,55,0,0,0,0,0,3.87608e-16,300,0,0,True,,,,candidata al cribado
+powerflow0009r,False,powerflow0009,powerflow,60,103,55,0,0,0,0,0,1.00534e-14,300,0,0,True,,,,excluida: duplicado posible de powerflow0009p (dentro de MINLPLib)
+pricing050,False,pricing050,pricing,50,5,0,0,0,1,0,0,0,300,0,0,True,,,,candidata al cribado
+shiporig,False,shiporig,shiporig,10,17,4,0,0,0,0,0,0,238,0,0,True,,,,candidata al cribado
+st_bpaf1a,False,st_bpaf1a,st_iqp,10,10,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_bpaf1b,False,st_bpaf1b,st_iqp,10,10,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_bpk1,False,st_bpk1,st_iqp,4,6,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_bpv1,False,st_bpv1,st_iqp,4,4,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_bpv2,False,st_bpv2,st_iqp,4,5,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_e01,False,st_e01,st_e01,2,1,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_e02,False,st_e02,st_e02,3,3,3,0,0,0,0,0,1.34871e-15,300,0,0,True,,,,candidata al cribado
+st_e04,False,st_e04,st_e04,4,2,1,0,0,0,0,0,2.21874e-16,218,82,0,False,V-c: domain_mismatch 82,,,excluida: V-c: domain_mismatch 82
+st_e06,False,st_e06,st_e06,3,3,3,0,0,0,0,0,1.38545e-16,300,0,0,True,,,,candidata al cribado
+st_e08,False,st_e08,st_e08,2,2,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_e09,False,st_e09,st_e08,2,1,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_e11,False,st_e11,st_e11,3,2,2,0,0,0,0,0,0,299,1,0,False,V-c: domain_mismatch 1,,,excluida: V-c: domain_mismatch 1
+st_e12,False,st_e12,st_e12,4,3,1,0,0,0,0,0,1.78716e-16,299,1,0,False,V-c: domain_mismatch 1,,,excluida: V-c: domain_mismatch 1
+st_e16,False,st_e16,st_e16,12,9,9,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_e18,False,st_e18,st_e18,2,4,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_e21,False,st_e21,st_e12,6,6,3,0,0,0,0,0,0,299,1,0,False,V-c: domain_mismatch 1,,,excluida: V-c: domain_mismatch 1
+st_e23,False,st_e23,st_e23,2,2,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_e25,False,st_e25,st_e25,4,8,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_e26,False,st_e26,st_e26,2,4,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_e30,False,st_e30,st_e30,14,15,7,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_e37,False,st_e37,st_e37,4,1,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_e41,False,st_e41,st_e41,4,2,0,0,0,0,0,0,2.82196e-16,300,0,0,True,,,,candidata al cribado
+st_e42,False,st_e42,st_e42,7,2,2,0,0,0,0,0,2.97579e-16,300,0,0,True,,,,candidata al cribado
+st_glmp_fp1,False,st_glmp_fp1,st_glmp,4,8,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_glmp_fp2,False,st_glmp_fp2,st_glmp,4,9,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_glmp_fp3,False,st_glmp_fp3,st_glmp,4,8,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_glmp_kk90,False,st_glmp_kk90,st_glmp,5,7,3,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_glmp_kk92,False,st_glmp_kk92,st_glmp,4,8,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_glmp_kky,False,st_glmp_kky,st_glmp,7,13,5,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_glmp_ss1,False,st_glmp_ss1,st_glmp,5,11,3,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_glmp_ss2,False,st_glmp_ss2,st_glmp,5,8,3,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_iqpbk1,False,st_iqpbk1,st_iqp,8,7,0,0,0,0,0,0,8.60285e-16,300,0,0,True,,,,candidata al cribado
+st_iqpbk2,False,st_iqpbk2,st_iqp,8,7,0,0,0,0,0,0,4.46642e-16,300,0,0,True,,,,candidata al cribado
+st_jcbpaf2,False,st_jcbpaf2,st_iqp,10,13,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_qpc-m0,False,st_qpc-m0,st_iqp,2,2,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_qpc-m1,False,st_qpc-m1,st_iqp,5,5,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_qpc-m3a,False,st_qpc-m3a,st_iqp,10,10,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_qpc-m3b,False,st_qpc-m3b,st_iqp,10,10,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_qpc-m3c,False,st_qpc-m3c,st_iqp,10,10,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_qpc-m4,False,st_qpc-m4,st_iqp,10,10,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_qpk1,False,st_qpk1,st_iqp,2,4,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_qpk2,False,st_qpk2,st_iqp,6,12,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+st_qpk3,False,st_qpk3,st_iqp,11,22,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+trig,False,trig,trig,1,1,0,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+trigx,False,trigx,trigx,2,2,2,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+wallfix,False,wallfix,wallfix,6,6,6,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+wastewater02m1,False,wastewater02,wastewater,19,14,11,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+wastewater02m2,False,wastewater02,wastewater,41,44,41,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+wastewater04m1,False,wastewater04,wastewater,23,21,15,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+wastewater04m2,False,wastewater04,wastewater,55,65,59,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+wastewater05m1,False,wastewater05,wastewater,46,40,28,0,0,0,0,0,0,300,0,0,True,,,,excluida: duplicado posible de wastewater15m1 (dentro de MINLPLib)
+wastewater14m1,False,wastewater14,wastewater,74,46,34,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+wastewater15m1,False,wastewater15,wastewater,46,40,28,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+waterund01,False,waterund01,waterund,40,38,20,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+waterund08,False,waterund08,waterund,90,95,50,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+waterund11,False,waterund11,waterund,64,64,32,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+waterund17,False,waterund17,waterund,74,66,34,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado
+waterund18,False,waterund18,waterund,60,64,32,0,0,0,0,0,0,300,0,0,True,,,,candidata al cribado

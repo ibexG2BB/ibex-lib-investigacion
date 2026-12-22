@@ -1,0 +1,26 @@
+/* ex14_2_8.nl: converted from AMPL .nl by experiments/lsmear_f5/f52a/nl2bch (IBEX AmplInterface fb9eb5b37 + F5-2a [P1]-[P4], System::minibex(false) + [P5] log->ln). */
+variables
+x[4] in ([#3eb0c6f7a0b5ed8e,#3ff0000000000000] ; [#3eb0c6f7a0b5ed8e,#3ff0000000000000] ; [#4044000000000000,#4056800000000000] ; [#0,+oo]);
+
+function _f_0(x[4])
+  return x(4);
+end
+
+function _f_6(x[4])
+  _tmp_0_ = x(4);
+  _tmp_1_ = x(3);
+  _tmp_2_ = x(1);
+  _tmp_3_ = x(2);
+  return (((((((((#40255c28f5c28f5d*ln(((#40102f837b4a233a*_tmp_3_)+(#400496872b020c4a*_tmp_2_))))+(-#4022b020c49ba5e4*ln(((#4009eb851eb851ec*_tmp_3_)+(#4002b020c49ba5e4*_tmp_2_)))))-(((#40044aa1e4c1b619*_tmp_3_)+(-#3fefc9b1fab96f07*_tmp_2_))/((#40102f837b4a233a*_tmp_3_)+(#400496872b020c4a*_tmp_2_))))-((#3fe47ae147ae147b*ln(((#3fa157e6fdef94c2*_tmp_3_)+(#3fe50c22d50b68d8*_tmp_2_))))+(#3ffb22d0e560418a*ln(((#4009eb851eb851ec*_tmp_3_)+(#3ffb233c08e0eac2*_tmp_2_))))))-((((#400703413ed335ad*_tmp_2_)/((#4009eb851eb851ec*_tmp_3_)+(#3ffb233c08e0eac2*_tmp_2_)))+((#4015fb428c4fc868*_tmp_3_)/((#4009eb851eb851ec*_tmp_3_)+(#3ffb233c08e0eac2*_tmp_2_))))+((#3fdaf0d06cdb677a*_tmp_2_)/((#3fa157e6fdef94c2*_tmp_3_)+(#3fe50c22d50b68d8*_tmp_2_)))))-(#40a5c6fef9f10d29/(_tmp_1_+#406cb53f7ced9169)))-_tmp_0_)+#4024546004f2abf9);((((((((#402e666666666667*ln(((#40102f837b4a233a*_tmp_3_)+(#400496872b020c4a*_tmp_2_))))+(-#4029eb851eb851ec*ln(((#4009eb851eb851ec*_tmp_3_)+(#4002b020c49ba5e4*_tmp_2_)))))-(((#400fe7b1aa877d8e*_tmp_3_)+(-#3ff8fd95c2748437*_tmp_2_))/((#40102f837b4a233a*_tmp_3_)+(#400496872b020c4a*_tmp_2_))))+(-#4009eb851eb851ec*ln(((#4009eb851eb851ec*_tmp_3_)+(#3ffb233c08e0eac2*_tmp_2_)))))-((((#4015faebc408d8ed*_tmp_2_)/((#4009eb851eb851ec*_tmp_3_)+(#3ffb233c08e0eac2*_tmp_2_)))+((#4024fec56d5cfaad*_tmp_3_)/((#4009eb851eb851ec*_tmp_3_)+(#3ffb233c08e0eac2*_tmp_2_))))+((#3f963313308ed2d5*_tmp_2_)/((#3fa157e6fdef94c2*_tmp_3_)+(#3fe50c22d50b68d8*_tmp_2_)))))-(#40a59d428f5c28f6/(_tmp_1_+#406bd4cccccccccd)))-_tmp_0_)+#402648da3d57b100);(((((((((((#4022b020c49ba5e4*ln(((#4009eb851eb851ec*_tmp_3_)+(#4002b020c49ba5e4*_tmp_2_))))+(-#40255c28f5c28f5d*ln(((#40102f837b4a233a*_tmp_3_)+(#400496872b020c4a*_tmp_2_)))))+(((#40044aa1e4c1b619*_tmp_3_)+(-#3fefc9b1fab96f07*_tmp_2_))/((#40102f837b4a233a*_tmp_3_)+(#400496872b020c4a*_tmp_2_))))+(#3ffb22d0e560418a*ln(((#4009eb851eb851ec*_tmp_3_)+(#3ffb233c08e0eac2*_tmp_2_)))))+(#3fe47ae147ae147b*ln(((#3fa157e6fdef94c2*_tmp_3_)+(#3fe50c22d50b68d8*_tmp_2_)))))+((#400703413ed335ad*_tmp_2_)/((#4009eb851eb851ec*_tmp_3_)+(#3ffb233c08e0eac2*_tmp_2_))))+((#4015fb428c4fc868*_tmp_3_)/((#4009eb851eb851ec*_tmp_3_)+(#3ffb233c08e0eac2*_tmp_2_))))+((#3fdaf0d06cdb677a*_tmp_2_)/((#3fa157e6fdef94c2*_tmp_3_)+(#3fe50c22d50b68d8*_tmp_2_))))+(#40a5c6fef9f10d29/(_tmp_1_+#406cb53f7ced9169)))-_tmp_0_)-#4024546004f2abf9);((((((((((#4029eb851eb851ec*ln(((#4009eb851eb851ec*_tmp_3_)+(#4002b020c49ba5e4*_tmp_2_))))+(-#402e666666666667*ln(((#40102f837b4a233a*_tmp_3_)+(#400496872b020c4a*_tmp_2_)))))+(((#400fe7b1aa877d8e*_tmp_3_)+(-#3ff8fd95c2748437*_tmp_2_))/((#40102f837b4a233a*_tmp_3_)+(#400496872b020c4a*_tmp_2_))))+(#4009eb851eb851ec*ln(((#4009eb851eb851ec*_tmp_3_)+(#3ffb233c08e0eac2*_tmp_2_)))))+((#4015faebc408d8ed*_tmp_2_)/((#4009eb851eb851ec*_tmp_3_)+(#3ffb233c08e0eac2*_tmp_2_))))+((#4024fec56d5cfaad*_tmp_3_)/((#4009eb851eb851ec*_tmp_3_)+(#3ffb233c08e0eac2*_tmp_2_))))+((#3f963313308ed2d5*_tmp_2_)/((#3fa157e6fdef94c2*_tmp_3_)+(#3fe50c22d50b68d8*_tmp_2_))))+(#40a59d428f5c28f6/(_tmp_1_+#406bd4cccccccccd)))-_tmp_0_)-#402648da3d57b100);((_tmp_2_+_tmp_3_)-#3ff0000000000000));
+end
+
+minimize
+ _f_0(x);
+
+constraints
+ _f_6(x)[0]<=0;
+ _f_6(x)[1]<=0;
+ _f_6(x)[2]<=0;
+ _f_6(x)[3]<=0;
+ _f_6(x)[4]=0;
+end

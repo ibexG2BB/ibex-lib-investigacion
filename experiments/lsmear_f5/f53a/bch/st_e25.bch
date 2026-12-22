@@ -1,0 +1,33 @@
+/* st_e25.nl: converted from AMPL .nl by experiments/lsmear_f5/f52a/nl2bch (IBEX AmplInterface fb9eb5b37 + F5-2a [P1]-[P4], System::minibex(false) + [P5] log->ln). */
+variables
+x[4] in ([#0,+oo] ; [#0,+oo] ; [#0,+oo] ; [#0,+oo]);
+
+function _f_0(x[4])
+  _tmp_0_ = x(4);
+  _tmp_1_ = x(3);
+  _tmp_2_ = x(2);
+  _tmp_3_ = x(1);
+  return ((((((#3fea07570c564f98*_tmp_3_)+(#3fe5950331e3a7db*_tmp_2_))+(#3fd385be1a826246*_tmp_1_))+(#3fc09b62c77574f8*_tmp_0_))+#3fcbe0bd44998d05)*(((((#3fccbcad9ad85dfb*_tmp_3_)+(#3fb03ec892ab68cf*_tmp_2_))+(#3fedd4d4024b33db*_tmp_1_))+(#3fe0eb67c286f8ae*_tmp_0_))+#3fb789d6adf71eb0));
+end
+
+function _f_9(x[4])
+  _tmp_0_ = x(4);
+  _tmp_1_ = x(3);
+  _tmp_2_ = x(2);
+  _tmp_3_ = x(1);
+  return ((((((#3fdf43bb40b34e77*_tmp_3_)+(#3fb045cbbc2b94da*_tmp_2_))+(#3fee430f49491f2e*_tmp_1_))+(#3fcaf85942917508*_tmp_0_))-#400c80a2014727dd);(((((-#3fd4bca5375c8da0*_tmp_3_)+(-#3fe00e5e679463d0*_tmp_2_))+(-#3fe703b81b64e055*_tmp_1_))+(#3fb97ce52deca256*_tmp_0_))+#3faabbecaab8a5cf);(((((#3fdc7e90ff972475*_tmp_3_)+(-#3fd6338b47c73eef*_tmp_2_))+(#3fe469ff0cbaf966*_tmp_1_))+(-#3fd07ce52deca256*_tmp_0_))-#3fdb630a915379fb);(((((-#3fc9f609dcf893fb*_tmp_3_)+(#3fe4b72e6a769660*_tmp_2_))+(#3fed71bef49cf56f*_tmp_1_))+(#3fef757b41bfbdf1*_tmp_0_))-#3feae90ff9724746);(((((-#3fec5d8d79d0a677*_tmp_3_)+(-#3fe9ad9f0a1be2b5*_tmp_2_))+(-#3fd38c586876e1df*_tmp_1_))+(-#3fc70e453d20f2bf*_tmp_0_))+#3ff5a8b2a6b0d952);(((((-#3fe07e260b2c83ed*_tmp_3_)+(-#3fdb304039abf339*_tmp_2_))+(#3fecb84db9c7368b*_tmp_1_))+(#3fc7f865d7cb2d91*_tmp_0_))-#400119170d62bf12);(((((-#3fe2edb0dd82fd76*_tmp_3_)+(#3faf04790b849881*_tmp_2_))+(-#3fdb59f2ba9d1f61*_tmp_1_))+(#3fe28a58b3f63c32*_tmp_0_))+#3fd29f87f023e9eb);(((((#3fdb1b0468448cf8*_tmp_3_)+(#3fee188b11409a25*_tmp_2_))+(-#3fdc0746455eaee3*_tmp_1_))+(-#3fe7c62c343b70f0*_tmp_0_))-#3fd7e963dc486ad3));
+end
+
+minimize
+ _f_0(x);
+
+constraints
+ _f_9(x)[0]<=0;
+ _f_9(x)[1]<=0;
+ _f_9(x)[2]<=0;
+ _f_9(x)[3]<=0;
+ _f_9(x)[4]<=0;
+ _f_9(x)[5]<=0;
+ _f_9(x)[6]<=0;
+ _f_9(x)[7]<=0;
+end

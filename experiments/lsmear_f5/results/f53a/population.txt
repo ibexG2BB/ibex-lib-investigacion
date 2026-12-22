@@ -1,0 +1,190 @@
+# F5-3a: población nueva de MINLPLib (PREREG_F5-3a.md §7). Solo V1; ninguna corrida de V2.
+U3 (MINLPLib): 121 candidatas validadas cribadas en 45 familias principales
+clases: D 2, R 10, out 109
+estados: SUCCESS 75, TIME_OUT 43, UNBOUNDED_OBJ 3
+familias con al menos una R (antes de reserva): 6; solo D: 2
+
+exclusiones en el cribado y la selección:
+  ann_compressor_tanh: TIME_OUT, LP 0.18 < 0.5
+  ann_peaks_exp: TIME_OUT, LP 0.00 < 0.5
+  bayes2_50: TIME_OUT, LP 0.46 < 0.5
+  demo7: TIME_OUT, LP 0.00 < 0.5
+  dispatch: SUCCESS con 48 < 50 celdas
+  elec25: TIME_OUT, LP 0.00 < 0.5
+  eq6_1: TIME_OUT, LP 0.00 < 0.5
+  etamac: TIME_OUT, LP 0.00 < 0.5
+  ex8_3_9: TIME_OUT, LP 0.00 < 0.5
+  filter: SUCCESS con 4 < 50 celdas
+  gsg_0001: TIME_OUT, LP 0.00 < 0.5
+  inscribedsquare02: SUCCESS, LP 0.11 < 0.5
+  kall_circles_c6a: TIME_OUT, LP 0.00 < 0.5
+  kall_circles_c6b: SUCCESS, LP 0.00 < 0.5
+  kall_circles_c6c: TIME_OUT, LP 0.00 < 0.5
+  kall_circles_c7a: SUCCESS, LP 0.00 < 0.5
+  kall_circles_c8a: TIME_OUT, LP 0.00 < 0.5
+  kall_circlespolygons_c1p12: TIME_OUT, LP 0.00 < 0.5
+  kall_circlespolygons_c1p13: SUCCESS, LP 0.00 < 0.5
+  kall_circlesrectangles_c1r11: SUCCESS, LP 0.00 < 0.5
+  kall_circlesrectangles_c1r12: SUCCESS, LP 0.00 < 0.5
+  kall_circlesrectangles_c1r13: SUCCESS, LP 0.00 < 0.5
+  kall_congruentcircles_c31: SUCCESS, LP 0.00 < 0.5
+  kall_congruentcircles_c32: SUCCESS con 32 < 50 celdas
+  kall_congruentcircles_c41: TIME_OUT, LP 0.00 < 0.5
+  kall_congruentcircles_c42: SUCCESS, LP 0.00 < 0.5
+  kall_congruentcircles_c51: SUCCESS, LP 0.00 < 0.5
+  kall_congruentcircles_c52: SUCCESS, LP 0.00 < 0.5
+  kall_congruentcircles_c61: TIME_OUT, LP 0.00 < 0.5
+  kall_congruentcircles_c62: TIME_OUT, LP 0.00 < 0.5
+  kall_congruentcircles_c63: SUCCESS, LP 0.00 < 0.5
+  kall_congruentcircles_c71: TIME_OUT, LP 0.00 < 0.5
+  kall_congruentcircles_c72: SUCCESS, LP 0.00 < 0.5
+  kall_diffcircles_10: TIME_OUT, LP 0.00 < 0.5
+  kall_diffcircles_5a: SUCCESS, LP 0.00 < 0.5
+  kall_diffcircles_5b: SUCCESS, LP 0.00 < 0.5
+  kall_diffcircles_6: SUCCESS, LP 0.00 < 0.5
+  kall_diffcircles_7: SUCCESS, LP 0.00 < 0.5
+  kall_diffcircles_8: TIME_OUT, LP 0.00 < 0.5
+  kall_diffcircles_9: TIME_OUT, LP 0.00 < 0.5
+  knp3-12: TIME_OUT, LP 0.00 < 0.5
+  knp4-24: TIME_OUT, LP 0.00 < 0.5
+  kriging_peaks-full010: SUCCESS, LP 0.00 < 0.5
+  kriging_peaks-full020: SUCCESS, LP 0.00 < 0.5
+  kriging_peaks-full030: SUCCESS, LP 0.00 < 0.5
+  lakes: TIME_OUT, LP 0.00 < 0.5
+  mathopt1: SUCCESS con 24 < 50 celdas; D3: ex14_1_9,ex4_1_5,ex8_1_4,exinfinity2,exinfinity3,rosenbrock,schaffer,test_infinity2
+  mathopt2: SUCCESS con 2 < 50 celdas; D3: ex14_1_9,ex4_1_5,ex8_1_4,exinfinity2,exinfinity3,rosenbrock,schaffer,test_infinity2
+  mathopt4: SUCCESS con 30 < 50 celdas; D3: ex14_1_9,ex4_1_5,ex8_1_4,exinfinity2,exinfinity3,rosenbrock,schaffer,test_infinity2
+  maxmin: TIME_OUT, LP 0.00 < 0.5
+  nemhaus: SUCCESS con 0 < 50 celdas
+  orth_d3m6: TIME_OUT, LP 0.00 < 0.5
+  orth_d3m6_pl: TIME_OUT, LP 0.00 < 0.5
+  orth_d4m6_pl: TIME_OUT, LP 0.00 < 0.5
+  pointpack02: SUCCESS con 30 < 50 celdas
+  pointpack04: SUCCESS con 36 < 50 celdas
+  pointpack06: SUCCESS, LP 0.00 < 0.5
+  pointpack08: TIME_OUT, LP 0.00 < 0.5
+  pointpack10: TIME_OUT, LP 0.00 < 0.5
+  pointpack12: TIME_OUT, LP 0.00 < 0.5
+  pointpack14: TIME_OUT, LP 0.00 < 0.5
+  powerflow0009p: TIME_OUT, LP 0.00 < 0.5
+  shiporig: estado UNBOUNDED_OBJ
+  st_bpaf1a: SUCCESS con 2 < 50 celdas
+  st_bpaf1b: SUCCESS con 4 < 50 celdas
+  st_bpk1: SUCCESS con 4 < 50 celdas
+  st_bpv1: TIME_OUT, LP 0.00 < 0.5
+  st_bpv2: SUCCESS con 2 < 50 celdas
+  st_e01: SUCCESS con 2 < 50 celdas
+  st_e02: SUCCESS con 0 < 50 celdas
+  st_e06: SUCCESS con 0 < 50 celdas; D3: ex14_1_1,ex14_1_3,ex14_1_4,ex14_1_8,ex14_2_2,f1
+  st_e08: SUCCESS con 8 < 50 celdas
+  st_e09: SUCCESS con 6 < 50 celdas
+  st_e18: SUCCESS con 6 < 50 celdas
+  st_e23: SUCCESS con 6 < 50 celdas
+  st_e25: SUCCESS con 2 < 50 celdas
+  st_e26: SUCCESS con 2 < 50 celdas
+  st_e30: SUCCESS, LP 0.00 < 0.5
+  st_e37: SUCCESS, LP 0.00 < 0.5
+  st_e41: SUCCESS con 22 < 50 celdas
+  st_e42: SUCCESS con 8 < 50 celdas
+  st_glmp_fp1: SUCCESS con 2 < 50 celdas
+  st_glmp_fp2: SUCCESS con 2 < 50 celdas
+  st_glmp_fp3: SUCCESS con 2 < 50 celdas
+  st_glmp_kk90: SUCCESS con 2 < 50 celdas
+  st_glmp_kk92: SUCCESS con 2 < 50 celdas
+  st_glmp_kky: SUCCESS con 2 < 50 celdas
+  st_glmp_ss1: SUCCESS con 6 < 50 celdas
+  st_glmp_ss2: SUCCESS con 2 < 50 celdas
+  st_iqpbk1: SUCCESS con 22 < 50 celdas
+  st_qpc-m0: estado UNBOUNDED_OBJ
+  st_qpc-m1: SUCCESS con 2 < 50 celdas
+  st_qpc-m3a: SUCCESS con 46 < 50 celdas
+  st_qpc-m3b: SUCCESS con 8 < 50 celdas; D3: dixchlng,ex14_1_7,rosenbrock10,ship-1
+  st_qpc-m3c: SUCCESS con 2 < 50 celdas; D3: dixchlng,ex14_1_7,rosenbrock10,ship-1
+  st_qpc-m4: SUCCESS con 2 < 50 celdas; D3: dixchlng,ex14_1_7,rosenbrock10,ship-1
+  st_qpk1: estado UNBOUNDED_OBJ
+  st_qpk3: familia st_iqp ya tiene 3
+  trig: SUCCESS con 10 < 50 celdas
+  trigx: SUCCESS con 10 < 50 celdas
+  wallfix: TIME_OUT, LP 0.00 < 0.5
+  wastewater02m2: SUCCESS, LP 0.21 < 0.5
+  wastewater04m2: SUCCESS, LP 0.02 < 0.5
+  wastewater14m1: TIME_OUT, LP 0.44 < 0.5
+  wastewater15m1: TIME_OUT, LP 0.37 < 0.5
+  waterund01: TIME_OUT, LP 0.44 < 0.5
+  waterund08: TIME_OUT, LP 0.05 < 0.5
+  waterund11: TIME_OUT, LP 0.26 < 0.5
+  waterund17: TIME_OUT, LP 0.16 < 0.5
+  waterund18: TIME_OUT, LP 0.27 < 0.5
+
+## E nueva: 6 instancias (R 5, D 1), 5 familias; R: 4 familias; sha256 lista 94fffa5b5027461c07e2dee3c12e3d42aca4803ec24a302174da52bb9c33f190
+  pricing050                   D fam=pricing          S1=pricing      S2=pricing    TIME_OUT  celdas=   2216 t= 59.96 LP=1.0000 nvar=50
+  ann_fermentation_exp         R fam=ann              S1=ann          S2=ann        SUCCESS   celdas=     52 t=  0.14 LP=1.0000 nvar=12
+  mathopt3                     R fam=mathopt          S1=mathopt      S2=mathopt    SUCCESS   celdas=   8636 t=  0.62 LP=1.0000 nvar=6
+  st_e16                       R fam=st_e16           S1=st_e         S2=st         SUCCESS   celdas=    114 t=  0.23 LP=0.9474 nvar=12
+  wastewater04m1               R fam=wastewater       S1=wastewater   S2=wastewater SUCCESS   celdas=    144 t=  1.00 LP=0.6528 nvar=23
+  wastewater02m1               R fam=wastewater       S1=wastewater   S2=wastewater SUCCESS   celdas=    362 t=  1.25 LP=1.0000 nvar=19
+
+## H nueva: 5 instancias (R 4, D 1), 3 familias; R: 2 familias; sha256 lista 6618d453ab9fcbc2731dbdeab058b90444bf047862ba813fa2345b7339a56904
+  minlphi                      D fam=minlphi          S1=minlphi      S2=minlphi    TIME_OUT  celdas=  13116 t= 60.00 LP=0.9939 nvar=64
+  hs62                         R fam=hs62             S1=hs           S2=hs         SUCCESS   celdas=   1046 t=  0.39 LP=0.7782 nvar=3
+  st_jcbpaf2                   R fam=st_iqp           S1=st_iqp       S2=st         SUCCESS   celdas=     90 t=  0.24 LP=1.0000 nvar=10
+  st_qpk2                      R fam=st_iqp           S1=st_iqp       S2=st         SUCCESS   celdas=     68 t=  0.08 LP=0.9706 nvar=6
+  st_iqpbk2                    R fam=st_iqp           S1=st_iqp       S2=st         SUCCESS   celdas=     58 t=  0.12 LP=0.6207 nvar=8
+
+estratos de la reserva (la familia tiene R): k familias -> a H, orden sha256("F5-3|holdout|" + familia)
+  False: k=2 -> H=1: minlphi
+  True: k=6 -> H=2: hs62, st_iqp
+
+D3 (bandera; mismo óptimo y nvar que una instancia ya cribada; se revisa leyendo los dos modelos):
+  mathopt3 ~ ex14_1_5: MINLPLib [-0, 4.158033989e-08] previa [-9.397054151e-08, 6.029458488e-09]
+  mathopt3 ~ ex14_1_2: MINLPLib [-0, 4.158033989e-08] previa [-9.716932507e-08, 2.830674934e-09]
+  mathopt3 ~ ex14_2_3: MINLPLib [-0, 4.158033989e-08] previa [0, 6.576449162e-08]
+  mathopt3 ~ ex14_2_7: MINLPLib [-0, 4.158033989e-08] previa [0, 1.245265474e-09]
+  mathopt3 ~ matrix2: MINLPLib [-0, 4.158033989e-08] previa [-0, 9.0714186e-09]
+  st_qpc-m4 ~ rosenbrock10: MINLPLib [-1e-07, 0] previa [0, 7.8200111e-08]
+  st_qpc-m4 ~ ship-1: MINLPLib [-1e-07, 0] previa [-0, 4.920945484e-08]
+  st_qpc-m4 ~ ex14_1_7: MINLPLib [-1e-07, 0] previa [-7.626937023e-10, 6.03515246e-08]
+  st_qpc-m4 ~ dixchlng: MINLPLib [-1e-07, 0] previa [-1.473658739e-08, 8.526341261e-08]
+  mathopt2 ~ ex14_1_9: MINLPLib [-0, 1.619999975e-18] previa [-9.897222835e-08, 1.027771646e-09]
+  mathopt2 ~ ex4_1_5: MINLPLib [-0, 1.619999975e-18] previa [-9.482715702e-08, 5.172842981e-09]
+  mathopt2 ~ ex8_1_4: MINLPLib [-0, 1.619999975e-18] previa [-1e-07, 0]
+  mathopt2 ~ exinfinity2: MINLPLib [-0, 1.619999975e-18] previa [-0, 0]
+  mathopt2 ~ exinfinity3: MINLPLib [-0, 1.619999975e-18] previa [0, 0]
+  mathopt2 ~ rosenbrock: MINLPLib [-0, 1.619999975e-18] previa [0, 8.684164891e-08]
+  mathopt2 ~ schaffer: MINLPLib [-0, 1.619999975e-18] previa [0, 5.551115123e-17]
+  mathopt2 ~ test_infinity2: MINLPLib [-0, 1.619999975e-18] previa [-0, 0]
+  mathopt4 ~ ex14_1_9: MINLPLib [0, 8.428579463e-22] previa [-9.897222835e-08, 1.027771646e-09]
+  mathopt4 ~ ex4_1_5: MINLPLib [0, 8.428579463e-22] previa [-9.482715702e-08, 5.172842981e-09]
+  mathopt4 ~ ex8_1_4: MINLPLib [0, 8.428579463e-22] previa [-1e-07, 0]
+  mathopt4 ~ exinfinity2: MINLPLib [0, 8.428579463e-22] previa [-0, 0]
+  mathopt4 ~ exinfinity3: MINLPLib [0, 8.428579463e-22] previa [0, 0]
+  mathopt4 ~ rosenbrock: MINLPLib [0, 8.428579463e-22] previa [0, 8.684164891e-08]
+  mathopt4 ~ schaffer: MINLPLib [0, 8.428579463e-22] previa [0, 5.551115123e-17]
+  mathopt4 ~ test_infinity2: MINLPLib [0, 8.428579463e-22] previa [-0, 0]
+  st_e06 ~ ex14_1_1: MINLPLib [-1e-07, 0] previa [-9.899863212e-08, 1.001367878e-09]
+  st_e06 ~ ex14_1_3: MINLPLib [-1e-07, 0] previa [-2.033763425e-09, 2.69376089e-09]
+  st_e06 ~ ex14_1_4: MINLPLib [-1e-07, 0] previa [-9.882064158e-08, 1.179358416e-09]
+  st_e06 ~ ex14_1_8: MINLPLib [-1e-07, 0] previa [-9.72674587e-08, 2.732541304e-09]
+  st_e06 ~ ex14_2_2: MINLPLib [-1e-07, 0] previa [0, 9.39038584e-08]
+  st_e06 ~ f1: MINLPLib [-1e-07, 0] previa [0, 0]
+  st_qpc-m3c ~ rosenbrock10: MINLPLib [-1e-07, 0] previa [0, 7.8200111e-08]
+  st_qpc-m3c ~ ship-1: MINLPLib [-1e-07, 0] previa [-0, 4.920945484e-08]
+  st_qpc-m3c ~ ex14_1_7: MINLPLib [-1e-07, 0] previa [-7.626937023e-10, 6.03515246e-08]
+  st_qpc-m3c ~ dixchlng: MINLPLib [-1e-07, 0] previa [-1.473658739e-08, 8.526341261e-08]
+  mathopt1 ~ ex14_1_9: MINLPLib [0, 8.755127376e-11] previa [-9.897222835e-08, 1.027771646e-09]
+  mathopt1 ~ ex4_1_5: MINLPLib [0, 8.755127376e-11] previa [-9.482715702e-08, 5.172842981e-09]
+  mathopt1 ~ ex8_1_4: MINLPLib [0, 8.755127376e-11] previa [-1e-07, 0]
+  mathopt1 ~ exinfinity2: MINLPLib [0, 8.755127376e-11] previa [-0, 0]
+  mathopt1 ~ exinfinity3: MINLPLib [0, 8.755127376e-11] previa [0, 0]
+  mathopt1 ~ rosenbrock: MINLPLib [0, 8.755127376e-11] previa [0, 8.684164891e-08]
+  mathopt1 ~ schaffer: MINLPLib [0, 8.755127376e-11] previa [0, 5.551115123e-17]
+  mathopt1 ~ test_infinity2: MINLPLib [0, 8.755127376e-11] previa [-0, 0]
+  st_qpc-m3b ~ rosenbrock10: MINLPLib [-1e-07, 0] previa [0, 7.8200111e-08]
+  st_qpc-m3b ~ ship-1: MINLPLib [-1e-07, 0] previa [-0, 4.920945484e-08]
+  st_qpc-m3b ~ ex14_1_7: MINLPLib [-1e-07, 0] previa [-7.626937023e-10, 6.03515246e-08]
+  st_qpc-m3b ~ dixchlng: MINLPLib [-1e-07, 0] previa [-1.473658739e-08, 8.526341261e-08]
+
+sha256 de entradas:
+  32da417bd319a451e43d15d6c6f08409de619c7ac237b0c8040af74d34ee7ec9  lsmear_f5/results/f53a/validation.csv
+  f0c098f3bfae24468a3f580c27164d579ab0375b8a6c8c88897291bca4eb3f08  lsmear_f5/results/f53a/families.csv
+  ce6dd748dc2e53ae0f5b77cc22dd31b993f22313e596f85af15ddeb17cd90a80  lsmear_f5/results/f53a/screen_s1_t60.tsv

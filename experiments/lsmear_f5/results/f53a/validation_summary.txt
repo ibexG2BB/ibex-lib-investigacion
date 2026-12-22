@@ -1,0 +1,46 @@
+# F5-3a: validación de la conversión de MINLPLib (criterios de F5-2a sin cambios; PREREG_F5-3a.md §5)
+
+archivos .nl: 148 (136 candidatas, 12 del G2 análogo)
+convertidos por nl2bch: 147
+VALIDADOS (V-a, V-b, V-c): 143
+
+uso:
+  candidata al cribado: 121
+  excluida: 15
+  validación (G2 análogo): 12
+
+para cribar: 121 instancias en 45 familias principales
+
+excluidas y motivo:
+  ann_compressor_exp: excluida: duplicado confirmado de ann_compressor_tanh (dentro de MINLPLib)
+  ann_fermentation_tanh: excluida: duplicado confirmado de ann_fermentation_exp (dentro de MINLPLib)
+  ann_peaks_tanh: excluida: duplicado confirmado de ann_peaks_exp (dentro de MINLPLib)
+  bayes2_20: excluida: duplicado posible de bayes2_50 (dentro de MINLPLib)
+  bayes2_30: excluida: duplicado posible de bayes2_50 (dentro de MINLPLib)
+  inscribedsquare01: excluida: duplicado posible de inscribedsquare02 (dentro de MINLPLib)
+  inscribedsquare03: excluida: duplicado posible de inscribedsquare02 (dentro de MINLPLib)
+  kall_circlespolygons_c1p11: excluida: duplicado posible de kall_circlespolygons_c1p12 (dentro de MINLPLib)
+  korcns: excluida: excluida por nl2bch: objetivos=0
+  powerflow0009r: excluida: duplicado posible de powerflow0009p (dentro de MINLPLib)
+  st_e04: excluida: V-c: domain_mismatch 82
+  st_e11: excluida: V-c: domain_mismatch 1
+  st_e12: excluida: V-c: domain_mismatch 1
+  st_e21: excluida: V-c: domain_mismatch 1
+  wastewater05m1: excluida: duplicado posible de wastewater15m1 (dentro de MINLPLib)
+
+G2 análogo (solo validación):
+  ex14_1_3: validada=True max_disc=3.59887e-16 min_valid=300 D2=- ()
+  ex14_2_6: validada=True max_disc=0 min_valid=300 D2=- ()
+  ex14_2_7: validada=True max_disc=0 min_valid=300 D2=- ()
+  ex14_2_8: validada=True max_disc=0 min_valid=300 D2=- ()
+  ex2_1_8: validada=True max_disc=0 min_valid=300 D2=confirmado (ex2_1_8)
+  ex2_1_9: validada=True max_disc=0 min_valid=300 D2=- ()
+  ex3_1_1: validada=True max_disc=0 min_valid=300 D2=confirmado (ex3_1_1,ex5_4_2,ex5_4_2bis,ex7_2_3,ex7_2_3bis,hs106)
+  ex4_1_9: validada=True max_disc=0 min_valid=300 D2=confirmado (ex4_1_9)
+  ex5_2_2_case3: validada=True max_disc=0 min_valid=300 D2=confirmado (ex5_2_2_case3)
+  ex6_1_2: validada=True max_disc=2.53558e-16 min_valid=300 D2=- ()
+  ex6_2_12: validada=True max_disc=0 min_valid=300 D2=confirmado (ex6_2_12)
+  ex7_3_3: validada=True max_disc=5.92835e-15 min_valid=300 D2=- ()
+
+validadas: max_disc máximo 1.01e-14; min_valid mínimo 238
+con rangos: 0; con variables definidas: 0; maximización: 13

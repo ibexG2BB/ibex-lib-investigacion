@@ -1,0 +1,49 @@
+# F5-3a: composición conjunta, regla de decisión, potencia revisada y presupuesto (PREREG_F5-3a.md §8-§9)
+# Solo V1 (cribado). Ninguna corrida de V2. Las listas F52_E/F52_H no cambian.
+
+DECISIÓN (regla principal, prerregistrada): K = 18 familias con R en E (< 20) -> VOLVER al diseño actual de F5-2 como estudio de estimación y robustez
+(alcanzar 20 familias no garantiza potencia suficiente; ver §3)
+
+## 1. Familias por regla
+
+regla                 K (E, con R)  de F5-2  nuevas  R en E  fam. E  fam. H  H con R
+principal                       18       14       4      22      32      14        8
+S1                              12        8       4      22      22       9        6
+S2                              12        8       4      22      21       9        6
+F5-2 (sin fusión)               19       15       4      22      34      14        8
+F5-3v fina                      19       15       4      22      34      16       10
+
+tamaños (instancias R por familia de E), regla principal: [2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+base de F5-2 con la regla principal de F5-3a: [2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] (process y hs114 son el mismo modelo: 15 -> 14 familias)
+
+## 2. Potencia revisada (modelo de F5-3v; P(NI) = P(cota superior del IC 95 % < log 1,10))
+
+regla                  K escenario       P(NI) θ = 0      P(sup) θ = 0 P(NI) θ = -3,4 % P(sup) θ = -3,4 %  semiancho (θ=0)
+principal             18 optimista              0.48              0.02             0.74              0.10            0.097
+principal             18 central                0.37              0.03             0.60              0.09            0.115
+principal             18 pesimista              0.25              0.02             0.39              0.06            0.151
+S1                    12 optimista              0.33              0.02             0.54              0.08            0.122
+S1                    12 central                0.25              0.03             0.43              0.07            0.144
+S1                    12 pesimista              0.17              0.02             0.25              0.05            0.189
+S2                    12 optimista              0.35              0.03             0.54              0.08            0.121
+S2                    12 central                0.25              0.02             0.42              0.06            0.145
+S2                    12 pesimista              0.17              0.02             0.27              0.06            0.189
+F5-2 (sin fusión)     19 optimista              0.49              0.02             0.77              0.11            0.095
+F5-2 (sin fusión)     19 central                0.39              0.03             0.62              0.08            0.112
+F5-2 (sin fusión)     19 pesimista              0.26              0.03             0.40              0.07            0.147
+F5-3v fina            19 optimista              0.50              0.03             0.76              0.10            0.095
+F5-3v fina            19 central                0.38              0.03             0.63              0.10            0.112
+F5-3v fina            19 pesimista              0.25              0.03             0.41              0.06            0.147
+
+referencia (F5-2 sin MINLPLib, base 15 / 14): base 15: P(NI, θ=0, central) = 0.30; base 14: P(NI, θ=0, central) = 0.29
+
+## 3. Presupuesto de cómputo de la evaluación conjunta (V1 y V2 × semillas 2, 3, 4 × 300 s; solo E)
+
+E nueva de MINLPLib: 6 instancias (R 5, D 1)
+- R cronometradas (secuenciales): ≈ 0.01 h (6 × tiempo de V1 con semilla 1), cota 2.5 h
+- D cronometradas (secuenciales, ≤ 300 s): ≤ 0.5 h
+- con registro (4 procesos): ≈ 0.1 h
+- parte de F5-2 (F5-2_DISENO.md §9): ≈ 11-12 h
+- TOTAL conjunto: ≈ 12 h (cota 15 h), casi todo D
+
+nuevas de MINLPLib en E o H: 11; la reserva H nueva no se corre en esta etapa

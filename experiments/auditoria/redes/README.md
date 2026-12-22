@@ -385,6 +385,57 @@ Hallazgos previos a correr en el computador propio:
   posible: el óptimo verificado es −1,4562. Es un error tipo A/B grande, con la tolerancia por
   defecto.
 
+**Resultados E1–E3 con el Couenne de AMPL (0.5.8; `resultados/couenne_detalle.jsonl`, 77 corridas).**
+Cada caso se repitió 2 veces y dio lo mismo: el comportamiento es determinista.
+
+| caso | f1 (por defecto) | variantes que lo cambian | f2 / f3 |
+|---|---|---|---|
+| `rand_d6_w16_L3_s4_ctr` red y full | **falso infactible** (óptimo −6) | sin FBBT u sin heurística local → óptimo −6; la tolerancia no influye | correcto / correcto |
+| `rand_d4_w16_L3_s4_ctr` full | **falso óptimo −1,960** (real −2,511) | sin FBBT → falso óptimo −2,3577 (el mismo valor falso de SCIP); tolerancia 10⁻⁹ → falso infactible (cota −2,001); sin heurística local → límite sin punto | falso −1,920 / falso −2,3577 |
+| `rand_d4_w16_L3_s4_ctr` red | límite, con el óptimo como mejor punto | sin FBBT, sin OBBT o sin RCBT → óptimo correcto −2,511 en 4–6 s | límite / límite |
+| `rand_d6_w8_L3_s4_ctr` full | límite (−4,984) | — | límite / **falso óptimo −3,914** (error 1,07, 21 %) |
+| `styb_d4_w16_L2_ctr` red | límite; **la caída anterior no se reproduce** | — | límite / límite |
+| `rand_L4_s4_r2_ctr` red | óptimo −1,46007, violación 6·10⁻⁷ | — | violación 4,4·10⁻⁷ / 1·10⁻⁸ |
+
+La caída de `styb` ocurrió leyendo la salida vía Pyomo (`JSONDecodeError`). Con el lector propio
+no aparece. Lo más probable es que fuera de esa lectura y no de Couenne, aunque no está
+confirmado.
+
+**Mecanismo del falso infactible (registros de E1, `couenne_detalle_logs/`):**
+1. Antes del branch-and-bound, la heurística local (Ipopt) encuentra −6,0000001, en la esquina
+   x = −1, que es el mínimo de sum x en la caja. Couenne fija la cota de corte en −6.
+2. Con ese corte, la relajación lineal de la raíz no tiene ningún punto *mejor* que −6, así que
+   Clp la declara infactible. Esto es correcto: −6 es el óptimo.
+3. Ese punto no se le entregó al árbol de Cbc. Cbc ve "raíz infactible y sin incumbente" y
+   termina "infactible". Couenne transmite ese estado: el `.sol` dice `Infeasible problem`
+   (código 220).
+4. Mientras tanto, el mismo registro informa cota inferior = cota superior = −6, y el `.sol` trae
+   el punto óptimo.
+
+**El error está en el estado informado, no en la búsqueda.** Con f2, la heurística "Couenne
+Rounding NLP" registra −6 *dentro* de Cbc, que entonces termina con "best objective −6", y el
+estado es óptimo. Sin FBBT o sin heurística local, el orden de los eventos cambia y tampoco
+falla. En la compilación del servidor tampoco falla.
+
+**Mecanismo de los falsos óptimos:** en la raíz, la cota inferior es mejor que el valor declarado
+(−2,71 en `rand_d4_w16_L3_s4_ctr` full; −6 en `rand_d6_w8_L3_s4_ctr` f3). Después de 2–6 nodos,
+Cbc termina con cota igual al incumbente: **podó como infactibles nodos que contienen el óptimo
+verdadero.** La poda viene de la relajación lineal (Clp "Primal infeasible"). Persiste sin OBBT,
+sin ABT, sin RCBT y sin FBBT en ramificación, de modo que no la causa un apriete de cotas sino
+los cortes de linealización. Hipótesis, no aislada: cortes inválidos en punto flotante para
+`exp` y cocientes con rangos amplios. En las redes con ganancia 4, el argumento 2a llega a
+decenas y e^{2a} a ~10³⁰; en la raíz se ven infactibilidades duales de 4·10¹¹.
+
+**Lectura:**
+* **"Infactible" en Couenne no es un veredicto confiable por sí solo.** Hay que contrastarlo con
+  las cotas del registro y con el punto del `.sol`.
+* **Los falsos óptimos son reproducibles y no dependen de la tolerancia.** Aparecen en redes con
+  pesos grandes, casi siempre en espacio completo.
+* **El resultado depende de escrituras equivalentes de tanh y de la compilación.** Ninguna
+  escritura es segura: cada una falla en un caso distinto. Una comparación entre solvers debe
+  fijar la formulación (estándar común, pendiente) y no atribuir al "solver" lo que es de la
+  escritura o de la compilación.
+
 ## Lectura
 
 * **Corrección:** hay errores reales y medibles. El caso más fuerte es el de espacio

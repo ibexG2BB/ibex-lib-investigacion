@@ -502,6 +502,41 @@ de la compilación.
   (`estandar_resumen.csv`).
 
 
+### 14. ibex_best como árbitro (`scripts/ibex_best.py`, `resultados/ibex_best.{jsonl,txt}`)
+
+`ibex_best` (repositorio privado `rilianx/ibex_best`, commit `a7d8c94`) es Ibex `develop` con
+X2-Taylor, linealización afín ART con multiplicación exacta, CtcSC, Ipopt para la cota superior y
+una cota lagrangiana certificada. Aquí solo se usa su binario `ibexopt` (variable `IBEX_BEST`); su
+código no se copia a este repositorio. Se corrieron 4 configuraciones en las 144 instancias, con
+30 s en piloto y 60 s en escala, y la misma precisión que antes (10⁻⁸):
+
+| config | opciones | piloto cerradas | escala cerradas | tiempo vs árbitro anterior* |
+|---|---|---|---|---|
+| árbitro anterior | `ibexopt-ml --relax both` (+ `--loup ipoptxn` en `ctr`) | 80/80 | 48/64 | 1 |
+| `defecto` | ninguna (en ibex_best ya trae Ipopt + `--cvx`) | 80/80 | 30/64 | ×3,65 en escala |
+| `full` | `--lin=art+x2 --arith=exact --hull=sc --loup=ipoptxn --cvx` (la mejor de su ablación) | 80/80 | 50/64 | ×0,58 en escala |
+| `full-parche` | `full` con `afin-tanh.patch` aplicado | 80/80 | 50/64 | ×0,65 en escala |
+
+\* media geométrica del cociente de tiempos, sobre las instancias que cierran ambos.
+
+* **ibex_best trae el mismo error de `Atanh` de la sección 1** (`src/affine/ibex_AffineMain.h`,
+  línea 2122: `acosh(-2/alpha - 1)`), y `full` usa la linealización afín.
+  * En `rand_L1_s1_r2_ctr`, `full` declara f* ∈ [−1,233603, −1,233603] sin ramificar.
+  * Pero x = (−1, −0,2369950) es factible verificado a 40 dígitos (NN(x) − q = −1,0·10⁻⁹) y vale
+    −1,236995. La cota inferior es inválida y el óptimo declarado es falso.
+  * Aislado: ocurre con `--lin=art`, `art+x2` y `art+xt`; no ocurre con `--lin=x2` ni
+    `--hull=sc` solos.
+  * Con el parche, el mismo binario da [−1,236995, −1,236995] y no queda ninguna otra contradicción.
+* **Con el parche, `full-parche` pasa a ser el árbitro:** cierra 2 instancias más en escala
+  (`styb_d4_w16_L3_min`, `trid_d6_w8_L3_min`), es más rápido y no contradice al árbitro anterior.
+* **Ipopt da mejores puntos factibles en 13 instancias `min` de escala**, hasta 0,25 mejores
+  (`rand_d6_w16_L3_s4_min`). Ninguno revela falsos óptimos nuevos en los otros resolvedores: ellos
+  también los hallaban o no declaraban optimalidad.
+* La configuración por defecto de ibex_best es peor que la anterior en estas redes (30 frente a
+  48 en escala): para auditar hay que dar las opciones de `full` explícitamente.
+* Reportar el error de `Atanh` a los autores de ibex_best y de Ibex es decisión del grupo.
+
+
 ## Lectura
 
 * **Corrección:** hay errores reales y medibles. El caso más fuerte es el de espacio

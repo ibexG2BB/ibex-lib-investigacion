@@ -436,6 +436,51 @@ decenas y e^{2a} a ~10³⁰; en la raíz se ven infactibilidades duales de 4·10
   fijar la formulación (estándar común, pendiente) y no atribuir al "solver" lo que es de la
   escritura o de la compilación.
 
+### 13. Estándar de formulación y protocolo común (`scripts/estandar.py`, `estandar/`; v1, en curso)
+
+Objetivo: comparar resolvedores sobre **los mismos bytes**, con el mismo protocolo y el mismo
+criterio de juicio, para no atribuirle al resolvedor lo que es de la escritura, de la interfaz o
+de la compilación.
+
+* **Modelos:** un archivo AMPL `.nl` por (instancia, formulación, escritura), generado una vez y
+  versionado comprimido en `estandar/modelos/` con su sha256 en `estandar/manifiesto.csv`: 864
+  modelos, 8 MB. `estandar.py comprobar` verifica los bytes en cualquier máquina. Los nombres de
+  las variables van en `.nombres`, no en `.col`, para evitar el error de Bonmin de la sección 12.
+* **Formulación:**
+  * `red` = espacio reducido como DAG: cada neurona es una expresión compartida (variable
+    definida del `.nl`).
+  * `full` = una variable y una igualdad por neurona.
+  * Hasta ahora, el "reducido" vía AMPL/Pyomo se escribía como árbol: cada neurona se repetía en
+    cada uso (986 KB frente a 21 KB en `rand_d6_w16_L3_s4_ctr`). Los resolvedores lo detectan en
+    parte; Couenne crea 242 auxiliares en red y 290 en full. Igual es una diferencia que el
+    estándar fija.
+* **Escritura de tanh como factor obligatorio** (f1, f2, f3; todas con `exp`). No hay `tanh`
+  nativa común: el lector `.nl` de SCIP la rechaza ("unsupported: tanh") y Couenne la reescribe
+  internamente como (e^a − e^{−a})/(e^a + e^{−a}). Como ninguna escritura es segura (sección 12),
+  se corren las tres y un resolvedor se considera robusto solo si acierta en las tres.
+* **Protocolo:**
+  * límite de 30 s (piloto) o 60 s (escala), 1 hilo, brecha absoluta y relativa 10⁻⁹;
+  * tolerancia de factibilidad 10⁻⁶ fijada explícitamente en todos (Couenne trae 10⁻⁵);
+  * semilla cuando existe (BARON no tiene).
+  * La traducción a cada resolvedor está en `opciones()`. `estandar.py verificar --solver S` prueba
+    versión, opciones y lectura en un modelo chico y en uno de escala, con y sin semilla.
+* **Juicio común:**
+  * veredicto desde los códigos `solve_result_num` de AMPL, iguales para todos los drivers (SCIP
+    vía pyscipopt se traduce a los mismos nombres);
+  * punto evaluado aparte en doble precisión;
+  * falso infactible si existe un punto factible verificado (ub de Ibex);
+  * falso óptimo si el valor declarado es más de 10⁻⁴ peor que ese punto.
+* **Lectores:**
+  * SCIP 10 lee `.nl` directamente (pyscipopt `readProblem`), así que corre en el servidor con
+    los mismos bytes;
+  * Couenne, BARON y Gurobi lo leen vía sus drivers AMPL;
+  * MAiNGO, gurobipy e Ibex no leen `.nl`: quedan fuera del estándar y se comparan aparte, con
+    la misma escritura.
+* **Resultados:** `resultados/estandar_<etiqueta>.jsonl`, con la etiqueta por máquina (p. ej.
+  `couenne-servidor` frente a `couenne`). La tabla común se genera con `estandar.py analizar`
+  (`estandar_resumen.csv`).
+
+
 ## Lectura
 
 * **Corrección:** hay errores reales y medibles. El caso más fuerte es el de espacio
@@ -461,6 +506,7 @@ decenas y e^{2a} a ~10³⁰; en la raíz se ven infactibilidades duales de 4·10
 9. Llevar los falsos óptimos de SCIP (`rand_d4_w16_L3_s4_ctr`, `rand_d6_w8_L3_s4_ctr`) y el piso
    de tolerancia y la cota inválida de MAiNGO a sus desarrolladores (decisión del grupo).
 10. Un caso de decisión: que el error cambie la decisión que se tomaría con el modelo.
+11. Estándar de formulación (sección 13): correr BARON, Gurobi y Couenne vía AMPL en el computador propio.
 
 ## Reproducir
 

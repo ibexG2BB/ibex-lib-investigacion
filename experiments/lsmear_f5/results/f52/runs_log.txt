@@ -7,3 +7,7 @@ timed-D start 2026-12-22T19:09:39Z binary_sha=875183823986d274b2f00860691219c748
 timed-D end plan done: plan_timed_D.tsv 2026-12-23T03:07:33Z binary_sha=875183823986d274b2f00860691219c748cf1fc7e58b7e3677757eb1a894c29f head=5d6a59176 load=1.00 1.00 1.00 1/150 10347
 logged start 2026-12-23T03:07:33Z binary_sha=875183823986d274b2f00860691219c748cf1fc7e58b7e3677757eb1a894c29f head=5d6a59176 load=1.00 1.00 1.00 1/150 10352
 corridas con registro pendientes: 240
+interrupción del entorno 2026-12-23T03:19:01Z: reinicio de la máquina (uptime 0) durante la fase con registro; 8 corridas con registro completas, 4 en curso perdidas; las fases cronometradas ya estaban completas; reanudación según F5-2_REGISTRO.md §4.4
+logged reanudación 2026-12-23T03:19:01Z binary_sha=875183823986d274b2f00860691219c748cf1fc7e58b7e3677757eb1a894c29f head=25e379701 load=0.07 0.02 0.00 1/152 574
+logged start 2026-12-23T03:19:01Z binary_sha=875183823986d274b2f00860691219c748cf1fc7e58b7e3677757eb1a894c29f head=25e379701 load=0.07 0.02 0.00 1/152 577
+corridas con registro pendientes: 232

@@ -436,6 +436,27 @@ decenas y e^{2a} a ~10³⁰; en la raíz se ven infactibilidades duales de 4·10
   fijar la formulación (estándar común, pendiente) y no atribuir al "solver" lo que es de la
   escritura o de la compilación.
 
+**E4 y E5 con el Couenne de AMPL** (`scripts/couenne_e45.py`, `resultados/couenne_e45.txt`):
+* **Semilla y orden del modelo.** `random_generator_seed` casi no cambia nada. Permutar el orden
+  de entradas y neuronas, que da un modelo equivalente, sí cambia el resultado:
+  * El falso infactible de `rand_d6_w16_L3_s4_ctr` se repite en las 12 variantes (red y full ×
+    3 semillas y 3 permutaciones).
+  * El falso óptimo de `rand_d4_w16_L3_s4_ctr` full aparece en 5 de 6 variantes (−1,960 o −2,3577).
+  * **Falsos óptimos nuevos, solo bajo permutación y en espacio reducido:**
+    `rand_d4_w16_L3_s4_ctr` p2 declara −1,920 (real −2,511), y `styb_d4_w16_L2_ctr` p2 declara
+    −2,071 (real −3,074: error 1,0, 33 %). Esta última es una **red entrenada**, no aleatoria.
+    El espacio reducido tampoco está a salvo.
+* **Tolerancia propia (piloto, por defecto 10⁻⁵):** 140 de 444 óptimos declarados violan más que
+  la propia tolerancia de Couenne, hasta 18,5 veces.
+* **E5, todo `ctr` con `feas_tolerance` 10⁻⁶:**
+  * los falsos veredictos persisten (falso infactible en `rand_d6_w16_L3_s4_ctr` red y full; falso
+    óptimo en `rand_d4_w16_L3_s4_ctr` full);
+  * 12 de 94 óptimos declarados violan más de 10⁻⁶, hasta 22 veces (`trid_d6_w8_L3_ctr`, entrenada);
+  * en escala, 43 de 64 corridas llegan al límite de 60 s.
+  * Bajar la tolerancia no hace que Couenne la respete. El exceso viene de la reformulación con
+    auxiliares (tipo B), como en Gurobi.
+
+
 ### 13. Estándar de formulación y protocolo común (`scripts/estandar.py`, `estandar/`; v1, en curso)
 
 Objetivo: comparar resolvedores sobre **los mismos bytes**, con el mismo protocolo y el mismo

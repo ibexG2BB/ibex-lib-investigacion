@@ -1,0 +1,7 @@
+arm,seed,path4_decisions,act1_none_above,act2_only_y,v1_chooses,v1_chooses_y,v1_chooses_y_with_act2,v1_k_when_y_median,v2n_chooses,v2n_chooses_y,ssr_chooses_y,own_lp_decisions_below_1e5,own_lp_below_1e5_choose_y
+V1,2,1013,525,488,0,0,0,,965,637,34,370,175
+V1,3,583,283,300,0,0,0,,573,472,12,483,211
+V1,4,244,56,188,0,0,0,,244,233,5,159,82
+V2,2,3455,1942,1513,1531,950,950,2.0,3014,1852,182,0,0
+V2,3,900,383,517,443,317,317,2.0,818,737,13,0,0
+V2,4,2499,1504,995,1373,621,621,2.0,2220,1472,83,0,0

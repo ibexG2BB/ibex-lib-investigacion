@@ -1,0 +1,19 @@
+arm,seed,subset,decisions,v1_would_choose,ssr_equals_v1,v2n_would_choose,ssr_equals_v2n,v1_and_v2n,v1_equals_v2n,ssr_picks_goal
+V1,2,all path-4 decisions,1024,0,0,965,29,0,0,34
+V1,2,"path 4, >=2 bisectable variables",1013,0,0,965,29,0,0,34
+V1,2,"path 4, max_diam_x >= 1e-12",901,0,0,901,23,0,0,15
+V1,3,all path-4 decisions,616,0,0,573,25,0,0,12
+V1,3,"path 4, >=2 bisectable variables",583,0,0,573,25,0,0,12
+V1,3,"path 4, max_diam_x >= 1e-12",521,0,0,520,14,0,0,7
+V1,4,all path-4 decisions,244,0,0,244,6,0,0,5
+V1,4,"path 4, >=2 bisectable variables",244,0,0,244,6,0,0,5
+V1,4,"path 4, max_diam_x >= 1e-12",244,0,0,244,6,0,0,5
+V2,2,all path-4 decisions,6470,1531,105,3016,160,1519,1043,183
+V2,2,"path 4, >=2 bisectable variables",3455,1531,105,3014,158,1519,1043,182
+V2,2,"path 4, max_diam_x >= 1e-12",2697,1531,105,2655,134,1519,1043,105
+V2,3,all path-4 decisions,959,443,9,818,32,440,317,13
+V2,3,"path 4, >=2 bisectable variables",900,443,9,818,32,440,317,13
+V2,3,"path 4, max_diam_x >= 1e-12",692,443,9,676,25,440,317,3
+V2,4,all path-4 decisions,4657,1373,57,2220,82,1369,876,84
+V2,4,"path 4, >=2 bisectable variables",2499,1373,57,2220,82,1369,876,83
+V2,4,"path 4, max_diam_x >= 1e-12",1966,1373,57,1939,74,1369,876,33

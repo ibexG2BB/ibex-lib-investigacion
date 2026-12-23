@@ -1,0 +1,7 @@
+arm,seed,bisections,share_path1_lp,share_ssr,lp_optimal,median_candidates,median_lp_multipliers,children_alive,children_ctc_empty,children_pruned_ymax,loupfinder_calls,loup_improvements,median_depth,max_depth
+V1,2,4610,1.0,0.0,1.0,51.0,3.0,7428,1792,0,7428,0,31.0,40
+V1,3,4511,1.0,0.0,1.0,51.0,3.0,7257,1765,0,7257,0,31.0,40
+V1,4,4571,1.0,0.0,1.0,51.0,3.0,7355,1787,0,7355,0,31.0,40
+V2,2,4692,1.0,0.0,1.0,51.0,3.0,7594,1790,0,7594,0,28.0,37
+V2,3,5305,1.0,0.0,1.0,51.0,3.0,8564,2046,0,8564,0,28.0,37
+V2,4,4408,1.0,0.0,1.0,51.0,3.0,7124,1692,0,7124,0,28.0,37

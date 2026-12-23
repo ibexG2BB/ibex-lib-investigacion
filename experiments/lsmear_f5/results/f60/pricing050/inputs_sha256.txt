@@ -1,0 +1,24 @@
+# F6-0: sha256 of every input read by this script (logs are outside git: data/ of lsmear_f4/f5;
+# they are in the verified backups of F4 and F5-2).
+cdb98c78fc6d3433c75dd8f9ff2be47cd800c9dead71fb2972779534f79a08d5  data/f52/v1/dual/pricing050__s2.dec.csv.gz
+74c24c3e84ff57d969c9916a15ebd636e54dc05895192363ae85727af3a505a2  data/f52/v1/dual/pricing050__s2.var.csv.gz
+28531e4b986e8ae76b528b6b425e6843de2944911455ee81696925628583f059  data/f52/v1/dual/pricing050__s3.dec.csv.gz
+601443ef6c57ecff16e7515a3ff2abed833769cc7960f5aa413d89a7025a53c0  data/f52/v1/dual/pricing050__s3.var.csv.gz
+18d9262267c165b2fe828ce98784ceacd29bb258de2b603b3ee94df417caa271  data/f52/v1/dual/pricing050__s4.dec.csv.gz
+4e701cef18d29b096c608602a26b7f621aa415eff62fe3aef9088fc4efde14d1  data/f52/v1/dual/pricing050__s4.var.csv.gz
+b5eb3b2405f6056133f91bfee4ad4124d83b752ef7cd5e34272ab047a5db8ca8  data/f52/v1/e1/pricing050__s2.csv.gz
+ef89d1d69a6a5da346c15d6325ef5bd4b9683edf4413a256fee5f5941f257f61  data/f52/v1/e1/pricing050__s3.csv.gz
+da5f06f7abf2c6530bac5f9c9e2693ec722a001b20c0ad92876e64d8ef66d1f3  data/f52/v1/e1/pricing050__s4.csv.gz
+178ce1053630980970677d5fb4c4bb22485324e316e0050df94ad9bedc298404  data/f52/v2/dual/pricing050__s2.dec.csv.gz
+2504466d550e1215c39b501a0da84d5a6660b869c15e816b752c8032833aeecc  data/f52/v2/dual/pricing050__s2.var.csv.gz
+5b1e3596ed68368816da5abb36e73400eade798c446bf6f64d05ceda97ca0bce  data/f52/v2/dual/pricing050__s3.dec.csv.gz
+1068557d6ab9f96323a10f7ad3235d0131061fd3ada88cc82ba459e6eaf6b121  data/f52/v2/dual/pricing050__s3.var.csv.gz
+42cdbfb9cfe9a583c1c4153f5269a1fb0383c7bcfa74302f7a2c0e839957c64b  data/f52/v2/dual/pricing050__s4.dec.csv.gz
+19d80954ac59dd515eeca32d91aa50e3b371e6a222499be4513998f567a9d696  data/f52/v2/dual/pricing050__s4.var.csv.gz
+a5b4be13dd76a2e9dda9913b978bb685dd1a1e96d6dbb12b84fad9df521705f8  data/f52/v2/e1/pricing050__s2.csv.gz
+f7d5ce7f6d37492f6a389e0f9dbdc3861ffea282ad27fa2b3f6f901ae7869b62  data/f52/v2/e1/pricing050__s3.csv.gz
+9570deea2f183ab627b452ac9d8f7d8dbc602fc79f68da947239eac6a0af9490  data/f52/v2/e1/pricing050__s4.csv.gz
+539ca8f9580ac309279d61557aefb0fc44d6fc21dd382a4b9596de856e4aeacc  f53a/bch/pricing050.bch
+1251a4da867253330ea5e2e71c51146900b5c4d3c0e8bbff5acedb9d47639de3  results/f52/logged_v1.tsv
+9bc6b30d72a74799061d55fe9430a1c0c87b5b0df5f72f940594df3d45b2ac84  results/f52/logged_v2.tsv
+fcbda582f0ba42fca2703904d3682a958889d5f3321687c58a3c7a0853b4bb59  results/f52/timed_D.tsv

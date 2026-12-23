@@ -1,0 +1,19 @@
+item,value
+f(p) en coma flotante,3034.2171181986246
+loup de V1 (RESULT),3034.2171181986255
+g1(p) (factible si <= 0),-295.3976396492492
+g2(p) (factible si <= 0),-187.99473415773411
+g3(p) (factible si <= 0),-261.59355771546836
+g4(p) (factible si <= 0),-49.018260151633854
+g5(p) (factible si <= 0),-56.91125635165304
+"coordenadas de p en {0, 5, 10}",44
+V1: decisiones muestreadas (.var),551
+V1: cajas muestreadas que contienen p,96
+"V1: idem, último cuarto del registro",20 de 116
+V1: última bisección muestreada que contiene p,4520
+V1: profundidad máxima de una caja muestreada que contiene p,35
+V2: decisiones muestreadas (.var),560
+V2: cajas muestreadas que contienen p,32
+"V2: idem, último cuarto del registro",13 de 118
+V2: última bisección muestreada que contiene p,4690
+V2: profundidad máxima de una caja muestreada que contiene p,31

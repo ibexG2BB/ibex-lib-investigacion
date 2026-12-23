@@ -7,6 +7,8 @@ Por configuración resolvedor:formulación y por instancia:
       (al menos una de las dos es falsa, sin necesidad de árbitro)
   falso respecto de ub_Ibex: declara óptimo con valor > 1e-4 peor que ub verificado
 """
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__)))
+from referencia import referencia
 import csv, json, os
 import numpy as np
 
@@ -15,7 +17,7 @@ R_ = lambda f: os.path.join(AQUI, "resultados", f)
 CONF = ["scip:red", "scip:full", "gurobi:full"]
 meta = {r["instancia"]: r for r in csv.DictReader(open(os.path.join(AQUI, "instancias_escala", "redes.csv")))}
 base = [json.loads(l) for l in open(R_("corridas_escala.jsonl"))]
-ibex = {r["instancia"]: r for r in base if r["solver"] == "ibex"}
+ibex = referencia()
 filas = {0: base}
 for k in (1, 2, 3):
     if os.path.exists(R_(f"semillas_escala_{k}.jsonl")):

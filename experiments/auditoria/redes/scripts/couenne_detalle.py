@@ -20,6 +20,8 @@ Etapas (ver README, sección 12):
 Resultados: resultados/couenne_detalle.jsonl (reanudable) y resultados/couenne_detalle_logs/<clave>.log.gz
 Variables: COUENNE=ruta del ejecutable (por defecto, el que esté en el PATH o el de amplpy).
 """
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__)))
+from referencia import referencia
 import argparse, csv, glob, gzip, json, os, shutil, subprocess, sys, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
 
@@ -305,12 +307,7 @@ def version(args):
 
 def resumen(args):
     R = [json.loads(l) for l in open(SAL)]
-    ref = {}
-    for f in ("corridas.jsonl", "corridas_escala.jsonl"):
-        for l in open(os.path.join(AQUI, "resultados", f)):
-            r = json.loads(l)
-            if r["solver"] == "ibex":
-                ref[r["instancia"]] = r
+    ref = referencia()
     print(f"{'clave':78s} {'veredicto':10s} {'obj_en_x':>11s} {'ub_Ibex':>10s} {'viol':>9s} {'lb':>11s} {'aux':>4s} {'t':>6s}")
     for r in R:
         ub = ref.get(r["inst"], {}).get("obj")

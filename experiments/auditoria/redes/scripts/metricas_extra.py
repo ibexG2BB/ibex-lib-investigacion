@@ -22,6 +22,8 @@ y se excluye de B3.
 
     python3 scripts/metricas_extra.py
 """
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__)))
+from referencia import referencia
 import csv, json, os
 import numpy as np
 from scipy.stats import spearmanr
@@ -58,7 +60,7 @@ def cargar(dir_, archivos):
             k = (r["instancia"], r["solver"], r["form"])
             if k not in R or "x" in r or "x" not in R[k]:
                 R[k] = r
-    ib = {k[0]: r for k, r in R.items() if k[1] == "ibex"}
+    ib = referencia()
     filas = []
     for (inst, s, fo), r in R.items():
         if s == "ibex" or "x" not in r or inst not in ib:

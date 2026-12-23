@@ -10,6 +10,8 @@ Métricas por (conjunto, forma de tanh, formulación), sobre corridas que declar
   peor   = max (f(x_rep) - ub_Ibex): cuánto peor que el mejor punto factible verificado
   bajo   = max (lb_Ibex - obj declarado)
 """
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__)))
+from referencia import referencia
 import csv, json, os, statistics
 import numpy as np
 
@@ -33,7 +35,7 @@ salida = []
 for nom, (dir_, f_nat, f_exp) in CONJ.items():
     meta = {r["instancia"]: r for r in csv.DictReader(open(os.path.join(AQUI, dir_, "redes.csv")))}
     base = leer(f_nat)
-    ibex = {r["instancia"]: r for r in base if r["solver"] == "ibex"}
+    ibex = referencia()
     for etiqueta, filas in (("nativa", [r for r in base if r["solver"] == "gurobi"]), ("exp", leer(f_exp))):
         for form in ("red", "full"):
             F = [r for r in filas if r["form"] == form]

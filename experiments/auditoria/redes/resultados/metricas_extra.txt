@@ -19,16 +19,16 @@ A5 saturación vs lambda (ctr, n=347): Spearman rho=+0.07 (p=2.1e-01); saturaci�
 ===== escala =====
 solver/form         B1 dual inválida  B2 pérdida>tol máx pérdida  B3 fuera >tol    A4 ctr: <=0 | ≤½t | ½t–t | >t
 scip/red                         0/8            1/38     2.2e-01            1/8              6 |  23 |   3 |   0
-scip/full                       1/13            5/38     4.4e-01           6/13              6 |  20 |   0 |   6
-maingo/red                      7/51            1/40     1.4e-06          16/51              8 |   1 |   7 |  16
-maingo/full                      0/6           11/41     8.6e-01            1/6              9 |   3 |   0 |  20
-gurobi/red                      2/40            7/31     3.7e-05          15/40              7 |   3 |   5 |   9
-gurobi/full                     0/53           12/40     1.6e-01          32/53              8 |   2 |   2 |  20
-ampl-gurobi/red                  0/0           12/41     1.1e+00          27/49              9 |   3 |   1 |  19
-ampl-gurobi/full                 0/0           11/43     3.1e-01          26/50             11 |   4 |   3 |  14
+scip/full                       1/13            5/38     5.5e-01           6/13              6 |  20 |   0 |   6
+maingo/red                      7/51            3/40     1.2e-02          16/51              8 |   1 |   7 |  16
+maingo/full                      0/6           12/41     8.7e-01            1/6              9 |   3 |   0 |  20
+gurobi/red                      2/40           10/31     4.7e-05          16/40              7 |   3 |   5 |   9
+gurobi/full                     0/53           15/40     2.0e-01          32/53              8 |   2 |   2 |  20
+ampl-gurobi/red                  0/0           15/41     1.2e+00          28/49              9 |   3 |   1 |  19
+ampl-gurobi/full                 0/0           14/43     3.6e-01          27/50             11 |   4 |   3 |  14
 ampl-baron/red                   0/0            3/38     2.3e-01            1/8              6 |  20 |   6 |   0
-ampl-baron/full                  0/0            2/40     8.5e-02            0/7              8 |  10 |   4 |  10
-ampl-couenne/red                 0/0            3/41     6.7e-01            2/9              9 |  19 |   0 |   3
-ampl-couenne/full                0/0            7/39     2.0e-01           6/11              7 |  21 |   0 |   4
+ampl-baron/full                  0/0            2/40     1.5e-01            0/7              8 |  10 |   4 |  10
+ampl-couenne/red                 0/0            5/41     6.7e-01            2/9              9 |  19 |   0 |   3
+ampl-couenne/full                0/0            8/39     2.7e-01           6/11              7 |  21 |   0 |   4
 A5 saturación vs lambda (ctr, n=317): Spearman rho=-0.65 (p=2.7e-39); saturación mediana 0.22
    mayores lambda: rand_d4_w16_L2_s4_ctr/ampl-couenne λ=28 sat=0.53, rand_d4_w16_L3_s1_ctr/ampl-baron λ=15 sat=0.02, rand_d4_w16_L3_s1_ctr/ampl-couenne λ=15 sat=0.02, rand_d4_w16_L3_s1_ctr/scip λ=15 sat=0.02, rand_d4_w16_L3_s1_ctr/ampl-gurobi λ=15 sat=0.02

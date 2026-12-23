@@ -1,17 +1,14 @@
 #!/usr/bin/env python3
 """Análisis de E4 (semillas y permutaciones) y E5 (feas_tolerance 1e-6) de couenne_detalle.jsonl."""
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__)))
+from referencia import referencia
 import collections, json, os, sys
 import numpy as np
 
 AQUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SAL = sys.argv[1] if len(sys.argv) > 1 else os.path.join(AQUI, "resultados", "couenne_detalle.jsonl")
 R = [json.loads(l) for l in open(SAL)]
-ref = {}
-for f in ("corridas.jsonl", "corridas_escala.jsonl"):
-    for l in open(os.path.join(AQUI, "resultados", f)):
-        r = json.loads(l)
-        if r["solver"] == "ibex":
-            ref[r["instancia"]] = r
+ref = referencia()
 
 
 def juicio(r):

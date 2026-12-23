@@ -537,6 +537,27 @@ código no se copia a este repositorio. Se corrieron 4 configuraciones en las 14
 * Reportar el error de `Atanh` a los autores de ibex_best y de Ibex es decisión del grupo.
 
 
+**Cambio de árbitro (desde 2026-12-23).** Todos los análisis leen la referencia desde
+`scripts/referencia.py`:
+* **Árbitro principal:** ibex_best `full` con el parche de Atanh (`full-parche`).
+* **Combinación con el árbitro anterior (ibexopt-ml):** se toma el mejor punto factible verificado
+  y la mejor cota inferior de los dos. Si las cotas se contradicen, el análisis se detiene.
+  `AUD_ARBITRO=<config>` elige otra configuración de `ibex_best.jsonl`.
+* **Efecto al rehacer todos los resúmenes** (`resumen*.txt`, `metricas_extra.txt`,
+  `barrido_tol.txt`, `control_a2.txt`, `couenne_e45.txt`):
+  * **Piloto:** sin cambios en los conteos; solo se afina la última cifra de las cotas.
+  * **Escala:**
+    * Ibex cierra 50/64 (antes 48).
+    * Se detecta una cota inválida más (B1 "bajo") en `styb/trid` `min` para gurobi/red y para
+      ampl-gurobi red y full.
+    * B2 (punto devuelto peor que el mejor conocido) sube, por los mejores puntos de Ipopt:
+      gurobi/red 7→10, gurobi/full 12→15, maingo/red 1→3, ampl-gurobi 12→15 y 11→14.
+    * En el control A2, Gurobi con `exp` en full declara óptimo en `styb_d6_w8_L3_min` un valor
+      1,4·10⁻⁴ peor que el punto de ibex_best.
+  * No cambia ninguna conclusión: los falsos óptimos y falsos infactibles de las secciones 9–12
+    se confirman con el árbitro nuevo.
+
+
 ## Lectura
 
 * **Corrección:** hay errores reales y medibles. El caso más fuerte es el de espacio
@@ -571,6 +592,8 @@ python3 scripts/generar.py                       # necesita scikit-learn
 PY=<venv con pyscipopt y maingopy>/bin/python IBEX=<ibexopt-ml con afin-tanh.patch> \
   python3 scripts/correr.py --tlim 30 --jobs 4   # resultados/corridas.jsonl
 python3 scripts/verificar_arbitro.py             # resultados/arbitro.csv
+IBEX_BEST=<ibex_best/build/bin/ibexopt> IBEX_BEST_PARCHE=<ibex_best con afin-tanh.patch> \
+  python3 scripts/ibex_best.py correr --config full-parche   # árbitro: resultados/ibex_best.jsonl
 python3 scripts/analizar.py                      # resultados/auditoria.csv, resumen.txt
 ```
 

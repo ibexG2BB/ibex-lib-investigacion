@@ -26,6 +26,8 @@ Uso (desde experiments/auditoria/redes):
 Resolvedores: scip (pyscipopt), couenne, baron, gurobi, scip-ampl (drivers AMPL; ejecutable en el
 PATH, en amplpy, o en la variable COUENNE/BARON/GUROBI/SCIP).
 """
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__)))
+from referencia import referencia
 import argparse, csv, glob, gzip, hashlib, json, os, re, shutil, subprocess, sys, tempfile, time
 from concurrent.futures import ThreadPoolExecutor
 
@@ -310,12 +312,7 @@ def verificar(a):
 
 # ---------------------------------------------------------------- análisis
 def analizar(a):
-    ref = {}
-    for fn in ("corridas.jsonl", "corridas_escala.jsonl"):
-        for l in open(os.path.join(AQUI, "resultados", fn)):
-            r = json.loads(l)
-            if r["solver"] == "ibex":
-                ref[r["instancia"]] = r
+    ref = referencia()
     R = []
     for p in sorted(glob.glob(os.path.join(AQUI, "resultados", "estandar_*.jsonl"))):
         R += [json.loads(l) for l in open(p)]

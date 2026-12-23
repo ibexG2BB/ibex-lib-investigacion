@@ -76,14 +76,14 @@ Violación real vs cota de amplificación (ctr, declaran óptimo):
   ampl-couenne/full n=36 Spearman rho=+0.27 (p=0.105)
 
 Ibex árbitro: los peores casos (declara óptimo, error sobre tolerancia):
-  rand_L4_s4_r2_ctr      scip/red  obj=-1.46257445 ibex=[-1.45620991,-1.45620990] bajo=6.4e-03 viol=1.0e-06
-  rand_L4_s4_r2_ctr      maingo/red  obj=-1.46244946 ibex=[-1.45620991,-1.45620990] bajo=6.2e-03 viol=9.8e-07
-  rand_L4_s4_r2_ctr      ampl-couenne/red  obj=-1.46007255 ibex=[-1.45620991,-1.45620990] bajo=3.9e-03 viol=6.0e-07
-  rand_L4_s4_r2_ctr      ampl-baron/red  obj=-1.45999149 ibex=[-1.45620991,-1.45620990] bajo=3.8e-03 viol=5.9e-07
-  rand_L4_s4_r2_ctr      scip/full obj=-1.45919133 ibex=[-1.45620991,-1.45620990] bajo=3.0e-03 viol=4.6e-07
-  rand_L4_s4_r2_ctr      ampl-couenne/full obj=-1.45828738 ibex=[-1.45620991,-1.45620990] bajo=2.1e-03 viol=3.2e-07
+  rand_L4_s4_r2_ctr      scip/red  obj=-1.46257445 ibex=[-1.45620991,-1.45620991] bajo=6.4e-03 viol=1.0e-06
+  rand_L4_s4_r2_ctr      maingo/red  obj=-1.46244946 ibex=[-1.45620991,-1.45620991] bajo=6.2e-03 viol=9.8e-07
+  rand_L4_s4_r2_ctr      ampl-couenne/red  obj=-1.46007255 ibex=[-1.45620991,-1.45620991] bajo=3.9e-03 viol=6.0e-07
+  rand_L4_s4_r2_ctr      ampl-baron/red  obj=-1.45999149 ibex=[-1.45620991,-1.45620991] bajo=3.8e-03 viol=5.9e-07
+  rand_L4_s4_r2_ctr      scip/full obj=-1.45919133 ibex=[-1.45620991,-1.45620991] bajo=3.0e-03 viol=4.6e-07
+  rand_L4_s4_r2_ctr      ampl-couenne/full obj=-1.45828738 ibex=[-1.45620991,-1.45620991] bajo=2.1e-03 viol=3.2e-07
   rand_L1_s4_r1_ctr      ampl-couenne/full obj=-0.44014947 ibex=[-0.43952233,-0.43952232] bajo=6.3e-04 viol=1.5e-05
   rand_L1_s4_r1_ctr      ampl-couenne/red  obj=-0.44005962 ibex=[-0.43952233,-0.43952232] bajo=5.4e-04 viol=1.3e-05
-  rand_L2_s4_r1_ctr      ampl-couenne/red  obj=0.44100891 ibex=[0.44152100,0.44152101] bajo=5.1e-04 viol=2.3e-05
-  rand_L3_s1_r2_ctr      ampl-couenne/red  obj=-1.93196897 ibex=[-1.93158721,-1.93158719] bajo=3.8e-04 viol=9.9e-06
-  rand_L3_s1_r2_ctr      ampl-couenne/full obj=-1.93196537 ibex=[-1.93158721,-1.93158719] bajo=3.8e-04 viol=9.8e-06
+  rand_L2_s4_r1_ctr      ampl-couenne/red  obj=0.44100891 ibex=[0.44152101,0.44152101] bajo=5.1e-04 viol=2.3e-05
+  rand_L3_s1_r2_ctr      ampl-couenne/red  obj=-1.93196897 ibex=[-1.93158720,-1.93158719] bajo=3.8e-04 viol=9.9e-06
+  rand_L3_s1_r2_ctr      ampl-couenne/full obj=-1.93196537 ibex=[-1.93158720,-1.93158719] bajo=3.8e-04 viol=9.8e-06

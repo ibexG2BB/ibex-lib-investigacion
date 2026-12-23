@@ -12,6 +12,8 @@ Por (conjunto, resolvedor:formulación, δ), en corridas que declaran óptimo:
   t_med   tiempo mediano de todas las corridas
 δ=10⁻⁶ sale de las corridas base (corridas.jsonl, corridas_escala.jsonl), con las mismas opciones.
 """
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__)))
+from referencia import referencia
 import csv, json, os, statistics, sys
 import numpy as np
 
@@ -38,7 +40,7 @@ def leer(f):
 filas = []
 for nom, (dir_, base, barr) in CONJ.items():
     meta = {r["instancia"]: r for r in csv.DictReader(open(os.path.join(AQUI, dir_, "redes.csv")))}
-    B = leer(base); ibex = {r["instancia"]: r for r in B if r["solver"] == "ibex"}
+    B = leer(base); ibex = referencia()
     fuentes = {1e-6: [r for r in B if r["solver"] != "ibex"]} | {t: leer(f) for t, f in barr.items()}
     cache = {}
     for t, rows in fuentes.items():

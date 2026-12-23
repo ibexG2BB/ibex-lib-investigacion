@@ -1,13 +1,13 @@
-Ibex: 48/64 completas
+Ibex: 50/64 completas
 resolvedor      n declara bajo>1e-6  max bajo viol>1e-6  max viol     fuera  t med
 scip/red             64       8         1  1.29e-06         0  9.95e-07  1.00e-08  60.00
 scip/full            64      13         5  1.01e-04         6  9.06e-05  1.00e-08  60.00
 maingo/red           64      51        15  1.53e-05        16  2.39e-06  0.00e+00   2.16
 maingo/full          64       6         1  2.71e-04        20  2.53e-04  0.00e+00  60.00
-gurobi/red           48      40        15  5.28e-05         9  9.87e-05  0.00e+00   1.24
+gurobi/red           48      40        16  5.28e-05         9  9.87e-05  0.00e+00   1.24
 gurobi/full          64      53        32  8.41e-05        20  2.13e-04  2.88e-07   1.73
-ampl-gurobi/red      64      49        26  1.23e-04        19  3.29e-04  0.00e+00   3.60
-ampl-gurobi/full     64      50        26  1.16e-04        14  4.29e-04  0.00e+00   3.26
+ampl-gurobi/red      64      49        27  1.23e-04        19  3.29e-04  0.00e+00   3.60
+ampl-gurobi/full     64      50        27  1.16e-04        14  4.29e-04  0.00e+00   3.26
 ampl-baron/red       64       8         1  2.48e-06         0  9.78e-07  9.55e-11  60.05
 ampl-baron/full      64       7         0  1.87e-05        10  2.17e-05  9.67e-11  60.05
 ampl-couenne/red     63       9         2  9.72e-05         3  7.35e-05  1.00e-08  60.57
@@ -42,10 +42,10 @@ min rand gurobi/full            12                                     5   1.4e-
 min rand ampl-gurobi/red         9                                     3   1.9e-06   2.4e-06
 min rand ampl-gurobi/full       10                                     3   3.5e-06   3.5e-06
 min styb/trid maingo/red        11                                     0   9.8e-07   1.0e-06
-min styb/trid gurobi/red         8                                     5   1.4e-05   5.1e-05
+min styb/trid gurobi/red         8                                     6   1.4e-05   5.1e-05
 min styb/trid gurobi/full       12                                     8   8.4e-05   9.4e-05
-min styb/trid ampl-gurobi/red   12                                     6   1.2e-04   1.6e-04
-min styb/trid ampl-gurobi/full  12                                     8   1.2e-04   2.2e-04
+min styb/trid ampl-gurobi/red   12                                     7   1.2e-04   1.6e-04
+min styb/trid ampl-gurobi/full  12                                     9   1.2e-04   2.2e-04
 
 Violación real vs cota de amplificación (ctr, declaran óptimo):
   scip/red  n= 8 Spearman rho=-0.10 (p=0.823)

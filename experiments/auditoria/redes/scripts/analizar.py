@@ -8,6 +8,8 @@ Por corrida de SCIP/MAiNGO:
   mal   = f(x_rep) - óptimo_reportado en problemas min (valor real en el punto vs el que declara)
 Escribe resultados/auditoria.csv y un resumen a stdout.
 """
+import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__)))
+from referencia import referencia
 import csv, json, os, sys
 import numpy as np
 
@@ -37,7 +39,7 @@ def main():
                 vistos[k] = r
     R = list(vistos.values())
     meta = {r["instancia"]: r for r in csv.DictReader(open(os.path.join(AQUI, DIR, "redes.csv")))}
-    ref = {r["instancia"]: r for r in R if r["solver"] == "ibex"}
+    _ins = {r["instancia"] for r in R}; ref = {k: v for k, v in referencia().items() if k in _ins}
     filas = []
     for r in R:
         if r["solver"] == "ibex" or "obj" not in r or r["instancia"] not in ref:

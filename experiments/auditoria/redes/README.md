@@ -542,6 +542,18 @@ código no se copia a este repositorio. Se corrieron 4 configuraciones en las 14
   Las corridas del servidor usan la misma corrección sobre `a7d8c94`, con Ipopt 3.11.9. Ipopt solo
   propone candidatos que Ibex certifica, así que la versión no afecta el rigor, pero sí puede
   cambiar tiempos y puntos encontrados: cada corrida registra commit y versión de Ipopt.
+* **Control de entorno** (`entorno/`, `resultados/ibex_best_u2604.jsonl`). El árbitro se repitió
+  en el servidor dentro de una imagen Ubuntu 26.04 con las mismas versiones que el WSL (GCC 15.2,
+  Ipopt 3.14.19, MUMPS 5.8.2, BLAS/LAPACK 3.12.1) y se comparó con la corrida en Ubuntu 24.04
+  (GCC 13.3, Ipopt 3.11.9, MUMPS 5.6.2):
+  * Mismo estado en las 144 instancias: 130 cierran en ambos, 14 llegan al límite en ambos.
+  * De las 130 cerradas, 126 son idénticas en nodos y cotas. En las otras 4 cambian entre 2 y 28
+    nodos, y las cotas difieren a lo más en 10⁻¹¹.
+  * En las 14 que llegan al límite, el punto factible es idéntico; difieren la cota inferior y los
+    nodos alcanzados.
+  * Ninguna contradicción. Tiempos 26.04/24.04: ×0,94 (media geométrica, 27 instancias > 0,5 s).
+  * El entorno de software no cambia los resultados del árbitro. La referencia sigue siendo la
+    corrida de 24.04 (`ibex_best.jsonl`); `AUD_ARBITRO` permite cambiarla.
 
 
 **Cambio de árbitro (desde 2026-12-23).** Todos los análisis leen la referencia desde

@@ -11,8 +11,11 @@ Configuraciones (ver ibex_best/experiments/ablation):
   full     --lin=art+x2 --arith=exact --hull=sc --loup=ipoptxn --cvx   (la mejor de la ablación)
   defecto  sin opciones (en ibex_best ya incluye Ipopt y la cota lagrangiana)
   clasico  --loup=default --no-cvx   (sin Ipopt: la cota superior solo con métodos de intervalos)
-  full-parche  como full, con el binario compilado tras aplicar afin-tanh.patch (ibex_best trae el
-           mismo error de Atanh de la sección 1, y full usa la linealización afín)
+  full-parche  como full, con el binario corregido (IBEX_BEST_PARCHE): la rama auditoria/atanh-fix
+           del fork ibexG2BB/ibex_best (commit bfee81b), o una copia con afin-tanh.patch.
+           ibex_best trae el error de Atanh de la sección 1, y full usa la linealización afín.
+En una máquina con el fork en ~/ibex_best (rama auditoria/atanh-fix):
+    IBEX_BEST_PARCHE=~/ibex_best/build/bin/ibexopt python scripts/ibex_best.py correr --config full-parche
 Precisión -a 1e-8 -r 1e-8 y semilla 1, como la referencia anterior.
 """
 import argparse, glob, json, os, re, subprocess, sys, tempfile
@@ -29,12 +32,17 @@ CONJ = {"piloto": ("instancias", 30), "escala": ("instancias_escala", 60)}
 NUM = r"([-+]?(?:\d+\.?\d*|\.\d+)(?:[eE][-+]?\d+)?|[-+]?inf)"
 
 
-def commit():
-    d = os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(EXE))))
-    try:
-        return subprocess.run(["git", "-C", d, "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip() or "?"
-    except Exception:
-        return "?"
+def commit(exe=EXE):
+    """Commit del árbol con que se compiló exe (…/build/bin/ibexopt) y versión de Ipopt del sistema."""
+    d = os.path.dirname(os.path.dirname(os.path.dirname(os.path.realpath(exe))))
+    def run(c):
+        try:
+            return subprocess.run(c, capture_output=True, text=True).stdout.strip()
+        except Exception:
+            return ""
+    c = run(["git", "-C", d, "rev-parse", "--short", "HEAD"]) or "?"
+    ip = run(["pkg-config", "--modversion", "ipopt"]) or "?"
+    return f"{c} ipopt {ip}"
 
 
 def una(inst, conj, cfg, tlim, ver):
@@ -46,7 +54,7 @@ def una(inst, conj, cfg, tlim, ver):
     except subprocess.TimeoutExpired:
         txt = "timeout_externo"
     r = dict(instancia=os.path.basename(inst)[:-4], conjunto=conj, config=cfg, opciones=" ".join(CONF[cfg]), tlim=tlim,
-             ibex_best=ver + ("+afin-tanh.patch" if cfg.endswith("-parche") else ""))
+             ibex_best=ver)
     r["status"] = ("complete" if "optimization successful" in txt else "infeasible" if "infeasible problem" in txt
                    else "time_limit" if "time limit" in txt else "unreached" if "unreached precision" in txt else "error")
     m = re.search(r"f\* in\s*\[" + NUM + r"\s*,\s*" + NUM + r"\]", txt)
@@ -69,7 +77,7 @@ def una(inst, conj, cfg, tlim, ver):
 
 
 def correr(a):
-    ver = commit()
+    ver = commit(EXE_PARCHE if a.config.endswith("-parche") else EXE)
     hechos = {(r["instancia"], r["config"]) for r in map(json.loads, open(SAL))} if os.path.exists(SAL) else set()
     T = [(i, c, cfg, tl) for c in a.conjunto.split(",") for i in sorted(glob.glob(os.path.join(AQUI, CONJ[c][0], "*.bch")))
          for cfg in a.config.split(",") for tl in [a.tlim or CONJ[c][1]] if (os.path.basename(i)[:-4], cfg) not in hechos]

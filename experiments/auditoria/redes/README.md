@@ -537,7 +537,11 @@ código no se copia a este repositorio. Se corrieron 4 configuraciones en las 14
 * Reportar el error de `Atanh` a los autores de ibex_best y de Ibex es decisión del grupo.
 * El parche para ibex_best, como commit listo para `git am`, está en `afin-tanh-ibex_best.patch`.
   Se sube a la rama `auditoria/atanh-fix` del fork privado `ibexG2BB/ibex_best`; ese commit es el
-  árbitro de aquí en adelante (`IBEX_BEST_PARCHE=<fork>/build/bin/ibexopt`).
+  árbitro de aquí en adelante (`IBEX_BEST_PARCHE=<fork>/build/bin/ibexopt`). Subido como commit
+  `bfee81b`; verificado en WSL (Ipopt 3.14.19): `rand_L1_s1_r2_ctr` da [−1,236995, −1,236995].
+  Las corridas del servidor usan la misma corrección sobre `a7d8c94`, con Ipopt 3.11.9. Ipopt solo
+  propone candidatos que Ibex certifica, así que la versión no afecta el rigor, pero sí puede
+  cambiar tiempos y puntos encontrados: cada corrida registra commit y versión de Ipopt.
 
 
 **Cambio de árbitro (desde 2026-12-23).** Todos los análisis leen la referencia desde

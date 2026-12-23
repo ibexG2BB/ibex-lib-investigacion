@@ -535,6 +535,9 @@ código no se copia a este repositorio. Se corrieron 4 configuraciones en las 14
 * La configuración por defecto de ibex_best es peor que la anterior en estas redes (30 frente a
   48 en escala): para auditar hay que dar las opciones de `full` explícitamente.
 * Reportar el error de `Atanh` a los autores de ibex_best y de Ibex es decisión del grupo.
+* El parche para ibex_best, como commit listo para `git am`, está en `afin-tanh-ibex_best.patch`.
+  Se sube a la rama `auditoria/atanh-fix` del fork privado `ibexG2BB/ibex_best`; ese commit es el
+  árbitro de aquí en adelante (`IBEX_BEST_PARCHE=<fork>/build/bin/ibexopt`).
 
 
 **Cambio de árbitro (desde 2026-12-23).** Todos los análisis leen la referencia desde

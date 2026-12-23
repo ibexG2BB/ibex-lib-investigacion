@@ -23,7 +23,7 @@ Uso (desde experiments/auditoria/redes):
   python scripts/estandar.py correr --solver baron --conjunto piloto [--tipo ctr] [--expr f1,f2,f3]
                                     [--form red,full] [--tlim 30] [--semilla 0] [--jobs 2]
   python scripts/estandar.py analizar                      # tabla común de todos los resolvedores
-Resolvedores: scip (pyscipopt), couenne, baron, gurobi, scip-ampl (drivers AMPL; ejecutable en el
+Resolvedores: scip (pyscipopt), maingo (maingopy; no lee .nl: el mismo modelo se arma desde el .npz), couenne, baron, gurobi, scip-ampl (drivers AMPL; ejecutable en el
 PATH, en amplpy, o en la variable COUENNE/BARON/GUROBI/SCIP).
 """
 import sys as _s, os as _o; _s.path.insert(0, _o.path.dirname(_o.path.abspath(__file__)))
@@ -140,6 +140,69 @@ def opciones(solver, tlim, semilla):
     raise ValueError(solver)
 
 
+MAINGO_HIJO = r'''
+import json, sys, numpy as np, maingopy as mg
+npz, form, expr, tlim = sys.argv[1], sys.argv[2], sys.argv[3], float(sys.argv[4])
+D = np.load(npz); L = int(D["L"]); W = [D[f"W{k}"] for k in range(L + 1)]; B = [D[f"b{k}"] for k in range(L + 1)]
+tipo = str(D["tipo"]); q = float(D["q"]); d = W[0].shape[0]
+T = {"f1": lambda a: 1 - 2 / (mg.exp(2 * a) + 1), "f2": lambda a: 2 / (1 + mg.exp(-2 * a)) - 1,
+     "f3": lambda a: (mg.exp(2 * a) - 1) / (mg.exp(2 * a) + 1)}[expr]
+class P(mg.MAiNGOmodel):
+    def __init__(s):
+        super().__init__()
+    def get_variables(s):
+        v = [mg.OptimizationVariable(mg.Bounds(-1, 1), f"x[{i}]") for i in range(d)]
+        if form == "full":
+            v += [mg.OptimizationVariable(mg.Bounds(-1, 1), f"z[{k},{j}]") for k in range(L) for j in range(W[k].shape[1])]
+        return v
+    def evaluate(s, v):
+        r = mg.EvaluationContainer(); eq = []; h = list(v[:d]); pos = d
+        for k in range(L):
+            nh = []
+            for j in range(W[k].shape[1]):
+                a = float(B[k][j])
+                for i in range(len(h)):
+                    a = a + float(W[k][i, j]) * h[i]
+                if form == "full":
+                    z = v[pos]; pos += 1; eq.append(z - T(a)); nh.append(z)
+                else:
+                    nh.append(T(a))   # la misma expresión se reutiliza aguas abajo (DAG)
+            h = nh
+        out = float(B[L][0])
+        for i in range(len(h)):
+            out = out + float(W[L][i, 0]) * h[i]
+        if tipo == "min":
+            r.objective = out
+        else:
+            o = v[0]
+            for i in range(1, d):
+                o = o + v[i]
+            r.objective = o; r.ineq = [out - q]
+        if eq:
+            r.eq = eq
+        return r
+modelo = P(); m = mg.MAiNGO(modelo)   # mantener la referencia: si no, Python libera el modelo
+for k, val in [("outstreamVerbosity", 0), ("writeLog", 0), ("epsilonA", %g), ("epsilonR", %g), ("maxTime", tlim),
+               ("deltaIneq", %g), ("deltaEq", %g)]:
+    m.set_option(k, val)
+st = str(m.solve()); r = dict(status=st)
+try:
+    r["obj"] = m.get_objective_value(); r["vals"] = dict(zip([f"x[{i}]" for i in range(d)], list(m.get_solution_point())[:d]))
+except Exception:
+    pass
+for k, f in (("dual", "get_final_LBD"), ("nodes", "get_iterations"), ("t", "get_cpu_solution_time")):
+    try:
+        r[k] = getattr(m, f)()
+    except Exception:
+        pass
+try:
+    import importlib.metadata as im; r["version"] = "MAiNGO " + im.version("maingopy")
+except Exception:
+    r["version"] = "MAiNGO ?"
+print("@@" + json.dumps(r))
+''' % (GAP, GAP, FEASTOL, FEASTOL)
+
+
 SCIP_HIJO = r'''
 import json, sys, pyscipopt
 nl, tlim, sem = sys.argv[1], float(sys.argv[2]), int(sys.argv[3])
@@ -187,7 +250,26 @@ def una(f, solver, e, tlim, semilla, logs):
     r = dict(clave=clave, solver=solver, conjunto=conj, instancia=inst, tipo=f["tipo"], form=form, expr=expr,
              semilla=semilla, tlim=tlim, sha256=hashlib.sha256(b).hexdigest(), sha256_ok=hashlib.sha256(b).hexdigest() == f["sha256"])
     t0 = time.perf_counter(); vals = {}
-    if solver == "scip":
+    if solver == "maingo":   # no lee .nl: mismo modelo y protocolo, construido desde el .npz (fuera de los bytes comunes)
+        open(os.path.join(tmp, "hijo.py"), "w").write(MAINGO_HIJO)
+        npz = os.path.join(AQUI, CONJ[conj], inst + ".npz")
+        try:
+            p = subprocess.run([sys.executable, "hijo.py", npz, form, expr, str(tlim)], cwd=tmp, capture_output=True,
+                               text=True, timeout=tlim + 120, errors="replace")
+            txt, code = p.stdout + "\n--- stderr ---\n" + p.stderr, p.returncode
+        except subprocess.TimeoutExpired:
+            txt, code = "", "timeout_externo"
+        j = next((json.loads(l[2:]) for l in txt.splitlines() if l.startswith("@@")), None)
+        r["lectura"] = "api (npz)"
+        if j:
+            vals = j.pop("vals", {}); r.update(j)
+            st = j["status"]
+            r["veredicto"] = ("optimo" if "GLOBALLY_OPTIMAL" in st else "infactible" if "INFEASIBLE" in st
+                              else "limite" if ("FEASIBLE_POINT" in st or "NO_FEASIBLE_POINT_FOUND" in st) else st)
+            r["obj_declarado"] = j.get("obj"); r["dual_declarado"] = j.get("dual")
+        else:
+            r["veredicto"] = "caida"
+    elif solver == "scip":
         shutil.copy(base + ".nombres", os.path.join(tmp, "m.col"))   # SCIP lee los nombres (sin el error de Bonmin)
         open(os.path.join(tmp, "hijo.py"), "w").write(SCIP_HIJO)
         try:
@@ -266,8 +348,8 @@ def salida(etiqueta):
 
 
 def correr(a):
-    e = None if a.solver == "scip" else exe(a.solver)
-    if a.solver != "scip" and e is None:
+    e = None if a.solver in ("scip", "maingo") else exe(a.solver)
+    if a.solver not in ("scip", "maingo") and e is None:
         sys.exit(f"no encuentro el ejecutable de {a.solver}")
     etq = a.etiqueta or a.solver
     sal, logs = salida(etq)
@@ -288,12 +370,12 @@ def correr(a):
 
 def verificar(a):
     """Versión, opciones aceptadas y lectura correcta en un modelo chico y uno de escala."""
-    e = None if a.solver == "scip" else exe(a.solver)
-    print("ejecutable:", e or "pyscipopt")
+    e = None if a.solver in ("scip", "maingo") else exe(a.solver)
+    print("ejecutable:", e or ("pyscipopt" if a.solver == "scip" else "maingopy"))
     if e:
         p = subprocess.run([e, "-v"], capture_output=True, text=True, timeout=60)
         print("versión:", ((p.stdout + p.stderr).strip().splitlines() or ["?"])[0])
-    if a.solver != "scip":
+    if a.solver not in ("scip", "maingo"):
         print("opciones:", opciones(a.solver, 10, 1))
     M = {(f["instancia"], f["form"], f["expr"]): f for f in manifiesto()}
     ok = True
@@ -350,7 +432,7 @@ def analizar(a):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("accion", choices=["generar", "comprobar", "verificar", "correr", "analizar"])
-    ap.add_argument("--solver", choices=["scip", "couenne", "baron", "gurobi", "scip-ampl"])
+    ap.add_argument("--solver", choices=["scip", "maingo", "couenne", "baron", "gurobi", "scip-ampl"])
     ap.add_argument("--conjunto"); ap.add_argument("--tipo"); ap.add_argument("--form"); ap.add_argument("--expr")
     ap.add_argument("--filtro"); ap.add_argument("--tlim", type=float); ap.add_argument("--semilla", type=int, default=0)
     ap.add_argument("--jobs", type=int, default=2)

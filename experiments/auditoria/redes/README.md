@@ -495,8 +495,10 @@ de la compilación.
   * SCIP 10 lee `.nl` directamente (pyscipopt `readProblem`), así que corre en el servidor con
     los mismos bytes;
   * Couenne, BARON y Gurobi lo leen vía sus drivers AMPL;
-  * MAiNGO, gurobipy e Ibex no leen `.nl`: quedan fuera del estándar y se comparan aparte, con
-    la misma escritura.
+  * MAiNGO no lee `.nl`. `estandar.py --solver maingo` arma el mismo modelo desde el `.npz`, con
+    la misma formulación (red como DAG o full), la misma escritura f1/f2/f3 y el mismo protocolo.
+    Se marca como `lectura: api (npz)`. gurobipy e Ibex quedan fuera del estándar.
+  * Para comparar tiempos, todos los resolvedores del estándar deben correr en la misma máquina.
 * **Resultados:** `resultados/estandar_<etiqueta>.jsonl`, con la etiqueta por máquina (p. ej.
   `couenne-servidor` frente a `couenne`). La tabla común se genera con `estandar.py analizar`
   (`estandar_resumen.csv`).

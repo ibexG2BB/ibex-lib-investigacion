@@ -233,6 +233,9 @@ def una(f, solver, e, tlim, semilla, logs):
         else:
             r["veredicto"] = "caida"; r["msg"] = "sin .sol"
     r["codigo"] = code; r["wall"] = time.perf_counter() - t0
+    # avisos de opciones no reconocidas (algunos drivers las ignoran sin abortar)
+    r["avisos"] = [l.strip()[:150] for l in txt.splitlines()
+                   if re.search(r"unknown|invalid|not recogni|ignor|unrecogni", l, re.I)][:5]
     D = np.load(os.path.join(AQUI, CONJ[conj], inst + ".npz")); d = D["W0"].shape[0]
     x = [vals.get(f"x[{i}]") for i in range(d)]
     if None not in x:
@@ -295,11 +298,13 @@ def verificar(a):
     for key in [("rand_L2_s2_r1_ctr", "red", "f1"), ("rand_d6_w16_L3_s4_ctr", "full", "f1"), ("rand_d6_w16_L3_s4_ctr", "red", "f2")]:
         for sem in (0, 1):
             r = una(M[key], a.solver, e, 10, sem, os.path.join(tempfile.mkdtemp(), "logs"))
-            log = gzip.open(os.path.join(tempfile.gettempdir(), "x"), "wt") if False else None
             bien = r["veredicto"] not in ("caida", "falla", "sin_codigo") and "x" in r and r["sha256_ok"]
             ok &= bien
+            bien &= not r["avisos"]
+            ok &= bien
             print(f"  {'ok ' if bien else 'MAL'} {key} semilla={sem}: {r['veredicto']} codigo={r['codigo']} "
-                  f"msg={r.get('msg', r.get('status', ''))[:90]!r} obj_en_x={r.get('obj_en_x')}")
+                  f"msg={r.get('msg', r.get('status', ''))[:90]!r} obj_en_x={r.get('obj_en_x')}"
+                  + (f"\n      avisos: {r['avisos']}" if r["avisos"] else ""))
     print("todo bien" if ok else "hay problemas: revisar opciones (una opción desconocida suele abortar o ignorarse con aviso)")
 
 

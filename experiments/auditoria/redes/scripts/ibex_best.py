@@ -78,11 +78,12 @@ def una(inst, conj, cfg, tlim, ver):
 
 def correr(a):
     ver = commit(EXE_PARCHE if a.config.endswith("-parche") else EXE)
-    hechos = {(r["instancia"], r["config"]) for r in map(json.loads, open(SAL))} if os.path.exists(SAL) else set()
+    sal = a.salida or SAL
+    hechos = {(r["instancia"], r["config"]) for r in map(json.loads, open(sal))} if os.path.exists(sal) else set()
     T = [(i, c, cfg, tl) for c in a.conjunto.split(",") for i in sorted(glob.glob(os.path.join(AQUI, CONJ[c][0], "*.bch")))
          for cfg in a.config.split(",") for tl in [a.tlim or CONJ[c][1]] if (os.path.basename(i)[:-4], cfg) not in hechos]
     print(f"{len(T)} corridas pendientes; {EXE} (ibex_best {ver})", file=sys.stderr)
-    with ThreadPoolExecutor(a.jobs) as ex, open(SAL, "a") as fh:
+    with ThreadPoolExecutor(a.jobs) as ex, open(sal, "a") as fh:
         for n, r in enumerate(ex.map(lambda t: una(*t, ver), T), 1):
             fh.write(json.dumps(r) + "\n"); fh.flush()
             print(f"[{n}/{len(T)}] {r['instancia']} {r['config']}: {r['status']} [{r.get('dual')}, {r.get('obj')}] "
@@ -128,4 +129,5 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("accion", choices=["correr", "comparar"])
     ap.add_argument("--config", default="full,defecto"); ap.add_argument("--conjunto", default="piloto,escala")
     ap.add_argument("--tlim", type=float); ap.add_argument("--jobs", type=int, default=2)
+    ap.add_argument("--salida", help="otro archivo de resultados, p. ej. resultados/ibex_best_wsl.jsonl (por máquina)")
     a = ap.parse_args(); {"correr": correr, "comparar": comparar}[a.accion](a)

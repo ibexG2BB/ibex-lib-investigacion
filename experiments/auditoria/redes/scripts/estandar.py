@@ -318,8 +318,11 @@ def una(f, solver, e, tlim, semilla, logs):
             r["veredicto"] = "caida"; r["msg"] = "sin .sol"
     r["codigo"] = code; r["wall"] = time.perf_counter() - t0
     # avisos de opciones no reconocidas (algunos drivers las ignoran sin abortar)
-    r["avisos"] = [l.strip()[:150] for l in txt.splitlines()
-                   if re.search(r"unknown|invalid|not recogni|ignor|unrecogni", l, re.I)][:5]
+    # (solo drivers AMPL: en pyscipopt/maingopy un parámetro desconocido lanza una excepción)
+    patron = (r"(unknown|invalid|unrecogni[sz]ed|not recogni[sz]ed|unsupported)\s+(option|keyword|parameter|name)"
+              r"|ignor(ed|ing)\s+(option|keyword|parameter)|option\b.*\b(unknown|invalid|ignored|not recogni)")
+    r["avisos"] = [] if solver in ("scip", "maingo") else \
+        [l.strip()[:150] for l in txt.splitlines() if re.search(patron, l, re.I)][:5]
     D = np.load(os.path.join(AQUI, CONJ[conj], inst + ".npz")); d = D["W0"].shape[0]
     x = [vals.get(f"x[{i}]") for i in range(d)]
     if None not in x:

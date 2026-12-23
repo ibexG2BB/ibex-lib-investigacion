@@ -1,0 +1,24 @@
+Prueba de restauración de F5-2_respaldo_fbb369ce0.tar (2026-12-23T05:22:25Z)
+F5-2_respaldo_fbb369ce0.tar.part-aa: OK
+F5-2_respaldo_fbb369ce0.tar.part-ab: OK
+F5-2_respaldo_fbb369ce0.tar.part-ac: OK
+F5-2_respaldo_fbb369ce0.tar.part-ad: OK
+F5-2_respaldo_fbb369ce0.tar.part-ae: OK
+F5-2_respaldo_fbb369ce0.tar.part-af: OK
+F5-2_respaldo_fbb369ce0.tar.part-ag: OK
+F5-2_respaldo_fbb369ce0.tar.part-ah: OK
+F5-2_respaldo_fbb369ce0.tar.part-ai: OK
+F5-2_respaldo_fbb369ce0.tar.part-aj: OK
+F5-2_respaldo_fbb369ce0.tar.part-ak: OK
+F5-2_respaldo_fbb369ce0.tar.part-al: OK
+F5-2_respaldo_fbb369ce0.tar.part-am: OK
+F5-2_respaldo_fbb369ce0.tar.part-an: OK
+F5-2_respaldo_fbb369ce0.tar.part-ao: OK
+F5-2_respaldo_fbb369ce0.tar.part-ap: OK
+F5-2_respaldo_fbb369ce0.tar.part-aq: OK
+F5-2_respaldo_fbb369ce0.tar.part-ar: OK
+F5-2_respaldo_fbb369ce0.tar: OK
+f52_data_fbb369ce0.tar: OK
+f52_results_fbb369ce0.tar.xz: OK
+archivos comprobados contra MANIFEST y contra el original: 1527; diferentes: 0
+RESTAURACIÓN: CORRECTA

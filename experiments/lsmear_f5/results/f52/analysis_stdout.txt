@@ -1,0 +1,174 @@
+# F5-2: V2 frente a V1 (estudio de estimación y robustez)
+# Análisis registrado en F5-2_REGISTRO.md §6. Celdas: razón V2/V1; ρ < 1 favorece a V2.
+# semillas [2, 3, 4]; límite 300 s; corridas cronometradas: 528 líneas (0 reintentos por CRASH)
+
+## 0. Integridad
+- faltan corridas cronometradas: 0
+- repeticiones con celdas, estado o cotas distintos: 0
+- control celdas cronometradas = celdas con registro (ambas SUCCESS): 153/153
+- problemas de formato o de indicadores: 0
+- carga load1 antes de cada corrida: mediana 1.00, máximo 1.09; corridas con load1 > 1,10 tras la espera: 0
+- alarmas X: 0
+
+## ANÁLISIS PRINCIPAL: conjunto F52_E
+- estrato R: 17 instancias, 14 familias (K_ef = 14); tipos de valor por semilla: {'observado': 51}
+- semillas con penalización: 0 (instancias 0, familias 0)
+- semillas de R con censura doble: 0 de 51 (0%)
+- **celdas (C1/C2)**: ρ = 0.862 (-13.8 %), IC 95 % [0.709, 1.048], K = 14, K_ef = 14
+- **tiempo PAR2 (C3)**: ρ = 0.905 (-9.5 %), IC 95 % [0.785, 1.045], K = 14, K_ef = 14 -> C3 se cumple
+- **C4 robustez**: fallos nuevos 0; R_i > 2: ninguna; R_i > 1,5: ninguna -> se cumple
+- **C5 difíciles** (D y R con censura doble): semillas resueltas de D V1 14 / V2 15; instancias: victorias 8, derrotas 1, empates 8 -> se cumple; signos por familia 8 a favor / 1 en contra, p exacta = 0.039
+- fila de la matriz (solo el IC de celdas): NO INFERIOR, sin diferencia significativa
+- **lectura registrada de la matriz**: NO INFERIOR, sin diferencia significativa
+  (K < 20: estudio de estimación y robustez. Esta lectura describe el IC; no es una demostración confirmatoria de no inferioridad ni de superioridad: F5-2_REGISTRO.md §6.8.)
+- tiempo, descriptivo: razón observada en los 65 pares resueltos por ambos: GM 0.887; GM desplazada (1 s, PAR2) V1/V2: R 2.57 / 2.34 s, D 378.9 / 346.7 s; tiempo por celda V1 1.909 ms / V2 2.045 ms
+- resueltas: R V1 51 / V2 51 semillas; D V1 14 / V2 15; fallos nuevos 0; soluciones nuevas 1; corridas no resueltas V1 37 / V2 36
+
+### Sensibilidades (principal)
+- S1 solo semillas resueltas por ambos: ρ = 0.862 (-13.8 %), IC 95 % [0.709, 1.048], K = 14, K_ef = 14 -> NO INFERIOR, sin diferencia significativa
+- S2 sin el piso de log 2: ρ = 0.862 (-13.8 %), IC 95 % [0.709, 1.048], K = 14, K_ef = 14 -> NO INFERIOR, sin diferencia significativa
+- S3 unidad instancia, bootstrap por familias: ρ = 0.868 (-13.2 %), IC 95 % [0.730, 0.980], K = 14, K_ef = 14 (bootstrap; unidad instancia) -> SUPERIOR
+- S4 hs unidas: ρ = 0.811 (-18.9 %), IC 95 % [0.566, 1.161], K = 8, K_ef = 8 -> INCONCLUSO
+- S5 sin familias con contacto (ex8_5, himmel, dualc): ρ = 0.950 (-5.0 %), IC 95 % [0.878, 1.029], K = 11, K_ef = 11 -> NO INFERIOR, sin diferencia significativa
+- S6 fuente U1: ρ = 1.005 (+0.5 %), IC 95 % [0.984, 1.026], K = 3, K_ef = 3 -> NO INFERIOR, sin diferencia significativa
+- S6 fuente U2: ρ = 0.842 (-15.8 %), IC 95 % [0.669, 1.061], K = 12, K_ef = 12 -> NO INFERIOR, sin diferencia significativa
+- S7 censura doble como empate: ρ = 0.862 (-13.8 %), IC 95 % [0.709, 1.048], K = 14, K_ef = 14 -> NO INFERIOR, sin diferencia significativa
+- S8 tiempo con cotas observadas (en vez de PAR2): ρ = 0.905 (-9.5 %), IC 95 % [0.785, 1.045], K = 14, K_ef = 14 -> NO INFERIOR, sin diferencia significativa
+- S9 sin instancias con alarma X: ρ = 0.862 (-13.8 %), IC 95 % [0.709, 1.048], K = 14, K_ef = 14 -> NO INFERIOR, sin diferencia significativa
+- S10 sin fusionar process y hs114 (K de F5-2 v2): ρ = 0.873 (-12.7 %), IC 95 % [0.727, 1.047], K = 15, K_ef = 15 -> NO INFERIOR, sin diferencia significativa
+- S11 agrupada por primer token (S2 de F5-3a): ρ = 0.811 (-18.9 %), IC 95 % [0.566, 1.161], K = 8, K_ef = 8 -> INCONCLUSO
+- C6 (descriptivo; PROPUESTA §6.7): GM con peso por instancia 0.868 (≤ 1); solo familias sin contacto previo con V2 0.950 (≤ 1); con peso por familia (principal) 0.862 (≤ 1)
+
+### Por familia (principal, estrato R, regla principal)
+  familia      fuente  n   R_fam  instancias (R_i)
+  himmel       U2      1   0.288  himmelbk (0.288)
+  hs119        U2      1   0.684  hs119 (0.684)
+  dualc        U2      2   0.761  dualc2 (0.681), dualc5 (0.851)
+  hs109        U2      1   0.892  hs109 (0.892)
+  avgas        U2      2   0.909  avgasa (0.977), avgasb (0.846)
+  pentagon     U2      1   0.974  pentagon (0.974)
+  hs28         U2      1   0.991  genhs28 (0.991)
+  ex8_5        U1      1   1.000  ex8_5_6 (1.000)
+  hs056        U2      1   1.000  hs056 (1.000)
+  hs116        U2      1   1.000  hs116 (1.000)
+  odfits       U2      1   1.000  odfits (1.000)
+  hs113        U2      1   1.010  hs113 (1.010)
+  srcpm        U1      1   1.015  srcpm (1.015)
+  hs114        U1/U2   2   1.038  hs114 (1.077), process (1.000)
+
+### Por fuente (principal)
+- U1: ρ = 1.005 (+0.5 %), IC 95 % [0.984, 1.026], K = 3, K_ef = 3
+- U2: ρ = 0.842 (-15.8 %), IC 95 % [0.669, 1.061], K = 12, K_ef = 12
+
+### Instancias difíciles (principal): D y semillas de R con censura doble
+  batch            D tie   s2 tie (ambos resuelven, r = 0.962); s3 tie (ambos resuelven, r = 1.020); s4 tie (ambos resuelven, r = 0.992)
+  chakra           D win   s2 win (LB -210.8894815 > -210.9373164); s3 loss (LB -211.0362176 < -211.0237056); s4 win (LB -211.0527442 > -211.1170287)
+  dualc8           D win   s2 win (ambos resuelven, r = 0.690); s3 win (ambos resuelven, r = 0.704); s4 win (ambos resuelven, r = 0.717)
+  ex5_2_5          D win   s2 win (brecha 2.894 < 2.971); s3 tie (brecha 2.822 ~ 2.846); s4 win (brecha 2.47 < 2.807)
+  ex6_2_5          D tie   s2 tie (brecha 129.7 ~ 129.1); s3 tie (brecha 130 ~ 129.4); s4 tie (brecha 129.1 ~ 129)
+  ex6_2_7          D win   s2 win (brecha 80.2 < 81.16); s3 tie (brecha 79.91 ~ 79.68); s4 win (brecha 79.22 < 80.4)
+  ex8_4_6          D tie   s2 tie (brecha 0.0007957 ~ 0.0007957); s3 tie (brecha 0.0007923 ~ 0.0007915); s4 tie (brecha 0.0007925 ~ 0.0007925)
+  ex8_4_8          D tie   s2 tie (LB 6.507590024e-23 ~ 6.620034889e-23); s3 tie (LB 6.351201189e-23 ~ 6.507584975e-23); s4 tie (LB 6.289162644e-23 ~ 6.307257219e-23)
+  fccu             D win   s2 win (brecha 0.4825 < 0.5115); s3 win (brecha 0.3792 < 0.3981); s4 loss (brecha 0.5014 > 0.4898)
+  hs101            D tie   s2 tie (brecha 0.3492 ~ 0.3523); s3 tie (brecha 0.3552 ~ 0.3544); s4 win (brecha 0.3544 < 0.3632)
+  hs102            D tie   s2 tie (brecha 0.1961 ~ 0.1954); s3 tie (brecha 0.2074 ~ 0.2055); s4 loss (brecha 0.2049 > 0.2007)
+  hs108            D loss  s2 loss (ambos resuelven, r = 1.288); s3 tie (ambos resuelven, r = 0.976); s4 loss (ambos resuelven, r = 1.352)
+  hs112            D win   s2 win (brecha 0.4244 < 0.4327); s3 win (brecha 0.4323 < 0.4384); s4 tie (brecha 0.4274 ~ 0.4307)
+  hs117            D win   s2 win (ambos resuelven, r = 0.858); s3 win (ambos resuelven, r = 0.834); s4 win (ambos resuelven, r = 0.865)
+  portfl1          D tie   s2 tie (brecha 0.01204 ~ 0.01212); s3 win (brecha 0.01203 < 0.01217); s4 tie (brecha 0.01207 ~ 0.01216)
+  prodpl1          D win   s2 win (ambos resuelven, r = 0.343); s3 win (ambos resuelven, r = 0.339); s4 win (solo resuelve V2)
+  qp1              D tie   s2 tie (brecha 4.423 ~ 4.411); s3 tie (brecha 4.42 ~ 4.42); s4 loss (brecha 4.431 > 4.373)
+
+### Mecanismo (principal; secundario, corridas con registro)
+- H-m1 (Spearman desacuerdo en la misma caja vs log R_i; se espera < 0): ρ_s = -0.827 (n = 17, p bilateral por permutación = 0.000)
+- H-m2 (cuota «sin ganador -> SSR» de V2, R_i > 1,05 frente al resto): 0.012 (n = 1) frente a 0.001 (n = 16); AUC 0.938, p unilateral 0.122
+- alarma F: ['hs108 (cuota SSR 0.04 -> 0.18)']
+- alarma L (x estructuralmente lineal con puntaje de V2 > 1e-10): ['hs117 s2: 50 de 8220', 'hs117 s3: 91 de 8250', 'hs117 s4: 108 de 8150', 'prodpl1 s2: 34 de 22800', 'prodpl1 s3: 24 de 23850', 'prodpl1 s4: 37 de 27200']
+
+## ANÁLISIS SECUNDARIO: conjunto ampliado F52_E + F53_E
+- estrato R: 22 instancias, 18 familias (K_ef = 18); tipos de valor por semilla: {'observado': 66}
+- semillas con penalización: 0 (instancias 0, familias 0)
+- semillas de R con censura doble: 0 de 66 (0%)
+- **celdas (C1/C2)**: ρ = 0.843 (-15.7 %), IC 95 % [0.704, 1.009], K = 18, K_ef = 18
+- **tiempo PAR2 (C3)**: ρ = 0.879 (-12.1 %), IC 95 % [0.760, 1.018], K = 18, K_ef = 18 -> C3 se cumple
+- **C4 robustez**: fallos nuevos 0; R_i > 2: ninguna; R_i > 1,5: ninguna -> se cumple
+- **C5 difíciles** (D y R con censura doble): semillas resueltas de D V1 14 / V2 15; instancias: victorias 8, derrotas 2, empates 8 -> se cumple; signos por familia 8 a favor / 2 en contra, p exacta = 0.109
+- fila de la matriz (solo el IC de celdas): NO INFERIOR, sin diferencia significativa
+- **lectura registrada de la matriz**: NO INFERIOR, sin diferencia significativa
+  (K < 20: estudio de estimación y robustez. Esta lectura describe el IC; no es una demostración confirmatoria de no inferioridad ni de superioridad: F5-2_REGISTRO.md §6.8.)
+- tiempo, descriptivo: razón observada en los 80 pares resueltos por ambos: GM 0.847; GM desplazada (1 s, PAR2) V1/V2: R 1.93 / 1.69 s, D 388.7 / 357.4 s; tiempo por celda V1 1.739 ms / V2 1.851 ms
+- resueltas: R V1 66 / V2 66 semillas; D V1 14 / V2 15; fallos nuevos 0; soluciones nuevas 1; corridas no resueltas V1 40 / V2 39
+
+### Sensibilidades (ampliado)
+- S1 solo semillas resueltas por ambos: ρ = 0.843 (-15.7 %), IC 95 % [0.704, 1.009], K = 18, K_ef = 18 -> NO INFERIOR, sin diferencia significativa
+- S2 sin el piso de log 2: ρ = 0.843 (-15.7 %), IC 95 % [0.704, 1.009], K = 18, K_ef = 18 -> NO INFERIOR, sin diferencia significativa
+- S3 unidad instancia, bootstrap por familias: ρ = 0.820 (-18.0 %), IC 95 % [0.674, 0.965], K = 18, K_ef = 18 (bootstrap; unidad instancia) -> SUPERIOR
+- S4 hs unidas: ρ = 0.800 (-20.0 %), IC 95 % [0.611, 1.049], K = 12, K_ef = 12 -> NO INFERIOR, sin diferencia significativa
+- S5 sin familias con contacto (ex8_5, himmel, dualc): ρ = 0.901 (-9.9 %), IC 95 % [0.780, 1.042], K = 15, K_ef = 15 -> NO INFERIOR, sin diferencia significativa
+- S6 fuente U1: ρ = 1.005 (+0.5 %), IC 95 % [0.984, 1.026], K = 3, K_ef = 3 -> NO INFERIOR, sin diferencia significativa
+- S6 fuente U2: ρ = 0.842 (-15.8 %), IC 95 % [0.669, 1.061], K = 12, K_ef = 12 -> NO INFERIOR, sin diferencia significativa
+- S6 fuente U3: ρ = 0.780 (-22.0 %), IC 95 % [0.362, 1.682], K = 4, K_ef = 4 -> INCONCLUSO
+- S7 censura doble como empate: ρ = 0.843 (-15.7 %), IC 95 % [0.704, 1.009], K = 18, K_ef = 18 -> NO INFERIOR, sin diferencia significativa
+- S8 tiempo con cotas observadas (en vez de PAR2): ρ = 0.879 (-12.1 %), IC 95 % [0.760, 1.018], K = 18, K_ef = 18 -> NO INFERIOR, sin diferencia significativa
+- S9 sin instancias con alarma X: ρ = 0.843 (-15.7 %), IC 95 % [0.704, 1.009], K = 18, K_ef = 18 -> NO INFERIOR, sin diferencia significativa
+- S10 sin fusionar process y hs114 (K de F5-2 v2): ρ = 0.852 (-14.8 %), IC 95 % [0.718, 1.011], K = 19, K_ef = 19 -> NO INFERIOR, sin diferencia significativa
+- S11 agrupada por primer token (S2 de F5-3a): ρ = 0.800 (-20.0 %), IC 95 % [0.611, 1.049], K = 12, K_ef = 12 -> NO INFERIOR, sin diferencia significativa
+- C6 (descriptivo; PROPUESTA §6.7): GM con peso por instancia 0.820 (≤ 1); solo familias sin contacto previo con V2 0.901 (≤ 1); con peso por familia (principal) 0.843 (≤ 1)
+
+### Por familia (ampliado, estrato R, regla principal)
+  familia      fuente  n   R_fam  instancias (R_i)
+  himmel       U2      1   0.288  himmelbk (0.288)
+  wastewater   U3      2   0.378  wastewater02m1 (0.294), wastewater04m1 (0.487)
+  hs119        U2      1   0.684  hs119 (0.684)
+  dualc        U2      2   0.761  dualc2 (0.681), dualc5 (0.851)
+  hs109        U2      1   0.892  hs109 (0.892)
+  avgas        U2      2   0.909  avgasa (0.977), avgasb (0.846)
+  pentagon     U2      1   0.974  pentagon (0.974)
+  st_e16       U3      1   0.976  st_e16 (0.976)
+  hs28         U2      1   0.991  genhs28 (0.991)
+  ann          U3      1   1.000  ann_fermentation_exp (1.000)
+  ex8_5        U1      1   1.000  ex8_5_6 (1.000)
+  hs056        U2      1   1.000  hs056 (1.000)
+  hs116        U2      1   1.000  hs116 (1.000)
+  odfits       U2      1   1.000  odfits (1.000)
+  mathopt      U3      1   1.004  mathopt3 (1.004)
+  hs113        U2      1   1.010  hs113 (1.010)
+  srcpm        U1      1   1.015  srcpm (1.015)
+  hs114        U1/U2   2   1.038  hs114 (1.077), process (1.000)
+
+### Por fuente (ampliado)
+- U1: ρ = 1.005 (+0.5 %), IC 95 % [0.984, 1.026], K = 3, K_ef = 3
+- U2: ρ = 0.842 (-15.8 %), IC 95 % [0.669, 1.061], K = 12, K_ef = 12
+- U3: ρ = 0.780 (-22.0 %), IC 95 % [0.362, 1.682], K = 4, K_ef = 4
+
+### Instancias difíciles (ampliado): D y semillas de R con censura doble
+  batch            D tie   s2 tie (ambos resuelven, r = 0.962); s3 tie (ambos resuelven, r = 1.020); s4 tie (ambos resuelven, r = 0.992)
+  chakra           D win   s2 win (LB -210.8894815 > -210.9373164); s3 loss (LB -211.0362176 < -211.0237056); s4 win (LB -211.0527442 > -211.1170287)
+  dualc8           D win   s2 win (ambos resuelven, r = 0.690); s3 win (ambos resuelven, r = 0.704); s4 win (ambos resuelven, r = 0.717)
+  ex5_2_5          D win   s2 win (brecha 2.894 < 2.971); s3 tie (brecha 2.822 ~ 2.846); s4 win (brecha 2.47 < 2.807)
+  ex6_2_5          D tie   s2 tie (brecha 129.7 ~ 129.1); s3 tie (brecha 130 ~ 129.4); s4 tie (brecha 129.1 ~ 129)
+  ex6_2_7          D win   s2 win (brecha 80.2 < 81.16); s3 tie (brecha 79.91 ~ 79.68); s4 win (brecha 79.22 < 80.4)
+  ex8_4_6          D tie   s2 tie (brecha 0.0007957 ~ 0.0007957); s3 tie (brecha 0.0007923 ~ 0.0007915); s4 tie (brecha 0.0007925 ~ 0.0007925)
+  ex8_4_8          D tie   s2 tie (LB 6.507590024e-23 ~ 6.620034889e-23); s3 tie (LB 6.351201189e-23 ~ 6.507584975e-23); s4 tie (LB 6.289162644e-23 ~ 6.307257219e-23)
+  fccu             D win   s2 win (brecha 0.4825 < 0.5115); s3 win (brecha 0.3792 < 0.3981); s4 loss (brecha 0.5014 > 0.4898)
+  hs101            D tie   s2 tie (brecha 0.3492 ~ 0.3523); s3 tie (brecha 0.3552 ~ 0.3544); s4 win (brecha 0.3544 < 0.3632)
+  hs102            D tie   s2 tie (brecha 0.1961 ~ 0.1954); s3 tie (brecha 0.2074 ~ 0.2055); s4 loss (brecha 0.2049 > 0.2007)
+  hs108            D loss  s2 loss (ambos resuelven, r = 1.288); s3 tie (ambos resuelven, r = 0.976); s4 loss (ambos resuelven, r = 1.352)
+  hs112            D win   s2 win (brecha 0.4244 < 0.4327); s3 win (brecha 0.4323 < 0.4384); s4 tie (brecha 0.4274 ~ 0.4307)
+  hs117            D win   s2 win (ambos resuelven, r = 0.858); s3 win (ambos resuelven, r = 0.834); s4 win (ambos resuelven, r = 0.865)
+  portfl1          D tie   s2 tie (brecha 0.01204 ~ 0.01212); s3 win (brecha 0.01203 < 0.01217); s4 tie (brecha 0.01207 ~ 0.01216)
+  pricing050       D loss  s2 loss (solo V1 tiene factible); s3 loss (solo V1 tiene factible); s4 loss (solo V1 tiene factible)
+  prodpl1          D win   s2 win (ambos resuelven, r = 0.343); s3 win (ambos resuelven, r = 0.339); s4 win (solo resuelve V2)
+  qp1              D tie   s2 tie (brecha 4.423 ~ 4.411); s3 tie (brecha 4.42 ~ 4.42); s4 loss (brecha 4.431 > 4.373)
+
+### Mecanismo (ampliado; secundario, corridas con registro)
+- H-m1 (Spearman desacuerdo en la misma caja vs log R_i; se espera < 0): ρ_s = -0.779 (n = 22, p bilateral por permutación = 0.000)
+- H-m2 (cuota «sin ganador -> SSR» de V2, R_i > 1,05 frente al resto): 0.012 (n = 1) frente a 0.001 (n = 21); AUC 0.952, p unilateral 0.088
+- alarma F: ['hs108 (cuota SSR 0.04 -> 0.18)']
+- alarma L (x estructuralmente lineal con puntaje de V2 > 1e-10): ['hs117 s2: 50 de 8220', 'hs117 s3: 91 de 8250', 'hs117 s4: 108 de 8150', 'prodpl1 s2: 34 de 22800', 'prodpl1 s3: 24 de 23850', 'prodpl1 s4: 37 de 27200']
+
+## EVIDENCIA ACUMULADA F4-2 E + F5-2 (secundaria; nunca decide; DISENO §10)
+- regla principal, F5-2 principal: ρ = 0.911 (-8.9 %), IC 95 % [0.808, 1.026], K = 27, K_ef = 27; familias F4-2 16 (ρ F4-2 sola 0.956), F5-2 14, compartidas y fundidas: ['dualc', 'ex8_5', 'hs114']
+- regla principal, F5-2 ampliado: ρ = 0.893 (-10.7 %), IC 95 % [0.793, 1.005], K = 31, K_ef = 31; familias F4-2 16 (ρ F4-2 sola 0.956), F5-2 18, compartidas y fundidas: ['dualc', 'ex8_5', 'hs114']
+- regla S4, F5-2 principal: ρ = 0.901 (-9.9 %), IC 95 % [0.768, 1.058], K = 20, K_ef = 20; familias F4-2 15 (ρ F4-2 sola 0.953), F5-2 8, compartidas y fundidas: ['dualc', 'ex8_5', 'hs']
+- regla S4, F5-2 ampliado: ρ = 0.880 (-12.0 %), IC 95 % [0.756, 1.025], K = 24, K_ef = 24; familias F4-2 15 (ρ F4-2 sola 0.953), F5-2 12, compartidas y fundidas: ['dualc', 'ex8_5', 'hs']

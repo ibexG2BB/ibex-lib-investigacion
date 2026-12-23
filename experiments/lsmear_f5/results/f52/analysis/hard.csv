@@ -1,0 +1,106 @@
+set,inst,stratum,family,seed,outcome,why
+principal,batch,D,batch,2,tie,"ambos resuelven, r = 0.962"
+principal,batch,D,batch,3,tie,"ambos resuelven, r = 1.020"
+principal,batch,D,batch,4,tie,"ambos resuelven, r = 0.992"
+principal,chakra,D,chakra,2,win,LB -210.8894815 > -210.9373164
+principal,chakra,D,chakra,3,loss,LB -211.0362176 < -211.0237056
+principal,chakra,D,chakra,4,win,LB -211.0527442 > -211.1170287
+principal,dualc8,D,dualc,2,win,"ambos resuelven, r = 0.690"
+principal,dualc8,D,dualc,3,win,"ambos resuelven, r = 0.704"
+principal,dualc8,D,dualc,4,win,"ambos resuelven, r = 0.717"
+principal,ex5_2_5,D,ex5_2,2,win,brecha 2.894 < 2.971
+principal,ex5_2_5,D,ex5_2,3,tie,brecha 2.822 ~ 2.846
+principal,ex5_2_5,D,ex5_2,4,win,brecha 2.47 < 2.807
+principal,ex6_2_5,D,ex6_2,2,tie,brecha 129.7 ~ 129.1
+principal,ex6_2_5,D,ex6_2,3,tie,brecha 130 ~ 129.4
+principal,ex6_2_5,D,ex6_2,4,tie,brecha 129.1 ~ 129
+principal,ex6_2_7,D,ex6_2,2,win,brecha 80.2 < 81.16
+principal,ex6_2_7,D,ex6_2,3,tie,brecha 79.91 ~ 79.68
+principal,ex6_2_7,D,ex6_2,4,win,brecha 79.22 < 80.4
+principal,ex8_4_6,D,ex8_4,2,tie,brecha 0.0007957 ~ 0.0007957
+principal,ex8_4_6,D,ex8_4,3,tie,brecha 0.0007923 ~ 0.0007915
+principal,ex8_4_6,D,ex8_4,4,tie,brecha 0.0007925 ~ 0.0007925
+principal,ex8_4_8,D,ex8_4,2,tie,LB 6.507590024e-23 ~ 6.620034889e-23
+principal,ex8_4_8,D,ex8_4,3,tie,LB 6.351201189e-23 ~ 6.507584975e-23
+principal,ex8_4_8,D,ex8_4,4,tie,LB 6.289162644e-23 ~ 6.307257219e-23
+principal,fccu,D,fccu,2,win,brecha 0.4825 < 0.5115
+principal,fccu,D,fccu,3,win,brecha 0.3792 < 0.3981
+principal,fccu,D,fccu,4,loss,brecha 0.5014 > 0.4898
+principal,hs101,D,hs101,2,tie,brecha 0.3492 ~ 0.3523
+principal,hs101,D,hs101,3,tie,brecha 0.3552 ~ 0.3544
+principal,hs101,D,hs101,4,win,brecha 0.3544 < 0.3632
+principal,hs102,D,hs101,2,tie,brecha 0.1961 ~ 0.1954
+principal,hs102,D,hs101,3,tie,brecha 0.2074 ~ 0.2055
+principal,hs102,D,hs101,4,loss,brecha 0.2049 > 0.2007
+principal,hs108,D,hs108,2,loss,"ambos resuelven, r = 1.288"
+principal,hs108,D,hs108,3,tie,"ambos resuelven, r = 0.976"
+principal,hs108,D,hs108,4,loss,"ambos resuelven, r = 1.352"
+principal,hs112,D,hs112,2,win,brecha 0.4244 < 0.4327
+principal,hs112,D,hs112,3,win,brecha 0.4323 < 0.4384
+principal,hs112,D,hs112,4,tie,brecha 0.4274 ~ 0.4307
+principal,hs117,D,hs117,2,win,"ambos resuelven, r = 0.858"
+principal,hs117,D,hs117,3,win,"ambos resuelven, r = 0.834"
+principal,hs117,D,hs117,4,win,"ambos resuelven, r = 0.865"
+principal,portfl1,D,portfl1,2,tie,brecha 0.01204 ~ 0.01212
+principal,portfl1,D,portfl1,3,win,brecha 0.01203 < 0.01217
+principal,portfl1,D,portfl1,4,tie,brecha 0.01207 ~ 0.01216
+principal,prodpl1,D,prodpl,2,win,"ambos resuelven, r = 0.343"
+principal,prodpl1,D,prodpl,3,win,"ambos resuelven, r = 0.339"
+principal,prodpl1,D,prodpl,4,win,solo resuelve V2
+principal,qp1,D,qp,2,tie,brecha 4.423 ~ 4.411
+principal,qp1,D,qp,3,tie,brecha 4.42 ~ 4.42
+principal,qp1,D,qp,4,loss,brecha 4.431 > 4.373
+ampliado,batch,D,batch,2,tie,"ambos resuelven, r = 0.962"
+ampliado,batch,D,batch,3,tie,"ambos resuelven, r = 1.020"
+ampliado,batch,D,batch,4,tie,"ambos resuelven, r = 0.992"
+ampliado,chakra,D,chakra,2,win,LB -210.8894815 > -210.9373164
+ampliado,chakra,D,chakra,3,loss,LB -211.0362176 < -211.0237056
+ampliado,chakra,D,chakra,4,win,LB -211.0527442 > -211.1170287
+ampliado,dualc8,D,dualc,2,win,"ambos resuelven, r = 0.690"
+ampliado,dualc8,D,dualc,3,win,"ambos resuelven, r = 0.704"
+ampliado,dualc8,D,dualc,4,win,"ambos resuelven, r = 0.717"
+ampliado,ex5_2_5,D,ex5_2,2,win,brecha 2.894 < 2.971
+ampliado,ex5_2_5,D,ex5_2,3,tie,brecha 2.822 ~ 2.846
+ampliado,ex5_2_5,D,ex5_2,4,win,brecha 2.47 < 2.807
+ampliado,ex6_2_5,D,ex6_2,2,tie,brecha 129.7 ~ 129.1
+ampliado,ex6_2_5,D,ex6_2,3,tie,brecha 130 ~ 129.4
+ampliado,ex6_2_5,D,ex6_2,4,tie,brecha 129.1 ~ 129
+ampliado,ex6_2_7,D,ex6_2,2,win,brecha 80.2 < 81.16
+ampliado,ex6_2_7,D,ex6_2,3,tie,brecha 79.91 ~ 79.68
+ampliado,ex6_2_7,D,ex6_2,4,win,brecha 79.22 < 80.4
+ampliado,ex8_4_6,D,ex8_4,2,tie,brecha 0.0007957 ~ 0.0007957
+ampliado,ex8_4_6,D,ex8_4,3,tie,brecha 0.0007923 ~ 0.0007915
+ampliado,ex8_4_6,D,ex8_4,4,tie,brecha 0.0007925 ~ 0.0007925
+ampliado,ex8_4_8,D,ex8_4,2,tie,LB 6.507590024e-23 ~ 6.620034889e-23
+ampliado,ex8_4_8,D,ex8_4,3,tie,LB 6.351201189e-23 ~ 6.507584975e-23
+ampliado,ex8_4_8,D,ex8_4,4,tie,LB 6.289162644e-23 ~ 6.307257219e-23
+ampliado,fccu,D,fccu,2,win,brecha 0.4825 < 0.5115
+ampliado,fccu,D,fccu,3,win,brecha 0.3792 < 0.3981
+ampliado,fccu,D,fccu,4,loss,brecha 0.5014 > 0.4898
+ampliado,hs101,D,hs101,2,tie,brecha 0.3492 ~ 0.3523
+ampliado,hs101,D,hs101,3,tie,brecha 0.3552 ~ 0.3544
+ampliado,hs101,D,hs101,4,win,brecha 0.3544 < 0.3632
+ampliado,hs102,D,hs101,2,tie,brecha 0.1961 ~ 0.1954
+ampliado,hs102,D,hs101,3,tie,brecha 0.2074 ~ 0.2055
+ampliado,hs102,D,hs101,4,loss,brecha 0.2049 > 0.2007
+ampliado,hs108,D,hs108,2,loss,"ambos resuelven, r = 1.288"
+ampliado,hs108,D,hs108,3,tie,"ambos resuelven, r = 0.976"
+ampliado,hs108,D,hs108,4,loss,"ambos resuelven, r = 1.352"
+ampliado,hs112,D,hs112,2,win,brecha 0.4244 < 0.4327
+ampliado,hs112,D,hs112,3,win,brecha 0.4323 < 0.4384
+ampliado,hs112,D,hs112,4,tie,brecha 0.4274 ~ 0.4307
+ampliado,hs117,D,hs117,2,win,"ambos resuelven, r = 0.858"
+ampliado,hs117,D,hs117,3,win,"ambos resuelven, r = 0.834"
+ampliado,hs117,D,hs117,4,win,"ambos resuelven, r = 0.865"
+ampliado,portfl1,D,portfl1,2,tie,brecha 0.01204 ~ 0.01212
+ampliado,portfl1,D,portfl1,3,win,brecha 0.01203 < 0.01217
+ampliado,portfl1,D,portfl1,4,tie,brecha 0.01207 ~ 0.01216
+ampliado,pricing050,D,pricing,2,loss,solo V1 tiene factible
+ampliado,pricing050,D,pricing,3,loss,solo V1 tiene factible
+ampliado,pricing050,D,pricing,4,loss,solo V1 tiene factible
+ampliado,prodpl1,D,prodpl,2,win,"ambos resuelven, r = 0.343"
+ampliado,prodpl1,D,prodpl,3,win,"ambos resuelven, r = 0.339"
+ampliado,prodpl1,D,prodpl,4,win,solo resuelve V2
+ampliado,qp1,D,qp,2,tie,brecha 4.423 ~ 4.411
+ampliado,qp1,D,qp,3,tie,brecha 4.42 ~ 4.42
+ampliado,qp1,D,qp,4,loss,brecha 4.431 > 4.373

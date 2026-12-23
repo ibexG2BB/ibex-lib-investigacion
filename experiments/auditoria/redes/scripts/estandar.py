@@ -255,7 +255,9 @@ def filtrar(a):
 
 
 def salida(etiqueta):
-    return os.path.join(AQUI, "resultados", f"estandar_{etiqueta}.jsonl"), os.path.join(AQUI, "resultados", "estandar_logs", etiqueta)
+    # AUD_SALIDA: otra carpeta de resultados (p. ej. para no escribir en el repositorio mientras corre)
+    base = os.environ.get("AUD_SALIDA") or os.path.join(AQUI, "resultados")
+    return os.path.join(base, f"estandar_{etiqueta}.jsonl"), os.path.join(base, "estandar_logs", etiqueta)
 
 
 def correr(a):

@@ -1,0 +1,7 @@
+variables
+ x in [-5,5];
+minimize
+ x;
+constraints
+ (x-1)^2 <= 1e-10;
+end

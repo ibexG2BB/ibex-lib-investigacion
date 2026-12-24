@@ -1,0 +1,8 @@
+# Paquetes de Python para correr la auditoría en un computador propio.
+# Los ejecutables 'baron' y 'couenne' deben estar en el PATH (no se instalan con pip).
+numpy
+scipy
+pyomo
+gurobipy      # usa la licencia académica si gurobi.lic está instalada
+pyscipopt     # opcional: solo para repetir SCIP
+maingopy      # opcional: solo para repetir MAiNGO

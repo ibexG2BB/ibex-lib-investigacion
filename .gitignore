@@ -54,3 +54,8 @@ doc/_build
 build/
 *.o
 results/raw/
+experiments/ml/fase0/resultados/headroom/*.jsonl
+experiments/ml/fase0/resultados/headroom/*.err
+experiments/ml/p1_redes/resultados/headroom/*.jsonl
+experiments/ml/p1_redes/resultados/headroom/*.err
+experiments/ml/cluster/resultados/nodos/

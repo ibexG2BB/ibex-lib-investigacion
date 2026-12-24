@@ -1,0 +1,28 @@
+semillas: [0, 1, 2, 3]; 32 instancias ctr
+
+scip:red: 32 declaraciones de óptimo en 32×4 corridas
+  veredicto inestable entre semillas: 3
+    rand_d4_w16_L2_s1_ctr (2/4)
+    rand_d4_w16_L3_s4_ctr (3/4)
+    rand_d4_w8_L2_s4_ctr (3/4)
+  óptimos contradictorios (> 1e-4): 0
+  óptimo declarado > 1e-4 peor que ub_Ibex: 0
+
+scip:full: 48 declaraciones de óptimo en 32×4 corridas
+  veredicto inestable entre semillas: 5
+    rand_d4_w16_L3_s4_ctr (3/4)
+    rand_d4_w8_L3_s1_ctr (3/4)
+    rand_d6_w8_L3_s4_ctr (1/4)
+    styb_d4_w8_L2_ctr (2/4)
+    trid_d6_w8_L3_ctr (3/4)
+  óptimos contradictorios (> 1e-4): 1
+    rand_d4_w16_L3_s4_ctr: s0=-2.3577, s1=-2.3577, s3=-2.5109
+  óptimo declarado > 1e-4 peor que ub_Ibex: 3
+    rand_d4_w16_L3_s4_ctr s0: -2.3577 vs ub -2.5109
+    rand_d4_w16_L3_s4_ctr s1: -2.3577 vs ub -2.5109
+    rand_d6_w8_L3_s4_ctr s3: -4.2525 vs ub -4.9842
+
+gurobi:full: 116 declaraciones de óptimo en 32×4 corridas
+  veredicto inestable entre semillas: 0
+  óptimos contradictorios (> 1e-4): 0
+  óptimo declarado > 1e-4 peor que ub_Ibex: 0

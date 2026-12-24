@@ -1,0 +1,15 @@
+resolvedor    tipo   n   A med   A p90   A max  lam med  lam max
+scip/red      ctr   35    0.09     1.0     1.0     17.7     6292
+scip/red      min   28    0.62     1.0     1.0 
+scip/full     ctr   39    0.53    19.8    60.3     12.8     6379
+scip/full     min   35    0.95    16.8    28.5 
+maingo/red    ctr   39    0.97     1.0     2.0     12.0     6296
+maingo/red    min   40    0.02     0.2     0.5 
+maingo/full   ctr   18    0.00     4.1    34.5      inf       44
+maingo/full   min   15    1.85     3.0     4.0 
+gurobi/red    ctr   38    0.01     1.8    15.5     14.0     6452
+gurobi/red    min   38    0.28     6.4    13.3 
+gurobi/full   ctr   40    0.04    13.1    21.1     12.4     6453
+gurobi/full   min   40    0.27     8.9    21.0 
+
+ctr con bajo > 1e-6 (n=92): bajo / (lambda*viol) mediana 0.99, p10-p90 [0.81, 1.00]

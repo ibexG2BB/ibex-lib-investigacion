@@ -1,0 +1,11 @@
+<section id="paso3">
+<p class="eyebrow">3 · Paso 3 de 3: clasificar la discrepancia</p>
+<h2>Tres clases, con criterio fijo</h2>
+<div class="row" style="align-items:stretch;">
+<div class="card"><h3>A · Correcta</h3><p>El valor declarado cae en el intervalo certificado, dentro de la precisión pedida.</p></div>
+<div class="card hi"><h3>B · Por tolerancia</h3><p>Fuera del intervalo, pero el punto cumple las restricciones dentro de la tolerancia declarada (10⁻⁶).</p><p class="tag">SCIP y MAiNGO en el ejemplo: valor 31× y 970× el real</p></div>
+<div class="card"><h3>C · Error real</h3><p>Viola más que la tolerancia, declara «infactible» cuando hay solución certificada, o declara «óptimo» habiendo uno mejor.</p></div>
+</div>
+<p class="note">Para cada discrepancia se mide también su magnitud: |valor declarado − f*| / máx(1, |f*|).</p>
+<aside>La clase B no es un error del resolvedor, pero sí lo es para el usuario que interpreta «óptimo global» literalmente. La clase C es la más interesante y la menos probable.</aside>
+</section>

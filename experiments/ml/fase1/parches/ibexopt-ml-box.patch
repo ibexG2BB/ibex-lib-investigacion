@@ -1,0 +1,32 @@
+diff --git a/src/bin/ibexopt-ml.cpp b/src/bin/ibexopt-ml.cpp
+index 2d3e193e4..00866f6b2 100644
+--- a/src/bin/ibexopt-ml.cpp
++++ b/src/bin/ibexopt-ml.cpp
+@@ -287,6 +287,7 @@ int main(int argc, char** argv) {
+ 	args::ValueFlag<double> random_seed(parser, "float", "Random seed (reproducibility).", {"random-seed"});
+ 	args::ValueFlag<int>    simpl_level(parser, "int", "Expression simplification level (0..3).", {"simpl"});
+ 	args::ValueFlag<double> initial_loup(parser, "float", "Initial \"loup\" (a priori known upper bound).", {"initial-loup"});
++	args::ValueFlag<std::string> box_file(parser, "filename", "Start the search from this box, intersected with the problem's: one \"lb ub\" pair per original variable, in order (used to re-solve the subtree of a node).", {"box"});
+ 	args::Flag rigor(parser, "rigor", "Activate rigor mode.", {"rigor"});
+ 	args::Flag kkt(parser, "kkt", "Activate the Kuhn-Tucker contractor.", {"kkt"});
+ 
+@@ -418,6 +419,19 @@ int main(int argc, char** argv) {
+ 		if (!sys->goal)
+ 			ibex_error("input file has no goal (it is not an optimization problem).");
+ 
++		if (box_file) {
++			ifstream bf(box_file.Get().c_str());
++			if (!bf.is_open()) ibex_error("cannot open the --box file");
++			IntervalVector b(sys->nb_var);
++			for (int i=0; i<sys->nb_var; i++) {
++				double lo, hi;
++				if (!(bf >> lo >> hi)) ibex_error("--box: fewer pairs than variables");
++				b[i] = Interval(lo, hi);
++			}
++			sys->box &= b;
++			if (sys->box.is_empty()) ibex_error("--box: empty intersection with the problem's box");
++		}
++
+ 		double seed = random_seed ? random_seed.Get() : DefaultOptimizerConfig::default_random_seed;
+ 
+ 		Vector eps_x(sys->nb_var, eps_x_arg ? eps_x_arg.Get() : OptimizerConfig::default_eps_x);

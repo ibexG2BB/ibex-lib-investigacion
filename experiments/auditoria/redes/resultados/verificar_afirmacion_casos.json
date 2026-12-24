@@ -1,0 +1,1796 @@
+[
+ {
+  "instancia": "rand_d4_w16_L3_s4_min",
+  "fam": "rand",
+  "tipo": "min",
+  "d": 4,
+  "w": 16,
+  "L": 3,
+  "s": 4.0,
+  "neuronas": 48,
+  "amp_cota": 1270.3362090750004,
+  "ibex_lb": -3.64592141989,
+  "ibex_ub": -2.26625144632,
+  "ibex_nodos": 38242.0,
+  "v": -2.266251446325765,
+  "v_fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+  "afirmaciones": [
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -1.0966978586339997,
+    "valor_verificado": -1.0966978173859163
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+    "status": "timelimit",
+    "declara": -2.2662514463042114,
+    "valor_verificado": -2.266251446304211
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+    "status": "timelimit",
+    "declara": -2.1557635463455043,
+    "valor_verificado": -2.1557635463455043
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+    "status": "maxIterations",
+    "declara": -2.266251446325765,
+    "valor_verificado": -2.266251446325765
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/full",
+    "status": "maxIterations",
+    "declara": -2.1557635463455047,
+    "valor_verificado": -2.1557635463455043
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/red",
+    "status": "timelimit",
+    "declara": -1.09669781738596,
+    "valor_verificado": -1.0966978173859163
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/full",
+    "status": "timelimit",
+    "declara": -2.06882269920546,
+    "valor_verificado": -2.068822699191872
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -2.2662514593274357,
+    "valor_verificado": -2.266251446325765
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -2.068822699191873,
+    "valor_verificado": -2.0688226991918723
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -2.262225315262259,
+    "valor_verificado": -2.262225359000695
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/full",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -2.068822655160283,
+    "valor_verificado": -2.0688226991918657
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -2.0688226991918723,
+    "valor_verificado": -2.0688226991918723
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -2.155763547235505,
+    "valor_verificado": -2.1557635463455043
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -2.0688226992018883,
+    "valor_verificado": -2.0688226991918723
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -2.068822699191873,
+    "valor_verificado": -2.0688226991918723
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -2.260837569311635,
+    "valor_verificado": -2.2608376075444565
+   }
+  ]
+ },
+ {
+  "instancia": "rand_d4_w8_L3_s4_min",
+  "fam": "rand",
+  "tipo": "min",
+  "d": 4,
+  "w": 8,
+  "L": 3,
+  "s": 4.0,
+  "neuronas": 24,
+  "amp_cota": 625.0361720594891,
+  "ibex_lb": -3.26329794487,
+  "ibex_ub": -2.81621016843,
+  "ibex_nodos": 128866.0,
+  "v": -2.816210168431834,
+  "v_fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+  "afirmaciones": [
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/red",
+    "status": "optimal",
+    "declara": -2.81621102674438,
+    "valor_verificado": -2.8162100502553726
+   },
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -2.8162107347221843,
+    "valor_verificado": -2.816210009844276
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+    "status": "timelimit",
+    "declara": -2.8162101684318346,
+    "valor_verificado": -2.816210168431834
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+    "status": "timelimit",
+    "declara": -2.8162101854775776,
+    "valor_verificado": -2.81621016843182
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+    "status": "maxIterations",
+    "declara": -2.816210168431834,
+    "valor_verificado": -2.816210168431834
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/full",
+    "status": "maxIterations",
+    "declara": -2.8162101684318337,
+    "valor_verificado": -2.816210168431834
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/red",
+    "status": "optimal",
+    "declara": -2.81621020153936,
+    "valor_verificado": -2.816210076862125
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/full",
+    "status": "optimal",
+    "declara": -2.81621062124,
+    "valor_verificado": -2.8162096571102486
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -2.816210189312774,
+    "valor_verificado": -2.816210168431834
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -2.8162101684765597,
+    "valor_verificado": -2.816210168431834
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -2.8162101839553673,
+    "valor_verificado": -2.8162101684318332
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/full",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -2.8162101839566938,
+    "valor_verificado": -2.8162101684318332
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/red",
+    "status": "optimal",
+    "declara": -2.8162106752149447,
+    "valor_verificado": -2.81620970287278
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -2.81621071499103,
+    "valor_verificado": -2.816209478410963
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -2.816210169321962,
+    "valor_verificado": -2.816210168431834
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -2.8162101684384866,
+    "valor_verificado": -2.816210168431834
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/red",
+    "status": "optimal",
+    "declara": -2.8162101684318332,
+    "valor_verificado": -2.8162101684318332
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -2.8162101684338268,
+    "valor_verificado": -2.816210168431819
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -2.8162101839553673,
+    "valor_verificado": -2.8162101684318332
+   }
+  ]
+ },
+ {
+  "instancia": "rand_d6_w16_L2_s4_min",
+  "fam": "rand",
+  "tipo": "min",
+  "d": 6,
+  "w": 16,
+  "L": 2,
+  "s": 4.0,
+  "neuronas": 32,
+  "amp_cota": 72.47652362547069,
+  "ibex_lb": -3.11584286877,
+  "ibex_ub": -1.91562860059,
+  "ibex_nodos": 34288.0,
+  "v": -1.9156286005981495,
+  "v_fuente": "barrido_tol_escala_1e-9.jsonl:scip/red",
+  "afirmaciones": [
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/red",
+    "status": "optimal",
+    "declara": -1.9156292648964481,
+    "valor_verificado": -1.9156283039496118
+   },
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -1.9156290073764977,
+    "valor_verificado": -1.915628017993586
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+    "status": "timelimit",
+    "declara": -1.9156286005981433,
+    "valor_verificado": -1.915628600598144
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+    "status": "timelimit",
+    "declara": -1.9156286272712748,
+    "valor_verificado": -1.915628600597892
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+    "status": "maxIterations",
+    "declara": -1.9156286009578052,
+    "valor_verificado": -1.9156286005981493
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/full",
+    "status": "maxIterations",
+    "declara": -1.9156286009578052,
+    "valor_verificado": -1.9156286005981493
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/red",
+    "status": "timelimit",
+    "declara": -1.91562859960862,
+    "valor_verificado": -1.9156286005981382
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/full",
+    "status": "timelimit",
+    "declara": -1.91562872317027,
+    "valor_verificado": -1.9156285891840987
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.9156286127866216,
+    "valor_verificado": -1.915628600598099
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.915628600966552,
+    "valor_verificado": -1.9156286005981493
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.9156286914583316,
+    "valor_verificado": -1.9156286005882102
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/full",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.915628691598574,
+    "valor_verificado": -1.915628600588291
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/red",
+    "status": "timelimit",
+    "declara": -1.9156295076290495,
+    "valor_verificado": -1.9156285537159967
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -1.9156297646823077,
+    "valor_verificado": -1.9156285088749938
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.9156286015622632,
+    "valor_verificado": -1.9156286005981495
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.9156286007270014,
+    "valor_verificado": -1.9156286005981493
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/red",
+    "status": "timelimit",
+    "declara": -1.915628599608624,
+    "valor_verificado": -1.9156285996086237
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -1.915628599608624,
+    "valor_verificado": -1.9156285996086237
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.9156286914583316,
+    "valor_verificado": -1.9156286005882102
+   }
+  ]
+ },
+ {
+  "instancia": "rand_d6_w16_L3_s1_min",
+  "fam": "rand",
+  "tipo": "min",
+  "d": 6,
+  "w": 16,
+  "L": 3,
+  "s": 1.0,
+  "neuronas": 48,
+  "amp_cota": 91.04913977233298,
+  "ibex_lb": -1.87331699863,
+  "ibex_ub": -0.398879459488,
+  "ibex_nodos": 13068.0,
+  "v": -0.3988794594885419,
+  "v_fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+  "afirmaciones": [
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -0.39887945648297446,
+    "valor_verificado": -0.39887945648297446
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+    "status": "timelimit",
+    "declara": -0.39887945949223463,
+    "valor_verificado": -0.3988794594786105
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+    "status": "timelimit",
+    "declara": -0.3988794878976517,
+    "valor_verificado": -0.3988794594885396
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+    "status": "maxIterations",
+    "declara": -0.39887946283000203,
+    "valor_verificado": -0.3988794594885419
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/full",
+    "status": "maxIterations",
+    "declara": -0.3988794628289265,
+    "valor_verificado": -0.3988794594885419
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/red",
+    "status": "timelimit",
+    "declara": -0.398879456482975,
+    "valor_verificado": -0.39887945648297446
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/full",
+    "status": "timelimit",
+    "declara": -0.398879456511206,
+    "valor_verificado": -0.3988794564916718
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -0.3988794777674391,
+    "valor_verificado": -0.39887945942840947
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -0.39887946530286444,
+    "valor_verificado": -0.3988794594885333
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -0.39887943240509216,
+    "valor_verificado": -0.3988794594585399
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/full",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -0.39887943240509327,
+    "valor_verificado": -0.3988794594585401
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -0.39887945648297457,
+    "valor_verificado": -0.39887945648297446
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -0.39887946066007046,
+    "valor_verificado": -0.3988794594885419
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -0.39887946017347814,
+    "valor_verificado": -0.39887945948854164
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -0.39887945648297457,
+    "valor_verificado": -0.39887945648297446
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -0.39887943240509216,
+    "valor_verificado": -0.3988794594585399
+   }
+  ]
+ },
+ {
+  "instancia": "rand_d6_w16_L3_s4_min",
+  "fam": "rand",
+  "tipo": "min",
+  "d": 6,
+  "w": 16,
+  "L": 3,
+  "s": 4.0,
+  "neuronas": 48,
+  "amp_cota": 762.0712717722397,
+  "ibex_lb": -2.70702096115,
+  "ibex_ub": -1.66028948916,
+  "ibex_nodos": 19944.0,
+  "v": -1.6602894891643565,
+  "v_fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+  "afirmaciones": [
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -1.2618541341902538,
+    "valor_verificado": -1.2618541040439961
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+    "status": "timelimit",
+    "declara": -1.6602894891643523,
+    "valor_verificado": -1.6602894891643527
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+    "status": "timelimit",
+    "declara": -1.6602894893914966,
+    "valor_verificado": -1.6602894891643565
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+    "status": "maxIterations",
+    "declara": -1.6602894915387585,
+    "valor_verificado": -1.6602894891643558
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/full",
+    "status": "maxIterations",
+    "declara": -1.660289491538325,
+    "valor_verificado": -1.6602894891643558
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/red",
+    "status": "timelimit",
+    "declara": -1.66028952044776,
+    "valor_verificado": -1.6602894891643565
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/full",
+    "status": "timelimit",
+    "declara": -1.66028948816447,
+    "valor_verificado": -1.660289488164386
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.6602895015283283,
+    "valor_verificado": -1.6602894891643558
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.1150149922982366,
+    "valor_verificado": -1.1150149894948862
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.6602894537591657,
+    "valor_verificado": -1.6602894891543283
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/full",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.660289453759166,
+    "valor_verificado": -1.660289489154328
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -1.6602894881643593,
+    "valor_verificado": -1.660289488164362
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -0.7295691431911548,
+    "valor_verificado": -0.7295691418686078
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.1127406634191674,
+    "valor_verificado": -1.1127406632833206
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -1.6602894881643593,
+    "valor_verificado": -1.660289488164362
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.6602894537591657,
+    "valor_verificado": -1.6602894891543283
+   }
+  ]
+ },
+ {
+  "instancia": "rand_d6_w8_L2_s4_min",
+  "fam": "rand",
+  "tipo": "min",
+  "d": 6,
+  "w": 8,
+  "L": 2,
+  "s": 4.0,
+  "neuronas": 16,
+  "amp_cota": 22.464855063491292,
+  "ibex_lb": -2.65253687263,
+  "ibex_ub": -1.93242473102,
+  "ibex_nodos": 77760.0,
+  "v": -1.9324247310204317,
+  "v_fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+  "afirmaciones": [
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/red",
+    "status": "optimal",
+    "declara": -1.9324254222613015,
+    "valor_verificado": -1.932424509781578
+   },
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -1.9324248409846874,
+    "valor_verificado": -1.9324247310203955
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+    "status": "timelimit",
+    "declara": -1.9324247310204314,
+    "valor_verificado": -1.9324247310204317
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+    "status": "timelimit",
+    "declara": -1.932424790629308,
+    "valor_verificado": -1.9324247310203082
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+    "status": "maxIterations",
+    "declara": -1.9324247310752372,
+    "valor_verificado": -1.9324247310204314
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/full",
+    "status": "maxIterations",
+    "declara": -1.9324247310752825,
+    "valor_verificado": -1.9324247310204314
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/red",
+    "status": "optimal",
+    "declara": -1.93242465734518,
+    "valor_verificado": -1.9324241488605127
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/full",
+    "status": "optimal",
+    "declara": -1.93242495767489,
+    "valor_verificado": -1.9324247310204008
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.9324252480110682,
+    "valor_verificado": -1.9324246047703053
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.9324247312887874,
+    "valor_verificado": -1.9324247298068233
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.93242471547532,
+    "valor_verificado": -1.9324247310122922
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/full",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.932424715473494,
+    "valor_verificado": -1.932424731010465
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/red",
+    "status": "optimal",
+    "declara": -1.93242511164906,
+    "valor_verificado": -1.9324243207840681
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -1.9324251243657038,
+    "valor_verificado": -1.932423932965659
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.9324247319281656,
+    "valor_verificado": -1.9324247310165377
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.9324247311464657,
+    "valor_verificado": -1.9324247310192226
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/red",
+    "status": "optimal",
+    "declara": -1.9324247306229871,
+    "valor_verificado": -1.9324247306229867
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -1.9324247304374733,
+    "valor_verificado": -1.9324247304348137
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.93242471547532,
+    "valor_verificado": -1.9324247310122922
+   }
+  ]
+ },
+ {
+  "instancia": "rand_d6_w8_L3_s4_min",
+  "fam": "rand",
+  "tipo": "min",
+  "d": 6,
+  "w": 8,
+  "L": 3,
+  "s": 4.0,
+  "neuronas": 24,
+  "amp_cota": 464.54313210259505,
+  "ibex_lb": -2.68472368203,
+  "ibex_ub": -1.74842385315,
+  "ibex_nodos": 46406.0,
+  "v": -1.7484238556222342,
+  "v_fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+  "afirmaciones": [
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/red",
+    "status": "timelimit",
+    "declara": -1.7484239072512175,
+    "valor_verificado": -1.7484238556221359
+   },
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -1.7484261503743763,
+    "valor_verificado": -1.7484227700316273
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+    "status": "timelimit",
+    "declara": -1.7484238556222342,
+    "valor_verificado": -1.7484238556222342
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+    "status": "timelimit",
+    "declara": -1.7484238556212377,
+    "valor_verificado": -1.7484238556212377
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+    "status": "maxIterations",
+    "declara": -1.7364321143028878,
+    "valor_verificado": -1.7364321140999364
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/full",
+    "status": "maxIterations",
+    "declara": -1.73367982340901,
+    "valor_verificado": -1.73367982340901
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/red",
+    "status": "timelimit",
+    "declara": -1.74842385290421,
+    "valor_verificado": -1.7484238547052064
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/full",
+    "status": "optimal",
+    "declara": -1.74842413470388,
+    "valor_verificado": -1.7484238546236996
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.7484238668285237,
+    "valor_verificado": -1.748423855622234
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.748423855655909,
+    "valor_verificado": -1.748423855622234
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.7484238631619031,
+    "valor_verificado": -1.7484238556122325
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/full",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -0.8734728600384503,
+    "valor_verificado": -0.8734728355166479
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/red",
+    "status": "timelimit",
+    "declara": -1.748423870614117,
+    "valor_verificado": -1.7484238556221352
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -1.7484240406403497,
+    "valor_verificado": -1.748423683555727
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.748423856534425,
+    "valor_verificado": -1.7484238556161362
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.7484238556167266,
+    "valor_verificado": -1.7484238556164453
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/red",
+    "status": "timelimit",
+    "declara": -1.7484238546218935,
+    "valor_verificado": -1.7484238546218933
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -1.7484238546219455,
+    "valor_verificado": -1.7484238546224662
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.7484238631619031,
+    "valor_verificado": -1.7484238556122325
+   }
+  ]
+ },
+ {
+  "instancia": "styb_d6_w16_L2_min",
+  "fam": "styb",
+  "tipo": "min",
+  "d": 6,
+  "w": 16,
+  "L": 2,
+  "s": NaN,
+  "neuronas": 32,
+  "amp_cota": 1081.4752147416748,
+  "ibex_lb": -10.1268143357,
+  "ibex_ub": -2.71423820985,
+  "ibex_nodos": 20156.0,
+  "v": -2.714238209853848,
+  "v_fuente": "corridas_escala_local.jsonl:ampl-gurobi/red",
+  "afirmaciones": [
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/red",
+    "status": "timelimit",
+    "declara": -2.7123062593876828,
+    "valor_verificado": -2.7123062543213736
+   },
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -2.528633140323439,
+    "valor_verificado": -2.5286331399229995
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+    "status": "timelimit",
+    "declara": -2.528633139922991,
+    "valor_verificado": -2.5286331399229844
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+    "status": "timelimit",
+    "declara": -2.560420375354371,
+    "valor_verificado": -2.560420375352749
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+    "status": "maxIterations",
+    "declara": -2.34397175486894,
+    "valor_verificado": -2.343971754868932
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/full",
+    "status": "maxIterations",
+    "declara": -2.4423443475840885,
+    "valor_verificado": -2.442344347584087
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/red",
+    "status": "timelimit",
+    "declara": -2.71423820985384,
+    "valor_verificado": -2.714238209853848
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/full",
+    "status": "timelimit",
+    "declara": -2.5286331407428,
+    "valor_verificado": -2.5286331399229995
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -2.7142383457487447,
+    "valor_verificado": -2.714238209853848
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -2.528633139923002,
+    "valor_verificado": -2.528633139923
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -2.7020176061562524,
+    "valor_verificado": -2.7020171022045005
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/full",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -2.560421110887766,
+    "valor_verificado": -2.560420375352547
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/red",
+    "status": "timelimit",
+    "declara": -2.71423820985385,
+    "valor_verificado": -2.714238209853848
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -2.5703406826322404,
+    "valor_verificado": -2.5703406826302566
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -2.652880872015331,
+    "valor_verificado": -2.652880871125327
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -2.528633139922995,
+    "valor_verificado": -2.528633139923
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/red",
+    "status": "timelimit",
+    "declara": -2.7025623705032906,
+    "valor_verificado": -2.702562370503292
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -2.570340682632251,
+    "valor_verificado": -2.5703406826302566
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -2.7020176061562524,
+    "valor_verificado": -2.7020171022045005
+   }
+  ]
+ },
+ {
+  "instancia": "styb_d6_w16_L3_ctr",
+  "fam": "styb",
+  "tipo": "ctr",
+  "d": 6,
+  "w": 16,
+  "L": 3,
+  "s": NaN,
+  "neuronas": 48,
+  "amp_cota": 5596.505686312871,
+  "ibex_lb": -4.73098442723,
+  "ibex_ub": -4.73097154219,
+  "ibex_nodos": 16274.0,
+  "v": -4.73097154219,
+  "v_fuente": "ibex_best",
+  "afirmaciones": [
+   {
+    "fuente": "semillas_escala_3.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -4.730971565118166,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "semillas_escala_3.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -4.730971569530184,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "semillas_escala_3.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -4.730983102528949,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "semillas_escala_2.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -4.730971564727881,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "semillas_escala_2.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -4.73097156937873,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "semillas_escala_2.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -4.731001874200013,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "semillas_escala_1.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -4.730971564500914,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "semillas_escala_1.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -4.730971569610281,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "semillas_escala_1.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -4.730979242155785,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -4.731017961712759,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+    "status": "timelimit",
+    "declara": -4.73097192074946,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+    "status": "timelimit",
+    "declara": -4.730971990165584,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+    "status": "maxIterations",
+    "declara": -4.730971564626581,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/full",
+    "status": "maxIterations",
+    "declara": -4.730971566782157,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/red",
+    "status": "timelimit",
+    "declara": -4.73102211012003,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/full",
+    "status": "timelimit",
+    "declara": -4.73097154178105,
+    "valor_verificado": -4.730971541781045
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -4.730971563834767,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -4.730971568247748,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -4.730971430729986,
+    "valor_verificado": -4.730971430729986
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/full",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -4.73097143060872,
+    "valor_verificado": -4.73097143060872
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -4.730989883808661,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -4.730971543336248,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -4.730971546428557,
+    "valor_verificado": null
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -4.730971541787698,
+    "valor_verificado": -4.730971541787698
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -4.730971430729986,
+    "valor_verificado": -4.730971430729986
+   }
+  ]
+ },
+ {
+  "instancia": "styb_d6_w16_L3_min",
+  "fam": "styb",
+  "tipo": "min",
+  "d": 6,
+  "w": 16,
+  "L": 3,
+  "s": NaN,
+  "neuronas": 48,
+  "amp_cota": 5596.505686312871,
+  "ibex_lb": -16.8858386008,
+  "ibex_ub": -2.2239431617,
+  "ibex_nodos": 10436.0,
+  "v": -2.223943161708859,
+  "v_fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/full",
+  "afirmaciones": [
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -2.2239464578540833,
+    "valor_verificado": -2.223943161708859
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+    "status": "timelimit",
+    "declara": -2.2239431617088594,
+    "valor_verificado": -2.223943161708859
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+    "status": "timelimit",
+    "declara": -2.2239431617194487,
+    "valor_verificado": -2.223943161708859
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+    "status": "maxIterations",
+    "declara": -2.2239431617088607,
+    "valor_verificado": -2.223943161708859
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/full",
+    "status": "maxIterations",
+    "declara": -2.025222362816172,
+    "valor_verificado": -2.0252223628161676
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/red",
+    "status": "timelimit",
+    "declara": -2.22394316170886,
+    "valor_verificado": -2.223943161708859
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/full",
+    "status": "timelimit",
+    "declara": -1.85992776129676,
+    "valor_verificado": -1.8599276917403698
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -2.2239432068405143,
+    "valor_verificado": -2.223943161708859
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.976135662954503,
+    "valor_verificado": -1.9761356629544515
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -2.2239432785275492,
+    "valor_verificado": -2.223943161708814
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/full",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.9761358790376613,
+    "valor_verificado": -1.9761356629544011
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -2.223943161708866,
+    "valor_verificado": -2.223943161708859
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.98029547870824,
+    "valor_verificado": -1.9843396173016992
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -2.0252223628163115,
+    "valor_verificado": -2.025222362816167
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -2.223943161708866,
+    "valor_verificado": -2.223943161708859
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -2.2239432785275492,
+    "valor_verificado": -2.223943161708814
+   }
+  ]
+ },
+ {
+  "instancia": "styb_d6_w8_L2_min",
+  "fam": "styb",
+  "tipo": "min",
+  "d": 6,
+  "w": 8,
+  "L": 2,
+  "s": NaN,
+  "neuronas": 16,
+  "amp_cota": 973.1423378095022,
+  "ibex_lb": -4.08107975336,
+  "ibex_ub": -1.78134845361,
+  "ibex_nodos": 55120.0,
+  "v": -1.781348453617119,
+  "v_fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+  "afirmaciones": [
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/red",
+    "status": "optimal",
+    "declara": -1.7813779863488062,
+    "valor_verificado": -1.7813069002150586
+   },
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -1.7813724236244486,
+    "valor_verificado": -1.7813334486276047
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+    "status": "timelimit",
+    "declara": -1.7813484536042552,
+    "valor_verificado": -1.7813484536042394
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+    "status": "timelimit",
+    "declara": -1.7813484569855766,
+    "valor_verificado": -1.781348453617119
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+    "status": "maxIterations",
+    "declara": -1.7808616919889195,
+    "valor_verificado": -1.780861691988921
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/full",
+    "status": "maxIterations",
+    "declara": -1.7790593361080975,
+    "valor_verificado": -1.779059336108096
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/red",
+    "status": "optimal",
+    "declara": -1.78135695025452,
+    "valor_verificado": -1.7813379438933936
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/full",
+    "status": "optimal",
+    "declara": -1.78137408901507,
+    "valor_verificado": -1.7813440987384872
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.781348481230412,
+    "valor_verificado": -1.781348453617119
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.7813484550059133,
+    "valor_verificado": -1.781348453617119
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.781345334144099,
+    "valor_verificado": -1.7813484535128308
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/full",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.7790564284649353,
+    "valor_verificado": -1.7790593361080234
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/red",
+    "status": "optimal",
+    "declara": -1.781387788620167,
+    "valor_verificado": -1.7813401072263366
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -1.7813556014655898,
+    "valor_verificado": -1.7813139485651122
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.7813484545071323,
+    "valor_verificado": -1.781348453617119
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.7813484539623978,
+    "valor_verificado": -1.781348453617119
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/red",
+    "status": "timelimit",
+    "declara": -1.7813484541328553,
+    "valor_verificado": -1.781348453617119
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -1.7813484585385595,
+    "valor_verificado": -1.7813484526004417
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:maingo/red",
+    "status": "RETCODE.GLOBALLY_OPTIMAL",
+    "declara": -1.7813453342242922,
+    "valor_verificado": -1.781348453594354
+   }
+  ]
+ },
+ {
+  "instancia": "styb_d6_w8_L3_min",
+  "fam": "styb",
+  "tipo": "min",
+  "d": 6,
+  "w": 8,
+  "L": 3,
+  "s": NaN,
+  "neuronas": 24,
+  "amp_cota": 2601.0286851616106,
+  "ibex_lb": -6.17444373614,
+  "ibex_ub": -1.84853075882,
+  "ibex_nodos": 41244.0,
+  "v": -1.8485307588235347,
+  "v_fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+  "afirmaciones": [
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/red",
+    "status": "13",
+    "declara": -1.8485929840144752,
+    "valor_verificado": -1.8485003405968952
+   },
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -1.8485851357522436,
+    "valor_verificado": -1.8483949486276963
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+    "status": "timelimit",
+    "declara": -1.8485307588235222,
+    "valor_verificado": -1.8485307588235347
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+    "status": "timelimit",
+    "declara": -1.8485307775353514,
+    "valor_verificado": -1.8485307588235105
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+    "status": "maxIterations",
+    "declara": -1.848530758823534,
+    "valor_verificado": -1.8485307588235347
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/full",
+    "status": "maxIterations",
+    "declara": -1.716219459826707,
+    "valor_verificado": -1.7162194598267178
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/red",
+    "status": "optimal",
+    "declara": -1.8486016482426,
+    "valor_verificado": -1.8484782405307787
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/full",
+    "status": "optimal",
+    "declara": -1.84860782617713,
+    "valor_verificado": -1.848388377782252
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.8485308835538894,
+    "valor_verificado": -1.8485307588235347
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.848530758868336,
+    "valor_verificado": -1.8485307588235225
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.8485310898486147,
+    "valor_verificado": -1.8485307588233657
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/full",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.7026625057928018,
+    "valor_verificado": -1.7026631834020034
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/red",
+    "status": "13",
+    "declara": -1.8485753564577907,
+    "valor_verificado": -1.8484834580126106
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -1.848608637763391,
+    "valor_verificado": -1.8485142792231377
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.8485307597156206,
+    "valor_verificado": -1.8485307588235347
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.8485307588235291,
+    "valor_verificado": -1.8485307588235347
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/red",
+    "status": "timelimit",
+    "declara": -1.8485307588235216,
+    "valor_verificado": -1.8485307588235347
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -1.848530759565456,
+    "valor_verificado": -1.848530758750821
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.8485310898486147,
+    "valor_verificado": -1.8485307588233657
+   }
+  ]
+ },
+ {
+  "instancia": "trid_d6_w16_L2_min",
+  "fam": "trid",
+  "tipo": "min",
+  "d": 6,
+  "w": 16,
+  "L": 2,
+  "s": NaN,
+  "neuronas": 32,
+  "amp_cota": 202.33221254859092,
+  "ibex_lb": -1.93409587686,
+  "ibex_ub": -1.93409338501,
+  "ibex_nodos": 71030.0,
+  "v": -1.934093385016271,
+  "v_fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+  "afirmaciones": [
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/red",
+    "status": "optimal",
+    "declara": -1.9341236916751594,
+    "valor_verificado": -1.9340755430347751
+   },
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -1.9341361836027962,
+    "valor_verificado": -1.9340839709209943
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+    "status": "timelimit",
+    "declara": -1.9340933850162718,
+    "valor_verificado": -1.934093385016271
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+    "status": "timelimit",
+    "declara": -1.9340939905756442,
+    "valor_verificado": -1.9340933850161512
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+    "status": "maxIterations",
+    "declara": -1.934093385016198,
+    "valor_verificado": -1.9340933850161968
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/full",
+    "status": "maxIterations",
+    "declara": -1.934093385016275,
+    "valor_verificado": -1.934093385016271
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/red",
+    "status": "optimal",
+    "declara": -1.93410173852118,
+    "valor_verificado": -1.9340482521790798
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/full",
+    "status": "optimal",
+    "declara": -1.93412924356871,
+    "valor_verificado": -1.9340928586162192
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.9340933986261215,
+    "valor_verificado": -1.934093385016271
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.9340933854696112,
+    "valor_verificado": -1.9340933850162703
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/red",
+    "status": "RETCODE.GLOBALLY_OPTIMAL",
+    "declara": -1.9340942056750126,
+    "valor_verificado": -1.9340933850162425
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/full",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.9340942057102875,
+    "valor_verificado": -1.9340933850162425
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/red",
+    "status": "optimal",
+    "declara": -1.9341039760213747,
+    "valor_verificado": -1.9340880441341268
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -1.934096456553649,
+    "valor_verificado": -1.9340848896695981
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.9340933859849796,
+    "valor_verificado": -1.934093385016271
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.9340933854720697,
+    "valor_verificado": -1.9340933850162703
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/red",
+    "status": "timelimit",
+    "declara": -1.9340933893845826,
+    "valor_verificado": -1.9340933680036887
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -1.9340933850162716,
+    "valor_verificado": -1.934093385016271
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:maingo/red",
+    "status": "RETCODE.GLOBALLY_OPTIMAL",
+    "declara": -1.9340942056750126,
+    "valor_verificado": -1.9340933850162425
+   }
+  ]
+ },
+ {
+  "instancia": "trid_d6_w16_L3_min",
+  "fam": "trid",
+  "tipo": "min",
+  "d": 6,
+  "w": 16,
+  "L": 3,
+  "s": NaN,
+  "neuronas": 48,
+  "amp_cota": 611.1378572322293,
+  "ibex_lb": -2.90027523044,
+  "ibex_ub": -1.94562820716,
+  "ibex_nodos": 20056.0,
+  "v": -1.9456282071658737,
+  "v_fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+  "afirmaciones": [
+   {
+    "fuente": "corridas_escala_gurobi_exp.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -1.9456571730208434,
+    "valor_verificado": -1.9455672702969085
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/red",
+    "status": "timelimit",
+    "declara": -1.9456282071658768,
+    "valor_verificado": -1.9456282071658735
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-baron/full",
+    "status": "timelimit",
+    "declara": -1.945628619165734,
+    "valor_verificado": -1.9456282071658726
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/red",
+    "status": "maxIterations",
+    "declara": -1.9456282071658713,
+    "valor_verificado": -1.9456282071658737
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-couenne/full",
+    "status": "maxIterations",
+    "declara": -1.945628207165878,
+    "valor_verificado": -1.9456282071658737
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/red",
+    "status": "optimal",
+    "declara": -1.94564022972945,
+    "valor_verificado": -1.945601357765365
+   },
+   {
+    "fuente": "corridas_escala_local.jsonl:ampl-gurobi/full",
+    "status": "optimal",
+    "declara": -1.9456636184765,
+    "valor_verificado": -1.9456249106177257
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.9456282357705728,
+    "valor_verificado": -1.9456282071658737
+   },
+   {
+    "fuente": "corridas_escala.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.9456282080054017,
+    "valor_verificado": -1.9456282071658737
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.9456281900834382,
+    "valor_verificado": -1.9456282071658566
+   },
+   {
+    "fuente": "corridas_escala.jsonl:maingo/full",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.9456281900834382,
+    "valor_verificado": -1.9456282071658566
+   },
+   {
+    "fuente": "corridas_escala.jsonl:gurobi/full",
+    "status": "optimal",
+    "declara": -1.9456427969470658,
+    "valor_verificado": -1.945606473673273
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/red",
+    "status": "timelimit",
+    "declara": -1.9456282081099991,
+    "valor_verificado": -1.9456282071658737
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:scip/full",
+    "status": "timelimit",
+    "declara": -1.9456282080444331,
+    "valor_verificado": -1.9456282071658737
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:gurobi/full",
+    "status": "timelimit",
+    "declara": -1.9456282095189767,
+    "valor_verificado": -1.9456282062764811
+   },
+   {
+    "fuente": "barrido_tol_escala_1e-9.jsonl:maingo/red",
+    "status": "RETCODE.FEASIBLE_POINT",
+    "declara": -1.9456281900834382,
+    "valor_verificado": -1.9456282071658566
+   }
+  ]
+ }
+]

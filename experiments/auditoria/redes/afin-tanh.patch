@@ -1,0 +1,19 @@
+diff --git a/src/affine/arithmetic/ibex_AffineMain.h b/src/affine/arithmetic/ibex_AffineMain.h
+index b3a403060..f5c19e2a5 100644
+--- a/src/affine/arithmetic/ibex_AffineMain.h
++++ b/src/affine/arithmetic/ibex_AffineMain.h
+@@ -2116,10 +2116,10 @@ inline AffineMain<T>& AffineMain<T>::Atanh(const Interval& itv){
+ 		ddelta = (abs(tanh(Interval(itv.lb()))-(alpha*Interval(itv.lb())+beta))).ub();
+ 		t1     = (abs(tanh(Interval(itv.ub()))-(alpha*Interval(itv.ub())+beta))).ub();
+ 		if (t1>ddelta)  ddelta= t1;
+-		// tanh'(u)=alpha
+-		// cosh(u)= -2/alpha -1
+-		// u = +-acosh(-2/alpha -1)
+-		TEMP2 = acosh(-2/Interval(alpha) -1);
++		// tanh'(u)=alpha  <=>  1/cosh(u)^2 = alpha  <=>  cosh(u) = 1/sqrt(alpha)
++		// (antes: cosh(u) = -2/alpha - 1, siempre < -1 => acosh vacío y nunca se
++		//  revisaba el punto interior: el error se subestimaba en intervalos asimétricos)
++		TEMP2 = acosh(1.0/sqrt(Interval(alpha)));
+ 		if (!((TEMP2 & itv).is_empty())) {
+ 			t1 = (abs(tanh(TEMP2)-(alpha*TEMP2+beta))).ub();
+ 			if (t1>ddelta)  ddelta= t1;

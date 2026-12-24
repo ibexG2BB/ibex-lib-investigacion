@@ -1,0 +1,22 @@
+<section id="problema">
+<p class="eyebrow">1 · El problema</p>
+<h2>Un problema de dos variables que se puede seguir a mano</h2>
+<div class="row" style="align-items:stretch;">
+<div class="col">
+<p class="formula">min f(x) = ½ [ g(x₁) + g(x₂) ]<br>g(x) = x⁴ − 16x² + 5x<br>x ∈ [−5, 5]²</p>
+<p>Styblinski–Tang: 4 mínimos locales en 2D, 2ⁿ en n dimensiones. Óptimo f* = −78,33 en x ≈ (−2,90; −2,90).</p>
+</div>
+<div class="col" style="max-width:640px;">
+<h3>IbexOpt completo, nodos según n</h3>
+<table>
+<tr><th>n</th><th class="num">nodos</th><th class="num">tiempo</th></tr>
+<tr><td>2</td><td class="num">12</td><td class="num">0,01 s</td></tr>
+<tr><td>4</td><td class="num">1 650</td><td class="num">0,3 s</td></tr>
+<tr><td>6</td><td class="num">61 456</td><td class="num">13 s</td></tr>
+<tr class="hi"><td>7</td><td class="num">373 426</td><td class="num">91 s</td></tr>
+</table>
+<p class="small">Crece unas 6 veces por cada variable agregada.</p>
+</div>
+</div>
+<aside>El ejemplo es pequeño, pero muestra el comportamiento: con la mejor configuración disponible de IbexOpt, los nodos crecen exponencialmente con n. Es una función separable, que se resuelve variable por variable, y aun así el B&amp;B explota.</aside>
+</section>

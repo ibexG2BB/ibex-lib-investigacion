@@ -579,6 +579,69 @@ código no se copia a este repositorio. Se corrieron 4 configuraciones en las 14
     se confirman con el árbitro nuevo.
 
 
+### 15. Piloto estándar en una misma máquina (WSL, `scripts/estandar_piloto.py`)
+
+Cinco resolvedores, las 80 instancias piloto, `red` (DAG) y `full`, escrituras f1/f2/f3 (240 corridas
+por fila), 30 s, protocolo de la sección 13. Corrido en un mismo computador:
+* SCIP 10 (pyscipopt 6.3.0), MAiNGO (maingopy 0.10.3).
+* BARON 25.12.10, Gurobi 14.0.0 y Couenne 0.5.8, todos vía AMPL.
+
+Árbitro: `scripts/referencia.py` (sección 14). Tabla completa en `resultados/estandar_piloto-wsl.txt`.
+
+```
+solver   form    n   ok  lím  FO  FI caída ópt.inf viol/δ máx  t med t med ok  cambia con la escritura
+scip     red   240  158   82   0   0     0       0        1.0    2.9     1.08            27 de 80
+scip     full  240  167   43   0   0     0      30       71.3    1.8     1.18            17 de 80
+maingo   red   240  205   10   0   0     0      25        2.0    0.4     0.39            10 de 80
+maingo   full  240   81  142   0   0     2      15       34.5   30.4     0.56            19 de 80
+baron    red   240  121  118   0   0     0       1        1.1   13.3     0.13            10 de 80
+baron    full  240  115  121   1   0     0       3        1.9   30.0     0.10            17 de 80
+gurobi   red   240  177   30   0   0     0      33       60.3    0.2     0.10            32 de 80
+gurobi   full  240  183   19   0   0     0      38       62.0    0.2     0.10            22 de 80
+couenne  red   240  125   41  19  28    10      17  5185902.8    1.6     0.39            41 de 80
+couenne  full  240  184   48   1   0     0       7        1.8    1.6     0.85            12 de 80
+```
+
+Columnas:
+* `ok`: óptimo correcto.
+* `FO` / `FI`: falso óptimo / falso infactible.
+* `ópt.inf`: declara óptimo con un punto que viola la red y vale menos que la cota del árbitro.
+* `t med ok`: mediana del tiempo en las corridas correctas.
+* "cambia con la escritura": pares instancia × formulación cuyo resultado difiere entre f1, f2 y
+  f3. Incluye pasar de óptimo a límite de tiempo.
+
+* **BARON: primer falso óptimo en todo el estudio.** `rand_L3_s4_r2_ctr`, full, f2.
+  * Declara "optimal within tolerances" con 0,363823 tras 1 iteración. Su punto es factible
+    (viol 1,2·10⁻¹⁰).
+  * El óptimo es 0,099280: el árbitro da [0,0992800, 0,0992800] y su punto es factible a 40 dígitos
+    (NN − q = −2,6·10⁻¹⁰).
+  * Con f1 y f3, en full y en red, BARON da 0,09928. Es decir, depende de cómo se escribe tanh.
+* **Couenne en espacio reducido: error de lectura del `.nl`, no de su algoritmo.**
+  * 19 falsos óptimos, 28 falsos infactibles, violaciones de hasta 5 en la restricción de la red,
+    y 10 caídas con f3 (aserción de Clp `thisObj <= COIN_DBL_MAX`).
+  * El mismo modelo escrito como árbol, sin variables definidas, lo resuelve bien. Ejemplos con el
+    Couenne compilado en el servidor:
+    * `rand_L3_s0.5_r1_ctr`: infactible con DAG, −1,78414 con árbol (árbitro −1,78411).
+    * `rand_L4_s1_r1_ctr`: −0,52579 con viol 0,02 con DAG, −0,16485 con árbol (árbitro −0,16484).
+  * SCIP, BARON y Gurobi leen bien los mismos bytes. Couenne 0.5.8 maneja mal las variables
+    definidas (expresiones comunes) del `.nl`; pasa en las dos compilaciones.
+  * En espacio completo, Couenne tiene 1 falso óptimo (`styb_L1_min`, f3).
+* **MAiNGO** aborta en `rand_L1_s2_r2_ctr` full con f2 y f3. Su propio control detecta "upper
+  bound < lower bound" (UBD −1,9018183 < LBD −1,9018183; el óptimo es −1,901793): falla de forma
+  segura en vez de declarar un resultado inválido.
+* **Óptimos con punto infactible bajo la cota del árbitro (error tipo A/B, por tolerancia):**
+  * Gurobi: 33 en red y 38 en full, con viol hasta 62δ.
+  * SCIP full: 30, con viol hasta 71δ.
+  * MAiNGO: 25 y 15. Couenne: 17 y 7. BARON: 1 y 3, con viol ≤ 1,9δ.
+* **Tiempos** (misma máquina): en las corridas correctas, Gurobi y BARON tardan una mediana de
+  0,1 s; MAiNGO red 0,4 s; Couenne 0,4–0,9 s; SCIP 1,1 s. Pero BARON llega al límite en la mitad
+  de las corridas (118 y 121 de 240) y MAiNGO full en 142.
+* **Ningún resolvedor es indiferente a la escritura de tanh:** entre 10 y 41 de 80 pares cambian
+  de resultado entre f1, f2 y f3.
+* La fila `scip` del servidor (`estandar_scip.jsonl`) es parcial y de otra máquina: no entra en
+  esta comparación.
+
+
 ## Lectura
 
 * **Corrección:** hay errores reales y medibles. El caso más fuerte es el de espacio

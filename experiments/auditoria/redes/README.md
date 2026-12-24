@@ -649,6 +649,72 @@ Columnas:
 * La fila `scip` del servidor (`estandar_scip.jsonl`) es parcial y de otra máquina: no entra en
   esta comparación.
 
+### 16. Modo "verificar afirmación" en las 14 instancias que el árbitro no cierra (`scripts/verificar_afirmacion.py`)
+
+**Idea.** Para auditar no hace falta resolver hasta 10⁻⁸: basta juzgar la afirmación "v es el
+óptimo con tolerancia ε".
+* Se le da a `ibex_best` (`full`, con la corrección) la cota inicial `--initial-loup = v − ε·max(1,|v|)`.
+* Si termina diciendo `no feasible point found`, descartó todas las cajas: queda **demostrado
+  f* ≥ v − ε**. Lo comprobé en una instancia cerrada (f* = −2,5108885): con −2,5109 responde así; con
+  −2,5108 encuentra el óptimo.
+* Refutar es más barato todavía: basta un punto factible verificado mejor que v − ε.
+
+**Cómo se eligió v.** Es el mejor valor verificado conocido, tomado del punto de Ibex o de cualquier
+resolvedor, evaluado con 40 dígitos; en `ctr` se exige además NN(x) ≤ q. Un multistart de 300
+arranques (L-BFGS-B) llega al mismo v en las 13 instancias `min`.
+
+**Corrida.** 14 instancias × ε ∈ {10⁻³, 10⁻², 10⁻¹} (relativo), 300 s por corrida, 4 en paralelo,
+servidor Ubuntu 24.04. Resultados en `resultados/verificar_afirmacion.{jsonl,txt}`, la
+caracterización en `verificar_afirmacion_casos.json` y los rasgos del paisaje en
+`verificar_afirmacion_rasgos.json`.
+
+| instancia | d | w | L | s | árbitro 60 s [lb, ub] | mín. locales | % arranques al mejor | saturadas | ε=0,1 % | ε=1 % | ε=10 % |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| trid_d6_w16_L2_min | 6 | 16 | 2 | entr. | [−1,934, −1,9341] | 1 | 100 | 0,20 | ✔ 72 s | ✔ 22 s | ✔ 14 s |
+| styb_d6_w16_L3_ctr | 6 | 16 | 3 | entr. | [−4,731, −4,7310] | – | – | 0,18 | ✔ 31 s | ✔ 6 s | ✔ 0 s |
+| styb_d6_w8_L2_min | 6 | 8 | 2 | entr. | [−4,081, −1,7813] | 8 | 5 | 0,43 | ✔ 280 s | ✔ 156 s | ✔ 151 s |
+| rand_d4_w8_L3_s4_min | 4 | 8 | 3 | 4 | [−3,263, −2,8162] | 25 | 58 | 0,50 | lb −2,970 | ✔ 183 s | ✔ 37 s |
+| trid_d6_w16_L3_min | 6 | 16 | 3 | entr. | [−2,900, −1,9456] | 1 | 100 | 0,02 | lb −2,311 | lb −2,072 | ✔ 108 s |
+| rand_d4_w16_L3_s4_min | 4 | 16 | 3 | 4 | [−3,646, −2,2663] | 55 | 14 | 0,53 | lb −3,645 | lb −3,644 | lb −3,575 |
+| rand_d6_w8_L2_s4_min | 6 | 8 | 2 | 4 | [−2,653, −1,9324] | 41 | 16 | 0,42 | lb −2,615 | lb −2,530 | lb −2,362 |
+| rand_d6_w8_L3_s4_min | 6 | 8 | 3 | 4 | [−2,685, −1,7484] | 88 | 11 | 0,53 | lb −2,685 | lb −2,685 | lb −2,685 |
+| rand_d6_w16_L2_s4_min | 6 | 16 | 2 | 4 | [−3,116, −1,9156] | 39 | 41 | 0,45 | lb −3,115 | lb −3,115 | lb −3,113 |
+| rand_d6_w16_L3_s4_min | 6 | 16 | 3 | 4 | [−2,707, −1,6603] | 96 | 16 | 0,49 | lb −2,707 | lb −2,707 | lb −2,707 |
+| rand_d6_w16_L3_s1_min | 6 | 16 | 3 | 1 | [−1,873, −0,3989] | 2 | 69 | 0,00 | lb −1,457 | lb −1,408 | lb −0,920 |
+| styb_d6_w8_L3_min | 6 | 8 | 3 | entr. | [−6,174, −1,8485] | 8 | 26 | 0,31 | lb −4,173 | lb −2,976 | lb −3,485 |
+| styb_d6_w16_L2_min | 6 | 16 | 2 | entr. | [−10,13, −2,7142] | 63 | 2 | 0,23 | lb −7,655 | lb −6,628 | lb −6,227 |
+| styb_d6_w16_L3_min | 6 | 16 | 3 | entr. | [−16,89, −2,2239] | 16 | 15 | 0,18 | lb −12,56 | lb −11,16 | lb −12,68 |
+
+✔ = confirmada (f* ≥ v − ε demostrado), con el tiempo usado. "lb" = sin decidir en 300 s, con la
+cota demostrada. "entr." = red entrenada. "saturadas" = fracción de neuronas con |preactivación| > 2
+en 2000 puntos al azar.
+
+**Lectura.**
+* **Cobertura.** El modo confirma 3 instancias más (`rand_d4_w8_L3_s4`, `styb_d6_w8_L2` y
+  `trid_d6_w16_L3`), además de las 2 que ya tenían brecha casi nula a los 60 s. Con ε = 10 %, el
+  arbitraje completo en escala sube de 50 a **55 de 64**; las 9 restantes quedan arbitradas solo en
+  parte.
+* **Lo que dice de las afirmaciones de los resolvedores** en estas 14 instancias: solo Gurobi y
+  MAiNGO declararon "óptimo"; las otras 213 corridas terminaron por límite.
+  * De esos 44 óptimos, 23 quedan confirmados con algún ε y 16 sin decidir. Ninguno es un falso óptimo.
+  * Los otros 5 son de Gurobi en `trid_d6_w16_L2`: declaran un valor 1–5×10⁻⁵ por debajo de la cota
+    demostrada, es decir, un punto que viola la red dentro de su tolerancia (tipo A), no un veredicto falso.
+* **Qué distingue a las instancias que no se confirman.**
+  1. **Redes aleatorias con pesos de escala 4:** 39–96 mínimos locales y alrededor de la mitad de
+     las neuronas saturadas. En 4 de ellas la cota no se mueve entre 60 y 300 s, ni con ε = 10 %: la
+     búsqueda se estanca, no le falta tiempo.
+  2. **Redes entrenadas `styb` con d = 6:** brechas enormes, con cotas de −6 a −17 frente a óptimos
+     de −1,8 a −2,7. Es la relajación la que falla, no la búsqueda.
+  3. **`rand_d6_w16_L3_s1`:** casi lineal (sin saturación, 2 mínimos), y aun así no se confirma
+     (cota −0,92 frente a −0,40 con ε = 10 %). La dificultad no viene solo de la no convexidad: con 6
+     entradas y 48 neuronas, la sobreestimación acumulada capa a capa basta para impedir el descarte.
+* **Contraste con Gurobi.** Declara óptimo en 60 s en instancias donde Ibex no prueba ni el 10 %
+  en 300 s, como `rand_d6_w16_L2_s4` y `rand_d6_w8_L2_s4`. Con su propia tolerancia, su relajación
+  de `tanh` es mucho más ajustada que la de Ibex en estas redes. Esas afirmaciones quedan sin
+  verificar de forma rigurosa.
+* **Cuando procede, la confirmación es barata**: entre 0 y 280 s, frente a
+  ninguna conclusión con la resolución completa en 60 s.
+
 
 ## Lectura
 

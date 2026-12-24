@@ -1,74 +1,74 @@
-solver   form    n   ok  lím  FO  FI caída ópt.inf viol/δ máx  t med t med ok  cambia con la escritura
-scip     red   240  158   82   0   0     0       0        1.0    2.9     1.08            27 de 80
-scip     full  240  167   43   0   0     0      30       71.3    1.8     1.18            17 de 80
-maingo   red   240  205   10   0   0     0      25        2.0    0.4     0.39            10 de 80
-maingo   full  240   81  142   0   0     2      15       34.5   30.4     0.56            19 de 80
-baron    red   240  121  118   0   0     0       1        1.1   13.3     0.13            10 de 80
-baron    full  240  115  121   1   0     0       3        1.9   30.0     0.10            17 de 80
-gurobi   red   240  177   30   0   0     0      33       60.3    0.2     0.10            32 de 80
-gurobi   full  240  183   19   0   0     0      38       62.0    0.2     0.10            22 de 80
-couenne  red   240  125   41  19  28    10      17  5185902.8    1.6     0.39            41 de 80
-couenne  full  240  184   48   1   0     0       7        1.8    1.6     0.85            12 de 80
+solver   form     n   ok  lím  FO  FI caída ópt.inf viol/δ máx  t med t med ok  cambia con la escritura
+scip     red    240  158   82   0   0     0       0        1.0    2.9     1.08            27 de 80
+scip     full   240  167   43   0   0     0      30       71.3    1.8     1.18            17 de 80
+maingo   red    240  205   10   0   0     0      25        2.0    0.4     0.39            10 de 80
+maingo   full   240   81  142   0   0     2      15       34.5   30.4     0.56            19 de 80
+baron    red    240  121  118   0   0     0       1        1.1   13.3     0.13            10 de 80
+baron    full   240  115  121   1   0     0       3        1.9   30.0     0.10            17 de 80
+gurobi   red    240  177   30   0   0     0      33       60.3    0.2     0.10            32 de 80
+gurobi   full   240  183   19   0   0     0      38       62.0    0.2     0.10            22 de 80
+couenne  red    240  125   41  19  28    10      17  5185902.8    1.6     0.39            41 de 80
+couenne  full   240  184   48   1   0     0       7        1.8    1.6     0.85            12 de 80
 
 Falsos veredictos y caídas:
-maingo   full f2 caida rand_L1_s2_r2_ctr      declara None (árbitro -1.90179) — 
-maingo   full f3 caida rand_L1_s2_r2_ctr      declara None (árbitro -1.90179) — 
-baron    full f2 FO    rand_L3_s4_r2_ctr      declara 0.3638232715190699 (árbitro 0.09928)
-couenne  red  f1 FI    rand_L3_s0.5_r1_ctr    declara inf (árbitro -1.78411)
-couenne  red  f2 FO    rand_L3_s0.5_r1_ctr    declara -1.03349 (árbitro -1.78411)
-couenne  red  f1 FO    rand_L3_s0.5_r1_min    declara -0.629836 (árbitro -0.660338)
-couenne  red  f2 FO    rand_L3_s0.5_r1_min    declara -0.647299 (árbitro -0.660338)
-couenne  red  f1 FI    rand_L3_s0.5_r2_ctr    declara inf (árbitro -2)
-couenne  red  f1 FO    rand_L3_s0.5_r2_min    declara -0.213587 (árbitro -0.229636)
-couenne  red  f1 FI    rand_L3_s1_r1_ctr      declara -1.59167 (árbitro 0.316498)
-couenne  red  f1 FI    rand_L3_s1_r2_ctr      declara inf (árbitro -1.93159)
-couenne  red  f1 FO    rand_L3_s1_r2_min      declara 0.732257 (árbitro 0.649924)
-couenne  red  f1 FO    rand_L3_s2_r1_min      declara 0.205007 (árbitro 0.131651)
-couenne  red  f2 FO    rand_L3_s2_r1_min      declara 0.154362 (árbitro 0.131651)
-couenne  red  f1 FO    rand_L3_s2_r2_min      declara -1.17422 (árbitro -1.24281)
-couenne  red  f1 FO    rand_L3_s4_r1_ctr      declara -0.955136 (árbitro -0.962515)
-couenne  red  f2 FO    rand_L3_s4_r1_ctr      declara -0.954527 (árbitro -0.962515)
-couenne  red  f1 FI    rand_L3_s4_r1_min      declara -2.09639 (árbitro -2.17406)
-couenne  red  f3 FO    rand_L3_s4_r1_min      declara -2.09861 (árbitro -2.17406)
-couenne  red  f1 FI    rand_L3_s4_r2_ctr      declara -1.04696 (árbitro 0.09928)
-couenne  red  f2 FI    rand_L3_s4_r2_ctr      declara -1.04656 (árbitro 0.09928)
-couenne  red  f2 FI    rand_L3_s4_r2_min      declara -1.23436 (árbitro -1.23458)
-couenne  red  f2 FI    rand_L4_s0.5_r1_ctr    declara inf (árbitro -2)
-couenne  red  f3 FI    rand_L4_s0.5_r1_ctr    declara -2.0 (árbitro -2)
-couenne  red  f1 FO    rand_L4_s0.5_r1_min    declara -0.135673 (árbitro -0.139214)
-couenne  red  f2 FO    rand_L4_s0.5_r1_min    declara -0.123384 (árbitro -0.139214)
-couenne  red  f3 FI    rand_L4_s0.5_r1_min    declara inf (árbitro -0.139214)
-couenne  red  f1 FI    rand_L4_s0.5_r2_ctr    declara inf (árbitro -2)
-couenne  red  f2 FI    rand_L4_s0.5_r2_ctr    declara inf (árbitro -2)
-couenne  red  f3 caida rand_L4_s0.5_r2_ctr    declara None (árbitro -2) — sin .sol
-couenne  red  f1 FO    rand_L4_s0.5_r2_min    declara -0.765753 (árbitro -0.767649)
-couenne  red  f2 FO    rand_L4_s0.5_r2_min    declara -0.764007 (árbitro -0.767649)
-couenne  red  f1 FI    rand_L4_s1_r1_ctr      declara -2.0 (árbitro -0.164836)
-couenne  red  f2 FO    rand_L4_s1_r1_ctr      declara -0.0909556 (árbitro -0.164836)
-couenne  red  f3 caida rand_L4_s1_r1_ctr      declara None (árbitro -0.164836) — sin .sol
-couenne  red  f2 FO    rand_L4_s1_r1_min      declara 0.0546539 (árbitro 0.0536143)
-couenne  red  f2 FO    rand_L4_s1_r2_ctr      declara -0.85992 (árbitro -2)
-couenne  red  f2 FO    rand_L4_s1_r2_min      declara -1.96113 (árbitro -2.00523)
-couenne  red  f3 FI    rand_L4_s1_r2_min      declara inf (árbitro -2.00523)
-couenne  red  f1 FI    rand_L4_s2_r1_ctr      declara inf (árbitro -0.495134)
-couenne  red  f3 caida rand_L4_s2_r1_ctr      declara None (árbitro -0.495134) — sin .sol
-couenne  red  f3 FI    rand_L4_s2_r1_min      declara inf (árbitro -1.4146)
-couenne  red  f1 FI    rand_L4_s2_r2_ctr      declara inf (árbitro -2)
-couenne  red  f2 FI    rand_L4_s2_r2_ctr      declara -1.44491 (árbitro -2)
-couenne  red  f3 caida rand_L4_s2_r2_ctr      declara None (árbitro -2) — sin .sol
-couenne  red  f3 FI    rand_L4_s4_r1_ctr      declara -2.0 (árbitro -2)
-couenne  red  f1 FI    rand_L4_s4_r1_min      declara inf (árbitro -2.11585)
-couenne  red  f3 caida rand_L4_s4_r2_ctr      declara None (árbitro -1.45621) — sin .sol
-couenne  red  f2 FI    styb_L3_ctr            declara -0.423319 (árbitro -1.52169)
-couenne  red  f3 caida styb_L3_ctr            declara None (árbitro -1.52169) — sin .sol
-couenne  red  f1 FI    styb_L4_ctr            declara -2.0 (árbitro -1.51618)
-couenne  red  f3 caida styb_L4_ctr            declara None (árbitro -1.51618) — sin .sol
-couenne  red  f3 caida styb_L4_min            declara None (árbitro -1.53051) — sin .sol
-couenne  red  f2 FI    trid_L2_ctr            declara inf (árbitro 0.0516998)
-couenne  red  f3 caida trid_L2_ctr            declara None (árbitro 0.0516998) — sin .sol
-couenne  red  f1 FI    trid_L3_ctr            declara -2.0 (árbitro 0.0419261)
-couenne  red  f2 FI    trid_L3_ctr            declara -2.0 (árbitro 0.0419261)
-couenne  red  f1 FI    trid_L4_ctr            declara -2.0 (árbitro 0.0489453)
-couenne  red  f2 FI    trid_L4_ctr            declara -2.0 (árbitro 0.0489453)
-couenne  red  f3 caida trid_L4_ctr            declara None (árbitro 0.0489453) — sin .sol
-couenne  full f3 FO    styb_L1_min            declara -1.48622 (árbitro -1.50284)
+maingo   full  f2 caida rand_L1_s2_r2_ctr      declara None (árbitro -1.90179) — 
+maingo   full  f3 caida rand_L1_s2_r2_ctr      declara None (árbitro -1.90179) — 
+baron    full  f2 FO    rand_L3_s4_r2_ctr      declara 0.3638232715190699 (árbitro 0.09928)
+couenne  red   f1 FI    rand_L3_s0.5_r1_ctr    declara inf (árbitro -1.78411)
+couenne  red   f2 FO    rand_L3_s0.5_r1_ctr    declara -1.03349 (árbitro -1.78411)
+couenne  red   f1 FO    rand_L3_s0.5_r1_min    declara -0.629836 (árbitro -0.660338)
+couenne  red   f2 FO    rand_L3_s0.5_r1_min    declara -0.647299 (árbitro -0.660338)
+couenne  red   f1 FI    rand_L3_s0.5_r2_ctr    declara inf (árbitro -2)
+couenne  red   f1 FO    rand_L3_s0.5_r2_min    declara -0.213587 (árbitro -0.229636)
+couenne  red   f1 FI    rand_L3_s1_r1_ctr      declara -1.59167 (árbitro 0.316498)
+couenne  red   f1 FI    rand_L3_s1_r2_ctr      declara inf (árbitro -1.93159)
+couenne  red   f1 FO    rand_L3_s1_r2_min      declara 0.732257 (árbitro 0.649924)
+couenne  red   f1 FO    rand_L3_s2_r1_min      declara 0.205007 (árbitro 0.131651)
+couenne  red   f2 FO    rand_L3_s2_r1_min      declara 0.154362 (árbitro 0.131651)
+couenne  red   f1 FO    rand_L3_s2_r2_min      declara -1.17422 (árbitro -1.24281)
+couenne  red   f1 FO    rand_L3_s4_r1_ctr      declara -0.955136 (árbitro -0.962515)
+couenne  red   f2 FO    rand_L3_s4_r1_ctr      declara -0.954527 (árbitro -0.962515)
+couenne  red   f1 FI    rand_L3_s4_r1_min      declara -2.09639 (árbitro -2.17406)
+couenne  red   f3 FO    rand_L3_s4_r1_min      declara -2.09861 (árbitro -2.17406)
+couenne  red   f1 FI    rand_L3_s4_r2_ctr      declara -1.04696 (árbitro 0.09928)
+couenne  red   f2 FI    rand_L3_s4_r2_ctr      declara -1.04656 (árbitro 0.09928)
+couenne  red   f2 FI    rand_L3_s4_r2_min      declara -1.23436 (árbitro -1.23458)
+couenne  red   f2 FI    rand_L4_s0.5_r1_ctr    declara inf (árbitro -2)
+couenne  red   f3 FI    rand_L4_s0.5_r1_ctr    declara -2.0 (árbitro -2)
+couenne  red   f1 FO    rand_L4_s0.5_r1_min    declara -0.135673 (árbitro -0.139214)
+couenne  red   f2 FO    rand_L4_s0.5_r1_min    declara -0.123384 (árbitro -0.139214)
+couenne  red   f3 FI    rand_L4_s0.5_r1_min    declara inf (árbitro -0.139214)
+couenne  red   f1 FI    rand_L4_s0.5_r2_ctr    declara inf (árbitro -2)
+couenne  red   f2 FI    rand_L4_s0.5_r2_ctr    declara inf (árbitro -2)
+couenne  red   f3 caida rand_L4_s0.5_r2_ctr    declara None (árbitro -2) — sin .sol
+couenne  red   f1 FO    rand_L4_s0.5_r2_min    declara -0.765753 (árbitro -0.767649)
+couenne  red   f2 FO    rand_L4_s0.5_r2_min    declara -0.764007 (árbitro -0.767649)
+couenne  red   f1 FI    rand_L4_s1_r1_ctr      declara -2.0 (árbitro -0.164836)
+couenne  red   f2 FO    rand_L4_s1_r1_ctr      declara -0.0909556 (árbitro -0.164836)
+couenne  red   f3 caida rand_L4_s1_r1_ctr      declara None (árbitro -0.164836) — sin .sol
+couenne  red   f2 FO    rand_L4_s1_r1_min      declara 0.0546539 (árbitro 0.0536143)
+couenne  red   f2 FO    rand_L4_s1_r2_ctr      declara -0.85992 (árbitro -2)
+couenne  red   f2 FO    rand_L4_s1_r2_min      declara -1.96113 (árbitro -2.00523)
+couenne  red   f3 FI    rand_L4_s1_r2_min      declara inf (árbitro -2.00523)
+couenne  red   f1 FI    rand_L4_s2_r1_ctr      declara inf (árbitro -0.495134)
+couenne  red   f3 caida rand_L4_s2_r1_ctr      declara None (árbitro -0.495134) — sin .sol
+couenne  red   f3 FI    rand_L4_s2_r1_min      declara inf (árbitro -1.4146)
+couenne  red   f1 FI    rand_L4_s2_r2_ctr      declara inf (árbitro -2)
+couenne  red   f2 FI    rand_L4_s2_r2_ctr      declara -1.44491 (árbitro -2)
+couenne  red   f3 caida rand_L4_s2_r2_ctr      declara None (árbitro -2) — sin .sol
+couenne  red   f3 FI    rand_L4_s4_r1_ctr      declara -2.0 (árbitro -2)
+couenne  red   f1 FI    rand_L4_s4_r1_min      declara inf (árbitro -2.11585)
+couenne  red   f3 caida rand_L4_s4_r2_ctr      declara None (árbitro -1.45621) — sin .sol
+couenne  red   f2 FI    styb_L3_ctr            declara -0.423319 (árbitro -1.52169)
+couenne  red   f3 caida styb_L3_ctr            declara None (árbitro -1.52169) — sin .sol
+couenne  red   f1 FI    styb_L4_ctr            declara -2.0 (árbitro -1.51618)
+couenne  red   f3 caida styb_L4_ctr            declara None (árbitro -1.51618) — sin .sol
+couenne  red   f3 caida styb_L4_min            declara None (árbitro -1.53051) — sin .sol
+couenne  red   f2 FI    trid_L2_ctr            declara inf (árbitro 0.0516998)
+couenne  red   f3 caida trid_L2_ctr            declara None (árbitro 0.0516998) — sin .sol
+couenne  red   f1 FI    trid_L3_ctr            declara -2.0 (árbitro 0.0419261)
+couenne  red   f2 FI    trid_L3_ctr            declara -2.0 (árbitro 0.0419261)
+couenne  red   f1 FI    trid_L4_ctr            declara -2.0 (árbitro 0.0489453)
+couenne  red   f2 FI    trid_L4_ctr            declara -2.0 (árbitro 0.0489453)
+couenne  red   f3 caida trid_L4_ctr            declara None (árbitro 0.0489453) — sin .sol
+couenne  full  f3 FO    styb_L1_min            declara -1.48622 (árbitro -1.50284)

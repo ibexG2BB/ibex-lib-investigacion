@@ -649,6 +649,34 @@ Columnas:
 * La fila `scip` del servidor (`estandar_scip.jsonl`) es parcial y de otra máquina: no entra en
   esta comparación.
 
+### 15b. Variante `arbol`: espacio reducido sin variables definidas (`--form arbol`)
+
+* **Qué es.** El mismo modelo que `red`, pero cada neurona se escribe en línea en cada uso. Se
+  generaron 432 modelos nuevos; los 864 anteriores no cambian (mismo sha256).
+* **Costo del árbol.** El tamaño crece como w^L, y como (2w)^L con f3, que escribe `a` dos veces.
+  60 de los 432 modelos pasan de 1 MB, hasta 10,8 MB (`trid_L4` f3).
+* **Corrida preliminar en el servidor** (`resultados/estandar_couenne-servidor.jsonl`,
+  `estandar_piloto-servidor.txt`). Usa un Couenne compilado desde la rama de desarrollo (Couenne
+  d3a09f3, Cbc y Clp de master, Ipopt 3.14.20), no el 0.5.8 de AMPL que se usa en WSL.
+
+  | Couenne del servidor | ok | lím | FO | FI | ópt.inf | cambia con la escritura |
+  |---|---|---|---|---|---|---|
+  | red | 107 | 28 | 43 | 12 | 50 | 42/80 |
+  | arbol | 144 | 37 | 22 | 5 | 32 | 38/80 |
+  | full | 156 | 45 | 5 | 1 | 33 | 19/80 |
+
+* **Lectura.**
+  * Sacar las variables definidas reduce a la mitad los falsos veredictos de Couenne (de 55 a 27);
+    esa parte se explica por el error de lectura.
+  * **No los elimina.** Quedan 22 falsos óptimos y 5 falsos infactibles, 19 de ellos con f3, incluso
+    con una sola capa, donde el error de lectura no interviene. Ejemplo: `styb_L1_min`, f1, declara
+    óptimo −1,26636 en 0,15 s; el árbitro tiene un punto verificado de −1,50284.
+  * Es decir, Couenne también tiene falsos veredictos de algoritmo en el espacio reducido. Su
+    formulación más confiable es la completa.
+  * **La compilación importa.** Con el mismo modelo y opciones, el binario de AMPL comete menos
+    falsos óptimos en `red` que el del servidor (19 frente a 43), pero cae 10 veces. Las cifras
+    oficiales de `arbol` deben salir del mismo binario de WSL que el resto del piloto.
+
 ### 16. Modo "verificar afirmación" en las 14 instancias que el árbitro no cierra (`scripts/verificar_afirmacion.py`)
 
 **Idea.** Para auditar no hace falta resolver hasta 10⁻⁸: basta juzgar la afirmación "v es el

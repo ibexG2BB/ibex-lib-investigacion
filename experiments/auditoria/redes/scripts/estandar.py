@@ -9,6 +9,9 @@ Modelos (estandar/modelos/<conjunto>/<inst>__<form>__<expr>.nl.gz, nombres en .n
   form  red   espacio reducido como DAG: cada neurona es una expresión compartida (variable definida
               del .nl), no un árbol que la repite en cada uso
         full  espacio completo: variable z∈[-1,1] e igualdad z = tanh(a) por neurona
+        arbol espacio reducido sin variables definidas: cada neurona se escribe en línea en cada uso
+              (mismo modelo que red; existe porque Couenne 0.5.8 lee mal las variables definidas
+              anidadas, ver resultados/couenne_nl_dag.txt). MAiNGO lo arma igual que red.
   expr  f1 = 1 - 2/(exp(2a)+1),  f2 = 2/(1+exp(-2a)) - 1,  f3 = (exp(2a)-1)/(exp(2a)+1)
         (no hay tanh nativa común: SCIP no la acepta en .nl y Couenne la reescribe con exp)
 Protocolo: límite T, 1 hilo, brecha abs. y rel. 1e-9, tolerancia de factibilidad 1e-6 fijada
@@ -21,7 +24,7 @@ Uso (desde experiments/auditoria/redes):
   python scripts/estandar.py comprobar                     # sha256 de los modelos vs manifiesto
   python scripts/estandar.py verificar --solver baron      # versión y opciones aceptadas
   python scripts/estandar.py correr --solver baron --conjunto piloto [--tipo ctr] [--expr f1,f2,f3]
-                                    [--form red,full] [--tlim 30] [--semilla 0] [--jobs 2]
+                                    [--form red,full,arbol] [--tlim 30] [--semilla 0] [--jobs 2]
   python scripts/estandar.py analizar                      # tabla común de todos los resolvedores
 Resolvedores: scip (pyscipopt), maingo (maingopy; no lee .nl: el mismo modelo se arma desde el .npz), couenne, baron, gurobi, scip-ampl (drivers AMPL; ejecutable en el
 PATH, en amplpy, o en la variable COUENNE/BARON/GUROBI/SCIP).
@@ -42,6 +45,9 @@ FEASTOL, GAP = 1e-6, 1e-9
 
 
 # ---------------------------------------------------------------- modelos
+FORMS = ("red", "full", "arbol")
+
+
 def construir(D, form, expr):
     import pyomo.environ as pyo
     L = int(D["L"]); W = [D[f"W{k}"] for k in range(L + 1)]; B = [D[f"b{k}"] for k in range(L + 1)]
@@ -53,7 +59,7 @@ def construir(D, form, expr):
     idx = [(k, j) for k in range(L) for j in range(W[k].shape[1])]
     if form == "full":
         m.z = pyo.Var(idx, bounds=(-1, 1)); m.def_z = pyo.Constraint(idx)
-    else:
+    elif form == "red":
         m.h = pyo.Expression(idx)                     # expresiones compartidas (DAG)
     h = [m.x[i] for i in range(d)]
     for k in range(L):
@@ -62,8 +68,10 @@ def construir(D, form, expr):
             a = sum(float(W[k][i, j]) * h[i] for i in range(len(h))) + float(B[k][j])
             if form == "full":
                 m.def_z[k, j] = m.z[k, j] == T(a); nh.append(m.z[k, j])
-            else:
+            elif form == "red":
                 m.h[k, j] = T(a); nh.append(m.h[k, j])
+            else:                                     # arbol: la expresión se repite en cada uso
+                nh.append(T(a))
         h = nh
     out = sum(float(W[L][i, 0]) * h[i] for i in range(len(h))) + float(B[L][0])
     if tipo == "min":
@@ -79,7 +87,7 @@ def generar(a):
         os.makedirs(os.path.join(EST, "modelos", conj), exist_ok=True)
         for p in sorted(glob.glob(os.path.join(AQUI, dir_, "*.npz"))):
             inst = os.path.basename(p)[:-4]; D = np.load(p)
-            for form in ("red", "full"):
+            for form in FORMS:
                 for expr in EXPRS:
                     tmp = tempfile.mkdtemp()
                     construir(D, form, expr).write(os.path.join(tmp, "m.nl"), io_options={"symbolic_solver_labels": True})

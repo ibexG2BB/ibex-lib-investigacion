@@ -626,6 +626,14 @@ Columnas:
   * SCIP, BARON y Gurobi leen bien los mismos bytes. Couenne 0.5.8 maneja mal las variables
     definidas (expresiones comunes) del `.nl`; pasa en las dos compilaciones.
   * En espacio completo, Couenne tiene 1 falso óptimo (`styb_L1_min`, f3).
+  * **Causa exacta** (`resultados/couenne_nl_dag.txt`): al leer una referencia a otra expresión
+    común, Couenne calcula su índice restando punteros (`nl2e.cpp`, caso `OPVARVAL`), y el propio
+    código lo marca como pendiente (`TODO: fix! ... should return v51=y44 but returns v52=y44`).
+    * Con 3 o más capas, la capa 2 queda conectada a la capa 3 en vez de a la capa 1: en
+      `rand_L3_s0.5_r1_min`, v_6 depende de x_3, x_4, x_5 y **x_11**, en lugar de x_2 a x_5.
+    * El modelo que Couenne resuelve es otra red, con un ciclo.
+    * Con x fijo, donde el problema es solo evaluar la red, Couenne evalúa bien con 1 y 2 capas y
+      declara infactible con 3 y 4.
 * **MAiNGO** aborta en `rand_L1_s2_r2_ctr` full con f2 y f3. Su propio control detecta "upper
   bound < lower bound" (UBD −1,9018183 < LBD −1,9018183; el óptimo es −1,901793): falla de forma
   segura en vez de declarar un resultado inválido.

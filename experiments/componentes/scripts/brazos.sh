@@ -21,6 +21,22 @@ opciones() {
     ipopt_cvx)   echo "$comun $ipopt $cvx" ;;           # + Ipopt + cota lagrangiana
     relax_ipopt) echo "$comun $relax $ipopt" ;;         # completo sin cota lagrangiana (= abase)
     completo)    echo "$comun $relax $ipopt $cvx" ;;    # todo lo disponible (= acvx0)
+    # línea ML, fase 1: la relajación afín sola, sin el LP de X-Taylor
+    completo_affine) echo "$comun --bisector lsmear-lffix --relax affine $ipopt $cvx" ;;
+    relax_affine)    echo "$comun --bisector lsmear-lffix --relax affine" ;;
+    # réplicas para comparar en las mismas condiciones de máquina
+    completo_r2) opciones completo ;;
+    relax_r2)    opciones relax ;;
+    # línea ML, P2: bisección por strong branching (contraer los dos hijos de cada candidato)
+    completo_r3)      opciones completo ;;
+    completo_sb)      echo "$(opciones completo) --oracle --oracle-score sb" ;;
+    completo_sbcons)  echo "$(opciones completo) --oracle --oracle-score sb --sb-ratio 0.1" ;;
+    # verificación A(ii): binario con el parche cvx-sin-restricciones (BIN=build-fix)
+    completo_fix)     opciones completo ;;
+    # techo de A(ii): multiplicadores frescos en cada nodo (Ipopt en todos los nodos, cota revisada siempre)
+    techo_a2)         echo "$comun $relax $ipopt --ipopt-freq 1 --cvx-close --cvx-backoff=0 --cvx-test 2" ;;
+    # control del techo: Ipopt en todos los nodos SIN cota lagrangiana (separa el efecto de la mejor cota superior)
+    techo_ub)         echo "$comun $relax $ipopt --ipopt-freq 1" ;;
     *) echo "brazo desconocido: $1" >&2; exit 1 ;;
   esac
 }

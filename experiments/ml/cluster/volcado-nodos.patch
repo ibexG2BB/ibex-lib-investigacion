@@ -1,0 +1,43 @@
+diff --git a/src/optim/ibex_Optimizer.cpp b/src/optim/ibex_Optimizer.cpp
+index 5da92bcce..e60ff542c 100644
+--- a/src/optim/ibex_Optimizer.cpp
++++ b/src/optim/ibex_Optimizer.cpp
+@@ -213,10 +213,38 @@ void Optimizer::update_uplo_of_epsboxes(double ymin) {
+ 	}
+ }
+ 
++// diagnóstico (línea cotas/cluster): con IBEX_NODE_DUMP=archivo se escribe una línea por nodo procesado:
++// "N lb_antes lb_despues vivo w_max mid_1 .. mid_n rad_1 .. rad_n" (caja de entrada, variables originales)
++// y "L loup x_1 .. x_n" cada vez que mejora el loup.
++static FILE* node_dump() {
++	static FILE* f = NULL; static bool init = false;
++	if (!init) { init = true; const char* p = getenv("IBEX_NODE_DUMP"); if (p) f = fopen(p, "w"); }
++	return f;
++}
++
+ void Optimizer::handle_cell(Cell& c) {
++	FILE* fd = node_dump();
++	IntervalVector in_box(n);
++	double lb0 = 0;
++	if (fd) { read_ext_box(c.box, in_box); lb0 = c.box[goal_var].lb(); }
++	bool lc_before = loup_changed; loup_changed = false;
+ 
+ 	contract_and_bound(c);
+ 
++	if (fd) {
++		bool alive = !c.box.is_empty();
++		fprintf(fd, "N %.17g %.17g %d %.6g", lb0, alive ? c.box[goal_var].lb() : POS_INFINITY, alive ? 1 : 0, in_box.max_diam());
++		for (int i=0; i<n; i++) fprintf(fd, " %.10g", in_box[i].mid());
++		for (int i=0; i<n; i++) fprintf(fd, " %.6g", in_box[i].rad());
++		fprintf(fd, "\n");
++		if (loup_changed) {
++			fprintf(fd, "L %.17g", loup);
++			for (int i=0; i<n; i++) fprintf(fd, " %.17g", loup_point[i].mid());
++			fprintf(fd, "\n");
++		}
++	}
++	loup_changed |= lc_before;
++
+ 	if (c.box.is_empty()) {
+ 		delete &c;
+ 	} else {

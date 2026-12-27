@@ -1,0 +1,11 @@
+<section id="diagnostico" class="alt">
+<p class="eyebrow">1 · Por qué cuesta</p>
+<h2>El esfuerzo no está en encontrar el óptimo, sino en demostrarlo</h2>
+<div class="row">
+<div class="card"><p class="big acc">99,8 %</p><p>de los nodos se procesan cuando la cota superior ya es la óptima (mediana de 29 instancias).</p></div>
+<div class="card"><p class="big">&lt; 10 %</p><p>de esos nodos están cerca del óptimo: casi todos son cajas anchas lejos de x*.</p></div>
+<div class="card"><p class="big">1–10 %</p><p>es el techo medido para mejores decisiones (bisección, relajación, cuándo llamar a Ipopt).</p></div>
+</div>
+<p>La caja no se descarta porque su <b>cota inferior es floja</b>. Una causa es que x aparece varias veces en la expresión y la aritmética de intervalos trata cada aparición como si fuera independiente (problema de dependencia).</p>
+<aside>Esto viene de nuestro diagnóstico con oráculos y volcado de nodos. El margen no está en decidir mejor, sino en acotar mejor las cajas anchas.</aside>
+</section>

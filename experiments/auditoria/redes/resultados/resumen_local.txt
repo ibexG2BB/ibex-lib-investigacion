@@ -1,0 +1,89 @@
+Ibex: 80/80 completas
+resolvedor      n declara bajo>1e-6  max bajo viol>1e-6  max viol     fuera  t med
+scip/red             80      63        12  6.36e-03         0  1.00e-06  1.00e-08   0.38
+scip/full            80      74        37  2.98e-03        16  6.03e-05  1.50e-08   0.40
+maingo/red           80      79        20  6.24e-03        11  1.96e-06  0.00e+00   0.02
+maingo/full          80      33        19  1.17e-02        29  1.18e-04  0.00e+00  30.00
+gurobi/red           76      76        19  7.54e-05         7  1.55e-05  4.79e-09   0.05
+gurobi/full          80      80        25  5.06e-05        11  2.11e-05  0.00e+00   0.04
+ampl-gurobi/red      80      80        26  1.32e-04        12  5.02e-05  0.00e+00   0.08
+ampl-gurobi/full     80      80        33  8.79e-05        13  5.02e-05  6.47e-09   0.08
+ampl-baron/red       80      58        10  3.78e-03         0  9.99e-07  9.40e-11   0.62
+ampl-baron/full      80      38         7  1.61e-05         8  1.28e-05  9.40e-11  30.02
+ampl-couenne/red     80      69        17  3.86e-03        15  6.17e-05  1.00e-08   0.62
+ampl-couenne/full    80      68        19  2.08e-03        17  9.25e-05  1.00e-08   0.96
+
+Por tipo (solo corridas que declaran óptimo global):
+grupo                    n viol>tol  med viol  max viol bajo>tol  max bajo   max mal
+ctr rand scip/red               31        0   2.9e-08   1.0e-06       12   6.4e-03 
+ctr rand scip/full              32        9   2.3e-07   3.6e-06       15   3.0e-03 
+ctr rand maingo/red             31        6   9.7e-07   1.0e-06       16   6.2e-03 
+ctr rand maingo/full            17        6  -8.9e-03   4.3e-06        5   1.3e-04 
+ctr rand gurobi/red             32        3   1.2e-08   1.5e-06       10   7.5e-05 
+ctr rand gurobi/full            32        3   8.0e-09   2.2e-06       10   5.1e-05 
+ctr rand ampl-gurobi/red        32        5   2.6e-08   4.4e-06       12   1.3e-04 
+ctr rand ampl-gurobi/full       32        5   1.6e-08   5.1e-06       11   8.8e-05 
+ctr rand ampl-baron/red         29        0   1.4e-09   9.9e-07       10   3.8e-03 
+ctr rand ampl-baron/full        26        0   2.4e-10   6.9e-07        6   8.5e-06 
+ctr rand ampl-couenne/red       32       12   2.2e-08   2.9e-05       14   3.9e-03 
+ctr rand ampl-couenne/full      32       13   1.6e-07   1.9e-05       15   2.1e-03 
+ctr styb/trid scip/red           4        0   9.3e-07   1.0e-06        0   9.2e-07 
+ctr styb/trid scip/full          7        7   2.0e-05   6.0e-05        7   3.0e-05 
+ctr styb/trid maingo/red         8        4   1.0e-06   2.0e-06        4   1.6e-06 
+ctr styb/trid maingo/full        1        1   3.4e-05   3.4e-05        1   6.7e-06 
+ctr styb/trid gurobi/red         6        4   7.0e-06   1.5e-05        4   1.5e-05 
+ctr styb/trid gurobi/full        8        8   1.4e-05   2.1e-05        8   1.7e-05 
+ctr styb/trid ampl-gurobi/red    8        7   1.7e-05   5.0e-05        7   2.0e-05 
+ctr styb/trid ampl-gurobi/full   8        8   2.2e-05   5.0e-05        8   2.7e-05 
+ctr styb/trid ampl-baron/full    1        1   5.8e-06   5.8e-06        1   8.3e-06 
+ctr styb/trid ampl-couenne/red   4        3   2.4e-05   6.2e-05        3   5.0e-05 
+ctr styb/trid ampl-couenne/full   4        4   5.2e-05   9.2e-05        4   5.6e-05 
+min rand scip/red               27                                     0   9.8e-07   1.0e-06
+min rand scip/full              30                                    10   2.4e-06   2.4e-06
+min rand maingo/red             32                                     0   3.6e-08   6.9e-08
+min rand maingo/full            15                                    13   4.0e-06   4.0e-06
+min rand gurobi/red             32                                     0   8.8e-07   9.6e-07
+min rand gurobi/full            32                                     0   9.7e-07   1.6e-06
+min rand ampl-gurobi/red        32                                     1   1.2e-06   1.7e-06
+min rand ampl-gurobi/full       32                                     6   2.6e-06   3.3e-06
+min rand ampl-baron/red         28                                     0  -5.7e-09   1.0e-15
+min rand ampl-baron/full        11                                     0   2.5e-07   5.7e-07
+min rand ampl-couenne/red       30                                     0  -2.0e-09   4.4e-16
+min rand ampl-couenne/full      30                                     0  -3.2e-09   5.7e-09
+min styb/trid scip/red           1                                     0   6.3e-08   7.7e-08
+min styb/trid scip/full          5                                     5   2.7e-05   2.9e-05
+min styb/trid maingo/red         8                                     0   3.3e-07   4.7e-07
+min styb/trid gurobi/red         6                                     5   9.0e-06   1.3e-05
+min styb/trid gurobi/full        8                                     7   1.9e-05   2.1e-05
+min styb/trid ampl-gurobi/red    8                                     6   3.2e-05   3.7e-05
+min styb/trid ampl-gurobi/full   8                                     8   3.1e-05   4.6e-05
+min styb/trid ampl-baron/red     1                                     0  -1.3e-08   4.4e-16
+min styb/trid ampl-couenne/red   3                                     0  -8.9e-09   2.9e-15
+min styb/trid ampl-couenne/full   2                                     0  -8.9e-09   2.7e-15
+
+Violación real vs cota de amplificación (ctr, declaran óptimo):
+  scip/red  n=35 Spearman rho=+0.28 (p=0.098)
+  scip/full n=39 Spearman rho=+0.54 (p=0.000)
+  maingo/red  n=39 Spearman rho=+0.19 (p=0.243)
+  maingo/full n=18 Spearman rho=-0.02 (p=0.932)
+  gurobi/red  n=38 Spearman rho=+0.35 (p=0.029)
+  gurobi/full n=40 Spearman rho=+0.56 (p=0.000)
+  ampl-gurobi/red  n=40 Spearman rho=+0.51 (p=0.001)
+  ampl-gurobi/full n=40 Spearman rho=+0.53 (p=0.000)
+  ampl-baron/red  n=29 Spearman rho=+0.37 (p=0.052)
+  ampl-baron/full n=27 Spearman rho=+0.34 (p=0.080)
+  ampl-couenne/red  n=36 Spearman rho=+0.29 (p=0.087)
+  ampl-couenne/full n=36 Spearman rho=+0.27 (p=0.105)
+
+Ibex árbitro: los peores casos (declara óptimo, error sobre tolerancia):
+  rand_L4_s4_r2_ctr      scip/red  obj=-1.46257445 ibex=[-1.45620991,-1.45620991] bajo=6.4e-03 viol=1.0e-06
+  rand_L4_s4_r2_ctr      maingo/red  obj=-1.46244946 ibex=[-1.45620991,-1.45620991] bajo=6.2e-03 viol=9.8e-07
+  rand_L4_s4_r2_ctr      ampl-couenne/red  obj=-1.46007255 ibex=[-1.45620991,-1.45620991] bajo=3.9e-03 viol=6.0e-07
+  rand_L4_s4_r2_ctr      ampl-baron/red  obj=-1.45999149 ibex=[-1.45620991,-1.45620991] bajo=3.8e-03 viol=5.9e-07
+  rand_L4_s4_r2_ctr      scip/full obj=-1.45919133 ibex=[-1.45620991,-1.45620991] bajo=3.0e-03 viol=4.6e-07
+  rand_L4_s4_r2_ctr      ampl-couenne/full obj=-1.45828738 ibex=[-1.45620991,-1.45620991] bajo=2.1e-03 viol=3.2e-07
+  rand_L1_s4_r1_ctr      ampl-couenne/full obj=-0.44014947 ibex=[-0.43952233,-0.43952232] bajo=6.3e-04 viol=1.5e-05
+  rand_L1_s4_r1_ctr      ampl-couenne/red  obj=-0.44005962 ibex=[-0.43952233,-0.43952232] bajo=5.4e-04 viol=1.3e-05
+  rand_L2_s4_r1_ctr      ampl-couenne/red  obj=0.44100891 ibex=[0.44152101,0.44152101] bajo=5.1e-04 viol=2.3e-05
+  rand_L3_s1_r2_ctr      ampl-couenne/red  obj=-1.93196897 ibex=[-1.93158720,-1.93158719] bajo=3.8e-04 viol=9.9e-06
+  rand_L3_s1_r2_ctr      ampl-couenne/full obj=-1.93196537 ibex=[-1.93158720,-1.93158719] bajo=3.8e-04 viol=9.8e-06

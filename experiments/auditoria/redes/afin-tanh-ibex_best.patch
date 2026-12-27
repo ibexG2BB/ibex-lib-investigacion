@@ -1,0 +1,49 @@
+From 03b8125118b3d74a8a86cca2385b764b72e6e6af Mon Sep 17 00:00:00 2001
+From: Lucas <lucas@users.noreply.github.com>
+Date: Wed, 23 Dec 2026 13:39:30 +0000
+Subject: [PATCH] =?UTF-8?q?Atanh:=20cota=20de=20error=20rigurosa=20de=20la?=
+ =?UTF-8?q?=20linealizaci=C3=B3n=20af=C3=ADn=20de=20tanh?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+El punto interior donde tanh'(u) = alpha se buscaba con cosh(u) = -2/alpha - 1,
+que siempre es < -1: acosh daba un intervalo vacío y el error solo se medía en
+los extremos. En intervalos asimétricos cerca de 0 el error real es mayor
+(en [-2, 1]: 0,2464 declarado, 0,2675 real), la banda afín no contiene a tanh
+y la relajación elimina puntos factibles. Con --lin=art (y art+x2, art+xt),
+ibexopt declara f* >= -1.233603 en rand_L1_s1_r2_ctr, cuyo óptimo es -1.236995.
+
+Correcto: tanh'(u) = 1/cosh(u)^2 = alpha  =>  cosh(u) = 1/sqrt(alpha).
+
+Hallado en la auditoría de solvers sobre redes tanh (ibexG2BB/ibex-lib-investigacion,
+experiments/auditoria/redes, secciones 1 y 14).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01G9vuA4EyjwL4zUykgLn9gF
+---
+ src/affine/ibex_AffineMain.h | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+diff --git a/src/affine/ibex_AffineMain.h b/src/affine/ibex_AffineMain.h
+index b3a4030..f5c19e2 100644
+--- a/src/affine/ibex_AffineMain.h
++++ b/src/affine/ibex_AffineMain.h
+@@ -2116,10 +2116,10 @@ inline AffineMain<T>& AffineMain<T>::Atanh(const Interval& itv){
+ 		ddelta = (abs(tanh(Interval(itv.lb()))-(alpha*Interval(itv.lb())+beta))).ub();
+ 		t1     = (abs(tanh(Interval(itv.ub()))-(alpha*Interval(itv.ub())+beta))).ub();
+ 		if (t1>ddelta)  ddelta= t1;
+-		// tanh'(u)=alpha
+-		// cosh(u)= -2/alpha -1
+-		// u = +-acosh(-2/alpha -1)
+-		TEMP2 = acosh(-2/Interval(alpha) -1);
++		// tanh'(u)=alpha  <=>  1/cosh(u)^2 = alpha  <=>  cosh(u) = 1/sqrt(alpha)
++		// (antes: cosh(u) = -2/alpha - 1, siempre < -1 => acosh vacío y nunca se
++		//  revisaba el punto interior: el error se subestimaba en intervalos asimétricos)
++		TEMP2 = acosh(1.0/sqrt(Interval(alpha)));
+ 		if (!((TEMP2 & itv).is_empty())) {
+ 			t1 = (abs(tanh(TEMP2)-(alpha*TEMP2+beta))).ub();
+ 			if (t1>ddelta)  ddelta= t1;
+-- 
+2.43.0
+

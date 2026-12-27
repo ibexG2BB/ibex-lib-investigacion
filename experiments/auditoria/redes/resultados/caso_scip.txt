@@ -1,0 +1,31 @@
+instancias_escala/rand_d4_w16_L3_s4_ctr.npz: q=-0.062284
+  defecto            {"status": "optimal", "dual": -2.3577140667491783, "nodos": 1, "t": 0.45, "obj": -2.3577140667491783, "viol": 4.1087760610514223e-08}
+  feastol 1e-9       {"status": "optimal", "dual": -2.3577140431724883, "nodos": 49, "t": 4.28, "obj": -2.3577140431724883, "viol": 3.689208799562138e-09}
+  sin presolve       {"status": "optimal", "dual": -2.3577140667491783, "nodos": 1, "t": 0.43, "obj": -2.3577140667491783, "viol": 4.108776083255883e-08}
+  sin separación     {"status": "optimal", "dual": -2.3577140667491783, "nodos": 1, "t": 0.42, "obj": -2.3577140667491783, "viol": 4.1087760610514223e-08}
+  sin heurísticas    {"status": "timelimit", "dual": -3.9205147418564303, "nodos": 518, "t": 120.0}
+  sin propagación    {"status": "timelimit", "dual": -4.0, "nodos": 779, "t": 120.0, "obj": -2.3577140667491783, "viol": 4.1087760610514223e-08}
+  semilla 1          {"status": "optimal", "dual": -2.3577140667513334, "nodos": 1, "t": 0.43, "obj": -2.3577140667513334, "viol": 4.109055171119813e-08}
+  semilla 2          {"status": "timelimit", "dual": -4.0, "nodos": 2870, "t": 120.0, "obj": -2.357714066749179, "viol": 4.108776371913869e-08}
+  permutación 1      {"status": "optimal", "dual": -2.510888572294379, "nodos": 1, "t": 0.14, "obj": -2.510888572294379, "viol": 1.4413191723461338e-08}
+aislamiento (60 s):
+  sin prop. nonlinear      {"status": "optimal", "dual": -2.3577140667491783, "nodos": 1, "t": 0.51, "obj": -2.3577140667491783, "viol": 4.1087760610514223e-08}
+  sin propauxvars          {"status": "optimal", "dual": -2.3577140667491783, "nodos": 1, "t": 0.46, "obj": -2.3577140667491783, "viol": 4.1087760610514223e-08}
+  sin OBBT                 {"status": "timelimit", "dual": -3.9999999999999964, "nodos": 156, "t": 60.0, "obj": -2.3577140667491783, "viol": 4.1087760610514223e-08}
+  sin pseudoobj            {"status": "timelimit", "dual": -3.9907979034940837, "nodos": 372, "t": 60.0, "obj": -2.3577140667491783, "viol": 4.1087760610514223e-08}
+  sin redcost              {"status": "optimal", "dual": -2.3577140667491783, "nodos": 1, "t": 0.44, "obj": -2.3577140667491783, "viol": 4.1087760610514223e-08}
+  sin nlhdlr quotient      {"status": "optimal", "dual": -2.3577140667491783, "nodos": 1, "t": 0.42, "obj": -2.3577140667491783, "viol": 4.1087760610514223e-08}
+  sin nlhdlr convex        {"status": "optimal", "dual": -2.510888572296177, "nodos": 1, "t": 0.13, "obj": -2.510888572296177, "viol": 1.4413736287854917e-08}
+  sin nlhdlr concave       {"status": "optimal", "dual": -2.510888572312762, "nodos": 1, "t": 0.43, "obj": -2.510888572312762, "viol": 1.441825667192198e-08}
+  sin nlhdlr perspective   {"status": "optimal", "dual": -2.3577140667491783, "nodos": 1, "t": 0.42, "obj": -2.3577140667491783, "viol": 4.1087760610514223e-08}
+  sin nlhdlr signomial     {"status": "optimal", "dual": -2.3577140667491783, "nodos": 1, "t": 0.41, "obj": -2.3577140667491783, "viol": 4.1087760610514223e-08}
+  sin tightenlpfeastol     {"status": "optimal", "dual": -2.3577140667491783, "nodos": 1, "t": 0.41, "obj": -2.3577140667491783, "viol": 4.1087760610514223e-08}
+  sin conflictos           {"status": "optimal", "dual": -2.3577140667491783, "nodos": 1, "t": 0.45, "obj": -2.3577140667491783, "viol": 4.1087760610514223e-08}
+  sin restarts             {"status": "optimal", "dual": -2.3577140667491783, "nodos": 1, "t": 0.42, "obj": -2.3577140667491783, "viol": 4.1087760610514223e-08}
+corte explícito sum x <= c (defecto, 60 s):
+  c=-2.3577  {"status": "optimal", "dual": -2.5108885722985868, "nodos": 1, "t": 0.11, "obj": -2.5108885722985868, "viol": 1.4414389543082606e-08}
+  c=-2.3578  {"status": "optimal", "dual": -2.5108885677338444, "nodos": 1, "t": 0.1, "obj": -2.5108885677338444, "viol": 1.3250804536957261e-08}
+  c=-2.36    {"status": "optimal", "dual": -2.510888572294352, "nodos": 1, "t": 0.1, "obj": -2.510888572294352, "viol": 1.4413184507011678e-08}
+  c=-2.38    {"status": "optimal", "dual": -2.51088857229428, "nodos": 1, "t": 0.11, "obj": -2.51088857229428, "viol": 1.4413164078908025e-08}
+  c=-2.4     {"status": "optimal", "dual": -2.51088857221516, "nodos": 1, "t": 0.11, "obj": -2.51088857221516, "viol": 1.4392997876866431e-08}
+  c=-2.5     {"status": "optimal", "dual": -2.5108885722925667, "nodos": 1, "t": 0.35, "obj": -2.5108885722925667, "viol": 1.441275085389826e-08}

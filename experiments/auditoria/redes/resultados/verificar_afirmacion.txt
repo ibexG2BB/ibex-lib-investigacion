@@ -1,0 +1,15 @@
+instancia                tipo  d   w  L   s     amp    árbitro 60 s [lb, ub]          v               ε=0.001                ε=0.01                 ε=0.1
+rand_d4_w8_L3_s4_min     min   4   8  3   4     625 [-3.263, -2.8162]   -2.81621            lb -2.9704     confirmada   183s     confirmada    37s
+rand_d4_w16_L3_s4_min    min   4  16  3   4    1270 [-3.646, -2.2663]   -2.26625            lb -3.6453            lb -3.6443            lb -3.5752
+rand_d6_w8_L2_s4_min     min   6   8  2   4      22 [-2.653, -1.9324]   -1.93242            lb -2.6150            lb -2.5304            lb -2.3622
+styb_d6_w8_L2_min        min   6   8  2 nan     973 [-4.081, -1.7813]   -1.78135     confirmada   280s     confirmada   156s     confirmada   151s
+rand_d6_w8_L3_s4_min     min   6   8  3   4     465 [-2.685, -1.7484]   -1.74842            lb -2.6847            lb -2.6847            lb -2.6847
+styb_d6_w8_L3_min        min   6   8  3 nan    2601 [-6.174, -1.8485]   -1.84853            lb -4.1734            lb -2.9756            lb -3.4846
+rand_d6_w16_L2_s4_min    min   6  16  2   4      72 [-3.116, -1.9156]   -1.91563            lb -3.1154            lb -3.1151            lb -3.1125
+styb_d6_w16_L2_min       min   6  16  2 nan    1081 [-10.127, -2.7142]   -2.71424            lb -7.6545            lb -6.6279            lb -6.2271
+trid_d6_w16_L2_min       min   6  16  2 nan     202 [-1.934, -1.9341]   -1.93409     confirmada    72s     confirmada    22s     confirmada    14s
+rand_d6_w16_L3_s1_min    min   6  16  3   1      91 [-1.873, -0.3989]   -0.39888            lb -1.4573            lb -1.4082            lb -0.9200
+rand_d6_w16_L3_s4_min    min   6  16  3   4     762 [-2.707, -1.6603]   -1.66029            lb -2.7070            lb -2.7070            lb -2.7070
+styb_d6_w16_L3_ctr       ctr   6  16  3 nan    5597 [-4.731, -4.7310]   -4.73097     confirmada    31s     confirmada     6s     confirmada     0s
+styb_d6_w16_L3_min       min   6  16  3 nan    5597 [-16.886, -2.2239]   -2.22394           lb -12.5562           lb -11.1573           lb -12.6813
+trid_d6_w16_L3_min       min   6  16  3 nan     611 [-2.900, -1.9456]   -1.94563            lb -2.3108            lb -2.0724     confirmada   108s

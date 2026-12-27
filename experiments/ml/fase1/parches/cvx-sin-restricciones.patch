@@ -1,0 +1,22 @@
+diff --git a/src/ipopt/ibex_LoupFinderIpopt.cpp b/src/ipopt/ibex_LoupFinderIpopt.cpp
+index 2b13c4e71..615dc7cd3 100644
+--- a/src/ipopt/ibex_LoupFinderIpopt.cpp
++++ b/src/ipopt/ibex_LoupFinderIpopt.cpp
+@@ -673,7 +673,7 @@ namespace ibex {
+     const std::vector<CmpOp>& LoupFinderIpopt::comp_ops() {
+       if (!comp_ops_done) {
+         comp_ops_done = true;
+-        int m = sys.f_ctrs.image_dim();
++        int m = sys.nb_ctr>0 ? sys.f_ctrs.image_dim() : 0;   // sin restricciones Ibex reporta image_dim()==1
+         for (int c=0; c<sys.ctrs.size(); c++) {
+           int dim = sys.ctrs[c].f.image_dim();
+           for (int j=0; j<dim; j++) comp_ops_v.push_back(sys.ctrs[c].op);
+@@ -693,7 +693,7 @@ namespace ibex {
+       const std::vector<double>& cvx_x = feas ? this->feas_x : this->cvx_x;
+       const std::vector<double>& cvx_lambda = feas ? this->feas_lambda : this->cvx_lambda;
+       if (!(feas ? feas_have : cvx_have) || df==NULL || (sys.nb_ctr>0 && dg==NULL)) return NEG_INFINITY;
+-      int n = sys.nb_var, m = sys.f_ctrs.image_dim();
++      int n = sys.nb_var, m = sys.nb_ctr>0 ? sys.f_ctrs.image_dim() : 0;   // sin restricciones Ibex reporta image_dim()==1
+       if ((int) cvx_lambda.size() != m) return NEG_INFINITY;
+       const std::vector<CmpOp>& ops = comp_ops();
+       if (m > 0 && (int) ops.size() != m) return NEG_INFINITY;   // signs needed per component

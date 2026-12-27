@@ -1,0 +1,19 @@
+Couenne 0.5.8 (compilado en el servidor), problem_print_level 4, red DAG f1 de rand_L3_s0.5_r1_min.
+x_0,x_1 = entradas; v_2..v_5 = capa 1; v_6..v_9 = capa 2; v_10..v_13 = capa 3.
+La capa 2 debe depender de x_2..x_5 (capa 1). Couenne lee x_3,x_4,x_5 y x_11 (capa 3) en vez de x_2:
+
+v_6 := (1+(-(2*(1/(1+exp((2*(-0.434783+(0.178006*x_3)+(0.15557*x_4)+(-0.0096638*x_5)+(0.210831*x_11)))))))))
+v_7 := (1+(-(2*(1/(1+exp((2*(-0.249508+(-0.169726*x_3)+(-0.0850072*x_4)+(-0.174221*x_5)+(-0.400783*x_11)))))))))
+v_10 := (1+(-(2*(1/(1+exp((2*(0.141737+(0.343859*x_6)+(-0.0385926*x_7)+(0.237263*x_8)+(-0.142911*x_9)))))))))
+v_11 := (1+(-(2*(1/(1+exp((2*(0.75045+(-0.0408452*x_6)+(0.0113057*x_7)+(-0.596125*x_8)+(-0.0246604*x_9)))))))))
+
+Con 2 capas (rand_L2_s1_r1_min) la lectura es correcta:
+v_6 := (1+(-(2*(1/(1+exp((2*(0.262409+(0.781368*x_2)+(-0.445682*x_3)+(-0.41892*x_4)+(0.580417*x_5)))))))))
+
+Origen: Couenne/src/readnl/nl2e.cpp, caso OPVARVAL: para una expresión común calcula el índice como
+  j = ((expr_v *) e) - asl->I.var_e_;   con el comentario del propio código:
+      // use base pointer otherwise the .a field returns an awkward, out-of-bound index
+      // TODO: fix! In itointqor.nl should return v51=y44 but returns v52=y44
+      //                                          v??=y39 but returns v79=y39
+
+Con x fijo (el problema es solo evaluar la red), Couenne: L1 y L2 correctos; L3 y L4 'Infeasible problem'.

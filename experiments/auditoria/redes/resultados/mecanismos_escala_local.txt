@@ -1,0 +1,21 @@
+resolvedor    tipo   n   A med   A p90   A max  lam med  lam max
+scip/red      ctr    8    0.00     0.2     0.3      inf        5
+scip/full     ctr   12    0.02    33.9    80.1      3.4        4
+scip/full     min    1    2.87     2.9     2.9 
+maingo/red    ctr   31    1.01     1.5     2.4      2.0       15
+maingo/red    min   20    0.07     0.8     1.0 
+maingo/full   ctr    6    0.00     3.7     7.4      inf        0
+gurobi/red    ctr   22    0.57    36.6    76.4      1.7        5
+gurobi/red    min   18    0.89    36.1    51.2 
+gurobi/full   ctr   29    5.02    75.7   213.3      1.4        5
+gurobi/full   min   24    4.16    44.3    94.4 
+ampl-gurobi/red ctr   28    6.16    94.7   264.7      1.7        5
+ampl-gurobi/red min   21   19.01    98.2   164.5 
+ampl-gurobi/full ctr   28    0.64    87.0   192.2      1.7        5
+ampl-gurobi/full min   22   20.99    59.7   219.4 
+ampl-baron/red ctr    8    0.00     0.2     0.6      inf        4
+ampl-baron/full ctr    7    0.00     0.0     0.0      inf        0
+ampl-couenne/red ctr    9    0.00    49.7    73.5      4.4        4
+ampl-couenne/full ctr   11    0.02    36.3    49.3      2.0       28
+
+ctr con bajo > 1e-6 (n=89): bajo / (lambda*viol) mediana 0.96, p10-p90 [0.50, 1.00]

@@ -1,0 +1,30 @@
+== E4: semillas (s1–s3) y permutaciones (p1–p3)
+instancias: 80 pares instancia×forma, 480 corridas; juicios: {'ok': 241, 'OPT_INFACTIBLE': 203, 'limite': 36}
+  pares cuyo juicio u óptimo cambia entre semillas/permutaciones: 13
+    rand_L1_s4_r1_ctr full: s1=OPT_INFACTIBLE(-0.4401), p1=OPT_INFACTIBLE(-0.4401), s2=OPT_INFACTIBLE(-0.4402), p2=OPT_INFACTIBLE(-0.4401), s3=OPT_INFACTIBLE(-0.4401), p3=OPT_INFACTIBLE(-0.4401)
+    rand_L1_s4_r1_ctr red: s1=OPT_INFACTIBLE(-0.4402), p1=OPT_INFACTIBLE(-0.4401), s2=OPT_INFACTIBLE(-0.4406), p2=OPT_INFACTIBLE(-0.4404), s3=OPT_INFACTIBLE(-0.4403), p3=OPT_INFACTIBLE(-0.4404)
+    rand_L2_s4_r1_ctr full: s1=OPT_INFACTIBLE(0.4412), p1=OPT_INFACTIBLE(0.4412), s2=OPT_INFACTIBLE(0.4412), p2=OPT_INFACTIBLE(0.4412), s3=OPT_INFACTIBLE(0.4412), p3=OPT_INFACTIBLE(0.4413)
+    rand_L2_s4_r1_ctr red: s1=OPT_INFACTIBLE(0.4414), p1=OPT_INFACTIBLE(0.4411), s2=OPT_INFACTIBLE(0.441), p2=OPT_INFACTIBLE(0.4411), s3=OPT_INFACTIBLE(0.4411), p3=OPT_INFACTIBLE(0.441)
+    rand_L3_s0.5_r1_ctr red: s1=OPT_INFACTIBLE(-1.7842), p1=ok(-1.7842), s2=OPT_INFACTIBLE(-1.7842), p2=ok(-1.7842), s3=OPT_INFACTIBLE(-1.7842), p3=ok(-1.7842)
+    rand_L3_s2_r2_ctr full: s1=OPT_INFACTIBLE(-1.2008), p1=OPT_INFACTIBLE(-1.2008), s2=OPT_INFACTIBLE(-1.2008), p2=ok(-1.2007), s3=OPT_INFACTIBLE(-1.2008), p3=OPT_INFACTIBLE(-1.2009)
+    rand_L3_s2_r2_ctr red: s1=OPT_INFACTIBLE(-1.2008), p1=ok(-1.2007), s2=OPT_INFACTIBLE(-1.2008), p2=OPT_INFACTIBLE(-1.2008), s3=OPT_INFACTIBLE(-1.2008), p3=OPT_INFACTIBLE(-1.2008)
+    rand_L3_s4_r2_ctr full: s1=OPT_INFACTIBLE(0.0991), p1=OPT_INFACTIBLE(0.0991), s2=OPT_INFACTIBLE(0.0991), p2=OPT_INFACTIBLE(0.0991), s3=OPT_INFACTIBLE(0.0991), p3=ok(0.0993)
+    rand_L4_s1_r1_ctr full: s1=OPT_INFACTIBLE(-0.165), p1=ok(-0.1648), s2=OPT_INFACTIBLE(-0.1649), p2=OPT_INFACTIBLE(-0.1649), s3=OPT_INFACTIBLE(-0.1649), p3=ok(-0.1648)
+    rand_L4_s1_r1_ctr red: s1=OPT_INFACTIBLE(-0.1649), p1=ok(-0.1648), s2=ok(-0.1648), p2=ok(-0.1648), s3=OPT_INFACTIBLE(-0.1649), p3=ok(-0.1648)
+    rand_L4_s4_r2_ctr full: s1=ok(-1.4583), p1=ok(-1.4588), s2=ok(-1.4583), p2=ok(-1.4588), s3=ok(-1.4583), p3=ok(-1.4586)
+    rand_L4_s4_r2_ctr red: s1=ok(-1.4601), p1=ok(-1.4599), s2=ok(-1.4601), p2=ok(-1.4599), s3=ok(-1.4601), p3=ok(-1.4602)
+    trid_L1_ctr red: s1=OPT_INFACTIBLE(0.0453), p1=OPT_INFACTIBLE(0.0453), s2=ok(0.0453), p2=OPT_INFACTIBLE(0.0453), s3=OPT_INFACTIBLE(0.0453), p3=OPT_INFACTIBLE(0.0453)
+instancias_escala: 5 pares instancia×forma, 30 corridas; juicios: {'FALSO_OPT': 7, 'limite': 11, 'FALSO_INF': 12}
+  pares cuyo juicio u óptimo cambia entre semillas/permutaciones: 3
+    rand_d4_w16_L3_s4_ctr full: s1=FALSO_OPT(-1.96), p1=limite(-2.5109), s2=FALSO_OPT(-1.96), p2=FALSO_OPT(-2.3577), s3=FALSO_OPT(-1.96), p3=FALSO_OPT(-2.3577)
+    rand_d4_w16_L3_s4_ctr red: s1=limite(-2.5109), p1=limite(-2.5109), s2=limite(-2.5109), p2=FALSO_OPT(-1.9196), s3=limite(-2.5109), p3=limite(-1.946)
+    styb_d4_w16_L2_ctr red: s1=limite(-2.9054), p1=limite(-3.0637), s2=limite(-2.9797), p2=FALSO_OPT(-2.0713), s3=limite(-2.8634), p3=limite(-3.0195)
+
+== E5: feas_tolerance 1e-6 en todo ctr
+instancias         red  n= 40 {'ok': 31, 'OPT_INFACTIBLE': 6, 'limite': 3}  viol máx / 1e-6 = 18.4
+instancias         full n= 40 {'ok': 34, 'OPT_INFACTIBLE': 3, 'limite': 3}  viol máx / 1e-6 = 1.8
+instancias_escala  red  n= 32 {'limite': 22, 'ok': 7, 'FALSO_INF': 1, 'OPT_INFACTIBLE': 2}  viol máx / 1e-6 = 22.1
+     FALSO_INF rand_d6_w16_L3_s4_ctr obj_en_x=-6.000000059938419 ub=-6.00000
+instancias_escala  full n= 32 {'limite': 21, 'ok': 8, 'FALSO_OPT': 1, 'FALSO_INF': 1, 'OPT_INFACTIBLE': 1}  viol máx / 1e-6 = 19.0
+     FALSO_OPT rand_d4_w16_L3_s4_ctr obj_en_x=-1.9599704637218855 ub=-2.51089
+     FALSO_INF rand_d6_w16_L3_s4_ctr obj_en_x=-6.00000005994 ub=-6.00000

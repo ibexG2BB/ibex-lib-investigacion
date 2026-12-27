@@ -1,0 +1,11 @@
+<section id="paso3">
+<p class="eyebrow">3 · Paso 3 de 3: primera bisección en 2D</p>
+<h2>La mitad del dominio se descarta en el primer paso</h2>
+<p>Se biseca x₁ en 0. La cota superior ya es f* = −78,33 (Ipopt la encuentra en la raíz). Caja derecha: x₁ ∈ [0, 5], x₂ ∈ [−5, 5].</p>
+<div class="row" style="align-items:stretch;">
+<div class="card"><p class="tag">Original</p><p class="mono" style="font-size:30px;color:var(--dark);">½ (−400 + (−425)) = −412,5</p><p>−412,5 &lt; −78,33: <b>no se puede descartar</b>, hay que seguir dividiendo.</p></div>
+<div class="card hi"><p class="tag">Reformulada</p><p class="mono" style="font-size:30px;color:var(--dark);">½ (−64 + (−89)) = −76,5</p><p class="ok">−76,5 &gt; −78,33: se descarta. Lo mismo para [−5, 0] × [0, 5].</p></div>
+</div>
+<p class="note">En n dimensiones, cada coordenada con cota ajustada evita multiplicar las cajas: por eso el crecimiento deja de ser exponencial.</p>
+<aside>Con la forma original, la caja derecha sigue viva y se divide una y otra vez, combinando mínimos locales de cada coordenada. Con la reformulada, cualquier caja donde una coordenada está lejos de su mínimo global se descarta enseguida.</aside>
+</section>

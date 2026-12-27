@@ -1,0 +1,15 @@
+instancia    n nuestro n orig mismo nodo mismas etiq.  regret guard (nos/orig)  regret lsmear (nos/orig)
+batch                2      2     2/2          1/2           1.22 / 1.22               1.22 / 1.22      
+chenery-1            1      1     1/1          1/1          35.71 / 35.71             35.71 / 35.71     
+dnieper             14     10     3/10         2/10          2.52 / 2.33               2.52 / 2.33      
+eigencco             5      4     4/4          4/4            nan / nan                 nan / nan       
+eigmaxc             20     20    20/20         5/20          2.43 / 2.06               2.43 / 2.06      
+ex5_4_4             20      9     4/9          4/9           1.40 / 1.60               1.40 / 1.60      
+ex7_3_4             20     20     3/20         0/20          1.73 / 3.36               1.20 / 2.75      
+ex8_2_4              2      1     1/1          0/1           1.09 / nan                 nan / nan       
+himmel16            20     20    10/20         3/20          1.29 / 2.13               1.29 / 2.13      
+hs099               11     11    11/11        11/11          1.23 / 1.23               1.23 / 1.23      
+launch               1      3     0/1          0/1           1.00 / 2.34               1.00 / 2.34      
+srcpm                5      7     2/5          1/5           1.12 / 1.06               1.12 / 1.06      
+
+Total emparejadas: 104; mismo nodo 61 (59%); mismas etiquetas 32 (31%)

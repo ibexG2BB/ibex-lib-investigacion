@@ -1,0 +1,12 @@
+<section id="paso2" class="alt">
+<p class="eyebrow">3 · Paso 2 de 3: verificar el punto con intervalos</p>
+<h2>¿El punto declarado cumple realmente las restricciones?</h2>
+<table>
+<tr><th>Resolvedor</th><th class="num">Punto x</th><th class="num">x² (con intervalos)</th><th class="num">Límite</th><th>Resultado</th></tr>
+<tr><td>SCIP</td><td class="num">3,16·10⁻⁵</td><td class="num">1,0·10⁻⁹</td><td class="num">10⁻¹²</td><td>viola por 10⁻⁹</td></tr>
+<tr class="hi"><td>MAiNGO</td><td class="num">9,71·10⁻⁴</td><td class="num">9,4·10⁻⁷</td><td class="num">10⁻¹²</td><td>viola por 9,4·10⁻⁷</td></tr>
+<tr><td>IbexOpt</td><td class="num">1,0·10⁻⁶</td><td class="num">1,0·10⁻¹²</td><td class="num">10⁻¹²</td><td class="ok">cumple</td></tr>
+</table>
+<p>La evaluación es rigurosa: el intervalo calculado para x² contiene el valor exacto, así que la violación está demostrada, no estimada.</p>
+<aside>Este paso distingue una diferencia de cálculo de una respuesta realmente infactible. Se hace con la misma biblioteca Ibex.</aside>
+</section>

@@ -1,0 +1,10 @@
+piloto nativa red   A_max=    15.5  peor_max=  6.2e-06  bajo_max= 7.54e-05  t_med=  0.05s  {'optimal': 76, 'limite_licencia': 4}
+piloto nativa full  A_max=    21.1  peor_max= 6.21e-06  bajo_max= 5.06e-05  t_med=  0.04s  {'optimal': 80}
+piloto exp    red   A_max=    37.8  peor_max= 1.07e-05  bajo_max= 0.000128  t_med=  0.03s  {'optimal': 76, 'limite_licencia': 4}
+piloto exp    full  A_max=    50.2  peor_max= 1.51e-05  bajo_max= 0.000105  t_med=  0.06s  {'optimal': 80}
+escala nativa red   A_max=    76.4  peor_max= 3.68e-05  bajo_max= 5.28e-05  t_med=  0.72s  {'optimal': 40, 'limite_licencia': 16, 'timelimit': 4, '13': 4}
+escala nativa full  A_max=     213  peor_max= 3.64e-05  bajo_max= 8.41e-05  t_med=  0.99s  {'optimal': 53, 'timelimit': 11}
+escala exp    red   A_max=    76.4  peor_max= 4.16e-05  bajo_max= 7.98e-05  t_med=  0.47s  {'optimal': 39, 'limite_licencia': 16, 'timelimit': 2, '13': 7}
+escala exp    full  A_max=     307  peor_max= 0.000136  bajo_max= 0.000137  t_med=  0.67s  {'optimal': 52, 'timelimit': 12}
+                    peor que ub_Ibex > 1e-4: styb_d4_w8_L3_min (0.000121)
+                    peor que ub_Ibex > 1e-4: styb_d6_w8_L3_min (0.000136)

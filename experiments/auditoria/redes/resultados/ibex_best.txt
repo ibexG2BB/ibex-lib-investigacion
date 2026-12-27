@@ -1,0 +1,30 @@
+full     piloto  n= 80  cerradas  80 (antes  80)  cociente de tiempos (media geom., comunes) 0.77
+    nuevas cerradas: -
+    ya no cierra: -
+    mejor punto factible que antes: -
+    CONTRADICCIÓN con el árbitro anterior: rand_L1_s1_r2_ctr
+full     escala  n= 64  cerradas  50 (antes  48)  cociente de tiempos (media geom., comunes) 0.58
+    nuevas cerradas: styb_d4_w16_L3_min, trid_d6_w8_L3_min
+    ya no cierra: -
+    mejor punto factible que antes: rand_d4_w16_L3_s4_min (-0.041), rand_d4_w8_L3_s4_min (-0.00193), rand_d6_w16_L2_s4_min (-0.0434), rand_d6_w16_L3_s1_min (-0.00115), rand_d6_w16_L3_s4_min (-0.25), rand_d6_w8_L2_s4_min (-0.00946), rand_d6_w8_L3_s4_min (-0.0123), styb_d6_w16_L2_min (-0.0689), styb_d6_w16_L3_min (-0.0515), styb_d6_w8_L2_min (-0.0093), styb_d6_w8_L3_min (-0.0524), trid_d6_w16_L2_min (-4.57e-06), trid_d6_w16_L3_min (-0.0184)
+    CONTRADICCIÓN con el árbitro anterior: ninguna
+defecto  piloto  n= 80  cerradas  80 (antes  80)  cociente de tiempos (media geom., comunes) 1.16
+    nuevas cerradas: -
+    ya no cierra: -
+    mejor punto factible que antes: -
+    CONTRADICCIÓN con el árbitro anterior: ninguna
+defecto  escala  n= 64  cerradas  30 (antes  48)  cociente de tiempos (media geom., comunes) 3.65
+    nuevas cerradas: -
+    ya no cierra: rand_d4_w16_L2_s4_min, rand_d4_w16_L3_s1_ctr, rand_d4_w16_L3_s1_min, rand_d4_w16_L3_s4_ctr, rand_d4_w8_L3_s4_ctr, rand_d6_w16_L2_s1_min, rand_d6_w16_L3_s1_ctr, rand_d6_w8_L3_s1_min, rand_d6_w8_L3_s4_ctr, styb_d4_w16_L2_min, styb_d4_w16_L3_ctr, styb_d4_w8_L3_min, styb_d6_w16_L2_ctr, styb_d6_w8_L2_ctr, trid_d4_w16_L2_min, trid_d4_w16_L3_min, trid_d4_w8_L3_min, trid_d6_w8_L2_min
+    mejor punto factible que antes: rand_d4_w16_L3_s4_min (-0.041), rand_d4_w8_L3_s4_min (-0.00193), rand_d6_w16_L2_s4_min (-0.0434), rand_d6_w16_L3_s1_min (-0.00115), rand_d6_w16_L3_s4_min (-0.25), rand_d6_w8_L2_s4_min (-0.00946), rand_d6_w8_L3_s4_min (-0.0123), styb_d6_w16_L2_min (-0.0689), styb_d6_w16_L3_min (-0.0515), styb_d6_w8_L2_min (-0.0093), styb_d6_w8_L3_min (-0.0524), trid_d6_w16_L2_min (-4.57e-06), trid_d6_w16_L3_min (-0.0184)
+    CONTRADICCIÓN con el árbitro anterior: ninguna
+full-parche piloto  n= 80  cerradas  80 (antes  80)  cociente de tiempos (media geom., comunes) 0.78
+    nuevas cerradas: -
+    ya no cierra: -
+    mejor punto factible que antes: -
+    CONTRADICCIÓN con el árbitro anterior: ninguna
+full-parche escala  n= 64  cerradas  50 (antes  48)  cociente de tiempos (media geom., comunes) 0.65
+    nuevas cerradas: styb_d4_w16_L3_min, trid_d6_w8_L3_min
+    ya no cierra: -
+    mejor punto factible que antes: rand_d4_w16_L3_s4_min (-0.041), rand_d4_w8_L3_s4_min (-0.00193), rand_d6_w16_L2_s4_min (-0.0434), rand_d6_w16_L3_s1_min (-0.00115), rand_d6_w16_L3_s4_min (-0.25), rand_d6_w8_L2_s4_min (-0.00946), rand_d6_w8_L3_s4_min (-0.0123), styb_d6_w16_L2_min (-0.0689), styb_d6_w16_L3_min (-0.0515), styb_d6_w8_L2_min (-0.0093), styb_d6_w8_L3_min (-0.0524), trid_d6_w16_L2_min (-4.57e-06), trid_d6_w16_L3_min (-0.0184)
+    CONTRADICCIÓN con el árbitro anterior: ninguna
